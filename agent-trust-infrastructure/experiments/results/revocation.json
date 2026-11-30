@@ -1,0 +1,879 @@
+{
+  "experiment": "revocation-propagation-vs-lifetime",
+  "run_at_utc": "2026-11-30T12:06:14.513Z",
+  "command": "TRIALS=20 SEED=7 node experiments/revocation.mjs",
+  "node": "v26.12.1",
+  "platform": "linux 6.18.58.1-microsoft-standard-WSL2 x64",
+  "cpu": "Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz",
+  "cpu_count": 16,
+  "prototype": "oatp-prototype 0.1.0 (no runtime dependencies)",
+  "note": "Synthetic, local only. In-process HTTPS stand-in and DNS stub; no network latency is included unless stated.",
+  "parameters": {
+    "trials": 20,
+    "seed": 7,
+    "monte_carlo_samples": 100000,
+    "clock": "simulated (prototype clock), so hours of protocol time run in seconds"
+  },
+  "part_a_status_list_measured": [
+    {
+      "max_cache_seconds": 0,
+      "trials": 20,
+      "request_interval_s": 5,
+      "exposure_s": {
+        "n": 20,
+        "min": 0,
+        "p50": 0,
+        "p95": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "accepted_after_revocation": {
+        "n": 20,
+        "min": 0,
+        "p50": 0,
+        "p95": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "first_rejection_codes": {
+        "OATP-KEY-DIRECTORY-UNAVAILABLE OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING": 20
+      },
+      "status_list_fetches_per_hour_at_one_pay_per_10s": 177,
+      "status_lists_in_use": 3,
+      "steady_load_accepted": "59/360"
+    },
+    {
+      "max_cache_seconds": 60,
+      "trials": 20,
+      "request_interval_s": 5,
+      "exposure_s": {
+        "n": 20,
+        "min": 5,
+        "p50": 30,
+        "p95": 60,
+        "max": 60,
+        "mean": 33
+      },
+      "accepted_after_revocation": {
+        "n": 20,
+        "min": 1,
+        "p50": 6,
+        "p95": 12,
+        "max": 12,
+        "mean": 7
+      },
+      "first_rejection_codes": {
+        "OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE": 20
+      },
+      "status_list_fetches_per_hour_at_one_pay_per_10s": 180,
+      "status_lists_in_use": 3,
+      "steady_load_accepted": "360/360"
+    },
+    {
+      "max_cache_seconds": 300,
+      "trials": 20,
+      "request_interval_s": 5,
+      "exposure_s": {
+        "n": 20,
+        "min": 20,
+        "p50": 195,
+        "p95": 295,
+        "max": 295,
+        "mean": 178
+      },
+      "accepted_after_revocation": {
+        "n": 20,
+        "min": 4,
+        "p50": 39,
+        "p95": 59,
+        "max": 59,
+        "mean": 36
+      },
+      "first_rejection_codes": {
+        "OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE": 20
+      },
+      "status_list_fetches_per_hour_at_one_pay_per_10s": 36,
+      "status_lists_in_use": 3,
+      "steady_load_accepted": "360/360"
+    },
+    {
+      "max_cache_seconds": 900,
+      "trials": 20,
+      "request_interval_s": 5,
+      "exposure_s": {
+        "n": 20,
+        "min": 30,
+        "p50": 315,
+        "p95": 895,
+        "max": 895,
+        "mean": 305
+      },
+      "accepted_after_revocation": {
+        "n": 20,
+        "min": 6,
+        "p50": 63,
+        "p95": 179,
+        "max": 179,
+        "mean": 61
+      },
+      "first_rejection_codes": {
+        "OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE": 20
+      },
+      "status_list_fetches_per_hour_at_one_pay_per_10s": 12,
+      "status_lists_in_use": 3,
+      "steady_load_accepted": "360/360"
+    }
+  ],
+  "part_b_short_lived_no_status_measured": [
+    {
+      "lifetime_s": 3600,
+      "has_status": false,
+      "trials": 20,
+      "exposure_s": {
+        "n": 20,
+        "min": 126,
+        "p50": 1494,
+        "p95": 3600,
+        "max": 3600,
+        "mean": 1666
+      },
+      "step_s": 18
+    },
+    {
+      "lifetime_s": 21600,
+      "has_status": false,
+      "trials": 20,
+      "exposure_s": {
+        "n": 20,
+        "min": 216,
+        "p50": 7452,
+        "p95": 18684,
+        "max": 18684,
+        "mean": 7738
+      },
+      "step_s": 108
+    },
+    {
+      "lifetime_s": 86400,
+      "has_status": false,
+      "trials": 20,
+      "exposure_s": {
+        "n": 20,
+        "min": 3888,
+        "p50": 45360,
+        "p95": 86400,
+        "max": 86400,
+        "mean": 48989
+      },
+      "step_s": 432
+    }
+  ],
+  "part_c_model": [
+    {
+      "lifetime_s": 3600,
+      "mechanism": "expiry only (no status)",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1802,
+        "p95": 3422,
+        "max": 3600,
+        "mean": 1798
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 0
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 60s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 30,
+        "p95": 57,
+        "max": 60,
+        "mean": 30
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 60s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 327,
+        "p95": 357,
+        "max": 360,
+        "mean": 315
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 300s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 144,
+        "p95": 283,
+        "max": 300,
+        "mean": 146
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 300s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 429,
+        "p95": 582,
+        "max": 600,
+        "mean": 420
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 900s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 393,
+        "p95": 842,
+        "max": 900,
+        "mean": 412
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 900s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 652,
+        "p95": 1135,
+        "max": 1200,
+        "mean": 663
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 3600s, publication delay 0s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1051,
+        "p95": 2806,
+        "max": 3585,
+        "mean": 1201
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 3600,
+      "mechanism": "status list, cache 3600s, publication delay 300s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1202,
+        "p95": 2936,
+        "max": 3600,
+        "mean": 1338
+      },
+      "reissuance_signatures_per_mandate_per_day": 24,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "expiry only (no status)",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 10821,
+        "p95": 20511,
+        "max": 21600,
+        "mean": 10821
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 0
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 60s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 30,
+        "p95": 57,
+        "max": 60,
+        "mean": 30
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 60s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 330,
+        "p95": 357,
+        "max": 360,
+        "mean": 328
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 300s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 148,
+        "p95": 285,
+        "max": 300,
+        "mean": 149
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 300s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 447,
+        "p95": 584,
+        "max": 600,
+        "mean": 445
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 900s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 440,
+        "p95": 853,
+        "max": 900,
+        "mean": 443
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 900s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 1,
+        "p50": 735,
+        "p95": 1152,
+        "max": 1200,
+        "mean": 735
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 3600s, publication delay 0s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1658,
+        "p95": 3391,
+        "max": 3600,
+        "mean": 1707
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 21600,
+      "mechanism": "status list, cache 3600s, publication delay 300s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1923,
+        "p95": 3688,
+        "max": 3900,
+        "mean": 1971
+      },
+      "reissuance_signatures_per_mandate_per_day": 4,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "expiry only (no status)",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 1,
+        "p50": 43043,
+        "p95": 82099,
+        "max": 86400,
+        "mean": 43167
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 0
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 60s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 30,
+        "p95": 57,
+        "max": 60,
+        "mean": 30
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 60s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 1,
+        "p50": 330,
+        "p95": 357,
+        "max": 360,
+        "mean": 329
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 300s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 149,
+        "p95": 285,
+        "max": 300,
+        "mean": 149
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 300s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 1,
+        "p50": 450,
+        "p95": 585,
+        "max": 600,
+        "mean": 449
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 900s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 446,
+        "p95": 855,
+        "max": 900,
+        "mean": 448
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 900s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 746,
+        "p95": 1154,
+        "max": 1200,
+        "mean": 747
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 3600s, publication delay 0s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1767,
+        "p95": 3415,
+        "max": 3600,
+        "mean": 1776
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 86400,
+      "mechanism": "status list, cache 3600s, publication delay 300s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 2050,
+        "p95": 3709,
+        "max": 3900,
+        "mean": 2063
+      },
+      "reissuance_signatures_per_mandate_per_day": 1,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "expiry only (no status)",
+      "permitted_by_spec": false,
+      "exposure_s": {
+        "n": 100000,
+        "min": 1,
+        "p50": 302382,
+        "p95": 574280,
+        "max": 604799,
+        "mean": 302246
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 0
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 60s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 30,
+        "p95": 57,
+        "max": 60,
+        "mean": 30
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 60s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 4,
+        "p50": 330,
+        "p95": 357,
+        "max": 360,
+        "mean": 330
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 300s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 150,
+        "p95": 285,
+        "max": 300,
+        "mean": 150
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 300s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 8,
+        "p50": 449,
+        "p95": 585,
+        "max": 600,
+        "mean": 449
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 900s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 452,
+        "p95": 855,
+        "max": 900,
+        "mean": 451
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 900s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 1,
+        "p50": 748,
+        "p95": 1155,
+        "max": 1200,
+        "mean": 749
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 3600s, publication delay 0s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1802,
+        "p95": 3419,
+        "max": 3600,
+        "mean": 1801
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 604800,
+      "mechanism": "status list, cache 3600s, publication delay 300s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 16,
+        "p50": 2086,
+        "p95": 3719,
+        "max": 3900,
+        "mean": 2091
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.14,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "expiry only (no status)",
+      "permitted_by_spec": false,
+      "exposure_s": {
+        "n": 100000,
+        "min": 3,
+        "p50": 1300952,
+        "p95": 2463807,
+        "max": 2591992,
+        "mean": 1298493
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 0
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 60s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 30,
+        "p95": 57,
+        "max": 60,
+        "mean": 30
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 60s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 5,
+        "p50": 330,
+        "p95": 357,
+        "max": 360,
+        "mean": 330
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 1440
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 300s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 149,
+        "p95": 285,
+        "max": 300,
+        "mean": 150
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 300s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 81,
+        "p50": 451,
+        "p95": 585,
+        "max": 600,
+        "mean": 450
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 288
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 900s, publication delay 0s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 450,
+        "p95": 854,
+        "max": 900,
+        "mean": 450
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 900s, publication delay 300s",
+      "permitted_by_spec": true,
+      "exposure_s": {
+        "n": 100000,
+        "min": 60,
+        "p50": 749,
+        "p95": 1155,
+        "max": 1200,
+        "mean": 750
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 96
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 3600s, publication delay 0s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 0,
+        "p50": 1794,
+        "p95": 3426,
+        "max": 3600,
+        "mean": 1798
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    },
+    {
+      "lifetime_s": 2592000,
+      "mechanism": "status list, cache 3600s, publication delay 300s",
+      "permitted_by_spec": "cache above 900 s needs a policy max_cache_seconds change",
+      "exposure_s": {
+        "n": 100000,
+        "min": 16,
+        "p50": 2105,
+        "p95": 3716,
+        "max": 3900,
+        "mean": 2102
+      },
+      "reissuance_signatures_per_mandate_per_day": 0.03,
+      "status_fetches_per_verifier_per_issuer_per_day": 24
+    }
+  ],
+  "part_d_status_list_size_measured": [
+    {
+      "revoked_fraction": 0,
+      "entries": 131072,
+      "deflated_list_bytes": 39,
+      "status_token_bytes": 379
+    },
+    {
+      "revoked_fraction": 0.001,
+      "entries": 131072,
+      "deflated_list_bytes": 422,
+      "status_token_bytes": 1061
+    },
+    {
+      "revoked_fraction": 0.01,
+      "entries": 131072,
+      "deflated_list_bytes": 2129,
+      "status_token_bytes": 4095
+    },
+    {
+      "revoked_fraction": 0.1,
+      "entries": 131072,
+      "deflated_list_bytes": 8785,
+      "status_token_bytes": 15929
+    }
+  ],
+  "reading": [
+    "Exposure is the time between revocation and the first rejected request at one verifier.",
+    "Part A/B are runs of the prototype with a simulated clock; Part C is a model with the assumptions stated in revocation.mjs.",
+    "Publication delay (issuer updating its list) is 0 in the prototype; Part C adds 300 s as a sensitivity case."
+  ]
+}
