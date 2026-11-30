@@ -1,0 +1,103 @@
+{
+  "company": "Aldi Stores Ltd (Aldi UK)",
+  "slug": "aldi-uk",
+  "domain": "aldi.co.uk",
+  "region": "UK",
+  "sector": "grocery-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Product pages serve JSON-LD Product and Offer markup (price, InStock) to plain HTTP clients, and robots.txt explicitly allows major AI crawlers and ChatGPT-User.",
+      "sources": [
+        "src-uk-retail-obs-aldi-pdp",
+        "src-uk-retail-aldi-robots"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "The terms forbid systematic or automated data collection, such as scraping, without express written consent.",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public developer API found.",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ]
+    },
+    "partner_api": {
+      "status": "announced",
+      "summary": "Aldi announced on 24 Sep 2026 a Deliveroo Shop & Deliver trial in eight stores from 6 Oct 2026 (about 2,000 products), with nationwide launch planned for early 2027; no confirmation that the trial began was fetched.",
+      "sources": [
+        "src-uk-retail-aldi-deliveroo"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "JSON-LD shows InStock, but the page says availability shown is only an estimate; no real-time stock feed.",
+      "sources": [
+        "src-uk-retail-obs-aldi-pdp"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-aldi-robots"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "No agent checkout found.",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "First-party retailer.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "robots.txt explicitly allows GPTBot, ChatGPT-User, OAI-SearchBot, Google-Extended, ClaudeBot, PerplexityBot, CCBot and others; this covers crawling only and sits alongside a terms ban on automated data collection.",
+      "sources": [
+        "src-uk-retail-aldi-robots",
+        "src-uk-retail-aldi-terms"
+      ]
+    }
+  },
+  "notes": "Most open robots.txt of the eight, but its terms prohibit automated collection without consent, so the signals conflict. Online grocery reach is via a Deliveroo trial announced for October 2026. myALDI app appears in the terms. A browser-like user agent got HTTP 403 while a curl user agent got HTTP 200 from the same address."
+}

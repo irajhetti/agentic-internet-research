@@ -1,0 +1,103 @@
+{
+  "company": "Lidl Great Britain Ltd",
+  "slug": "lidl-gb",
+  "domain": "lidl.co.uk",
+  "region": "UK",
+  "sector": "grocery-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Product pages serve JSON-LD Product markup to plain HTTP clients, but the Offer has no price and availability is 'InStoreOnly'.",
+      "sources": [
+        "src-uk-retail-obs-lidl-pdp"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "No authorisation of agents found; full website terms were not located.",
+      "sources": [
+        "src-uk-retail-lidl-legal"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public developer API found.",
+      "sources": [
+        "src-uk-retail-lidl-legal"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "No partner API found.",
+      "sources": [
+        "src-uk-retail-lidl-results"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No price in structured data and no stock feed.",
+      "sources": [
+        "src-uk-retail-obs-lidl-pdp"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-lidl-robots"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-lidl-legal"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "Not found; Lidl GB's digital ordering found was in-app Click, Reserve & Collect and TikTok Shop bundles.",
+      "sources": [
+        "src-uk-retail-lidl-and-go",
+        "src-uk-retail-lidl-tiktok"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "Not found; Lidl Pay is an in-app payment feature for people.",
+      "sources": [
+        "src-uk-retail-lidl-and-go"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "First-party retailer.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-lidl-legal"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-lidl-legal"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "robots.txt names no AI agents; the legal information page has no clause on automated access.",
+      "sources": [
+        "src-uk-retail-lidl-robots",
+        "src-uk-retail-lidl-legal"
+      ]
+    }
+  },
+  "notes": "Store-first discounter with the Lidl Plus app (users +23% year on year) as its digital relationship; Lidl & Go self-scan in 37 more stores (July 2026). JSON-LD declares the Lidl Plus member programme."
+}

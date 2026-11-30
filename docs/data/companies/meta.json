@@ -1,0 +1,128 @@
+{
+  "company": "Meta Platforms",
+  "slug": "meta",
+  "domain": "meta.com",
+  "region": "US",
+  "sector": "artificial-intelligence",
+  "profile": "ai-platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Muse, a personal AI agent, launched in the US on 8 Sep 2026 and in the UK on 23-24 Nov 2026 (18+), with UK connectors including M&S, Sainsbury's, Ocado Retail, Argos, Currys and ASOS. These are company claims; functionality was not tested.",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-launch",
+        "src-gap-meta-apple-muse-meta-muse-uk",
+        "src-gap-meta-apple-muse-grocer-muse-uk",
+        "src-gap-meta-apple-muse-sainsburys-muse"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "public-production",
+      "summary": "Muse runs its own browser in a cloud VM and, where no connector exists, navigates retailer websites as the user, using stored credentials injected without the model seeing them. Amazon blocked this route on 20 Sep 2026 as unauthorised.",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-launch",
+        "src-gap-meta-apple-muse-muse-safety-blog",
+        "src-gap-meta-apple-muse-meta-muse-uk",
+        "src-gap-meta-apple-muse-techrepublic-muse-amazon"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public API for third parties to call Muse was found. The business route is the review-gated Connector Platform (see partner_api).",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform",
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Businesses submit connectors (OAuth client credentials or API key with scopes, API or MCP docs) through a login-gated portal; Meta reviews functional, security and legal requirements and tests end to end before listing.",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform",
+        "src-gap-meta-apple-muse-muse-platform-docs",
+        "src-gap-meta-apple-muse-meta-muse-uk"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No structured price or stock feed for Muse was found. Sainsbury's says Muse sees the same prices and offers as a customer by shopping its website.",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs",
+        "src-gap-meta-apple-muse-sainsburys-muse"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Meta publishes user-agent names for meta-externalagent and meta-externalfetcher but no IP ranges or signatures. Muse itself has no user-agent token and, by Meta's own account, appears as the user's activity.",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-crawlers",
+        "src-gap-meta-apple-muse-muse-safety-blog",
+        "src-gap-meta-apple-muse-sej-muse-robots"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "public-production",
+      "summary": "Two routes: scoped OAuth connectors (with a read-only option where possible) and a per-user secure credential store whose tokens are swapped in by a separate Sentinel process at the network boundary. Company claims, not audited.",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-safety-blog",
+        "src-gap-meta-apple-muse-muse-platform-docs",
+        "src-gap-meta-apple-muse-meta-muse-uk-control"
+      ]
+    },
+    "automated_checkout": {
+      "status": "public-production",
+      "summary": "Muse completes purchases after explicit user approval each time; connectors must complete checkout rather than hand off. UK retailers such as Sainsbury's say orders go through their own checkout.",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-uk-control",
+        "src-gap-meta-apple-muse-muse-platform-docs",
+        "src-gap-meta-apple-muse-sainsburys-muse"
+      ]
+    },
+    "agent_payments": {
+      "status": "public-production",
+      "summary": "Stripe's Link (called Onelink in the UK post) issues single-use cards tied to one merchant, amount and time window; Shop Pay is supported in the UK and PayPal is listed as coming soon. Company claims.",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-safety-blog",
+        "src-gap-meta-apple-muse-meta-muse-launch",
+        "src-gap-meta-apple-muse-meta-muse-uk"
+      ]
+    },
+    "listing_management": {
+      "status": "not-found",
+      "summary": "No tool for merchants to manage how their products appear in Muse was found; Muse for Small Business is an agent for the business owner, not a listing channel.",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-smb",
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ]
+    },
+    "order_tracking": {
+      "status": "announced",
+      "summary": "Connector guidelines expect order status, changes and cancellations where the product supports them; no live example was verified.",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "announced",
+      "summary": "Connector guidelines expect returns and refunds where supported, and Meta says Link purchase protections (including returns) apply in the US; not verified in use.",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs",
+        "src-gap-meta-apple-muse-meta-muse-launch"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Meta documents its crawlers and fetcher; facebook.com robots.txt disallows all unlisted agents; muse.ai robots.txt bans training crawlers; Muse terms put liability on users and forbid circumventing third-party terms or CAPTCHAs. No guidance for sites on Muse itself.",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-crawlers",
+        "src-gap-meta-apple-muse-robots-facebook",
+        "src-gap-meta-apple-muse-robots-muse",
+        "src-gap-meta-apple-muse-robots-meta",
+        "src-gap-meta-apple-muse-muse-terms",
+        "src-gap-meta-apple-muse-facebook-terms"
+      ]
+    }
+  },
+  "notes": "Profile ai-platform: capabilities describe what Meta offers as an agent operator, except published_agent_policy, which covers its crawler documentation, robots.txt and terms. Updated 2026-11-30 by gap-fill topic gap-meta-apple-muse from Meta primary sources, replacing the earlier ai-platforms entries (which recorded no shopping agent). Statuses reflect the US and UK; UK launch 23-24 Nov 2026. 'public-production' records Meta's own launch claims, not independent testing. A report that eBay blocked Muse (Nov 2026) was not verified; Amazon's block (Sep 2026) is reported by two secondary outlets."
+}

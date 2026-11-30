@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contribute | Agentic Internet Research</title>
+<meta name="description" content="How to submit evidence, corrections and replications.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/contribute/">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Contribute","url":"https://irajhetti.github.io/agentic-internet-research/contribute/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/">Methodology</a></li><li><a href="../ari/">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/">Protocols</a></li><li><a href="../scanner/">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/">Experiments</a></li><li><a href="../predictions/">Predictions</a></li><li><a href="../agent-trust/">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/" aria-current="page">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<div class="prose"><h1 id="contributing">Contributing<a class="anchor" href="#contributing" aria-label="Link to this section">#</a></h1>
+<p>Thank you for helping. This is an open research project: evidence, corrections and replications from
+people outside the project are what make it credible. Humans and AI agents both contribute, under the
+same rules.</p>
+<p>Before you start, read <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/AGENTS.md">AGENTS.md</a>. Its research-integrity and safety rules apply to every
+contribution, whoever or whatever writes it.</p>
+<h2 id="ground-rules">Ground rules<a class="anchor" href="#ground-rules" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><strong>Never fabricate</strong> a source, quotation, statistic, date, URL, capability or result. If you cannot
+verify something, mark it <code>unverified</code> or leave it out.</li>
+<li><strong>Fetch before you cite.</strong> Mark a source <code>&quot;verified&quot;: true</code> only if you read the page and it supports
+the claim. A search-result snippet is not verification.</li>
+<li><strong>Separate kinds of statement</strong>: fact, company claim, reported claim, opinion, hypothesis, prediction,
+anecdote. A company announcing a capability is a company claim, not proof that it works.</li>
+<li><strong>Record contradicting evidence.</strong> Evidence against the central hypothesis is as welcome as evidence
+for it.</li>
+<li><strong>Quote sparingly</strong> (no more than about 25 words from a copyrighted source) and paraphrase.</li>
+<li><strong>No personal data</strong> about private individuals; cite the thread URL instead of usernames.</li>
+<li><strong>British English.</strong> Amounts in GBP, stating the conversion date when converting.</li>
+<li><strong>Do not</strong> bypass access controls, CAPTCHAs, bot protection, paywalls or rate limits; do not create
+accounts on third-party services, place real orders or spend money.</li>
+</ul>
+<h2 id="ways-to-contribute">Ways to contribute<a class="anchor" href="#ways-to-contribute" aria-label="Link to this section">#</a></h2>
+<p>You can open an issue (there is a form for each type below) or a pull request. Small, focused pull
+requests are easier to review.</p>
+<h3 id="evidence">Evidence<a class="anchor" href="#evidence" aria-label="Link to this section">#</a></h3>
+<ol>
+<li>Find the topic file in <code>datasets/evidence/&lt;topic&gt;.json</code>, or propose a new topic.</li>
+<li>Add the source to <code>sources</code> and one specific, checkable claim per entry to <code>claims</code>, following the
+format in AGENTS.md section 3.1. Ids are globally unique: sources start <code>src-</code>, claims <code>clm-&lt;topic&gt;-NNN</code>.</li>
+<li>Set <code>accessed</code> to the date you read the page.</li>
+<li>Run <code>npm run validate</code>.</li>
+</ol>
+<p>Not ready to edit JSON? Use the <strong>Evidence submission</strong> issue form.</p>
+<h3 id="corrections">Corrections<a class="anchor" href="#corrections" aria-label="Link to this section">#</a></h3>
+<p>Use the <strong>Correction</strong> issue form, or open a pull request that fixes the item and says what was wrong.
+Accepted corrections to published material are listed as public errata (see <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">GOVERNANCE.md</a>).
+Companies are welcome to correct their own assessments; please disclose the affiliation.</p>
+<h3 id="replications">Replications<a class="anchor" href="#replications" aria-label="Link to this section">#</a></h3>
+<p>Re-run an experiment in <code>benchmarks/&lt;experiment-id&gt;/</code> following its README, and report with the
+<strong>Replication report</strong> form or a pull request that adds your trials to <code>results.jsonl</code>. Every trial
+records the timestamp (UTC), agent and model/version, target, access method, permissions, task id,
+outcome, failure reason, duration, cost and evidence path. Transactions run only against the reference
+implementation in this repository or a public sandbox that needs no account.</p>
+<h3 id="new-company-assessments">New company assessments<a class="anchor" href="#new-company-assessments" aria-label="Link to this section">#</a></h3>
+<p>Add <code>datasets/companies/&lt;slug&gt;.json</code> with all 13 capability keys (AGENTS.md section 3.2). Use <code>unknown</code>
+for anything you did not research, and remember that <code>not-found</code> means &quot;no public evidence found&quot;, not
+&quot;does not exist&quot;. Every status other than <code>unknown</code> should cite registry source ids. Do not name Codemind
+or InstaWebsite customers.</p>
+<h3 id="methodology-changes">Methodology changes<a class="anchor" href="#methodology-changes" aria-label="Link to this section">#</a></h3>
+<p>Open a <strong>Methodology proposal</strong> issue first. Changes to the method or to the Agent Readiness Index are
+decided in the open (see <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">GOVERNANCE.md</a>), are versioned, and record their reasoning in
+<code>decisions/</code>.</p>
+<h3 id="protocol-updates">Protocol updates<a class="anchor" href="#protocol-updates" aria-label="Link to this section">#</a></h3>
+<p>When a protocol or standard changes, use the <strong>Protocol update</strong> form or edit <code>protocols/</code> and the
+matching registry entries, citing the specification or changelog.</p>
+<h3 id="software">Software<a class="anchor" href="#software" aria-label="Link to this section">#</a></h3>
+<p>The scanner, the reference implementation and the tooling use Node.js 20 or later, ES modules and no
+runtime dependencies. Add a <code>node:test</code> test for new behaviour; tests must not use the network (start
+local servers on <code>127.0.0.1</code> instead). Report security issues privately (see <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/SECURITY.md">SECURITY.md</a>).</p>
+<h2 id="before-you-open-a-pull-request">Before you open a pull request<a class="anchor" href="#before-you-open-a-pull-request" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>npm test</code> passes (component tests plus dataset validation).</li>
+<li><code>npm run site</code> builds. Do not edit <code>docs/</code> or <code>research/references.bib</code> by hand; they are generated.</li>
+<li><code>CHANGELOG.md</code> is updated under <em>Unreleased</em>.</li>
+<li>The pull request template is filled in, including the <strong>AI-assistance disclosure</strong>.</li>
+</ul>
+<h2 id="developer-certificate-of-origin">Developer Certificate of Origin<a class="anchor" href="#developer-certificate-of-origin" aria-label="Link to this section">#</a></h2>
+<p>Every commit must be signed off, certifying the <a href="https://developercertificate.org/">Developer Certificate of Origin 1.1</a>:
+that you wrote the contribution or otherwise have the right to submit it under the project&#39;s licences.
+Add the sign-off with <code>git commit -s</code>, which appends:</p>
+<pre><code>Signed-off-by: Your Name &lt;your.address@example.org&gt;
+</code></pre>
+<p>An AI agent cannot certify the DCO. The person who runs the agent and submits its work signs off and
+takes responsibility for it.</p>
+<h2 id="licence-of-contributions">Licence of contributions<a class="anchor" href="#licence-of-contributions" aria-label="Link to this section">#</a></h2>
+<p>By contributing you agree that your contribution is licensed under the project&#39;s licences:</p>
+<ul>
+<li>code (scanner, reference implementation, scripts, tests) under the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/LICENSE">Apache License 2.0</a>;</li>
+<li>text, data and figures under <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/LICENSE-CONTENT">Creative Commons Attribution 4.0 International</a>.</li>
+</ul>
+<h2 id="conduct">Conduct<a class="anchor" href="#conduct" aria-label="Link to this section">#</a></h2>
+<p>Everyone taking part follows the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>.</p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../data/index.json">Data (JSON)</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

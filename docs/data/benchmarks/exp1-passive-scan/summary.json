@@ -1,0 +1,2266 @@
+{
+  "experiment_id": "exp1-passive-scan",
+  "title": "Experiment 1: passive agent-readiness scan of public business websites",
+  "as_of": "2026-11-30",
+  "trials": 65,
+  "outcomes": {
+    "success": 38,
+    "partial": 27,
+    "failure": 0,
+    "not-attempted": 0
+  },
+  "notes": "Outcome describes the scan, not the site: success = homepage read; partial = scan ran but robots.txt or the homepage was blocked, challenged or unreadable, so most signals are unknown; failure = scanner error. Percentages are given both of sites where the signal could be determined (assessed) and of all sites in the group (total). Passive, homepage-only, one point in time. Not an ARI score.",
+  "run": {
+    "start_utc": "2026-11-30T11:08:41Z",
+    "end_utc": "2026-11-30T11:12:24Z",
+    "command": "(from benchmarks/exp1-passive-scan) node ../../scanner/bin/ari-scan.mjs batch targets.txt --out results --concurrency 4",
+    "node_version": "v26.12.1",
+    "scanner_version": "0.1.0",
+    "scanner_user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+    "machine": "Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 (WSL2 on Windows), Intel Xeon E5-2630 v3, 16 logical CPUs, home network connection in the UK",
+    "targets": 65,
+    "concurrency": 4,
+    "delay_ms": 1000,
+    "request_cap_per_site": 20,
+    "requests_total": 837,
+    "www_sensitivity_run": {
+      "start_utc": "2026-11-30T11:12:46Z",
+      "end_utc": "2026-11-30T11:13:49Z",
+      "command": "(from benchmarks/exp1-passive-scan) node ../../scanner/bin/ari-scan.mjs batch targets-www.txt --out results-www --concurrency 4",
+      "targets": 16,
+      "requests_total": 35
+    }
+  },
+  "groups": {
+    "all_third_party": {
+      "sites": 63,
+      "access": {
+        "read": 36,
+        "blocked-http": 13,
+        "blocked-challenge": 10,
+        "unreadable": 4
+      },
+      "signals": {
+        "robots.present": {
+          "observed": 47,
+          "assessed": 48,
+          "total": 63,
+          "pct_of_assessed": 97.9,
+          "pct_of_total": 74.6
+        },
+        "sitemap.present": {
+          "observed": 27,
+          "assessed": 30,
+          "total": 63,
+          "pct_of_assessed": 90,
+          "pct_of_total": 42.9
+        },
+        "llms_txt.present": {
+          "observed": 8,
+          "assessed": 34,
+          "total": 63,
+          "pct_of_assessed": 23.5,
+          "pct_of_total": 12.7
+        },
+        "llms_full_txt.present": {
+          "observed": 1,
+          "assessed": 25,
+          "total": 63,
+          "pct_of_assessed": 4,
+          "pct_of_total": 1.6
+        },
+        "robots.content_signal": {
+          "observed": 0,
+          "assessed": 48,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.present": {
+          "observed": 20,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 55.6,
+          "pct_of_total": 31.7
+        },
+        "jsonld.organization": {
+          "observed": 16,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 44.4,
+          "pct_of_total": 25.4
+        },
+        "jsonld.website": {
+          "observed": 15,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 41.7,
+          "pct_of_total": 23.8
+        },
+        "jsonld.offer_price": {
+          "observed": 0,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer_availability": {
+          "observed": 0,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.search_action": {
+          "observed": 10,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 27.8,
+          "pct_of_total": 15.9
+        },
+        "jsonld.transaction_action": {
+          "observed": 0,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.opening_hours": {
+          "observed": 2,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 5.6,
+          "pct_of_total": 3.2
+        },
+        "jsonld.payment_accepted": {
+          "observed": 0,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.contact_point": {
+          "observed": 8,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 22.2,
+          "pct_of_total": 12.7
+        },
+        "jsonld.same_as": {
+          "observed": 11,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 30.6,
+          "pct_of_total": 17.5
+        },
+        "microdata.present": {
+          "observed": 3,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 8.3,
+          "pct_of_total": 4.8
+        },
+        "contact.channels": {
+          "observed": 7,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 19.4,
+          "pct_of_total": 11.1
+        },
+        "openapi.present": {
+          "observed": 0,
+          "assessed": 28,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ucp": {
+          "observed": 0,
+          "assessed": 35,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_card": {
+          "observed": 0,
+          "assessed": 35,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_json": {
+          "observed": 0,
+          "assessed": 34,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.mcp": {
+          "observed": 0,
+          "assessed": 33,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.api_catalog": {
+          "observed": 1,
+          "assessed": 33,
+          "total": 63,
+          "pct_of_assessed": 3,
+          "pct_of_total": 1.6
+        },
+        "wk.ai_plugin": {
+          "observed": 0,
+          "assessed": 30,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.openid_configuration": {
+          "observed": 0,
+          "assessed": 33,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_authorization_server": {
+          "observed": 1,
+          "assessed": 33,
+          "total": 63,
+          "pct_of_assessed": 3,
+          "pct_of_total": 1.6
+        },
+        "wk.oauth_protected_resource": {
+          "observed": 0,
+          "assessed": 32,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.http_message_signatures": {
+          "observed": 1,
+          "assessed": 32,
+          "total": 63,
+          "pct_of_assessed": 3.1,
+          "pct_of_total": 1.6
+        },
+        "wk.security_txt": {
+          "observed": 13,
+          "assessed": 33,
+          "total": 63,
+          "pct_of_assessed": 39.4,
+          "pct_of_total": 20.6
+        },
+        "ucp.payment": {
+          "observed": 0,
+          "assessed": 35,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "html.title": {
+          "observed": 34,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 94.4,
+          "pct_of_total": 54
+        },
+        "html.meta_description": {
+          "observed": 31,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 86.1,
+          "pct_of_total": 49.2
+        },
+        "html.canonical": {
+          "observed": 29,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 80.6,
+          "pct_of_total": 46
+        },
+        "html.lang": {
+          "observed": 33,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 91.7,
+          "pct_of_total": 52.4
+        },
+        "html.open_graph": {
+          "observed": 24,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 66.7,
+          "pct_of_total": 38.1
+        },
+        "jsonld.product": {
+          "observed": 0,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer": {
+          "observed": 0,
+          "assessed": 36,
+          "total": 63,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_agent_endpoint": {
+          "observed": 1,
+          "assessed": 35,
+          "total": 63,
+          "pct_of_assessed": 2.9,
+          "pct_of_total": 1.6
+        },
+        "any_identity_metadata": {
+          "observed": 1,
+          "assessed": 33,
+          "total": 63,
+          "pct_of_assessed": 3,
+          "pct_of_total": 1.6
+        },
+        "any_blocked_response": {
+          "observed": 27,
+          "assessed": 63,
+          "total": 63,
+          "pct_of_assessed": 42.9,
+          "pct_of_total": 42.9
+        }
+      },
+      "robots_ai_agents": {
+        "robots_rules_readable": 48,
+        "any_ai_agent_disallowed_root": 7,
+        "user_or_search_agent_disallowed_root": 2,
+        "user_or_search_agent_deep_paths_blocked": 1,
+        "names_any_ai_agent": 12,
+        "no_ai_rules_and_all_allowed": 41,
+        "disallowed_root_by_agent": {
+          "Bytespider": 5,
+          "GPTBot": 4,
+          "ClaudeBot": 3,
+          "Google-Extended": 3,
+          "CCBot": 3,
+          "Amazonbot": 3,
+          "PerplexityBot": 2,
+          "Meta-ExternalAgent": 2,
+          "ChatGPT-User": 1,
+          "OAI-SearchBot": 1,
+          "Claude-User": 1,
+          "Claude-SearchBot": 1,
+          "Perplexity-User": 1,
+          "Applebot-Extended": 1
+        }
+      }
+    },
+    "businesses": {
+      "sites": 50,
+      "access": {
+        "read": 26,
+        "blocked-http": 11,
+        "blocked-challenge": 9,
+        "unreadable": 4
+      },
+      "signals": {
+        "robots.present": {
+          "observed": 35,
+          "assessed": 36,
+          "total": 50,
+          "pct_of_assessed": 97.2,
+          "pct_of_total": 70
+        },
+        "sitemap.present": {
+          "observed": 19,
+          "assessed": 21,
+          "total": 50,
+          "pct_of_assessed": 90.5,
+          "pct_of_total": 38
+        },
+        "llms_txt.present": {
+          "observed": 5,
+          "assessed": 24,
+          "total": 50,
+          "pct_of_assessed": 20.8,
+          "pct_of_total": 10
+        },
+        "llms_full_txt.present": {
+          "observed": 0,
+          "assessed": 18,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "robots.content_signal": {
+          "observed": 0,
+          "assessed": 36,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.present": {
+          "observed": 16,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 61.5,
+          "pct_of_total": 32
+        },
+        "jsonld.organization": {
+          "observed": 12,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 46.2,
+          "pct_of_total": 24
+        },
+        "jsonld.website": {
+          "observed": 11,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 42.3,
+          "pct_of_total": 22
+        },
+        "jsonld.offer_price": {
+          "observed": 0,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer_availability": {
+          "observed": 0,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.search_action": {
+          "observed": 8,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 30.8,
+          "pct_of_total": 16
+        },
+        "jsonld.transaction_action": {
+          "observed": 0,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.opening_hours": {
+          "observed": 2,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 7.7,
+          "pct_of_total": 4
+        },
+        "jsonld.payment_accepted": {
+          "observed": 0,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.contact_point": {
+          "observed": 6,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 23.1,
+          "pct_of_total": 12
+        },
+        "jsonld.same_as": {
+          "observed": 7,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 26.9,
+          "pct_of_total": 14
+        },
+        "microdata.present": {
+          "observed": 0,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "contact.channels": {
+          "observed": 6,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 23.1,
+          "pct_of_total": 12
+        },
+        "openapi.present": {
+          "observed": 0,
+          "assessed": 20,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ucp": {
+          "observed": 0,
+          "assessed": 25,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_card": {
+          "observed": 0,
+          "assessed": 25,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_json": {
+          "observed": 0,
+          "assessed": 24,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.mcp": {
+          "observed": 0,
+          "assessed": 23,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.api_catalog": {
+          "observed": 1,
+          "assessed": 23,
+          "total": 50,
+          "pct_of_assessed": 4.3,
+          "pct_of_total": 2
+        },
+        "wk.ai_plugin": {
+          "observed": 0,
+          "assessed": 20,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.openid_configuration": {
+          "observed": 0,
+          "assessed": 23,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_authorization_server": {
+          "observed": 1,
+          "assessed": 23,
+          "total": 50,
+          "pct_of_assessed": 4.3,
+          "pct_of_total": 2
+        },
+        "wk.oauth_protected_resource": {
+          "observed": 0,
+          "assessed": 22,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.http_message_signatures": {
+          "observed": 0,
+          "assessed": 22,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.security_txt": {
+          "observed": 6,
+          "assessed": 23,
+          "total": 50,
+          "pct_of_assessed": 26.1,
+          "pct_of_total": 12
+        },
+        "ucp.payment": {
+          "observed": 0,
+          "assessed": 25,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "html.title": {
+          "observed": 24,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 92.3,
+          "pct_of_total": 48
+        },
+        "html.meta_description": {
+          "observed": 22,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 84.6,
+          "pct_of_total": 44
+        },
+        "html.canonical": {
+          "observed": 20,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 76.9,
+          "pct_of_total": 40
+        },
+        "html.lang": {
+          "observed": 23,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 88.5,
+          "pct_of_total": 46
+        },
+        "html.open_graph": {
+          "observed": 15,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 57.7,
+          "pct_of_total": 30
+        },
+        "jsonld.product": {
+          "observed": 0,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer": {
+          "observed": 0,
+          "assessed": 26,
+          "total": 50,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_agent_endpoint": {
+          "observed": 1,
+          "assessed": 25,
+          "total": 50,
+          "pct_of_assessed": 4,
+          "pct_of_total": 2
+        },
+        "any_identity_metadata": {
+          "observed": 1,
+          "assessed": 23,
+          "total": 50,
+          "pct_of_assessed": 4.3,
+          "pct_of_total": 2
+        },
+        "any_blocked_response": {
+          "observed": 23,
+          "assessed": 50,
+          "total": 50,
+          "pct_of_assessed": 46,
+          "pct_of_total": 46
+        }
+      },
+      "robots_ai_agents": {
+        "robots_rules_readable": 36,
+        "any_ai_agent_disallowed_root": 7,
+        "user_or_search_agent_disallowed_root": 2,
+        "user_or_search_agent_deep_paths_blocked": 1,
+        "names_any_ai_agent": 9,
+        "no_ai_rules_and_all_allowed": 29,
+        "disallowed_root_by_agent": {
+          "Bytespider": 5,
+          "GPTBot": 4,
+          "ClaudeBot": 3,
+          "Google-Extended": 3,
+          "CCBot": 3,
+          "Amazonbot": 3,
+          "PerplexityBot": 2,
+          "Meta-ExternalAgent": 2,
+          "ChatGPT-User": 1,
+          "OAI-SearchBot": 1,
+          "Claude-User": 1,
+          "Claude-SearchBot": 1,
+          "Perplexity-User": 1,
+          "Applebot-Extended": 1
+        }
+      }
+    },
+    "uk_chains": {
+      "sites": 28,
+      "access": {
+        "unreadable": 4,
+        "blocked-challenge": 7,
+        "read": 11,
+        "blocked-http": 6
+      },
+      "signals": {
+        "robots.present": {
+          "observed": 18,
+          "assessed": 18,
+          "total": 28,
+          "pct_of_assessed": 100,
+          "pct_of_total": 64.3
+        },
+        "sitemap.present": {
+          "observed": 11,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 100,
+          "pct_of_total": 39.3
+        },
+        "llms_txt.present": {
+          "observed": 4,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 36.4,
+          "pct_of_total": 14.3
+        },
+        "llms_full_txt.present": {
+          "observed": 0,
+          "assessed": 7,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "robots.content_signal": {
+          "observed": 0,
+          "assessed": 18,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.present": {
+          "observed": 8,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 72.7,
+          "pct_of_total": 28.6
+        },
+        "jsonld.organization": {
+          "observed": 6,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 54.5,
+          "pct_of_total": 21.4
+        },
+        "jsonld.website": {
+          "observed": 7,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 63.6,
+          "pct_of_total": 25
+        },
+        "jsonld.offer_price": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer_availability": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.search_action": {
+          "observed": 5,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 45.5,
+          "pct_of_total": 17.9
+        },
+        "jsonld.transaction_action": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.opening_hours": {
+          "observed": 2,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 18.2,
+          "pct_of_total": 7.1
+        },
+        "jsonld.payment_accepted": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.contact_point": {
+          "observed": 5,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 45.5,
+          "pct_of_total": 17.9
+        },
+        "jsonld.same_as": {
+          "observed": 5,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 45.5,
+          "pct_of_total": 17.9
+        },
+        "microdata.present": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "contact.channels": {
+          "observed": 5,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 45.5,
+          "pct_of_total": 17.9
+        },
+        "openapi.present": {
+          "observed": 0,
+          "assessed": 9,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ucp": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_card": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_json": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.mcp": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.api_catalog": {
+          "observed": 1,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 8.3,
+          "pct_of_total": 3.6
+        },
+        "wk.ai_plugin": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.openid_configuration": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_authorization_server": {
+          "observed": 1,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 8.3,
+          "pct_of_total": 3.6
+        },
+        "wk.oauth_protected_resource": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.http_message_signatures": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.security_txt": {
+          "observed": 2,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 18.2,
+          "pct_of_total": 7.1
+        },
+        "ucp.payment": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "html.title": {
+          "observed": 11,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 100,
+          "pct_of_total": 39.3
+        },
+        "html.meta_description": {
+          "observed": 11,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 100,
+          "pct_of_total": 39.3
+        },
+        "html.canonical": {
+          "observed": 10,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 90.9,
+          "pct_of_total": 35.7
+        },
+        "html.lang": {
+          "observed": 11,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 100,
+          "pct_of_total": 39.3
+        },
+        "html.open_graph": {
+          "observed": 8,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 72.7,
+          "pct_of_total": 28.6
+        },
+        "jsonld.product": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 28,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_agent_endpoint": {
+          "observed": 1,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 8.3,
+          "pct_of_total": 3.6
+        },
+        "any_identity_metadata": {
+          "observed": 1,
+          "assessed": 12,
+          "total": 28,
+          "pct_of_assessed": 8.3,
+          "pct_of_total": 3.6
+        },
+        "any_blocked_response": {
+          "observed": 14,
+          "assessed": 28,
+          "total": 28,
+          "pct_of_assessed": 50,
+          "pct_of_total": 50
+        }
+      },
+      "robots_ai_agents": {
+        "robots_rules_readable": 18,
+        "any_ai_agent_disallowed_root": 1,
+        "user_or_search_agent_disallowed_root": 0,
+        "user_or_search_agent_deep_paths_blocked": 0,
+        "names_any_ai_agent": 1,
+        "no_ai_rules_and_all_allowed": 17,
+        "disallowed_root_by_agent": {
+          "Bytespider": 1
+        }
+      }
+    },
+    "company_files": {
+      "sites": 22,
+      "access": {
+        "read": 15,
+        "blocked-http": 5,
+        "blocked-challenge": 2
+      },
+      "signals": {
+        "robots.present": {
+          "observed": 17,
+          "assessed": 18,
+          "total": 22,
+          "pct_of_assessed": 94.4,
+          "pct_of_total": 77.3
+        },
+        "sitemap.present": {
+          "observed": 8,
+          "assessed": 10,
+          "total": 22,
+          "pct_of_assessed": 80,
+          "pct_of_total": 36.4
+        },
+        "llms_txt.present": {
+          "observed": 1,
+          "assessed": 13,
+          "total": 22,
+          "pct_of_assessed": 7.7,
+          "pct_of_total": 4.5
+        },
+        "llms_full_txt.present": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "robots.content_signal": {
+          "observed": 0,
+          "assessed": 18,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.present": {
+          "observed": 8,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 53.3,
+          "pct_of_total": 36.4
+        },
+        "jsonld.organization": {
+          "observed": 6,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 40,
+          "pct_of_total": 27.3
+        },
+        "jsonld.website": {
+          "observed": 4,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 26.7,
+          "pct_of_total": 18.2
+        },
+        "jsonld.offer_price": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer_availability": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.search_action": {
+          "observed": 3,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 20,
+          "pct_of_total": 13.6
+        },
+        "jsonld.transaction_action": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.opening_hours": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.payment_accepted": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.contact_point": {
+          "observed": 1,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 6.7,
+          "pct_of_total": 4.5
+        },
+        "jsonld.same_as": {
+          "observed": 2,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 13.3,
+          "pct_of_total": 9.1
+        },
+        "microdata.present": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "contact.channels": {
+          "observed": 1,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 6.7,
+          "pct_of_total": 4.5
+        },
+        "openapi.present": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ucp": {
+          "observed": 0,
+          "assessed": 13,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_card": {
+          "observed": 0,
+          "assessed": 13,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_json": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.mcp": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.api_catalog": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ai_plugin": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.openid_configuration": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_authorization_server": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_protected_resource": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.http_message_signatures": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.security_txt": {
+          "observed": 4,
+          "assessed": 12,
+          "total": 22,
+          "pct_of_assessed": 33.3,
+          "pct_of_total": 18.2
+        },
+        "ucp.payment": {
+          "observed": 0,
+          "assessed": 13,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "html.title": {
+          "observed": 13,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 86.7,
+          "pct_of_total": 59.1
+        },
+        "html.meta_description": {
+          "observed": 11,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 73.3,
+          "pct_of_total": 50
+        },
+        "html.canonical": {
+          "observed": 10,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 66.7,
+          "pct_of_total": 45.5
+        },
+        "html.lang": {
+          "observed": 12,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 80,
+          "pct_of_total": 54.5
+        },
+        "html.open_graph": {
+          "observed": 7,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 46.7,
+          "pct_of_total": 31.8
+        },
+        "jsonld.product": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_agent_endpoint": {
+          "observed": 0,
+          "assessed": 13,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_identity_metadata": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 22,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_blocked_response": {
+          "observed": 9,
+          "assessed": 22,
+          "total": 22,
+          "pct_of_assessed": 40.9,
+          "pct_of_total": 40.9
+        }
+      },
+      "robots_ai_agents": {
+        "robots_rules_readable": 18,
+        "any_ai_agent_disallowed_root": 6,
+        "user_or_search_agent_disallowed_root": 2,
+        "user_or_search_agent_deep_paths_blocked": 1,
+        "names_any_ai_agent": 8,
+        "no_ai_rules_and_all_allowed": 12,
+        "disallowed_root_by_agent": {
+          "GPTBot": 4,
+          "Bytespider": 4,
+          "ClaudeBot": 3,
+          "Google-Extended": 3,
+          "CCBot": 3,
+          "Amazonbot": 3,
+          "PerplexityBot": 2,
+          "Meta-ExternalAgent": 2,
+          "ChatGPT-User": 1,
+          "OAI-SearchBot": 1,
+          "Claude-User": 1,
+          "Claude-SearchBot": 1,
+          "Perplexity-User": 1,
+          "Applebot-Extended": 1
+        }
+      }
+    },
+    "enablers": {
+      "sites": 13,
+      "access": {
+        "read": 10,
+        "blocked-challenge": 1,
+        "blocked-http": 2
+      },
+      "signals": {
+        "robots.present": {
+          "observed": 12,
+          "assessed": 12,
+          "total": 13,
+          "pct_of_assessed": 100,
+          "pct_of_total": 92.3
+        },
+        "sitemap.present": {
+          "observed": 8,
+          "assessed": 9,
+          "total": 13,
+          "pct_of_assessed": 88.9,
+          "pct_of_total": 61.5
+        },
+        "llms_txt.present": {
+          "observed": 3,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 30,
+          "pct_of_total": 23.1
+        },
+        "llms_full_txt.present": {
+          "observed": 1,
+          "assessed": 7,
+          "total": 13,
+          "pct_of_assessed": 14.3,
+          "pct_of_total": 7.7
+        },
+        "robots.content_signal": {
+          "observed": 0,
+          "assessed": 12,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.present": {
+          "observed": 4,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 40,
+          "pct_of_total": 30.8
+        },
+        "jsonld.organization": {
+          "observed": 4,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 40,
+          "pct_of_total": 30.8
+        },
+        "jsonld.website": {
+          "observed": 4,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 40,
+          "pct_of_total": 30.8
+        },
+        "jsonld.offer_price": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer_availability": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.search_action": {
+          "observed": 2,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 20,
+          "pct_of_total": 15.4
+        },
+        "jsonld.transaction_action": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.opening_hours": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.payment_accepted": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.contact_point": {
+          "observed": 2,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 20,
+          "pct_of_total": 15.4
+        },
+        "jsonld.same_as": {
+          "observed": 4,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 40,
+          "pct_of_total": 30.8
+        },
+        "microdata.present": {
+          "observed": 3,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 30,
+          "pct_of_total": 23.1
+        },
+        "contact.channels": {
+          "observed": 1,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 10,
+          "pct_of_total": 7.7
+        },
+        "openapi.present": {
+          "observed": 0,
+          "assessed": 8,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ucp": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_card": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_json": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.mcp": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.api_catalog": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ai_plugin": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.openid_configuration": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_authorization_server": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_protected_resource": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.http_message_signatures": {
+          "observed": 1,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 10,
+          "pct_of_total": 7.7
+        },
+        "wk.security_txt": {
+          "observed": 7,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 70,
+          "pct_of_total": 53.8
+        },
+        "ucp.payment": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "html.title": {
+          "observed": 10,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 100,
+          "pct_of_total": 76.9
+        },
+        "html.meta_description": {
+          "observed": 9,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 90,
+          "pct_of_total": 69.2
+        },
+        "html.canonical": {
+          "observed": 9,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 90,
+          "pct_of_total": 69.2
+        },
+        "html.lang": {
+          "observed": 10,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 100,
+          "pct_of_total": 76.9
+        },
+        "html.open_graph": {
+          "observed": 9,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 90,
+          "pct_of_total": 69.2
+        },
+        "jsonld.product": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_agent_endpoint": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_identity_metadata": {
+          "observed": 0,
+          "assessed": 10,
+          "total": 13,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_blocked_response": {
+          "observed": 4,
+          "assessed": 13,
+          "total": 13,
+          "pct_of_assessed": 30.8,
+          "pct_of_total": 30.8
+        }
+      },
+      "robots_ai_agents": {
+        "robots_rules_readable": 12,
+        "any_ai_agent_disallowed_root": 0,
+        "user_or_search_agent_disallowed_root": 0,
+        "user_or_search_agent_deep_paths_blocked": 0,
+        "names_any_ai_agent": 3,
+        "no_ai_rules_and_all_allowed": 12,
+        "disallowed_root_by_agent": {}
+      }
+    },
+    "uk_region_businesses": {
+      "sites": 36,
+      "access": {
+        "read": 15,
+        "blocked-http": 9,
+        "blocked-challenge": 8,
+        "unreadable": 4
+      },
+      "signals": {
+        "robots.present": {
+          "observed": 22,
+          "assessed": 22,
+          "total": 36,
+          "pct_of_assessed": 100,
+          "pct_of_total": 61.1
+        },
+        "sitemap.present": {
+          "observed": 15,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 100,
+          "pct_of_total": 41.7
+        },
+        "llms_txt.present": {
+          "observed": 4,
+          "assessed": 14,
+          "total": 36,
+          "pct_of_assessed": 28.6,
+          "pct_of_total": 11.1
+        },
+        "llms_full_txt.present": {
+          "observed": 0,
+          "assessed": 11,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "robots.content_signal": {
+          "observed": 0,
+          "assessed": 22,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.present": {
+          "observed": 11,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 73.3,
+          "pct_of_total": 30.6
+        },
+        "jsonld.organization": {
+          "observed": 9,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 60,
+          "pct_of_total": 25
+        },
+        "jsonld.website": {
+          "observed": 8,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 53.3,
+          "pct_of_total": 22.2
+        },
+        "jsonld.offer_price": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer_availability": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.search_action": {
+          "observed": 6,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 40,
+          "pct_of_total": 16.7
+        },
+        "jsonld.transaction_action": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.opening_hours": {
+          "observed": 2,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 13.3,
+          "pct_of_total": 5.6
+        },
+        "jsonld.payment_accepted": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.contact_point": {
+          "observed": 5,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 33.3,
+          "pct_of_total": 13.9
+        },
+        "jsonld.same_as": {
+          "observed": 6,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 40,
+          "pct_of_total": 16.7
+        },
+        "microdata.present": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "contact.channels": {
+          "observed": 5,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 33.3,
+          "pct_of_total": 13.9
+        },
+        "openapi.present": {
+          "observed": 0,
+          "assessed": 13,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.ucp": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_card": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.agent_json": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.mcp": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.api_catalog": {
+          "observed": 1,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 6.7,
+          "pct_of_total": 2.8
+        },
+        "wk.ai_plugin": {
+          "observed": 0,
+          "assessed": 13,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.openid_configuration": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.oauth_authorization_server": {
+          "observed": 1,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 6.7,
+          "pct_of_total": 2.8
+        },
+        "wk.oauth_protected_resource": {
+          "observed": 0,
+          "assessed": 14,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.http_message_signatures": {
+          "observed": 0,
+          "assessed": 14,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "wk.security_txt": {
+          "observed": 3,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 20,
+          "pct_of_total": 8.3
+        },
+        "ucp.payment": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "html.title": {
+          "observed": 15,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 100,
+          "pct_of_total": 41.7
+        },
+        "html.meta_description": {
+          "observed": 14,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 93.3,
+          "pct_of_total": 38.9
+        },
+        "html.canonical": {
+          "observed": 14,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 93.3,
+          "pct_of_total": 38.9
+        },
+        "html.lang": {
+          "observed": 15,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 100,
+          "pct_of_total": 41.7
+        },
+        "html.open_graph": {
+          "observed": 10,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 66.7,
+          "pct_of_total": 27.8
+        },
+        "jsonld.product": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "jsonld.offer": {
+          "observed": 0,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 0,
+          "pct_of_total": 0
+        },
+        "any_agent_endpoint": {
+          "observed": 1,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 6.7,
+          "pct_of_total": 2.8
+        },
+        "any_identity_metadata": {
+          "observed": 1,
+          "assessed": 15,
+          "total": 36,
+          "pct_of_assessed": 6.7,
+          "pct_of_total": 2.8
+        },
+        "any_blocked_response": {
+          "observed": 19,
+          "assessed": 36,
+          "total": 36,
+          "pct_of_assessed": 52.8,
+          "pct_of_total": 52.8
+        }
+      },
+      "robots_ai_agents": {
+        "robots_rules_readable": 22,
+        "any_ai_agent_disallowed_root": 1,
+        "user_or_search_agent_disallowed_root": 0,
+        "user_or_search_agent_deep_paths_blocked": 0,
+        "names_any_ai_agent": 2,
+        "no_ai_rules_and_all_allowed": 21,
+        "disallowed_root_by_agent": {
+          "Bytespider": 1
+        }
+      }
+    }
+  },
+  "observed_sites": {
+    "llms_txt.present": [
+      "target.com",
+      "shopify.com",
+      "woocommerce.com",
+      "stripe.com",
+      "codemind.uk",
+      "instawebsite.co.uk",
+      "pizzaexpress.com",
+      "thetrainline.com",
+      "checkatrade.com",
+      "halfords.com"
+    ],
+    "llms_full_txt.present": [
+      "shopify.com",
+      "codemind.uk"
+    ],
+    "jsonld.product": [],
+    "jsonld.offer_price": [
+      "instawebsite.co.uk"
+    ],
+    "jsonld.transaction_action": [],
+    "wk.ucp": [],
+    "wk.agent_card": [],
+    "wk.agent_json": [],
+    "wk.mcp": [],
+    "wk.api_catalog": [
+      "checkatrade.com"
+    ],
+    "wk.ai_plugin": [
+      "instawebsite.co.uk"
+    ],
+    "wk.openid_configuration": [],
+    "wk.oauth_authorization_server": [
+      "instawebsite.co.uk",
+      "checkatrade.com"
+    ],
+    "wk.oauth_protected_resource": [
+      "instawebsite.co.uk"
+    ],
+    "wk.http_message_signatures": [
+      "meta.com"
+    ],
+    "robots.content_signal": [],
+    "openapi.present": []
+  },
+  "self_assessment": {
+    "codemind.uk": {
+      "access": "read",
+      "robots.present": "observed",
+      "sitemap.present": "observed",
+      "llms_txt.present": "observed",
+      "llms_full_txt.present": "observed",
+      "robots.content_signal": "not-observed",
+      "jsonld.present": "observed",
+      "jsonld.organization": "observed",
+      "jsonld.website": "observed",
+      "jsonld.offer_price": "not-observed",
+      "jsonld.offer_availability": "not-observed",
+      "jsonld.search_action": "not-observed",
+      "jsonld.transaction_action": "not-observed",
+      "jsonld.opening_hours": "not-observed",
+      "jsonld.payment_accepted": "not-observed",
+      "jsonld.contact_point": "observed",
+      "jsonld.same_as": "observed",
+      "microdata.present": "not-observed",
+      "contact.channels": "observed",
+      "openapi.present": "not-observed",
+      "wk.ucp": "not-observed",
+      "wk.agent_card": "not-observed",
+      "wk.agent_json": "not-observed",
+      "wk.mcp": "not-observed",
+      "wk.api_catalog": "not-observed",
+      "wk.ai_plugin": "not-observed",
+      "wk.openid_configuration": "not-observed",
+      "wk.oauth_authorization_server": "not-observed",
+      "wk.oauth_protected_resource": "not-observed",
+      "wk.http_message_signatures": "not-observed",
+      "wk.security_txt": "observed",
+      "ucp.payment": "not-observed",
+      "html.title": "observed",
+      "html.meta_description": "observed",
+      "html.canonical": "observed",
+      "html.lang": "observed",
+      "html.open_graph": "observed",
+      "jsonld.product": "not-observed",
+      "jsonld.offer": "observed",
+      "any_agent_endpoint": "not-observed",
+      "any_identity_metadata": "not-observed",
+      "any_blocked_response": "not-observed",
+      "ai_agents_disallowed_root": []
+    },
+    "instawebsite.co.uk": {
+      "access": "read",
+      "robots.present": "observed",
+      "sitemap.present": "observed",
+      "llms_txt.present": "observed",
+      "llms_full_txt.present": "not-observed",
+      "robots.content_signal": "not-observed",
+      "jsonld.present": "observed",
+      "jsonld.organization": "observed",
+      "jsonld.website": "observed",
+      "jsonld.offer_price": "observed",
+      "jsonld.offer_availability": "observed",
+      "jsonld.search_action": "observed",
+      "jsonld.transaction_action": "not-observed",
+      "jsonld.opening_hours": "not-observed",
+      "jsonld.payment_accepted": "observed",
+      "jsonld.contact_point": "observed",
+      "jsonld.same_as": "observed",
+      "microdata.present": "not-observed",
+      "contact.channels": "observed",
+      "openapi.present": "not-observed",
+      "wk.ucp": "not-observed",
+      "wk.agent_card": "not-observed",
+      "wk.agent_json": "not-observed",
+      "wk.mcp": "not-observed",
+      "wk.api_catalog": "not-observed",
+      "wk.ai_plugin": "observed",
+      "wk.openid_configuration": "not-observed",
+      "wk.oauth_authorization_server": "observed",
+      "wk.oauth_protected_resource": "observed",
+      "wk.http_message_signatures": "not-observed",
+      "wk.security_txt": "not-observed",
+      "ucp.payment": "not-observed",
+      "html.title": "observed",
+      "html.meta_description": "observed",
+      "html.canonical": "observed",
+      "html.lang": "observed",
+      "html.open_graph": "observed",
+      "jsonld.product": "not-observed",
+      "jsonld.offer": "observed",
+      "any_agent_endpoint": "observed",
+      "any_identity_metadata": "observed",
+      "any_blocked_response": "not-observed",
+      "ai_agents_disallowed_root": []
+    }
+  },
+  "www_sensitivity": {
+    "scanned": 16,
+    "access": {
+      "blocked-http": 10,
+      "blocked-challenge": 2,
+      "unreadable": 4
+    },
+    "sites": {
+      "www.sainsburys.co.uk": {
+        "access": "blocked-http",
+        "site_origin": "https://www.sainsburys.co.uk",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.argos.co.uk": {
+        "access": "blocked-http",
+        "site_origin": "https://www.argos.co.uk",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.mastercard.com": {
+        "access": "blocked-http",
+        "site_origin": "https://www.mastercard.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.tesco.com": {
+        "access": "blocked-http",
+        "site_origin": "https://www.tesco.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.diy.com": {
+        "access": "blocked-http",
+        "site_origin": "https://www.diy.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.superdrug.com": {
+        "access": "blocked-http",
+        "site_origin": "https://www.superdrug.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.next.co.uk": {
+        "access": "blocked-http",
+        "site_origin": "https://www.next.co.uk",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.primark.com": {
+        "access": "blocked-http",
+        "site_origin": "https://www.primark.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.currys.co.uk": {
+        "access": "blocked-challenge",
+        "site_origin": "https://www.currys.co.uk",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.ao.com": {
+        "access": "blocked-challenge",
+        "site_origin": "https://www.ao.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "not-observed",
+        "ai_agents_disallowed_root": []
+      },
+      "www.dominos.co.uk": {
+        "access": "blocked-http",
+        "site_origin": "https://www.dominos.co.uk",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.easyjet.com": {
+        "access": "blocked-http",
+        "site_origin": "https://www.easyjet.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "not-observed",
+        "ai_agents_disallowed_root": []
+      },
+      "www.waitrose.com": {
+        "access": "unreadable",
+        "site_origin": "https://www.waitrose.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.asos.com": {
+        "access": "unreadable",
+        "site_origin": "https://www.asos.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.premierinn.com": {
+        "access": "unreadable",
+        "site_origin": "https://www.premierinn.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "unknown",
+        "wk.http_message_signatures": "unknown",
+        "robots.content_signal": "unknown",
+        "ai_agents_disallowed_root": null
+      },
+      "www.johnlewis.com": {
+        "access": "unreadable",
+        "site_origin": "https://www.johnlewis.com",
+        "llms_txt.present": "unknown",
+        "jsonld.organization": "unknown",
+        "jsonld.product": "unknown",
+        "jsonld.offer_price": "unknown",
+        "any_agent_endpoint": "not-observed",
+        "wk.http_message_signatures": "not-observed",
+        "robots.content_signal": "not-observed",
+        "ai_agents_disallowed_root": []
+      }
+    },
+    "note": "Sites whose primary (apex) scan was partial and whose final origin was not already www, re-scanned at www.<domain> with the same scanner and settings. Not counted as trials."
+  }
+}

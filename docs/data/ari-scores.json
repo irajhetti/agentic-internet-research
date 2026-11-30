@@ -1,0 +1,6470 @@
+{
+  "index": "Agent Readiness Index",
+  "version": "0.1",
+  "as_of": "2026-11-30",
+  "method": "agent-readiness-index/scoring-rules.md",
+  "min_coverage": 0.5,
+  "caution": "Scores depend on how much public evidence was found and are not rankings of quality. Unknown capabilities are excluded and reported as coverage. Codemind and InstaWebsite are self-assessed (conflict of interest).",
+  "scores": [
+    {
+      "slug": "aldi-uk",
+      "company": "Aldi Stores Ltd (Aldi UK)",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 23.8,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 23.8,
+        "high": 23.8
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "announced"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation"
+      ],
+      "sources": [
+        "src-uk-retail-aldi-deliveroo",
+        "src-uk-retail-aldi-robots",
+        "src-uk-retail-aldi-terms",
+        "src-uk-retail-obs-aldi-pdp"
+      ]
+    },
+    {
+      "slug": "alibaba",
+      "company": "Alibaba Group (Alibaba.com, Qwen app, Accio)",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 23.1,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 23.1,
+        "high": 23.1
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 75,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 12.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "announced"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "announced"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [
+        "published_agent_policy"
+      ],
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-6k-nov2026",
+        "src-gap-weak-asia-companies-alibaba-openapi-catalogue",
+        "src-gap-weak-asia-companies-alipayplus-amp",
+        "src-gap-weak-asia-companies-amp-github",
+        "src-gap-weak-asia-companies-amp-site",
+        "src-gap-weak-asia-companies-financialit-alipay-actp-feb2026",
+        "src-gap-weak-asia-companies-robots-alibaba",
+        "src-global-asia-alibaba-6k-aug2026",
+        "src-global-asia-alibaba-agent-governance",
+        "src-global-asia-alibaba-qwen-jan2026",
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-asianbanker-alipay-aipay-feb2026",
+        "src-global-asia-dc360-accio-agent-aug2025",
+        "src-global-asia-financialit-alipay-actp-feb2026",
+        "src-global-asia-robots-alibaba",
+        "src-global-asia-technode-accio-work-mar2026"
+      ]
+    },
+    {
+      "slug": "aliexpress",
+      "company": "AliExpress (Alibaba Group)",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 31.6,
+      "max": 100,
+      "coverage": 0.85,
+      "range": {
+        "low": 26.9,
+        "high": 41.9
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 12.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "agent_identity_verification",
+        "delegated_authentication",
+        "agent_payments"
+      ],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation",
+        "published_agent_policy"
+      ],
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue",
+        "src-gap-weak-asia-companies-aliexpress-home-challenge",
+        "src-gap-weak-asia-companies-aliexpress-tou",
+        "src-gap-weak-asia-companies-robots-aliexpress",
+        "src-global-asia-alibaba-6k-aug2026",
+        "src-global-asia-robots-aliexpress"
+      ]
+    },
+    {
+      "slug": "amazon",
+      "company": "Amazon.com, Inc.",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 36.3,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 36.3,
+        "high": 36.3
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [
+        "agent_product_discovery",
+        "authorised_browser_automation",
+        "published_agent_policy",
+        "automated_checkout"
+      ],
+      "sources": [
+        "src-gap-weak-west-companies-amazon-alexa-shopping",
+        "src-gap-weak-west-companies-amazon-creators-migration",
+        "src-gap-weak-west-companies-amazon-ef-returns",
+        "src-gap-weak-west-companies-amazon-orders-api",
+        "src-gap-weak-west-companies-amazon-orders-migration",
+        "src-gap-weak-west-companies-amazon-pricing-api",
+        "src-gap-weak-west-companies-amazon-returns-reports",
+        "src-gap-weak-west-companies-amazon-robots",
+        "src-gap-weak-west-companies-amazon-shopdirect",
+        "src-global-west-amazon-alexa-shopping",
+        "src-global-west-amazon-paapi-deprecation",
+        "src-global-west-amazon-robots",
+        "src-global-west-amazon-shopdirect-2026",
+        "src-global-west-amazon-spapi-docs",
+        "src-global-west-amazon-spapi-llms",
+        "src-global-west-amazon-uk-robots",
+        "src-global-west-ca9-opinion",
+        "src-global-west-cnbc-injunction",
+        "src-global-west-courthouse-remand"
+      ]
+    },
+    {
+      "slug": "anthropic",
+      "company": "Anthropic",
+      "profile": "ai-platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "not-found": 5,
+        "public-production": 3,
+        "pilot-beta": 1,
+        "not-applicable": 4
+      }
+    },
+    {
+      "slug": "apple",
+      "company": "Apple Inc.",
+      "profile": "ai-platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "not-found": 7,
+        "pilot-beta": 1,
+        "public-production": 2,
+        "unknown": 3
+      }
+    },
+    {
+      "slug": "argos",
+      "company": "Argos Ltd",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "insufficient evidence",
+      "score": null,
+      "max": 100,
+      "coverage": 0.375,
+      "range": {
+        "low": 1.9,
+        "high": 64.4
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "public_api",
+        "authorised_browser_automation",
+        "realtime_price_stock",
+        "agent_identity_verification",
+        "delegated_authentication",
+        "agent_payments",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-uk-retail-argos-robots",
+        "src-uk-retail-obs-argos-pdp",
+        "src-uk-retail-obs-terms-blocked",
+        "src-uk-retail-sainsburys-interims-2627",
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    {
+      "slug": "asda",
+      "company": "Asda Stores Ltd",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "insufficient evidence",
+      "score": null,
+      "max": 100,
+      "coverage": 0.075,
+      "range": {
+        "low": 0,
+        "high": 92.5
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 0,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "announced"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "agent_product_discovery",
+        "public_api",
+        "authorised_browser_automation",
+        "realtime_price_stock",
+        "automated_checkout",
+        "agent_identity_verification",
+        "delegated_authentication",
+        "agent_payments",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [
+        "published_agent_policy"
+      ],
+      "sources": [
+        "src-uk-retail-asda-groceries-robots",
+        "src-uk-retail-asda-robots",
+        "src-uk-retail-ocado-asda"
+      ]
+    },
+    {
+      "slug": "carrefour",
+      "company": "Carrefour SA",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 0,
+      "max": 100,
+      "coverage": 0.9,
+      "range": {
+        "low": 0,
+        "high": 10
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation"
+      ],
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-com-robots",
+        "src-gap-weak-west-companies-carrefour-es-robots",
+        "src-gap-weak-west-companies-carrefour-fr-cgu",
+        "src-gap-weak-west-companies-carrefour-fr-robots",
+        "src-gap-weak-west-companies-carrefour-hopla-2026",
+        "src-gap-weak-west-companies-carrefour-newsroom",
+        "src-gap-weak-west-companies-carrefour-openai-2023",
+        "src-gap-weak-west-companies-ucp-site",
+        "src-global-west-carrefour-challenge"
+      ]
+    },
+    {
+      "slug": "codemind",
+      "company": "Codemind Ltd",
+      "profile": "service-provider",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 45.2,
+      "max": 100,
+      "coverage": 0.875,
+      "range": {
+        "low": 39.6,
+        "high": 52.1
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 10,
+          "result": "not applicable",
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 15,
+          "result": "not applicable",
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "result": "not applicable",
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "result": "not applicable",
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "listing_management"
+      ],
+      "not_applicable": [
+        "realtime_price_stock",
+        "automated_checkout",
+        "agent_payments",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "negative_signals": [],
+      "sources": [
+        "src-uk-smb-codemind-home",
+        "src-uk-smb-codemind-llmstxt",
+        "src-uk-smb-codemind-robots",
+        "src-uk-smb-codemind-terms"
+      ]
+    },
+    {
+      "slug": "costco",
+      "company": "Costco Wholesale Corporation",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 0,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 0,
+        "high": 0
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation",
+        "published_agent_policy",
+        "automated_checkout"
+      ],
+      "sources": [
+        "src-gap-weak-west-companies-costco-ca-robots",
+        "src-gap-weak-west-companies-costco-ir-news",
+        "src-gap-weak-west-companies-costco-robots",
+        "src-gap-weak-west-companies-costco-terms",
+        "src-gap-weak-west-companies-costco-uk-robots",
+        "src-gap-weak-west-companies-openai-instacart",
+        "src-global-west-costco-terms"
+      ]
+    },
+    {
+      "slug": "ebay",
+      "company": "eBay Inc.",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 66.9,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 66.9,
+        "high": 66.9
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 12.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation",
+        "published_agent_policy",
+        "automated_checkout"
+      ],
+      "sources": [
+        "src-gap-weak-west-companies-ebay-browse-oas",
+        "src-gap-weak-west-companies-ebay-fulfillment-oas",
+        "src-gap-weak-west-companies-ebay-order-oas",
+        "src-gap-weak-west-companies-ebay-order-overview",
+        "src-gap-weak-west-companies-ebay-postorder",
+        "src-gap-weak-west-companies-ebay-robots",
+        "src-global-west-ebay-ai-tools",
+        "src-global-west-ebay-inventory-api",
+        "src-global-west-ebay-mcp-github",
+        "src-global-west-ebay-order-api",
+        "src-global-west-ebay-robots",
+        "src-global-west-ebay-user-agreement",
+        "src-global-west-valueadded-ebay"
+      ]
+    },
+    {
+      "slug": "etsy",
+      "company": "Etsy, Inc.",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 51.9,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 51.9,
+        "high": 51.9
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 12.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "announced"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation",
+        "published_agent_policy"
+      ],
+      "sources": [
+        "src-gap-weak-west-companies-cnbc-retreat",
+        "src-gap-weak-west-companies-etsy-api-terms",
+        "src-gap-weak-west-companies-etsy-openapi",
+        "src-gap-weak-west-companies-etsy-q3-2026",
+        "src-gap-weak-west-companies-etsy-robots",
+        "src-gap-weak-west-companies-etsy-terms",
+        "src-gap-weak-west-companies-openai-buy-it",
+        "src-gap-weak-west-companies-openai-discovery",
+        "src-gap-weak-west-companies-ucp-site",
+        "src-global-west-cnbc-openai-retreat",
+        "src-global-west-etsy-api-docs",
+        "src-global-west-etsy-robots",
+        "src-global-west-google-ucp-blog",
+        "src-global-west-openai-instant-checkout"
+      ]
+    },
+    {
+      "slug": "flipkart",
+      "company": "Flipkart (Walmart)",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 62.5,
+      "max": 100,
+      "coverage": 0.5,
+      "range": {
+        "low": 31.3,
+        "high": 81.3
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "pilot-beta"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 100,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "pilot-beta"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "agent_product_discovery",
+        "realtime_price_stock",
+        "agent_identity_verification",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation"
+      ],
+      "sources": [
+        "src-global-asia-flipkart-affiliate",
+        "src-global-asia-flipkart-seller-api",
+        "src-global-asia-flipkart-terms",
+        "src-global-asia-robots-flipkart",
+        "src-global-asia-techcrunch-flipkart-gemini-sep2026",
+        "src-global-asia-thepaypers-supermoney-sep2026"
+      ]
+    },
+    {
+      "slug": "google",
+      "company": "Google",
+      "profile": "ai-platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "public-production": 3,
+        "pilot-beta": 4,
+        "restricted-partnership": 4,
+        "unknown": 1,
+        "not-applicable": 1
+      }
+    },
+    {
+      "slug": "instawebsite",
+      "company": "InstaWebsite (Codemind Ltd)",
+      "profile": "service-provider",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 32.8,
+      "max": 100,
+      "coverage": 0.906,
+      "range": {
+        "low": 29.7,
+        "high": 39.1
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 10,
+          "result": "not applicable",
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "result": "not applicable",
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-applicable"
+              ],
+              "state": "not-applicable",
+              "credit": null
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "listing_management"
+      ],
+      "not_applicable": [
+        "realtime_price_stock",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "negative_signals": [],
+      "sources": [
+        "src-uk-smb-instawebsite-aiplugin",
+        "src-uk-smb-instawebsite-home",
+        "src-uk-smb-instawebsite-llm-summaries",
+        "src-uk-smb-instawebsite-llmstxt",
+        "src-uk-smb-instawebsite-robots",
+        "src-uk-smb-instawebsite-sitemap",
+        "src-uk-smb-instawebsite-terms"
+      ]
+    },
+    {
+      "slug": "jd-com",
+      "company": "JD.com",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 0,
+      "max": 100,
+      "coverage": 0.513,
+      "range": {
+        "low": 0,
+        "high": 48.8
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 0,
+          "coverage": 0.75,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "public_api",
+        "partner_api",
+        "realtime_price_stock",
+        "agent_identity_verification",
+        "agent_payments",
+        "order_tracking"
+      ],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation"
+      ],
+      "sources": [
+        "src-global-asia-jd-blog-618-2026",
+        "src-global-asia-jd-blog-singles-day-2026",
+        "src-global-asia-jd-user-agreement",
+        "src-global-asia-robots-jd"
+      ]
+    },
+    {
+      "slug": "lidl-gb",
+      "company": "Lidl Great Britain Ltd",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 20,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 20,
+        "high": 20
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-uk-retail-lidl-and-go",
+        "src-uk-retail-lidl-legal",
+        "src-uk-retail-lidl-results",
+        "src-uk-retail-lidl-robots",
+        "src-uk-retail-lidl-tiktok",
+        "src-uk-retail-obs-lidl-pdp"
+      ]
+    },
+    {
+      "slug": "mastercard",
+      "company": "Mastercard Incorporated",
+      "profile": "payments",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "not-applicable": 5,
+        "blocked": 1,
+        "unknown": 2,
+        "restricted-partnership": 2,
+        "pilot-beta": 2,
+        "public-production": 1
+      }
+    },
+    {
+      "slug": "meta",
+      "company": "Meta Platforms",
+      "profile": "ai-platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "public-production": 6,
+        "not-found": 4,
+        "restricted-partnership": 1,
+        "announced": 2
+      }
+    },
+    {
+      "slug": "microsoft",
+      "company": "Microsoft",
+      "profile": "ai-platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "announced": 2,
+        "pilot-beta": 2,
+        "restricted-partnership": 3,
+        "unknown": 3,
+        "not-found": 1,
+        "not-applicable": 1,
+        "public-production": 1
+      }
+    },
+    {
+      "slug": "morrisons",
+      "company": "Wm Morrison Supermarkets Ltd",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 21.9,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 21.9,
+        "high": 21.9
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 12.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [
+        "delegated_authentication"
+      ],
+      "sources": [
+        "src-uk-retail-morrisons-groceries-robots",
+        "src-uk-retail-morrisons-instaleap",
+        "src-uk-retail-morrisons-llms",
+        "src-uk-retail-morrisons-terms"
+      ]
+    },
+    {
+      "slug": "ocado",
+      "company": "Ocado Retail Ltd",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 36.8,
+      "max": 100,
+      "coverage": 0.9,
+      "range": {
+        "low": 33.1,
+        "high": 43.1
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 87.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "automated_checkout"
+      ],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-uk-retail-obs-ocado-pdp",
+        "src-uk-retail-ocado-asda",
+        "src-uk-retail-ocado-hy26",
+        "src-uk-retail-ocado-robots",
+        "src-uk-retail-ocado-terms"
+      ]
+    },
+    {
+      "slug": "openai",
+      "company": "OpenAI",
+      "profile": "ai-platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "public-production": 4,
+        "pilot-beta": 1,
+        "restricted-partnership": 4,
+        "unknown": 1,
+        "not-found": 2,
+        "not-applicable": 1
+      }
+    },
+    {
+      "slug": "paypal",
+      "company": "PayPal Holdings, Inc.",
+      "profile": "payments",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "restricted-partnership": 6,
+        "unknown": 4,
+        "public-production": 2,
+        "announced": 1
+      }
+    },
+    {
+      "slug": "perplexity",
+      "company": "Perplexity AI",
+      "profile": "ai-platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "public-production": 4,
+        "unknown": 3,
+        "announced": 3,
+        "not-found": 2,
+        "not-applicable": 1
+      }
+    },
+    {
+      "slug": "rakuten",
+      "company": "Rakuten Group",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 42.5,
+      "max": 100,
+      "coverage": 0.75,
+      "range": {
+        "low": 31.9,
+        "high": 56.9
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 12.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 100,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "agent_identity_verification",
+        "delegated_authentication",
+        "agent_payments",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-gap-weak-asia-companies-rakuma-ai-listing-oct2025",
+        "src-gap-weak-asia-companies-rakuten-ichiba-ai-jan2026",
+        "src-gap-weak-asia-companies-rakuten-member-terms",
+        "src-gap-weak-asia-companies-rakuten-superagent-404",
+        "src-gap-weak-asia-companies-rakuten-supersale-ai-jun2026",
+        "src-gap-weak-asia-companies-rakuten-travel-booking-apr2026",
+        "src-gap-weak-asia-companies-rakuten-travel-car-nov2026",
+        "src-gap-weak-asia-companies-rms-login",
+        "src-gap-weak-asia-companies-robots-rakuten-com",
+        "src-gap-weak-asia-companies-robots-rakuten-jp",
+        "src-gap-weak-asia-companies-rws-docs-wayback",
+        "src-gap-weak-asia-companies-rws-itemsearch-wayback",
+        "src-gap-weak-asia-companies-rws-live-503",
+        "src-global-asia-rakuten-ichiba-ai-jan2026",
+        "src-global-asia-rakuten-member-terms",
+        "src-global-asia-rakuten-superagent-sep2026",
+        "src-global-asia-rakuten-webservice",
+        "src-global-asia-robots-rakuten"
+      ]
+    },
+    {
+      "slug": "sainsburys",
+      "company": "J Sainsbury plc",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 33.8,
+      "max": 100,
+      "coverage": 0.85,
+      "range": {
+        "low": 28.8,
+        "high": 43.8
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "public_api"
+      ],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-uk-retail-obs-sainsburys-pdp",
+        "src-uk-retail-obs-terms-blocked",
+        "src-uk-retail-sainsburys-muse",
+        "src-uk-retail-sainsburys-robots",
+        "src-uk-retail-sainsburys-smartlists"
+      ]
+    },
+    {
+      "slug": "shopify",
+      "company": "Shopify Inc.",
+      "profile": "platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "public-production": 8,
+        "blocked": 1,
+        "restricted-partnership": 1,
+        "unknown": 3
+      }
+    },
+    {
+      "slug": "stripe",
+      "company": "Stripe, Inc.",
+      "profile": "payments",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "pilot-beta": 8,
+        "public-production": 3,
+        "restricted-partnership": 1,
+        "unknown": 1
+      }
+    },
+    {
+      "slug": "taobao",
+      "company": "Taobao and Tmall (Alibaba Group)",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 9.5,
+      "max": 100,
+      "coverage": 0.788,
+      "range": {
+        "low": 7.5,
+        "high": 28.8
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 100,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "public-production"
+              ],
+              "state": "known",
+              "credit": 1,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 0,
+          "coverage": 0.75,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 0,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 0,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "public_api",
+        "partner_api",
+        "agent_identity_verification",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation"
+      ],
+      "sources": [
+        "src-global-asia-alibaba-6k-aug2026",
+        "src-global-asia-alibaba-qwen-jan2026",
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-financialit-alipay-actp-feb2026",
+        "src-global-asia-ithome-doubao-alibaba-apps-dec2025",
+        "src-global-asia-robots-taobao",
+        "src-global-asia-robots-tmall",
+        "src-global-asia-sina-doubao-taobao-dec2025",
+        "src-global-asia-taobao-service-agreement",
+        "src-global-asia-techflow-doubao-153-apps"
+      ]
+    },
+    {
+      "slug": "target",
+      "company": "Target Corporation",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 37.5,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 37.5,
+        "high": 37.5
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-gap-weak-west-companies-target-chatgpt",
+        "src-gap-weak-west-companies-target-google",
+        "src-gap-weak-west-companies-target-robots",
+        "src-gap-weak-west-companies-target-terms",
+        "src-global-west-google-ucp-blog",
+        "src-global-west-openai-product-discovery",
+        "src-global-west-target-chatgpt",
+        "src-global-west-target-google",
+        "src-global-west-target-robots",
+        "src-global-west-target-terms"
+      ]
+    },
+    {
+      "slug": "temu",
+      "company": "Temu (PDD Holdings)",
+      "profile": "marketplace",
+      "as_of": "2026-11-30",
+      "result": "insufficient evidence",
+      "score": null,
+      "max": 100,
+      "coverage": 0.45,
+      "range": {
+        "low": 5.6,
+        "high": 60.6
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 25,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "m2-listing-data",
+              "points": 1,
+              "capabilities": [
+                "listing_management"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 7.5
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 12.5,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "blocked"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "agent_product_discovery",
+        "realtime_price_stock",
+        "agent_identity_verification",
+        "delegated_authentication",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [
+        "authorised_browser_automation",
+        "published_agent_policy",
+        "automated_checkout",
+        "agent_payments"
+      ],
+      "sources": [
+        "src-gap-weak-asia-companies-robots-temu-live",
+        "src-gap-weak-asia-companies-robots-temu-wayback",
+        "src-gap-weak-asia-companies-temu-partner-docs",
+        "src-gap-weak-asia-companies-temu-seller",
+        "src-gap-weak-asia-companies-temu-terms-uk-sep2026",
+        "src-gap-weak-asia-companies-temu-terms-us-dec2026",
+        "src-gap-weak-asia-companies-temu-terms-us-sep2026",
+        "src-global-asia-robots-temu",
+        "src-global-asia-temu-partner",
+        "src-global-asia-temu-terms"
+      ]
+    },
+    {
+      "slug": "tesco",
+      "company": "Tesco PLC",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 3.3,
+      "max": 100,
+      "coverage": 0.575,
+      "range": {
+        "low": 1.9,
+        "high": 44.4
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 25,
+          "coverage": 0.5,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": null,
+          "coverage": 0,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "unknown"
+              ],
+              "state": "unknown",
+              "credit": null,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "authorised_browser_automation",
+        "realtime_price_stock",
+        "agent_identity_verification",
+        "delegated_authentication",
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-uk-retail-obs-terms-blocked",
+        "src-uk-retail-obs-tesco-pdp",
+        "src-uk-retail-obs-tescolabs-dns",
+        "src-uk-retail-techfortesco",
+        "src-uk-retail-tesco-ai-assistant",
+        "src-uk-retail-tesco-interims-2627",
+        "src-uk-retail-tesco-prelims-2526",
+        "src-uk-retail-tesco-robots"
+      ]
+    },
+    {
+      "slug": "visa",
+      "company": "Visa Inc.",
+      "profile": "payments",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "not-applicable": 5,
+        "not-found": 2,
+        "unknown": 1,
+        "pilot-beta": 3,
+        "restricted-partnership": 1,
+        "announced": 1
+      }
+    },
+    {
+      "slug": "walmart",
+      "company": "Walmart Inc.",
+      "profile": "retailer",
+      "as_of": "2026-11-30",
+      "result": "scored",
+      "score": 42.5,
+      "max": 100,
+      "coverage": 1,
+      "range": {
+        "low": 42.5,
+        "high": 42.5
+      },
+      "categories": [
+        {
+          "id": "discoverability",
+          "weight": 20,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "d1-agent-discovery",
+              "points": 1,
+              "capabilities": [
+                "agent_product_discovery"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 20
+            }
+          ]
+        },
+        {
+          "id": "machine_readable_information",
+          "weight": 15,
+          "score": 0,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "m1-public-interface",
+              "points": 1,
+              "capabilities": [
+                "public_api"
+              ],
+              "statuses": [
+                "not-found"
+              ],
+              "state": "known",
+              "credit": 0,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "authorised_agent_access",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "a1-authorised-automation",
+              "points": 2,
+              "capabilities": [
+                "authorised_browser_automation"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 7.5
+            },
+            {
+              "id": "a2-partner-api",
+              "points": 1,
+              "capabilities": [
+                "partner_api"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            },
+            {
+              "id": "a3-published-policy",
+              "points": 1,
+              "capabilities": [
+                "published_agent_policy"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 3.75
+            }
+          ]
+        },
+        {
+          "id": "pricing_availability",
+          "weight": 15,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "p1-price-stock",
+              "points": 1,
+              "capabilities": [
+                "realtime_price_stock"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 15
+            }
+          ]
+        },
+        {
+          "id": "transaction_capabilities",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "t1-agent-checkout",
+              "points": 1,
+              "capabilities": [
+                "automated_checkout"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 10
+            }
+          ]
+        },
+        {
+          "id": "identity_delegated_permissions",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "i1-agent-identity",
+              "points": 1,
+              "capabilities": [
+                "agent_identity_verification"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            },
+            {
+              "id": "i2-delegated-auth",
+              "points": 1,
+              "capabilities": [
+                "delegated_authentication"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "secure_payment",
+          "weight": 5,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "y1-agent-payment",
+              "points": 1,
+              "capabilities": [
+                "agent_payments"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        },
+        {
+          "id": "post_purchase_support",
+          "weight": 10,
+          "score": 50,
+          "coverage": 1,
+          "criteria": [
+            {
+              "id": "s1-order-tracking",
+              "points": 1,
+              "capabilities": [
+                "order_tracking"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            },
+            {
+              "id": "s2-returns",
+              "points": 1,
+              "capabilities": [
+                "returns_refunds_support"
+              ],
+              "statuses": [
+                "restricted-partnership"
+              ],
+              "state": "known",
+              "credit": 0.5,
+              "weight": 5
+            }
+          ]
+        }
+      ],
+      "unknowns": [],
+      "not_applicable": [],
+      "negative_signals": [],
+      "sources": [
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-mp-orders",
+        "src-gap-weak-west-companies-walmart-mp-returns",
+        "src-gap-weak-west-companies-walmart-muse",
+        "src-gap-weak-west-companies-walmart-robots",
+        "src-gap-weak-west-companies-walmart-sparky-2026",
+        "src-gap-weak-west-companies-walmart-terms",
+        "src-global-west-openai-product-discovery",
+        "src-global-west-walmart-developer",
+        "src-global-west-walmart-google",
+        "src-global-west-walmart-robots"
+      ]
+    },
+    {
+      "slug": "woocommerce",
+      "company": "WooCommerce (Automattic)",
+      "profile": "platform",
+      "as_of": "2026-11-30",
+      "result": "not scored (enabler)",
+      "score": null,
+      "max": null,
+      "coverage": null,
+      "status_counts": {
+        "public-production": 4,
+        "not-applicable": 2,
+        "unknown": 2,
+        "not-found": 2,
+        "pilot-beta": 3
+      }
+    }
+  ]
+}

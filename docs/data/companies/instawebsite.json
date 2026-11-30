@@ -1,0 +1,108 @@
+{
+  "company": "InstaWebsite (Codemind Ltd)",
+  "slug": "instawebsite",
+  "domain": "instawebsite.co.uk",
+  "region": "UK",
+  "sector": "website-services",
+  "profile": "service-provider",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "llms.txt, a 558-URL sitemap, homepage JSON-LD with a GBP 19.99 Offer, and a JSON page-summary endpoint (49 pages) describe the service and price in machine-readable form.",
+      "sources": [
+        "src-uk-smb-instawebsite-llmstxt",
+        "src-uk-smb-instawebsite-sitemap",
+        "src-uk-smb-instawebsite-home",
+        "src-uk-smb-instawebsite-llm-summaries"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "robots.txt explicitly allows several AI crawlers, but the terms of service say nothing about agents acting for a customer (for example, completing the application form).",
+      "sources": [
+        "src-uk-smb-instawebsite-robots",
+        "src-uk-smb-instawebsite-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No documented public API. A read-only JSON endpoint of page summaries is public, but it is content rather than an API for services, prices or sign-up, its only description (the ai-plugin.json manifest) wrongly labels it as OpenAPI, and it is already credited under discovery.",
+      "sources": [
+        "src-uk-smb-instawebsite-llm-summaries",
+        "src-uk-smb-instawebsite-aiplugin"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "No partner API is documented on the public site.",
+      "sources": [
+        "src-uk-smb-instawebsite-llmstxt"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-applicable",
+      "summary": "A fixed subscription price is published (including in JSON-LD); there is no stock or dynamic pricing.",
+      "sources": [
+        "src-uk-smb-instawebsite-home"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No agent identity verification was observed.",
+      "sources": [
+        "src-uk-smb-instawebsite-home"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No delegated authorisation for agents (for example OAuth for an MCP client) was observed.",
+      "sources": [
+        "src-uk-smb-instawebsite-aiplugin"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "Sign-up is a human application form; no agent checkout protocol (ACP, UCP or similar) was observed.",
+      "sources": [
+        "src-uk-smb-instawebsite-llmstxt"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No agent payment support was observed.",
+      "sources": [
+        "src-uk-smb-instawebsite-home"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Whether InstaWebsite manages customers' Google, Apple or Bing listings was not verified from primary pages in this review.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-applicable",
+      "summary": "Subscription service; no order tracking applies.",
+      "sources": [
+        "src-uk-smb-instawebsite-terms"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-applicable",
+      "summary": "Cancellation terms are published for people to read; there is no returns flow.",
+      "sources": [
+        "src-uk-smb-instawebsite-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "robots.txt explicitly allows GPTBot, ClaudeBot, PerplexityBot, Amazonbot and CCBot. There is no content-signal header and no terms clause on agent access, so the policy covers crawling only.",
+      "sources": [
+        "src-uk-smb-instawebsite-robots",
+        "src-uk-smb-instawebsite-home",
+        "src-uk-smb-instawebsite-terms"
+      ]
+    }
+  },
+  "notes": "Conflict of interest: Codemind Ltd is the company this research project is affiliated with; InstaWebsite is its website brand for UK small businesses. This file is a disclosed self-assessment of public pages fetched on 2026-11-30, not an endorsement. Statuses describe what was observed, not what the company markets. The 'Agent-Ready Websites' page claims API-ready booking endpoints; none were found on instawebsite.co.uk itself, and customer sites were deliberately not examined or named. robots.txt discloses many non-public paths (not reproduced); recommend removing them."
+}

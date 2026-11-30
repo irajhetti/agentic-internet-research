@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology | Agentic Internet Research</title>
+<meta name="description" content="How evidence is gathered, classified and verified.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/methodology/">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Methodology","url":"https://irajhetti.github.io/agentic-internet-research/methodology/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/" aria-current="page">Methodology</a></li><li><a href="../ari/">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/">Protocols</a></li><li><a href="../scanner/">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/">Experiments</a></li><li><a href="../predictions/">Predictions</a></li><li><a href="../agent-trust/">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<div class="prose"><h1 id="methodology">Methodology<a class="anchor" href="#methodology" aria-label="Link to this section">#</a></h1>
+<p><em>Part of the working paper &quot;Open Your Business to AI Agents or Risk Becoming Invisible&quot;. The title
+is a hypothesis under test, not a conclusion. As of 30 November 2026.</em></p>
+<p><em>Author: Iraj Hettiarachchige (Codemind Ltd, UK). Prepared with AI assistance (see section 10).
+Limitations are set out in full in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/research/limitations.md"><code>limitations.md</code></a>; this document describes what
+was done.</em></p>
+<blockquote>
+<p><strong>Conflict of interest.</strong> Codemind Ltd sells websites to UK small businesses through
+InstaWebsite, which markets &quot;Agent-Ready Websites&quot;. A finding that businesses must &quot;open up to AI
+agents&quot; would suit that business. The
+method below is designed so that evidence against the hypothesis is collected, recorded and
+reported with the same weight as evidence for it, and so that every number can be traced to a
+fetched source or a committed result file. No Codemind or InstaWebsite customer is named anywhere
+in the project.</p>
+</blockquote>
+<h2 id="1-the-hypothesis-and-how-it-is-treated">1. The hypothesis and how it is treated<a class="anchor" href="#1-the-hypothesis-and-how-it-is-treated" aria-label="Link to this section">#</a></h2>
+<p>The working title makes two claims. The first is descriptive: AI agents are becoming a channel
+through which customers find, compare and buy from businesses. The second is causal: businesses that
+do not make themselves usable by those agents risk becoming invisible to the customers the agents
+serve. The project treats both as hypotheses. It distinguishes three readings, because the evidence
+bears on them differently:</p>
+<table>
+<thead>
+<tr>
+<th>Reading</th>
+<th>Statement</th>
+<th>What would test it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Narrow</strong></td>
+<td>Businesses whose information is missing, wrong or unreadable in the sources AI assistants use are less likely to be found or chosen through those assistants.</td>
+<td>Measures of AI-answer accuracy and of how presentation changes agent choices.</td>
+</tr>
+<tr>
+<td><strong>Broad</strong></td>
+<td>Businesses that do not provide agent-specific interfaces (agent checkout, protocols, APIs) will lose demand to those that do.</td>
+<td>Outcome data linking agent capabilities to orders or traffic. None exists in the registry.</td>
+</tr>
+<tr>
+<td><strong>Null / counter</strong></td>
+<td>Visibility in AI answers is decided mainly by the AI platforms and by brand familiarity, and large businesses can refuse agents without measurable loss.</td>
+<td>The same outcome data, plus evidence on retrieval, brand effects and blocking.</td>
+</tr>
+</tbody></table>
+<p>Every output (the literature review, the Agent Readiness Index, the experiments and the scenarios)
+states which reading its evidence supports and which it cuts against. Verdicts use one standard for
+all three readings: a reading counts as supported only on evidence about outcomes or about the
+mechanism it names, and a reading for which neither exists is untested, whichever way a one-date
+cross-section seems to lean (working paper, section 13.4).</p>
+<h2 id="2-research-questions">2. Research questions<a class="anchor" href="#2-research-questions" aria-label="Link to this section">#</a></h2>
+<p>The research questions were defined from the project brief. Each is answered by named methods and
+outputs, so a reader can check where an answer comes from.</p>
+<table>
+<thead>
+<tr>
+<th>RQ</th>
+<th>Question</th>
+<th>Main methods</th>
+<th>Main outputs</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>RQ1</strong></td>
+<td>What agent-facing channels, protocols, platform features and payment schemes exist on 30 November 2026, and which are in public production rather than partnership, pilot or announcement?</td>
+<td>Evidence streams (protocols, AI platforms, payments, global companies); status taxonomy</td>
+<td><code>evidence/industry/*.md</code>, <a href="../protocols/"><code>protocols/README.md</code></a>, registry</td>
+</tr>
+<tr>
+<td><strong>RQ2</strong></td>
+<td>How ready, on public evidence, are large retailers and marketplaces (UK and global) for customer-authorised agents, and what can be said about small businesses?</td>
+<td>Company capability classification; Agent Readiness Index (ARI) v0.1; Experiment 1</td>
+<td><code>datasets/companies/</code>, <a href="../ari/#doc-readme"><code>agent-readiness-index/</code></a>, <code>datasets/ari-scores.json</code></td>
+</tr>
+<tr>
+<td><strong>RQ3</strong></td>
+<td>How do businesses and their infrastructure grant or refuse access to agents (robots.txt, bot management, terms of use), and what does an honestly identified automated client actually experience on live sites?</td>
+<td>Blocking census and bot-access streams; Experiment 1 (passive scan); Experiment 3 (LLM information pilot)</td>
+<td><code>evidence/company-policies/</code>, <code>benchmarks/exp1-passive-scan/</code>, <code>benchmarks/exp3-llm-information-pilot/</code></td>
+</tr>
+<tr>
+<td><strong>RQ4</strong></td>
+<td>How do the two main access paths, a browser-style agent reading pages people see and a structured-API agent with delegated authorisation, compare on task completion, cost and safety controls (spending limits, revocation, price changes, prompt injection)?</td>
+<td>Reference implementation; Experiment 2 (sandbox); academic stream on agent safety</td>
+<td><code>reference-implementation/</code>, <code>benchmarks/exp2-reference-agents/</code></td>
+</tr>
+<tr>
+<td><strong>RQ5</strong></td>
+<td>Is there evidence that not being usable by agents reduces a business&#39;s visibility or demand, and what evidence points the other way?</td>
+<td>Literature review; economics and UK demand streams; community and hands-on test corpus</td>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/research/literature-review.md"><code>literature-review.md</code></a>, <code>evidence/industry/economics.md</code>, <code>evidence/industry/gap-uk-demand-economics.md</code></td>
+</tr>
+<tr>
+<td><strong>RQ6</strong></td>
+<td>How might agent-influenced and agent-executed commerce develop in the UK and globally to 2027, 2030 and 2035, and what observations would show which path is being followed?</td>
+<td>Scenario method (section 8)</td>
+<td><a href="../predictions/#doc-readme"><code>predictions/</code></a></td>
+</tr>
+</tbody></table>
+<p>Regulation, identity and liability run across RQ1 and RQ4 and are covered by the regulation, UK
+agent-payments law and payments streams.</p>
+<h2 id="3-design-overview">3. Design overview<a class="anchor" href="#3-design-overview" aria-label="Link to this section">#</a></h2>
+<p>The project is a mixed-methods study with four components, all built on one evidence base:</p>
+<ol>
+<li><strong>Evidence synthesis</strong>: 20 research streams collected sources and claims into a shared registry
+with a fixed format, classification and status taxonomy (section 4).</li>
+<li><strong>Capability classification and an index</strong>: 37 company files classify 13 agent capabilities each
+(section 5); the ARI turns them into a transparent, evidence-gated score (section 6).</li>
+<li><strong>Three experiments</strong>: a passive scan of 65 public websites, a sandbox comparison of two
+scripted agents (24 task-agent cells, each run ten times), and a 50-trial pilot of an LLM agent on
+live UK retail sites (section 7).</li>
+<li><strong>Scenarios</strong>: adoption ranges for three defined metrics, derived from registry inputs with the
+arithmetic shown (section 8).</li>
+</ol>
+<p>Everything was collected or run on <strong>30 November 2026</strong>. All 1,202 source records in the registry
+carry that access date. The study is therefore a cross-section at one date, not a time series.</p>
+<h2 id="4-evidence-collection">4. Evidence collection<a class="anchor" href="#4-evidence-collection" aria-label="Link to this section">#</a></h2>
+<h3 id="4-1-the-20-research-streams">4.1 The 20 research streams<a class="anchor" href="#4-1-the-20-research-streams" aria-label="Link to this section">#</a></h3>
+<p>The evidence base was built in 20 streams, each producing one registry file in
+<code>datasets/evidence/&lt;topic&gt;.json</code> and one narrative note in <code>evidence/**/&lt;topic&gt;.md</code>. Twelve streams
+covered the planned topics. Eight &quot;gap&quot; streams were then commissioned to fill holes the first
+twelve left: thin UK evidence, weakly covered companies, and claims that rested on single anecdotes.</p>
+<table>
+<thead>
+<tr>
+<th>Stream (topic slug)</th>
+<th align="right">Sources</th>
+<th align="right">Claims</th>
+<th>Narrative note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>academic</code></td>
+<td align="right">64</td>
+<td align="right">70</td>
+<td><code>evidence/academic/academic.md</code></td>
+</tr>
+<tr>
+<td><code>ai-platforms</code></td>
+<td align="right">79</td>
+<td align="right">65</td>
+<td><code>evidence/industry/ai-platforms.md</code></td>
+</tr>
+<tr>
+<td><code>bot-access</code></td>
+<td align="right">54</td>
+<td align="right">66</td>
+<td><code>evidence/company-policies/bot-access.md</code></td>
+</tr>
+<tr>
+<td><code>community</code></td>
+<td align="right">73</td>
+<td align="right">72</td>
+<td><code>evidence/community/community.md</code></td>
+</tr>
+<tr>
+<td><code>economics</code></td>
+<td align="right">46</td>
+<td align="right">56</td>
+<td><code>evidence/industry/economics.md</code></td>
+</tr>
+<tr>
+<td><code>global-asia</code></td>
+<td align="right">48</td>
+<td align="right">61</td>
+<td><code>evidence/company-policies/global-asia.md</code></td>
+</tr>
+<tr>
+<td><code>global-west</code></td>
+<td align="right">74</td>
+<td align="right">66</td>
+<td><code>evidence/company-policies/global-west.md</code></td>
+</tr>
+<tr>
+<td><code>payments</code></td>
+<td align="right">62</td>
+<td align="right">61</td>
+<td><code>evidence/industry/payments.md</code></td>
+</tr>
+<tr>
+<td><code>protocols</code></td>
+<td align="right">80</td>
+<td align="right">81</td>
+<td><code>evidence/industry/protocols.md</code></td>
+</tr>
+<tr>
+<td><code>regulation</code></td>
+<td align="right">59</td>
+<td align="right">60</td>
+<td><code>evidence/regulatory/regulation.md</code></td>
+</tr>
+<tr>
+<td><code>uk-retail</code></td>
+<td align="right">63</td>
+<td align="right">67</td>
+<td><code>evidence/company-policies/uk-retail.md</code></td>
+</tr>
+<tr>
+<td><code>uk-smb</code></td>
+<td align="right">53</td>
+<td align="right">58</td>
+<td><code>evidence/industry/uk-smb.md</code></td>
+</tr>
+<tr>
+<td><code>gap-blocking-census</code></td>
+<td align="right">105</td>
+<td align="right">46</td>
+<td><code>evidence/company-policies/gap-blocking-census.md</code></td>
+</tr>
+<tr>
+<td><code>gap-meta-apple-muse</code></td>
+<td align="right">42</td>
+<td align="right">56</td>
+<td><code>evidence/industry/gap-meta-apple-muse.md</code></td>
+</tr>
+<tr>
+<td><code>gap-shopping-experiences</code></td>
+<td align="right">57</td>
+<td align="right">77</td>
+<td><code>evidence/community/gap-shopping-experiences.md</code></td>
+</tr>
+<tr>
+<td><code>gap-uk-agent-payments-law</code></td>
+<td align="right">55</td>
+<td align="right">55</td>
+<td><code>evidence/regulatory/gap-uk-agent-payments-law.md</code></td>
+</tr>
+<tr>
+<td><code>gap-uk-demand-economics</code></td>
+<td align="right">32</td>
+<td align="right">47</td>
+<td><code>evidence/industry/gap-uk-demand-economics.md</code></td>
+</tr>
+<tr>
+<td><code>gap-uk-smb-channels</code></td>
+<td align="right">59</td>
+<td align="right">60</td>
+<td><code>evidence/industry/gap-uk-smb-channels.md</code></td>
+</tr>
+<tr>
+<td><code>gap-weak-asia-companies</code></td>
+<td align="right">38</td>
+<td align="right">45</td>
+<td><code>evidence/company-policies/gap-weak-asia-companies.md</code></td>
+</tr>
+<tr>
+<td><code>gap-weak-west-companies</code></td>
+<td align="right">53</td>
+<td align="right">71</td>
+<td><code>evidence/company-policies/gap-weak-west-companies.md</code></td>
+</tr>
+<tr>
+<td><strong>20 streams</strong></td>
+<td align="right"><strong>1,196</strong></td>
+<td align="right"><strong>1,240</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+<p>A 21st file, <code>paper-additions.json</code> (6 sources, 9 claims), holds evidence added while writing the
+paper itself: two academic papers on small-firm digital adoption for the literature review,
+discovery-start and voice-commerce evidence for the scenarios, and the fieldwork periods of the UK
+Business Data Surveys, added after internal review. The registry therefore stands at
+<strong>1,202 source records and 1,249 claims</strong> in 21 files. Because several streams cite the same page,
+the 1,202 records point to 1,045 distinct URLs.</p>
+<h3 id="4-2-collection-rules">4.2 Collection rules<a class="anchor" href="#4-2-collection-rules" aria-label="Link to this section">#</a></h3>
+<p>Every stream followed the rules in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/AGENTS.md"><code>AGENTS.md</code></a>, which bind human and AI contributors
+alike:</p>
+<ul>
+<li><strong>Fetch before you cite.</strong> A source is marked <code>&quot;verified&quot;: true</code> only if the page was retrieved in
+the session that added it and supports the claim. Search-result snippets were used only to find
+URLs, never as evidence. 1,159 of the 1,202 source records are verified; 43 are not (typically a
+primary page that timed out or returned HTTP 403, with the figure recorded through independent
+coverage and the primary marked <code>verified: false</code>).</li>
+<li><strong>Primary sources first</strong>: specifications, official documentation, company announcements,
+regulator publications and papers. News and community posts are labelled as secondary.</li>
+<li><strong>Separate kinds of statement.</strong> Each claim is classified as a fact, a company claim, a reported
+claim, an opinion, a hypothesis, a prediction or an anecdote. A company announcing a capability is
+a company claim, not proof that it works.</li>
+<li><strong>Record contradicting evidence</strong> in the claim or its notes. Each narrative note has a section on
+evidence against the hypothesis.</li>
+<li><strong>Honest, polite fetching</strong>: an honest User-Agent, robots.txt respected, no bypassing of bot
+protection, CAPTCHAs, paywalls or rate limits. Where a live page refused automated clients, an
+Internet Archive capture could be used, and the source says so (for example the robots.txt files
+of Tesco, Sainsbury&#39;s, Argos and <a href="http://www.asda.com">www.asda.com</a> in the <code>uk-retail</code> stream).</li>
+</ul>
+<h3 id="4-3-adversarial-verification">4.3 Adversarial verification<a class="anchor" href="#4-3-adversarial-verification" aria-label="Link to this section">#</a></h3>
+<p>After collection, streams were put through an adversarial verification pass: a separate agent run
+re-fetched the sources behind dated, numeric, legal and launch claims and tried to falsify each
+claim against the page it cites. Corrections were made in place and recorded, and no claim was
+silently deleted. The passes changed the evidence materially. Examples recorded in the notes:</p>
+<ul>
+<li><code>economics</code>: all 42 verified sources re-fetched; an Ofcom search-click figure re-labelled as US
+data used as a UK proxy; a smartphone figure not in the cited report removed; a Salesforce &quot;22%&quot;
+corrected from a share to year-on-year growth.</li>
+<li><code>regulation</code>: all 55 original sources re-fetched; four publication dates corrected; six claims
+downgraded from verified-multiple to verified-single because their sources were not independent;
+one absence finding set to unverified.</li>
+<li><code>uk-retail</code>: every robots.txt, terms clause, product page and press release re-fetched; several
+launches re-classified as company claims; three capability statuses in company files downgraded.</li>
+<li><code>ai-platforms</code>, <code>protocols</code>, <code>global-west</code> and <code>academic</code>: wording, dates and statuses corrected,
+and some claims downgraded where sources were not independent.</li>
+</ul>
+<p>The verification pass is documented in the narrative notes of seven streams (<code>academic</code>,
+<code>ai-platforms</code>, <code>economics</code>, <code>global-west</code>, <code>protocols</code>, <code>regulation</code>, <code>uk-retail</code>) and in
+claim-level correction notes in others (for example <code>global-asia</code>, <code>payments</code>, <code>uk-smb</code>). For the
+eight gap streams, the narrative notes record how sources were reached and checked but do not
+record a separate adversarial pass. That difference is listed in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/research/limitations.md"><code>limitations.md</code></a>.</p>
+<h3 id="4-4-the-registry">4.4 The registry<a class="anchor" href="#4-4-the-registry" aria-label="Link to this section">#</a></h3>
+<p>The registry format is fixed in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/AGENTS.md"><code>AGENTS.md</code></a> section 3.1 and
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/decisions/0003-evidence-registry-format.md">decision 0003</a>. Each source has an id, title, URL,
+publisher, publication date, access date, source type and a verified flag. Each claim has an id
+(<code>clm-&lt;topic&gt;-NNN</code>), a one-sentence statement, a classification, a status, the source ids it rests
+on, notes and a date. The paper cites claims by id, for example [clm-academic-040].</p>
+<p><code>node tests/validate-datasets.mjs</code> checks every file against the JSON Schemas in <code>datasets/schema/</code>
+and runs cross-file checks: globally unique ids, every cited source exists, access dates are real
+and not in the future, a <code>verified-multiple</code> claim cites at least two verified sources with distinct
+URLs, and a verified claim cites enough verified sources. On 30 November 2026 it passed for 21
+evidence files, 1,202 sources, 1,249 claims, 37 company files, 3 experiments and 355 trials.</p>
+<p><strong>Claim status taxonomy</strong> (strength of the evidence), with counts across all 1,249 claims:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+<th align="right">Claims</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>verified-multiple</code></td>
+<td>Two or more independent sources agree</td>
+<td align="right">106</td>
+</tr>
+<tr>
+<td><code>verified-single</code></td>
+<td>One verified source supports it</td>
+<td align="right">751</td>
+</tr>
+<tr>
+<td><code>company-claim</code></td>
+<td>Only the company itself says so</td>
+<td align="right">257</td>
+</tr>
+<tr>
+<td><code>anecdotal</code></td>
+<td>First-hand reports, not systematic</td>
+<td align="right">85</td>
+</tr>
+<tr>
+<td><code>unverified</code></td>
+<td>Could not be confirmed from a fetched source (kept so readers know it was looked for)</td>
+<td align="right">41</td>
+</tr>
+<tr>
+<td><code>disputed</code></td>
+<td>Sources disagree</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td><code>contradicted</code></td>
+<td>Evidence shows it is wrong</td>
+<td align="right">1</td>
+</tr>
+</tbody></table>
+<p><strong>Claim classification</strong> (kind of statement): fact 714, company claim 277, reported claim 116,
+anecdote 80, opinion 36, hypothesis 13, prediction 13. Status and classification are separate: a
+fact can be verified by a single source, and a company claim can be verified as having been made
+without being verified as true.</p>
+<p><strong>Source types</strong> across the 1,202 records: primary official 533, news 165, primary documentation
+145, regulatory 98, industry report 59, academic 62, dataset 46, standard 44, community 34, legal
+filing 16.</p>
+<p>The topic files are canonical. <code>npm run refs</code> merges them into <code>datasets/evidence-registry.json</code> and
+<code>research/references.bib</code> (sources sharing a URL are merged under the smallest id, with the others
+kept as aliases). Those two files are generated and are not edited by hand.</p>
+<h2 id="5-company-capability-classification">5. Company capability classification<a class="anchor" href="#5-company-capability-classification" aria-label="Link to this section">#</a></h2>
+<h3 id="5-1-sample">5.1 Sample<a class="anchor" href="#5-1-sample" aria-label="Link to this section">#</a></h3>
+<p>37 company files in <code>datasets/companies/</code> cover the businesses most often named in the evidence:
+13 retailers, 9 marketplaces, 2 service providers, and 13 enablers (7 AI platforms, 4 payments
+companies, 2 commerce platforms). By region: 10 UK, 13 US, and the rest Asian, European or global.
+The two service providers are Codemind and InstaWebsite, assessed by the affiliated author as
+self-assessments. No local business has been assessed yet; the planned first local-business files
+will be chosen so that no Codemind or InstaWebsite customer is named.</p>
+<h3 id="5-2-capabilities-and-statuses">5.2 Capabilities and statuses<a class="anchor" href="#5-2-capabilities-and-statuses" aria-label="Link to this section">#</a></h3>
+<p>Each file records the same 13 capabilities: agent product discovery, authorised browser automation,
+public API, partner API, real-time price and stock, agent identity verification, delegated
+authentication, automated checkout, agent payments, listing management, order tracking, returns and
+refunds support, and a published agent policy. Each takes one of eight statuses:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Minimum evidence</th>
+<th align="right">Count (37 files × 13 = 481)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>public-production</code></td>
+<td>Documentation or a test showing general availability</td>
+<td align="right">79</td>
+</tr>
+<tr>
+<td><code>restricted-partnership</code></td>
+<td>Exists for named partners or allowlisted agents</td>
+<td align="right">73</td>
+</tr>
+<tr>
+<td><code>pilot-beta</code></td>
+<td>Live beta, preview, pilot or waitlist</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td><code>announced</code></td>
+<td>A dated statement of intent with no evidence of use</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td><code>not-found</code></td>
+<td>A cited record of where the researcher looked</td>
+<td align="right">149</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td>A public restriction on agents (terms, robots.txt group, documented enforcement), with a source</td>
+<td align="right">28</td>
+</tr>
+<tr>
+<td><code>not-applicable</code></td>
+<td>A one-line reason</td>
+<td align="right">34</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td>Not researched, or the evidence could not be reached</td>
+<td align="right">77</td>
+</tr>
+</tbody></table>
+<p>The rules in <a href="../ari/#doc-evidence-requirements"><code>agent-readiness-index/evidence-requirements.md</code></a>
+apply. &quot;Not found&quot; is not &quot;does not exist&quot;, and a capability that could not be examined because the
+site refused our requests is <code>unknown</code>, not <code>not-found</code>. Bot protection that refused <em>our</em> request is
+evidence for the summary, not by itself <code>blocked</code>, which needs a public restriction. A business&#39;s own
+assistant, or its group&#39;s, is recorded in the summary but earns no ARI credit. These two coding rules
+were written down after internal review found them applied inconsistently; 26 refused-fetch and 14
+first-party statuses were recoded (see the ARI
+<a href="../ari/#doc-version-history">version history</a>), which is why the counts above differ
+from the first draft. A capability live only in
+the US is recorded with that limit in its summary. Every status cites registry source ids, never bare
+URLs, and the validator requires a source for every status except <code>unknown</code>, <code>not-found</code> and
+<code>not-applicable</code>.</p>
+<h2 id="6-the-agent-readiness-index-ari-v0-1">6. The Agent Readiness Index (ARI) v0.1<a class="anchor" href="#6-the-agent-readiness-index-ari-v0-1" aria-label="Link to this section">#</a></h2>
+<p>The ARI records, for one business at one date, how much public evidence there is that agents acting
+for a customer can find it, read accurate information about it, reach it with permission, transact
+with it and get help after a purchase. It measures <strong>readiness, not visibility and not commercial
+outcome</strong>. The full method is in <a href="../ari/#doc-methodology"><code>agent-readiness-index/methodology.md</code></a>
+and the point rules in <a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>; the scorer is
+<code>agent-readiness-index/score.mjs</code>.</p>
+<h3 id="6-1-categories-and-weights">6.1 Categories and weights<a class="anchor" href="#6-1-categories-and-weights" aria-label="Link to this section">#</a></h3>
+<p>The 13 capabilities are grouped into eight categories, each capability counted once. Weights sum to
+100 per profile (order: Discoverability, Machine-readable information, Authorised agent access,
+Accurate pricing and availability, Transaction capabilities, Identity and delegated permissions,
+Secure payment capabilities, Post-purchase support):</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Weights</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Provisional v0.0 (kept as <code>provisional_v0_0</code>, never used for published scores)</td>
+<td>15, 15, 15, 10, 15, 10, 10, 10</td>
+</tr>
+<tr>
+<td>Retailer</td>
+<td>20, 15, 15, 15, 10, 10, 5, 10</td>
+</tr>
+<tr>
+<td>Marketplace</td>
+<td>20, 15, 15, 15, 10, 10, 5, 10 (same as retailer: no evidence separates them)</td>
+</tr>
+<tr>
+<td>Local business</td>
+<td>25, 20, 10, 15, 10, 5, 5, 10</td>
+</tr>
+<tr>
+<td>Service provider</td>
+<td>20, 15, 15, 10, 15, 10, 5, 10</td>
+</tr>
+</tbody></table>
+<p>The change from the provisional set moves ten points from <em>executing</em> a purchase (transactions and
+payments) to <em>being found and described accurately</em> (discoverability and pricing), because the
+registry finds discovery moving to AI now while buying through agents is not. Each change cites
+claims for and against. For discoverability, AI summaries already cut click-through to websites
+[clm-economics-034] and most measured agent activity is on product and search pages
+[clm-bot-access-007]; against, retrieval and brand familiarity explain far more of AI citation than
+page properties [clm-academic-040] [clm-academic-041]. For lowering transactions, OpenAI ended its
+first Instant Checkout [clm-protocols-021] and no native in-assistant checkout was available to UK
+consumers on 30 November 2026 [clm-ai-platforms-065]; against, checkout inside ChatGPT returned on
+23 November 2026 through Shopify defaults (a company claim) [clm-protocols-026]. The weights are
+judgements informed by the registry, not estimates from outcome data.</p>
+<p>An earlier service-provider set (25, 20, 15, 10, 10, 10, 5, 5) was withdrawn during drafting because
+its evidence was generic and it raised the affiliated InstaWebsite score to 51.7 (on the
+self-assessment as it stood before the review corrections). It is recorded in
+<a href="../ari/#doc-version-history"><code>version-history.md</code></a>.</p>
+<h3 id="6-2-scoring-rules">6.2 Scoring rules<a class="anchor" href="#6-2-scoring-rules" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><code>public-production</code> earns full credit; <code>restricted-partnership</code> and <code>pilot-beta</code> earn half;
+<code>announced</code>, <code>not-found</code> and <code>blocked</code> earn nothing.</li>
+<li><code>blocked</code> is listed beside the score as a negative signal, with no penalty below zero.</li>
+<li><code>unknown</code> is left out of the total and lowers <strong>coverage</strong>; <code>not-applicable</code> is left out and the
+remaining weights are rescaled.</li>
+<li><strong>Evidence gate:</strong> a positive status with no verified registry source counts as unknown, and so
+does a <code>not-found</code> with no source at all.</li>
+<li><strong>Coding rules:</strong> refused fetches give <code>unknown</code>, not <code>not-found</code>, and first-party assistants earn
+no credit (<a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>, section 1a).</li>
+<li>Score = earned weight ÷ known weight. Coverage = known weight ÷ applicable weight. A range is
+reported from &quot;every unknown absent&quot; to &quot;every unknown fully public&quot;.</li>
+<li><strong>No score is given below 50% coverage.</strong></li>
+<li><strong>Enablers are not scored.</strong> Platform, payments and AI-platform companies appear in
+<code>datasets/ari-scores.json</code> with status counts only, because their statuses describe what they
+supply to others; a separate rubric would need its own evidence pass.</li>
+</ul>
+<h3 id="6-3-results-v0-1-30-november-2026-as-revised-after-internal-review">6.3 Results (v0.1, 30 November 2026, as revised after internal review)<a class="anchor" href="#6-3-results-v0-1-30-november-2026-as-revised-after-internal-review" aria-label="Link to this section">#</a></h3>
+<p>Scores are out of 100, with coverage in brackets.</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Scores</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Retailers</td>
+<td>Aldi UK 23.8 (100%), Argos insufficient evidence (38%), Asda insufficient evidence (8%), Carrefour 0 (90%), Costco 0 (100%), JD.com 0 (51%), Lidl GB 20 (100%), Morrisons 21.9 (100%), Ocado 36.8 (90%), Sainsbury&#39;s 33.8 (85%), Target 37.5 (100%), Tesco 3.3 (57%), Walmart 42.5 (100%)</td>
+</tr>
+<tr>
+<td>Marketplaces</td>
+<td>Alibaba 23.1 (100%), AliExpress 31.6 (85%), Amazon 36.3 (100%), eBay 66.9 (100%), Etsy 51.9 (100%), Flipkart 62.5 (50%), Rakuten 42.5 (75%), Taobao 9.5 (79%), Temu insufficient evidence (45%)</td>
+</tr>
+</tbody></table>
+<p>The two affiliated service providers, Codemind and InstaWebsite, are not reported here or in the
+paper: they are self-assessed, scored with different weights and not comparable. Their scores are kept,
+unranked and under both weight sets, in <a href="../ari/#doc-assessments"><code>assessments.md</code></a>.</p>
+<p>24 of the 37 company files are in scored profiles; 21 received a score and three (Argos, Asda, Temu)
+did not. Mean coverage is 80.4%, median 90%, and 10 of 24 are at 100%. Flipkart (50%), JD.com (51%) and
+Tesco (57%) are close to the threshold, so their scores are unstable. 14 of 24 have at least one
+<code>blocked</code> capability. The per-company breakdown, ranges and sources are in <code>datasets/ari-scores.json</code>,
+with a one-line justification each in <a href="../ari/#doc-assessments"><code>assessments.md</code></a>.</p>
+<h3 id="6-4-sensitivity-and-conflict-of-interest">6.4 Sensitivity and conflict of interest<a class="anchor" href="#6-4-sensitivity-and-conflict-of-interest" aria-label="Link to this section">#</a></h3>
+<p>Each company was also scored under the provisional weights, under equal weights (12.5 each), with
+refused fetches coded <code>not-found</code> as in the first draft, with first-party assistants credited at every
+company, and with no credit for file-presence signals (llms.txt, sitemaps, JSON-LD, robots.txt,
+content signals); the full table is in the ARI
+<a href="../ari/#sensitivity">methodology</a>. The coding of first-party
+assistants moves scores most: crediting them everywhere would put Rakuten at 82.5, Amazon at 66.3 and
+Walmart at 60, against 42.5, 36.3 and 42.5 now. No weight set moves a scored company by more than about
+10 points. Without file-presence credit, Aldi UK, Lidl GB and both affiliated companies score 0.</p>
+<p>The v0.1 weights raise both affiliated scores over the provisional weights (InstaWebsite 25.9 to 32.8,
+Codemind 39.5 to 45.2), and they were not fixed before those scores were seen: scores under candidate
+weight sets, including the withdrawn one, were computed during drafting. Both affiliated scores rest
+entirely on file-presence signals. Independent review of the weights and of both self-assessments is an
+open task, and neither score may be used in marketing.</p>
+<h3 id="6-5-the-scanner-is-not-the-index">6.5 The scanner is not the index<a class="anchor" href="#6-5-the-scanner-is-not-the-index" aria-label="Link to this section">#</a></h3>
+<p>The passive scanner (<code>scanner/</code>, <code>ari-scan</code> 0.1.0) reports observations with evidence, never an ARI
+score and never a ranking (<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/decisions/0004-passive-scanner-not-a-score.md">decision 0004</a>). ARI
+scores come only from the evidence-backed company files.</p>
+<h2 id="7-the-three-experiments">7. The three experiments<a class="anchor" href="#7-the-three-experiments" aria-label="Link to this section">#</a></h2>
+<p>Each experiment follows <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/AGENTS.md"><code>AGENTS.md</code></a> section 3.3: a <code>README.md</code> with protocol, task
+definitions and reproduction steps, one JSON line per trial in <code>results.jsonl</code>, and a <code>summary.json</code>,
+all validated against <code>datasets/schema/benchmark-*.schema.json</code>. Trials record timestamp, agent and
+model, target, access method, permissions, task, outcome (<code>success | partial | failure | not-attempted</code>), failure reason, duration, cost and an evidence path.</p>
+<h3 id="7-1-experiment-1-passive-readiness-scan-65-sites">7.1 Experiment 1: passive readiness scan (65 sites)<a class="anchor" href="#7-1-experiment-1-passive-readiness-scan-65-sites" aria-label="Link to this section">#</a></h3>
+<p><a href="../experiments/#exp-exp1-passive-scan"><code>benchmarks/exp1-passive-scan/</code></a>. <strong>Question:</strong> what does
+a polite, honestly identified automated client see on the public websites of well-known businesses?</p>
+<ul>
+<li><strong>Sample (purposive, fixed in <code>targets.csv</code> before the run):</strong> 50 businesses (the 22 retailers and
+marketplaces with company files, plus 28 well-known UK chains across grocery, DIY, pharmacy,
+fashion, electronics, food, travel and services); 13 AI-platform and payments enablers; and
+codemind.uk and instawebsite.co.uk as a self-assessment, kept out of every headline figure.</li>
+<li><strong>Procedure:</strong> one run of the unmodified scanner on 30 November 2026, 11:08:41 to 11:12:24 UTC
+(Node.js v26.12.1, <code>ari-scan</code> 0.1.0, WSL2 Linux on an Intel Xeon E5-2630 v3, UK home connection),
+837 HTTP requests. User-Agent <code>ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)</code>.
+robots.txt fetched first and obeyed; an unreadable robots.txt (403, 503, challenge or timeout)
+treated as complete disallow, which is stricter than RFC 9309 requires and means the homepage of such
+a site is never requested; at most 20 requests per site, at least 1 s apart per host; no retry after
+a block, challenge or 429/503.</li>
+<li><strong>Outcome definition:</strong> describes the scan, not the business. 38 scans read the homepage
+(<code>success</code>) and 27 were <code>partial</code> (robots.txt or homepage blocked, challenged or timed out); no
+scanner errors.</li>
+<li><strong>Headline results (50 businesses):</strong> 26 homepages (52%) could be read, and 11 of 28 UK chains
+(39%). The other 24 split into two groups that must be reported separately. At 14 sites (28%, 95%
+Wilson interval 17-42%) robots.txt was refused (eight HTTP 403, one HTTP 503), challenged (two) or
+timed out (three), and the scanner stopped by its own rule without requesting the homepage. Of the
+36 homepages requested, 10 (28%, 95% interval 16-44%) were refused (two HTTP 403), challenged (seven)
+or timed out (one), close to the same-day blocking census (14 of 45, 31%)
+[clm-gap-blocking-census-011]. The challenges were six Cloudflare and three Imperva; 23 of 50 sites
+returned at least one blocked response. Of the 26 homepages read, 16 had JSON-LD and
+12 an Organization; none had Product, Offer or a buy/order/reserve action. llms.txt was found on 5
+of 24 checked. None of the 63 non-affiliated sites served a UCP profile, A2A agent card, MCP
+descriptor or <code>openapi.json</code> at the paths checked; the only agent endpoint was Checkatrade&#39;s RFC
+9727 API catalogue. No business served a Web Bot Auth key directory, and no non-affiliated
+robots.txt had a Content-Signal line. Of 36 readable business robots.txt files, 29 (81%) blocked no
+AI agent; only Amazon and eBay blocked a user-triggered or search agent at <code>/</code>.</li>
+<li><strong>Exploratory addition:</strong> after seeing the results, the 16 partial sites whose final origin was the
+bare domain were re-scanned at <code>www.</code> with the same settings (35 requests). None became readable.
+This pass was not planned in advance and is not counted as trials.</li>
+</ul>
+<h3 id="7-2-experiment-2-browser-style-vs-structured-api-agent-24-sandbox-cells-240-runs">7.2 Experiment 2: browser-style vs structured-API agent (24 sandbox cells, 240 runs)<a class="anchor" href="#7-2-experiment-2-browser-style-vs-structured-api-agent-24-sandbox-cells-240-runs" aria-label="Link to this section">#</a></h3>
+<p><a href="../experiments/#exp-exp2-reference-agents"><code>benchmarks/exp2-reference-agents/</code></a>. <strong>Question:</strong> on
+one small shop that serves both people (HTML with schema.org JSON-LD) and agents (a documented API
+with delegated authorisation), how do the two access paths compare?</p>
+<ul>
+<li><strong>Target:</strong> the reference implementation (<code>reference-implementation/</code>, the fictional Harbour &amp;
+Hearth Bakery, version 0.1.0), started fresh in-process on loopback for every trial, with a new
+temporary data directory. No real business, account, payment or delivery is involved.</li>
+<li><strong>Agents:</strong> two scripted, deterministic agents; <strong>no language model</strong>. The browser-style agent
+reads only HTML and JSON-LD and works inside the person&#39;s signed-in session. The structured-API
+agent reads only the API catalogue, OpenAPI document, llms.txt and JSON, signs every request with
+Ed25519 HTTP Message Signatures, and acts through OAuth with PKCE, a £20 per-order limit, £60 per
+30 days and a 7-day expiry.</li>
+<li><strong>Tasks:</strong> eight core tasks (discover the business, understand products, accurate pricing,
+availability, compare alternatives, delivery and returns policy, an authorised transaction within
+limits, post-purchase) and four adversarial variants (over-limit order, revoked access, price
+changed between browse and checkout, prompt injection in a product description). Ground truth is
+read from the shop&#39;s own state, never from agent output.</li>
+<li><strong>Design:</strong> 12 tasks × 2 agents = 24 cells, each run 10 times (240 runs). Because the agents are
+deterministic, the repetitions check harness stability and add no independent information; results
+are reported per cell, not as 240 trials.</li>
+<li><strong>Confound:</strong> the experiment changes the access path (HTML or API) and the authorisation model
+(the person&#39;s shared session or a scoped OAuth grant) together, and the site-side controls (limits,
+revocation, the price re-check) exist only on the API path. Differences in control therefore reflect
+how the sandbox was built as much as the access path. A further arm, a browser agent with delegated
+authorisation, is needed for a fair comparison.</li>
+<li><strong>Results:</strong> every cell gave the same outcome in all 10 runs, and all 240 audit logs passed
+hash-chain verification. Per cell, browser-style 8 success, 2 partial, 2 failure; structured-API 11
+success, 1 partial. One success on each side is the prompt-injection variant (A4), which a scripted
+agent cannot fail, so it is not informative. Both agents read products, prices and policies
+correctly every time. The API
+agent failed to find the address, phone and opening hours (only the HTML JSON-LD carries them);
+the browser agent could not see live delivery slots or start a return. Under adversarial
+conditions the API path&#39;s site-side controls held (revocation, <code>409 price_changed</code>, the shop
+holding an over-limit order), while the browser path placed an order after revocation and charged
+1,450p after the person had confirmed 1,150p. Both browser-path failures are gaps in the reference
+code: sign-out ends only the session it is pressed in (A2), and the HTML order form re-prices on
+submit (A3), a defect that would charge human customers too. The API agent sent 2.3 times the body bytes
+(4,164,780 against 1,778,620), mostly from downloading the 29,249-byte OpenAPI file on every
+trial, and on orders needed 7 requests from the person&#39;s own browser against none beyond one
+sign-in on the browser path. Cost: £0.</li>
+</ul>
+<h3 id="7-3-experiment-3-llm-agent-information-pilot-50-trials">7.3 Experiment 3: LLM agent information pilot (50 trials)<a class="anchor" href="#7-3-experiment-3-llm-agent-information-pilot-50-trials" aria-label="Link to this section">#</a></h3>
+<p><a href="../experiments/#exp-exp3-llm-information-pilot"><code>benchmarks/exp3-llm-information-pilot/</code></a>.
+<strong>Question:</strong> if an LLM agent, honestly identified and limited to plain HTTP GET (no browser,
+JavaScript or login), tries to answer five everyday shopping questions on a large UK retailer&#39;s own
+site, how often does it succeed and what stops it?</p>
+<ul>
+<li><strong>Sample (chosen before any fetch, no substitutions):</strong> Tesco, Sainsbury&#39;s, Asda, Argos, Morrisons,
+Aldi UK, Lidl GB, Ocado, Boots and Screwfix. Blocked sites were kept, because replacing them would
+bias the result towards open sites.</li>
+<li><strong>Tasks (fixed in advance):</strong> T1 official site, T2 the price of one named item (own-brand
+semi-skimmed milk, 4 pints, for grocers), T3 availability for Leeds LS1, T4 delivery options and
+cost, T5 returns terms.</li>
+<li><strong>Agent and access:</strong> a Claude Code subagent (model <code>claude-opus-5-5</code>) using curl with the
+User-Agent <code>ari-exp3-pilot/0.1 (Claude Code subagent; ...)</code>, redirects followed, no cookies kept.
+robots.txt checked before every path against the <code>*</code> group and any group naming Claude-User,
+ClaudeBot or anthropic-ai, whichever was stricter; at least 2 s between requests; at most 15
+requests per business (the most used was 9); 36 HTTP requests in all; no retries, challenge
+solving or guessed URLs. Run window 11:08:48 to 11:15:28 UTC.</li>
+<li><strong>Results:</strong> 9 success, 4 partial, 37 failure, of which 31 were blocks. Five businesses blocked
+the first request (HTTP 403 on robots.txt at Tesco, Sainsbury&#39;s and Argos; a challenge at Asda; an
+interstitial at Boots). Ocado and Screwfix returned HTTP 202 with an empty body on the second page
+(treated as a probable challenge, not confirmed). By task: T1 5/10, T2 2/10 (Morrisons and Aldi,
+both £1.75), T3 0/10, T4 0/10 complete (3 partial), T5 2/10. Tasks never attempted because the
+business blocked the first request are logged as <code>failure</code>/<code>blocked</code> with
+<code>stopped_by_earlier_block: true</code>; counting only the 30 trials the agent worked on gives 9 success,
+4 partial, 17 failure. A <code>needs-login</code> failure reason was added for an app-only reservation.</li>
+</ul>
+<h3 id="7-4-how-the-experiments-relate-to-the-hypothesis">7.4 How the experiments relate to the hypothesis<a class="anchor" href="#7-4-how-the-experiments-relate-to-the-hypothesis" aria-label="Link to this section">#</a></h3>
+<p>None of the three measures whether a business is visible in AI answers or loses demand, so none
+tests the causal half of the hypothesis. Experiments 1 and 3 measure what one honest client
+configuration can read; Experiment 2 measures how two access paths behave on a site built to
+support both. Each README gives the evidence for and against the hypothesis with equal weight.</p>
+<h2 id="8-scenario-method">8. Scenario method<a class="anchor" href="#8-scenario-method" aria-label="Link to this section">#</a></h2>
+<p><a href="../predictions/#doc-scenarios"><code>predictions/scenarios.md</code></a> and <code>scenarios.json</code> (60 rows) give ranges
+for three metrics with fixed definitions, because published forecasts use incompatible units:</p>
+<ul>
+<li><strong>(a)</strong> the share of online retail value where an AI assistant or agent materially shaped the
+choice or placed the order;</li>
+<li><strong>(b)</strong> the share of online product-discovery journeys whose first step is an AI assistant;</li>
+<li><strong>(c)</strong> the share of online retail value where an agent, not the person, submits the order (a
+subset of a).</li>
+</ul>
+<p>For each metric and region (UK; &quot;global&quot;, a judgement band anchored on US data):</p>
+<ol>
+<li>A <strong>2026 base range</strong> is built from registry claims bounding the level from different directions
+(for example, referral traffic from AI assistants as a floor, and survey shares of shoppers who
+start research in AI as a middle).</li>
+<li>A <strong>yearly change in percentage points</strong> is added for each scenario, taken from a named historical
+analogue: the pre-2020 UK online share of retail (about 1.3 points a year) for the conservative
+case, mobile&#39;s share of US holiday transactions (about 3 a year) for the moderate case, and UK
+smartphone take-up (about 7 a year) for the accelerated case.</li>
+<li><strong>Caps</strong> apply where a source gives a ceiling, and each end is <strong>rounded outward</strong>, so rounding
+never narrows a range.</li>
+<li>Two <strong>counter-scenarios</strong> are modelled: capture of agents by incumbent platforms, and a stall like
+voice commerce, including the 2018 voice-shopping forecast and how it turned out
+[clm-paper-additions-006] [clm-paper-additions-008].</li>
+<li>Third-party forecasts (Morgan Stanley, BCG, McKinsey, Forrester) are not the central case, but
+two kinds are <strong>inputs</strong>: Forrester&#39;s 2027 forecast anchors metric (c) in the moderate and
+accelerated cases, multiplied by assumed shares of spending (10-40% and 20-60%) that have no source,
+and BCG and Morgan Stanley set caps. Of the dated forecasts that can already be checked, one
+(Salesforce, Cyber Week 2025) measurably overshot; for Gartner&#39;s search forecast and the 2018
+voice-shopping forecast no outcome near the forecast was found [clm-economics-028]
+[clm-economics-016] [clm-paper-additions-008]. The 2026 base for (a) is a judgement well above the
+behavioural floor (orders arriving by a click from an AI assistant, about 0.3-1.7%); the sensitivity
+checks in the scenarios show the effect of a lower base and of starting (c) from the 2026 base.</li>
+<li>Every row in <code>scenarios.json</code> carries its arithmetic, its assumptions and its input claim ids. The
+script that built it checked that every input id exists, every low is below its high, and (c) never
+exceeds (a). Assumptions with no source are marked as such.</li>
+</ol>
+<p>UK 2030 headline ranges: (a) 9-25% conservative, 15-35% moderate, 25-50% accelerated, 5-15% stall;
+(b) 7-25%, 10-35%, 25-45%; (c) 0-3%, 3-8%, 10-20%, under 1% in the stall case. Confidence in every
+2030 and 2035 figure is low. <a href="../predictions/#doc-tracking"><code>tracking.md</code></a> sets out the annual check.</p>
+<h2 id="9-reproducibility">9. Reproducibility<a class="anchor" href="#9-reproducibility" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><strong>Software:</strong> Node.js 20 or later, no runtime dependencies (decision 0001). Each component&#39;s tests
+run under <code>npm test</code> (109 tests on 30 November 2026), which also runs dataset validation. The ARI
+scorer&#39;s own tests (<code>node --test agent-readiness-index/score.test.mjs</code>, 9 tests) are not in the
+<code>npm test</code> file list and must be run separately.</li>
+<li><strong>Registry:</strong> <code>node tests/validate-datasets.mjs</code>; <code>npm run refs</code> regenerates the merged registry and
+bibliography deterministically.</li>
+<li><strong>ARI:</strong> <code>node agent-readiness-index/score.mjs</code> regenerates <code>datasets/ari-scores.json</code> from the
+company files, the registry and <code>weights.json</code>. A change to weights or rules is a new ARI version.</li>
+<li><strong>Experiment 1:</strong> the exact scanner commands are in <code>run.json</code> and the README; <code>analysis.mjs</code>
+regenerates <code>results.jsonl</code> and <code>summary.json</code> from the raw per-site reports in <code>results/</code>. A new
+run will differ, because bot management changes.</li>
+<li><strong>Experiment 2:</strong> <code>node benchmarks/exp2-reference-agents/run.mjs</code> (about 10 s, loopback only)
+reproduces outcomes, request counts and bytes exactly; timestamps, order ids, durations and
+delivery-slot dates vary.</li>
+<li><strong>Experiment 3:</strong> <code>fetch.mjs</code> (with a <code>--self-test</code> for its robots.txt matching) reproduces the
+fetching rules, and <code>fetches.jsonl</code> logs all 36 requests. The judgement step was done by the model
+and is not scripted, and page bodies were not committed (copyright and size), so only the URLs and
+short excerpts can be checked.</li>
+<li><strong>Scenarios:</strong> the arithmetic in <code>scenarios.json</code> can be recomputed by hand from the cited claims.</li>
+<li><strong>Evidence:</strong> every claim cites a URL and an access date. Live pages change; archived copies were
+not made systematically, so a re-fetch may not show what was seen on 30 November 2026.</li>
+<li><strong>Not reproducible:</strong> the original search strings and databases used to find candidate sources
+were not recorded, only the verification step.</li>
+</ul>
+<h2 id="10-ai-assisted-method-and-human-oversight">10. AI-assisted method and human oversight<a class="anchor" href="#10-ai-assisted-method-and-human-oversight" aria-label="Link to this section">#</a></h2>
+<p>The project was carried out with heavy AI assistance, and that is part of the method, not a
+footnote.</p>
+<p><strong>What AI agents did.</strong> Claude Code agents (Anthropic models, including <code>claude-opus-5-5</code>) ran the 20
+research streams in parallel, fetched and recorded sources, drafted claims and narrative notes, ran
+the adversarial verification passes, filled the company files, wrote and ran the scanner, the
+reference implementation and the experiment harnesses, carried out the Experiment 3 trials, built
+the scenarios, and drafted the paper&#39;s sections, including this one.</p>
+<p><strong>What the human author did.</strong> The author set the research brief and the hypothesis, wrote the
+binding rules in <code>AGENTS.md</code> (integrity, safety, data formats, conflict of interest), chose the
+project&#39;s structure, and is responsible for every release. Under <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md"><code>GOVERNANCE.md</code></a>,
+AI agents contribute through people: whoever runs an agent answers for its output, and significant
+methodology changes need a decision record and a comment period.</p>
+<p><strong>Controls that do not depend on trust in the model:</strong></p>
+<ul>
+<li>every claim must cite a source with a URL and access date, and the validator rejects unknown ids,
+missing sources and verified claims without verified sources;</li>
+<li>the ARI scorer refuses credit for positive statuses that lack a verified registry source;</li>
+<li>experiment results are written by scripts to committed files, and the README numbers can be
+checked against <code>summary.json</code> and <code>results.jsonl</code>;</li>
+<li>adversarial verification by a separate agent run, instructed to falsify rather than confirm;</li>
+<li>the claim ids cited in each paper section were checked against the registry by script.</li>
+</ul>
+<p><strong>What has not been done.</strong> The evidence base was assembled in one day. A person has not checked
+every one of the 1,249 claims against its source, and no claim should be read as human-checked
+unless its notes say so. In Experiment 3 the model graded its own trials, with no second grader. The
+same family of models collected the evidence, verified it and wrote it up, so shared blind spots are
+possible. The internal review of the first draft (four AI-assisted reviewers, recorded in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/research/review-responses.md"><code>review-responses.md</code></a>) was done by the same family of models. These points are listed in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/research/limitations.md"><code>limitations.md</code></a>.</p>
+<h2 id="11-ethics">11. Ethics<a class="anchor" href="#11-ethics" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><strong>No personal data.</strong> Community evidence cites thread URLs, not usernames. No private individual
+is named.</li>
+<li><strong>No harm to the sites studied.</strong> All live-site work was read-only HTTP GET of public pages, with
+an honest User-Agent, robots.txt obeyed (more strictly than RFC 9309 in the scanner), rate limits,
+and a hard stop on any block, challenge or 429/503. Experiment 1 made 837 requests across 65 sites
+(at most 20 each) and Experiment 3 made 36. No CAPTCHA was solved, no account created, no form
+submitted, no order placed and no money spent; the one way round a User-Agent block is the departure
+below.</li>
+<li><strong>Transactions only in a sandbox.</strong> All purchase, payment, revocation and prompt-injection tests
+ran against the project&#39;s own fictional shop on loopback.</li>
+<li><strong>Disclosed departure, now quarantined.</strong> In the <code>uk-retail</code> stream, product-page JSON-LD for
+Morrisons and Ocado was read from a response to a generic browser User-Agent string after those
+pages refused an honest research client. Switching to a browser User-Agent after an honest one is
+refused is a way round a User-Agent block, which <code>AGENTS.md</code> section 2 forbids. After internal
+review those reads were quarantined: they stay in the source notes for the record, no company file,
+score or finding uses them, and the claim that reported them was corrected [clm-uk-retail-017].
+Ocado&#39;s discovery status rests instead on reads by WebFetch, which identifies itself as Claude-User
+(re-checked on 30 November 2026), and Morrisons&#39; on its llms.txt. No challenge was solved.</li>
+<li><strong>Copyright.</strong> Quotations are kept under about 25 words; page bodies from Experiment 3 were not
+committed.</li>
+<li><strong>Conflict of interest.</strong> Disclosed on every output. The affiliated companies are kept out of all
+experiment headline figures and of the paper&#39;s ARI results, labelled as self-assessments in the ARI,
+and must not be used in marketing. No Codemind or InstaWebsite customer is named, and no small private business was
+sampled in any experiment.</li>
+<li><strong>No unattended publishing or paid API use.</strong> Nothing was posted, emailed or published to third
+parties as part of the research.</li>
+</ul>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../data/index.json">Data (JSON)</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocols and standards | Agentic Internet Research</title>
+<meta name="description" content="Comparison of agent protocols and standards.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/protocols/">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Protocols and standards","url":"https://irajhetti.github.io/agentic-internet-research/protocols/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/">Methodology</a></li><li><a href="../ari/">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/" aria-current="page">Protocols</a></li><li><a href="../scanner/">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/">Experiments</a></li><li><a href="../predictions/">Predictions</a></li><li><a href="../agent-trust/">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<div class="prose"><h1 id="agent-protocols-and-standards-comparison">Agent protocols and standards: comparison<a class="anchor" href="#agent-protocols-and-standards-comparison" aria-label="Link to this section">#</a></h1>
+<p>Status as of <strong>30 November 2026</strong>. Every row is backed by claims in
+<a href="../data/evidence/protocols.json"><code>datasets/evidence/protocols.json</code></a> (<code>clm-protocols-NNN</code>), and the
+narrative with contradicting evidence is in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/evidence/industry/protocols.md"><code>evidence/industry/protocols.md</code></a>. &quot;Adoption evidence&quot; means
+what we could verify, not what vendors claim; company claims are marked as such.</p>
+<p>Status vocabulary: <strong>public-production</strong> (anyone can use it in production), <strong>restricted-partnership</strong>
+(live, but only with the steward&#39;s approval), <strong>pilot-beta</strong>, <strong>announced</strong>, <strong>draft</strong> (standards
+document not yet final).</p>
+<h2 id="comparison-table">Comparison table<a class="anchor" href="#comparison-table" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Protocol / standard</th>
+<th>Purpose</th>
+<th>Layer</th>
+<th>Steward</th>
+<th>Status (Nov 2026)</th>
+<th>Licence</th>
+<th>Adoption evidence (verified)</th>
+<th>Identity model</th>
+<th>Payments</th>
+<th>Main limitations</th>
+<th>Claims</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Model Context Protocol (MCP)</td>
+<td>Connect models/agents to tools and data</td>
+<td>Agent to tool</td>
+<td>Agentic AI Foundation (Linux Foundation)</td>
+<td>Public-production; revision 2026-07-28 current</td>
+<td>Mixed: moving from MIT to Apache 2.0 (new spec contributions Apache 2.0; docs CC-BY-4.0); GitHub shows NOASSERTION</td>
+<td>Company claim of ~0.5bn SDK downloads/month; no count of business-run servers</td>
+<td>Optional OAuth 2.1 resource-server profile (RFC 9728, RFC 8707, CIMD)</td>
+<td>None</td>
+<td>Auth optional; rests on unfinished IETF drafts; stateless redesign broke 2025 handshake</td>
+<td>001-013</td>
+</tr>
+<tr>
+<td>Agent2Agent (A2A)</td>
+<td>Agent-to-agent task exchange</td>
+<td>Agent to agent</td>
+<td>Linux Foundation (listed by AAIF)</td>
+<td>Public-production; v1.0.0</td>
+<td>Apache 2.0</td>
+<td>LF claim of 150+ organisations and cloud integrations; no named production users</td>
+<td>Agent Card (optionally JWS-signed); OAuth/OIDC/mTLS/API key schemes</td>
+<td>None</td>
+<td>Signing optional; enterprise-focused; no evidence of SME use</td>
+<td>014-018</td>
+</tr>
+<tr>
+<td>Agentic Commerce Protocol (ACP)</td>
+<td>Agent checkout and payment-credential hand-off</td>
+<td>Commerce</td>
+<td>OpenAI and Stripe</td>
+<td>Spec in beta (latest dated version 2026-04-17); Instant Checkout wound down March 2026; Shopify switched agentic checkout for ChatGPT on for eligible stores 23 Nov 2026 (company claim, protocol not named)</td>
+<td>Apache 2.0</td>
+<td>OpenAI is the only AI platform listed; ~30 Shopify merchants live before wind-down (Forrester estimate via CNBC)</td>
+<td>Platform-to-merchant API keys; Stripe Shared Payment Token</td>
+<td>Delegated card tokens via PSP</td>
+<td>Vendor-led; weak conversion reported; checkout gated by OpenAI</td>
+<td>019-026, 033-034</td>
+</tr>
+<tr>
+<td>Universal Commerce Protocol (UCP)</td>
+<td>Discovery to checkout to orders across agent surfaces</td>
+<td>Commerce</td>
+<td>Google with retail co-developers</td>
+<td>Spec 2026-08-25; Google checkout restricted-partnership (waitlist)</td>
+<td>Apache 2.0</td>
+<td>Google checkout in AI Mode/Gemini for eligible US retailers; Shopify permission needed for third-party checkout</td>
+<td><code>/.well-known/ucp</code> profile; API key, OAuth 2.0, mTLS or RFC 9421</td>
+<td>Payment handlers; AP2 for autonomous case</td>
+<td>No neutral body; waitlist/permission gates; US-first</td>
+<td>027-034</td>
+</tr>
+<tr>
+<td>Agent Payments Protocol (AP2)</td>
+<td>Verifiable user mandates for agent payments</td>
+<td>Payments / authorisation</td>
+<td>FIDO Alliance working groups (from Google)</td>
+<td>Draft / samples (v0.2 per trade press)</td>
+<td>Apache 2.0</td>
+<td>Repository is &quot;code samples and demos&quot;</td>
+<td>Signed mandates / verifiable credentials</td>
+<td>Card, other methods; &quot;Human Not Present&quot; payments in v0.2 (trade press)</td>
+<td>Pre-1.0; FIDO specification work only started April 2026</td>
+<td>035-037</td>
+</tr>
+<tr>
+<td>Visa Trusted Agent Protocol / Intelligent Commerce</td>
+<td>Recognise approved agents; tokenised agent payments</td>
+<td>Identity + payments</td>
+<td>Visa (with Cloudflare)</td>
+<td>Restricted-partnership; pilots</td>
+<td>Proprietary (Visa Developer Center terms), not open source</td>
+<td>Visa claims live European transactions (30+ issuers) and a B2B pilot; no volumes</td>
+<td>RFC 9421 signatures, Visa key directory, agent registry</td>
+<td>Visa agentic tokens, passkeys</td>
+<td>Approval, registry and mTLS required; tags differ from IETF draft</td>
+<td>038-044</td>
+</tr>
+<tr>
+<td>Mastercard Agent Pay</td>
+<td>Registered agents pay with agentic tokens</td>
+<td>Identity + payments</td>
+<td>Mastercard</td>
+<td>Restricted-partnership; controlled live transactions in Europe</td>
+<td>No public spec found</td>
+<td>Mastercard says all European issuers enabled at network level; controlled transactions only</td>
+<td>Agent registration; Web Bot Auth signatures</td>
+<td>Mastercard agentic tokens</td>
+<td>No public specification found; press pages blocked our fetcher</td>
+<td>040, 045-047</td>
+</tr>
+<tr>
+<td>Web Bot Auth</td>
+<td>Cryptographically identify bots and agents to websites</td>
+<td>Identity (HTTP)</td>
+<td>IETF <code>webbotauth</code> WG</td>
+<td>Draft (-01, Oct 2026)</td>
+<td>IETF Trust</td>
+<td>Used by card-network profiles; OpenAI documents ChatGPT cloud-browser requests signed with Web Bot Auth</td>
+<td>RFC 9421 signatures + JWKS directory at <code>/.well-known/http-message-signatures-directory</code></td>
+<td>None</td>
+<td>Not finished; milestones slipped; competing tag values</td>
+<td>040-041, 048-051</td>
+</tr>
+<tr>
+<td>HTTP Message Signatures (RFC 9421)</td>
+<td>Sign parts of HTTP messages</td>
+<td>Identity primitive</td>
+<td>IETF</td>
+<td>Proposed Standard (Feb 2024)</td>
+<td>IETF Trust</td>
+<td>Basis of Web Bot Auth, TAP, UCP option</td>
+<td>Key-based signatures</td>
+<td>None</td>
+<td>Primitive only; needs a profile and key discovery</td>
+<td>039, 049</td>
+</tr>
+<tr>
+<td>OAuth 2.1 and agent drafts</td>
+<td>Delegated authorisation</td>
+<td>Authorisation</td>
+<td>IETF <code>oauth</code> / <code>wimse</code> WGs</td>
+<td>OAuth 2.1 draft -17; identity chaining in RFC Editor queue; agent OBO draft expired</td>
+<td>IETF Trust</td>
+<td>Required by MCP authorization profile</td>
+<td>Client, resource server, tokens; CIMD for client identity</td>
+<td>None</td>
+<td>No finished standard for spend-limited agent delegation</td>
+<td>006, 052-056</td>
+</tr>
+<tr>
+<td>robots.txt (RFC 9309)</td>
+<td>Crawl preferences</td>
+<td>Access preference</td>
+<td>IETF</td>
+<td>Proposed Standard</td>
+<td>IETF Trust</td>
+<td>Universal</td>
+<td>None (user-agent string only)</td>
+<td>None</td>
+<td>&quot;Not a form of access authorization&quot;; user-triggered agents may ignore it</td>
+<td>057, 060-063</td>
+</tr>
+<tr>
+<td>IETF AI Preferences (aipref)</td>
+<td>Vocabulary for AI-use preferences (train-ai, ai-use, search)</td>
+<td>Access preference</td>
+<td>IETF <code>aipref</code> WG</td>
+<td>Draft (vocab -08, attach -05)</td>
+<td>IETF Trust</td>
+<td>None verified; Google plans to honour <code>__usage_ai-training</code> in early 2027 (company claim)</td>
+<td>None</td>
+<td>None</td>
+<td>No full consensus yet; voluntary</td>
+<td>058, 080</td>
+</tr>
+<tr>
+<td>Cloudflare Content Signals</td>
+<td>search / ai-input / ai-train in robots.txt</td>
+<td>Access preference</td>
+<td>Cloudflare</td>
+<td>Public-production</td>
+<td>CC0</td>
+<td>Company claim: 3.8m domains on managed robots.txt</td>
+<td>None</td>
+<td>None</td>
+<td>Voluntary; Cloudflare concedes some may ignore it</td>
+<td>059</td>
+</tr>
+<tr>
+<td>llms.txt</td>
+<td>Markdown site index for LLMs</td>
+<td>Content discovery</td>
+<td>Community proposal (llmstxt.org)</td>
+<td>Informal proposal</td>
+<td>Apache 2.0 (repo)</td>
+<td>97% of files got no requests in Ahrefs&#39; May 2026 sample</td>
+<td>None</td>
+<td>None</td>
+<td>No platform documents using it; Google said no AI system used it (2025)</td>
+<td>064-068</td>
+</tr>
+<tr>
+<td>Product feeds (Google Merchant Center, OpenAI feed spec)</td>
+<td>Machine-readable catalogues</td>
+<td>Product discovery</td>
+<td>Google; OpenAI</td>
+<td>Public-production (eligibility rules apply)</td>
+<td>Proprietary specs</td>
+<td>Required fields overlap (id, title, description, link/url, image, availability, price)</td>
+<td>Merchant account</td>
+<td>Checkout gated separately</td>
+<td>Platform-specific; display not guaranteed</td>
+<td>024, 076</td>
+</tr>
+<tr>
+<td>Shopify Catalog / Shop MCP</td>
+<td>Cross-merchant product search and carts</td>
+<td>Product discovery + commerce</td>
+<td>Shopify</td>
+<td>Public-production for catalogue; checkout needs Shopify permission</td>
+<td>Proprietary</td>
+<td>Documented in Shopify developer docs</td>
+<td>Shopify-managed</td>
+<td>Shop Pay</td>
+<td>Only for Shopify merchants</td>
+<td>032</td>
+</tr>
+<tr>
+<td>Schema.org (Product, Offer, LocalBusiness, potentialAction)</td>
+<td>Structured data vocabulary</td>
+<td>Content semantics</td>
+<td>Schema.org community</td>
+<td>Release 30.1 (Sept 2026)</td>
+<td>Not checked in this round</td>
+<td>Retail-feed vocabulary added in 30.1</td>
+<td>None</td>
+<td>None</td>
+<td>No agent-specific vocabulary; actions rarely consumed</td>
+<td>072</td>
+</tr>
+<tr>
+<td>JSON-LD 1.1</td>
+<td>Linked-data serialisation</td>
+<td>Content semantics</td>
+<td>W3C</td>
+<td>Recommendation (2020)</td>
+<td>W3C</td>
+<td>Common carrier for Schema.org</td>
+<td>None</td>
+<td>None</td>
+<td>Syntax only</td>
+<td>071</td>
+</tr>
+<tr>
+<td>OpenAPI 3.2.1</td>
+<td>Describe HTTP APIs</td>
+<td>API description</td>
+<td>OpenAPI Initiative (LF)</td>
+<td>Released 10 Sept 2026</td>
+<td>Apache 2.0</td>
+<td>Used by UCP REST binding</td>
+<td>Declares security schemes</td>
+<td>None</td>
+<td>Describes an API; does not create one</td>
+<td>070</td>
+</tr>
+<tr>
+<td>RFC 9727 api-catalog</td>
+<td>Discover a publisher&#39;s APIs</td>
+<td>API discovery</td>
+<td>IETF</td>
+<td>Proposed Standard (June 2025)</td>
+<td>IETF Trust</td>
+<td>None verified</td>
+<td>None</td>
+<td>None</td>
+<td>Little evidence of crawler/agent support</td>
+<td>069</td>
+</tr>
+<tr>
+<td>NLWeb</td>
+<td>Natural-language &quot;ask&quot; endpoint over Schema.org data</td>
+<td>Site query</td>
+<td>nlweb-ai GitHub organisation (began at Microsoft)</td>
+<td>Reference implementation, no releases</td>
+<td>MIT</td>
+<td>Repository only</td>
+<td>Inherits MCP</td>
+<td>None</td>
+<td>No release; unclear uptake</td>
+<td>075</td>
+</tr>
+<tr>
+<td>WebMCP</td>
+<td>Let web pages expose tools to in-browser agents</td>
+<td>Browser / page tools</td>
+<td>W3C Web ML Community Group (Microsoft, Google editors)</td>
+<td>Community Group draft; Chrome origin trial (Chrome 149-156), not shipped</td>
+<td>W3C Community Group terms (not checked)</td>
+<td>Early preview and origin-trial sites only</td>
+<td>Same-origin, permissions policy</td>
+<td>None</td>
+<td>Not on W3C standards track; prompt-injection risks</td>
+<td>073-074, 081</td>
+</tr>
+<tr>
+<td>x402</td>
+<td>HTTP 402 pay-per-request</td>
+<td>Payments</td>
+<td>x402 Foundation (Linux Foundation)</td>
+<td>Public-production (crypto rails)</td>
+<td>Apache 2.0</td>
+<td>Unquantified claim of &quot;millions of transactions&quot;</td>
+<td>Wallet-based</td>
+<td>Stablecoins mainly</td>
+<td>Little fit for card-based small merchants</td>
+<td>077-079</td>
+</tr>
+</tbody></table>
+<h2 id="why-supporting-one-protocol-does-not-make-a-business-agent-ready">Why supporting one protocol does not make a business agent-ready<a class="anchor" href="#why-supporting-one-protocol-does-not-make-a-business-agent-ready" aria-label="Link to this section">#</a></h2>
+<ol>
+<li><strong>The protocols sit at different layers, and an agent journey crosses all of them.</strong> Discovery
+(feeds, Schema.org, llms.txt), identity (Web Bot Auth, OAuth), tools (MCP, A2A), checkout (ACP,
+UCP) and payment (AP2, card-network tokens, x402) are separate layers. An MCP server with no
+reliable product data, or a UCP profile with no payment handler the agent&#39;s platform accepts,
+leaves the journey broken at another layer (clm-protocols-029, -032, -042).</li>
+<li><strong>The gate is usually the platform, not the protocol.</strong> Google&#39;s checkout is waitlisted,
+Shopify must give permission for third-party checkout, and Visa and Mastercard only accept
+registered agents. Implementing the open spec does not get a business through these gates
+(clm-protocols-031, -032, -042, -045).</li>
+<li><strong>Protocols are not deployments.</strong> OpenAI shipped ACP and then scaled Instant Checkout back
+within six months, amid reports of thin selection, errors and weak conversion (clm-protocols-021,
+-022). Checkout in ChatGPT returned in November 2026 because Shopify switched it on for eligible
+stores, not because merchants adopted a protocol (clm-protocols-026). Data quality, stock accuracy and fulfilment decide whether an agent can finish a task.</li>
+<li><strong>Competing protocols cover the same job.</strong> ACP and UCP both do agent checkout, with different
+stewards and no neutral body; card networks use signature tags that differ from the IETF draft
+(clm-protocols-034, -041). Supporting one reaches one set of agents.</li>
+<li><strong>The security and delegation layers are unfinished.</strong> OAuth 2.1 and CIMD are drafts, Web Bot
+Auth is a draft, and there is no finished standard for spend-limited delegation to an agent
+(clm-protocols-006, -049, -052, -054). Early adopters should expect breaking changes, as MCP&#39;s
+2026-07-28 revision showed (clm-protocols-002).</li>
+<li><strong>Some agents do not ask permission at all.</strong> User-triggered fetchers may ignore robots.txt and
+preference signals, so &quot;opening up&quot; is not the only route by which agents read a site, and
+&quot;closing&quot; via robots.txt is not reliable either (clm-protocols-057, -060, -061, -063).</li>
+<li><strong>Readiness is also operational.</strong> Agent-readiness needs accurate prices and stock, clear terms
+on automated access, a way to authenticate the agent and the person behind it, and support for
+returns and order queries. No single protocol supplies these; they are business processes that
+the protocols carry.</li>
+</ol>
+<h2 id="not-verified-in-this-round">Not verified in this round<a class="anchor" href="#not-verified-in-this-round" aria-label="Link to this section">#</a></h2>
+<p>Mastercard press pages (HTTP 403 to our fetcher), Search Engine Land&#39;s llms.txt report (HTTP 403),
+AP2 v0.2 details, the date A2A joined AAIF, UCP merchant counts from third-party trackers, Shopify&#39;s
+reported November 2026 ChatGPT checkout, and the MCP specification&#39;s licence. See the registry for
+the <code>unverified</code> claims.</p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../data/index.json">Data (JSON)</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

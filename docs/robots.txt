@@ -1,0 +1,5 @@
+# All crawlers and AI agents are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://irajhetti.github.io/agentic-internet-research/sitemap.xml

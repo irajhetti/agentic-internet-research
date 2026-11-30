@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanner | Agentic Internet Research</title>
+<meta name="description" content="The passive readiness scanner.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/scanner/">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Scanner","url":"https://irajhetti.github.io/agentic-internet-research/scanner/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/">Methodology</a></li><li><a href="../ari/">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/">Protocols</a></li><li><a href="../scanner/" aria-current="page">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/">Experiments</a></li><li><a href="../predictions/">Predictions</a></li><li><a href="../agent-trust/">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<div class="prose"><h1 id="ari-scan-passive-agent-readiness-scanner">ari-scan: passive Agent Readiness scanner<a class="anchor" href="#ari-scan-passive-agent-readiness-scanner" aria-label="Link to this section">#</a></h1>
+<p><code>ari-scan</code> looks at a public website the way a polite, honestly identified robot would, and records
+what it can and cannot observe about the site&#39;s readiness for authorised AI agents. Each finding
+carries its evidence (URL, HTTP status, a short excerpt) and a confidence level. Findings are
+grouped under the eight categories of the Agent Readiness Index (ARI v0.1).</p>
+<p><strong>The output is a passive indicator, not an ARI score.</strong> A full ARI assessment needs tests the
+scanner deliberately does not do: signing in, checking out, paying and handling an order
+afterwards. Every report says so and lists those gaps.</p>
+<p>Node.js 20 or later. No runtime dependencies.</p>
+<h2 id="usage">Usage<a class="anchor" href="#usage" aria-label="Link to this section">#</a></h2>
+<pre><code class="language-bash">cd scanner
+node bin/ari-scan.mjs https://www.example.co.uk                  # JSON report on stdout
+node bin/ari-scan.mjs example.co.uk --format md --out report.md  # Markdown (https:// assumed)
+node bin/ari-scan.mjs example.co.uk --format html --out report.html
+node bin/ari-scan.mjs batch sites.txt --out results/ --concurrency 4
+node bin/ari-scan.mjs serve --port 8787                          # local web UI on 127.0.0.1
+npm test
+</code></pre>
+<p>Installed as a package, the command is <code>ari-scan</code>.</p>
+<ul>
+<li><code>--delay MS</code>: pause between requests to the same host. The default and minimum is 1000.</li>
+<li><code>--allow-private</code>: allows private and loopback targets. It exists only for scanning local test
+fixtures; do not use it on a network you do not control.</li>
+<li><strong>Batch mode</strong> reads one URL or domain per line (blank lines and <code>#</code> comments are ignored).
+Duplicate targets are skipped. Sites on the same host (ignoring a trailing dot and a leading
+<code>www.</code>) are scanned one after another; different hosts run in parallel, up to
+<code>--concurrency</code> (maximum 16). It writes one JSON report per site plus <code>summary.csv</code> and
+<code>summary.jsonl</code> with each category&#39;s indicator. A site that fails is recorded with its error and
+the batch carries on.</li>
+<li><strong>Web UI</strong> (<code>serve</code>) listens on 127.0.0.1 only, runs one scan at a time, always applies the
+private-address guard, refuses requests whose <code>Host</code> or <code>Origin</code> is not the local address (this
+stops DNS-rebinding and cross-site form posts), and sends a strict Content Security Policy.</li>
+</ul>
+<h2 id="what-a-scan-does">What a scan does<a class="anchor" href="#what-a-scan-does" aria-label="Link to this section">#</a></h2>
+<p>At most 20 requests per site, at least one second apart, in this order:</p>
+<ol>
+<li><code>robots.txt</code>, then the homepage. The homepage&#39;s final origin after redirects is used for every
+later check.</li>
+<li><code>/llms.txt</code>, the <code>.well-known</code> endpoints listed below, the sitemap, <code>/openapi.json</code> and
+<code>/llms-full.txt</code>.</li>
+</ol>
+<p>Before every request other than <code>robots.txt</code> itself, the scanner checks robots.txt for the product
+token <code>ARI-Scanner</code> (falling back to the <code>*</code> group, as RFC 9309 says). A disallowed path is not
+fetched; its finding has state <code>unknown</code> and gives the rule as the reason. If robots.txt cannot be
+read (server error, timeout, or HTTP 401/403/429 or a challenge page) the scanner assumes complete
+disallow and fetches nothing else from that origin. A missing robots.txt (404 and other 4xx) means
+everything is allowed.</p>
+<p>The scanner stops contacting a host for the rest of the scan once any response is HTTP 429 or 503
+or carries a <code>cf-mitigated: challenge</code> header, and once the homepage or robots.txt is blocked or
+challenged. Later checks are reported as <code>unknown</code> with the reason.</p>
+<h2 id="findings">Findings<a class="anchor" href="#findings" aria-label="Link to this section">#</a></h2>
+<p>Every finding has <code>id</code>, <code>category</code>, <code>observation</code>, <code>evidence</code> (<code>url</code>, <code>status</code>, <code>excerpt</code> of at
+most 200 characters), <code>confidence</code> (<code>high</code>, <code>medium</code>, <code>low</code>) and <code>state</code>:</p>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>observed</code></td>
+<td>The signal was retrieved and is valid</td>
+</tr>
+<tr>
+<td><code>not-observed</code></td>
+<td>Not found (404/410), or a 200 response that is not the expected format (a &quot;soft 404&quot;: wrong format, missing required keys, a JSON error body such as <code>{&quot;status&quot;:404}</code>, or the same body served for several well-known paths)</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td>Not checked: disallowed by robots.txt, request cap reached, the host stopped after a rate limit or challenge, network error, refused or malformed redirect, or the homepage could not be read or parsed</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td>The site restricted access: HTTP 401, 403, 429 or 503, or a bot-challenge page</td>
+</tr>
+</tbody></table>
+<p>Some findings add <code>reason</code>, <code>data</code> (for example the per-agent robots table) or <code>score</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Finding ids</th>
+<th>Category</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>robots.txt</td>
+<td><code>robots.present</code></td>
+<td>discoverability</td>
+<td>A parseable robots.txt exists. An HTML page served at <code>/robots.txt</code> with no directives is reported as not observed (medium confidence) and treated as allow-all</td>
+</tr>
+<tr>
+<td>AI user agents in robots.txt</td>
+<td><code>robots.ai_agents</code></td>
+<td>authorised_access</td>
+<td>Whether <code>/</code> and three typical deeper paths (<code>/products/example</code>, <code>/llms.txt</code>, <code>/.well-known/</code>) are allowed for GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Google-Extended, Googlebot, Applebot-Extended, Amazonbot, Meta-ExternalAgent, CCBot and Bytespider, and which group applied. The score is the share of those paths allowed, averaged over user-triggered and search agents, so a robots.txt that allows only <code>/</code> does not earn full credit. Only those agents count towards the indicator; blocking training crawlers is a legitimate choice and is reported without penalty</td>
+</tr>
+<tr>
+<td>Content-Signal</td>
+<td><code>robots.content_signal</code></td>
+<td>authorised_access</td>
+<td>Cloudflare-style <code>Content-Signal:</code> lines (for example <code>search=yes, ai-train=no</code>)</td>
+</tr>
+<tr>
+<td>Sitemap</td>
+<td><code>sitemap.present</code></td>
+<td>discoverability</td>
+<td>The first <code>Sitemap:</code> in robots.txt, else <code>/sitemap.xml</code>, is a <code>urlset</code> or <code>sitemapindex</code>. A sitemap on another origin is noted but not fetched</td>
+</tr>
+<tr>
+<td>llms.txt</td>
+<td><code>llms_txt.present</code>, <code>llms_full_txt.present</code></td>
+<td>discoverability, machine_readable</td>
+<td>A non-HTML text file; for llms.txt the H1 title and number of Markdown links are reported</td>
+</tr>
+<tr>
+<td>Homepage access</td>
+<td><code>homepage.access</code></td>
+<td>authorised_access</td>
+<td>The homepage answered the scanner without a block or challenge</td>
+</tr>
+<tr>
+<td>Head metadata</td>
+<td><code>html.title</code>, <code>html.meta_description</code>, <code>html.canonical</code>, <code>html.lang</code>, <code>html.open_graph</code></td>
+<td>discoverability</td>
+<td>Standard metadata that agents and search systems read</td>
+</tr>
+<tr>
+<td>JSON-LD</td>
+<td><code>jsonld.present</code>, <code>jsonld.organization</code>, <code>jsonld.website</code>, <code>jsonld.address</code>, <code>jsonld.same_as</code></td>
+<td>machine_readable, discoverability</td>
+<td>Blocks are parsed (malformed ones counted), <code>@graph</code>, arrays and nesting are walked. Organisation covers Organization, LocalBusiness, common subtypes and types ending in Store, Business, Organization, Restaurant, Clinic, Agency or Salon. An unlisted type with a name and an address or telephone is reported as not observed with medium confidence</td>
+</tr>
+<tr>
+<td>Prices and hours</td>
+<td><code>jsonld.offer_price</code>, <code>jsonld.offer_availability</code>, <code>jsonld.opening_hours</code></td>
+<td>pricing_availability</td>
+<td>Offer or AggregateOffer with price (or lowPrice) and priceCurrency; availability; OpeningHoursSpecification or openingHours</td>
+</tr>
+<tr>
+<td>Actions</td>
+<td><code>jsonld.search_action</code>, <code>jsonld.transaction_action</code></td>
+<td>transactions</td>
+<td><code>potentialAction</code> of type SearchAction, or BuyAction, OrderAction or ReserveAction. Declared, not tested</td>
+</tr>
+<tr>
+<td>Payment info</td>
+<td><code>jsonld.payment_accepted</code>, <code>ucp.payment</code></td>
+<td>payments</td>
+<td>paymentAccepted or currenciesAccepted; payment keys in the UCP profile. Declared, not tested</td>
+</tr>
+<tr>
+<td>Contact</td>
+<td><code>contact.channels</code>, <code>jsonld.contact_point</code></td>
+<td>post_purchase</td>
+<td>telephone or email in structured data, <code>tel:</code> or <code>mailto:</code> links, contactPoint</td>
+</tr>
+<tr>
+<td>Microdata</td>
+<td><code>microdata.present</code></td>
+<td>machine_readable</td>
+<td><code>itemtype</code> attributes</td>
+</tr>
+<tr>
+<td>OpenAPI</td>
+<td><code>openapi.present</code></td>
+<td>machine_readable</td>
+<td><code>/openapi.json</code> with an <code>openapi</code> or <code>swagger</code> key</td>
+</tr>
+<tr>
+<td><code>/.well-known/ucp</code></td>
+<td><code>wk.ucp</code></td>
+<td>transactions</td>
+<td>Universal Commerce Protocol profile (JSON object with a <code>ucp</code>, <code>capabilities</code> or <code>services</code> key)</td>
+</tr>
+<tr>
+<td><code>/.well-known/agent-card.json</code>, <code>agent.json</code></td>
+<td><code>wk.agent_card</code>, <code>wk.agent_json</code></td>
+<td>authorised_access</td>
+<td>A2A agent card (current and legacy path) with a <code>name</code> or <code>skills</code> key</td>
+</tr>
+<tr>
+<td><code>/.well-known/mcp.json</code></td>
+<td><code>wk.mcp</code></td>
+<td>authorised_access</td>
+<td>MCP server descriptor (proposed convention) with an <code>mcpServers</code>, <code>servers</code>, <code>endpoint</code> or <code>endpoints</code> key</td>
+</tr>
+<tr>
+<td><code>/.well-known/api-catalog</code></td>
+<td><code>wk.api_catalog</code></td>
+<td>authorised_access</td>
+<td>RFC 9727 API catalogue with a <code>linkset</code> array</td>
+</tr>
+<tr>
+<td><code>/.well-known/ai-plugin.json</code></td>
+<td><code>wk.ai_plugin</code></td>
+<td>authorised_access</td>
+<td>Legacy ChatGPT plugin manifest with <code>name_for_model</code> or <code>api</code> (low weight)</td>
+</tr>
+<tr>
+<td><code>/.well-known/openid-configuration</code>, <code>oauth-authorization-server</code></td>
+<td><code>wk.openid_configuration</code>, <code>wk.oauth_authorization_server</code></td>
+<td>identity_delegation</td>
+<td>OpenID Connect discovery and RFC 8414 metadata with an <code>issuer</code></td>
+</tr>
+<tr>
+<td><code>/.well-known/oauth-protected-resource</code></td>
+<td><code>wk.oauth_protected_resource</code></td>
+<td>identity_delegation</td>
+<td>RFC 9728 metadata with a <code>resource</code></td>
+</tr>
+<tr>
+<td><code>/.well-known/http-message-signatures-directory</code></td>
+<td><code>wk.http_message_signatures</code></td>
+<td>identity_delegation</td>
+<td>Key directory (<code>keys</code> array) used by Web Bot Auth style signed agent requests</td>
+</tr>
+<tr>
+<td><code>/.well-known/security.txt</code></td>
+<td><code>wk.security_txt</code></td>
+<td>authorised_access</td>
+<td>RFC 9116 file with a <code>Contact:</code> line. Informational only (no weight): it is a vulnerability-disclosure contact, not an agent or after-sales signal</td>
+</tr>
+</tbody></table>
+<h2 id="how-findings-map-to-ari">How findings map to ARI<a class="anchor" href="#how-findings-map-to-ari" aria-label="Link to this section">#</a></h2>
+<p>Each category gets an <code>indicator</code> from 0 to 1: the weighted share of that category&#39;s signals that
+were observed (weights are in <code>WEIGHTS</code> in <code>src/scan.mjs</code>). <code>coverage</code> is the weighted share whose
+state could be determined at all, so a blocked site shows low coverage rather than a misleading
+zero. When nothing in a category could be determined (coverage 0) the indicator is <code>null</code>, shown
+as &quot;n/a&quot;. The <code>explanation</code> names the signals in each state. <code>ari_weight</code> is the category&#39;s weight in
+ARI v0.1 (discoverability 15, machine_readable 15, authorised_access 15, pricing_availability 10,
+transactions 15, identity_delegation 10, payments 10, post_purchase 10).</p>
+<p>The indicators are deliberately not combined into one number. Transactions, identity, payments and
+post-purchase are mostly about behaviour a passive scan cannot see, so a high indicator there means
+&quot;declares the right things&quot;, not &quot;works&quot;. Every report lists what cannot be verified passively:
+checkout, authentication, payment, post-purchase execution, terms of service, and anything rendered
+only by JavaScript.</p>
+<h2 id="safety-and-ethics">Safety and ethics<a class="anchor" href="#safety-and-ethics" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Identifies itself honestly as <code>ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)</code>.</li>
+<li>Obeys robots.txt for <code>ARI-Scanner</code> before every fetch, and treats an unreadable robots.txt as a
+complete disallow (stricter than RFC 9309 for 401/403/429).</li>
+<li>Never retries with another user agent, never solves or works around a challenge, never runs
+JavaScript, never sends cookies or credentials, and refuses URLs that contain credentials.</li>
+<li>Per host: at least one second between requests (shared across every scan in the process),
+20 requests per site including redirects, 10 second timeout, 2 MB body cap (64 to 512 KB for
+robots.txt, well-known and text files; the download is aborted, and the cap applies after
+decompression), at most 5
+redirects, <code>http</code> and <code>https</code> only.</li>
+<li>Private-address guard: before the scan and again at connection time for every request and
+redirect, DNS results are checked and private, loopback, link-local, CGNAT, multicast, reserved,
+documentation, 6to4 relay anycast and IPv6 unique-local and site-local addresses are refused.
+IPv4-mapped IPv6 is checked as IPv4; IPv4-compatible and IPv4-translated IPv6, NAT64 (including
+the RFC 8215 local-use prefix), 6to4 and Teredo prefixes are refused outright.</li>
+<li>Hostile content is bounded: robots.txt wildcards are matched without backtracking (over-long
+patterns are cut or dropped, always in the stricter direction), HTML is scanned forward-only, JSON
+walks stop at depth 64, a malformed redirect <code>Location</code> is an error rather than a crash, site
+values in observations are cut to 120 characters, and Markdown reports escape site text or put
+it in code spans.</li>
+<li>Access restrictions are reported as <code>blocked</code> with evidence. They are a finding, not an obstacle
+to work around.</li>
+</ul>
+<p>Use the scanner on sites you are entitled to assess, at modest volume. A batch of thousands of sites
+is still a crawl; publish results in aggregate and do not use them to shame individual small
+businesses.</p>
+<h2 id="limitations">Limitations<a class="anchor" href="#limitations" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>HTML is read with a simple forward tag scanner, not a full parser. Unusual markup can hide metadata.</li>
+<li>Only the homepage is examined for metadata and structured data; product pages are not visited.</li>
+<li>Content added by JavaScript (common for JSON-LD on some platforms) is not seen.</li>
+<li>The list of LocalBusiness subtypes is a fixed common subset of schema.org plus name suffixes.
+<code>Service</code> is deliberately not a suffix: schema.org <code>Service</code> describes an offering, not an organisation.</li>
+<li>Challenge detection uses status codes, the <code>cf-mitigated</code> header and known page markers. A new
+vendor&#39;s challenge page served with HTTP 200 may be missed; a genuine page titled &quot;Access denied&quot;
+would be reported as blocked (medium confidence).</li>
+<li>HTTP 503 is treated as <code>blocked</code> (medium confidence) though it may be maintenance.</li>
+<li>Bodies are decoded as UTF-8 regardless of the declared charset.</li>
+<li>UCP, <code>mcp.json</code> and agent card checks only confirm well-formed JSON with basic keys, not
+conformance to a specification version.</li>
+<li>The stop after HTTP 429 or 503 lasts for one scan; a later scan of the same host does not
+remember an earlier <code>Retry-After</code>.</li>
+<li>A site can serve different content to other user agents; the scanner reports only what it was
+given.</li>
+<li><code>npm test</code> runs <code>node --test test/</code>. That form works on Node.js 20 and 26; Node.js 22 and 24 treat
+the argument as a file path, so run <code>node --test test/*.test.mjs</code> there.</li>
+</ul>
+<h2 id="files">Files<a class="anchor" href="#files" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>bin/ari-scan.mjs</code></td>
+<td>Command-line interface</td>
+</tr>
+<tr>
+<td><code>src/net.mjs</code></td>
+<td>Fetching with every safety control, private-address guard, challenge detection</td>
+</tr>
+<tr>
+<td><code>src/robots.mjs</code></td>
+<td>RFC 9309 parser and matcher</td>
+</tr>
+<tr>
+<td><code>src/html.mjs</code></td>
+<td>Head metadata, JSON-LD, microdata and link extraction</td>
+</tr>
+<tr>
+<td><code>src/scan.mjs</code></td>
+<td>Checks, findings, indicators and report</td>
+</tr>
+<tr>
+<td><code>src/render.mjs</code></td>
+<td>Markdown and HTML renderers</td>
+</tr>
+<tr>
+<td><code>src/batch.mjs</code>, <code>src/serve.mjs</code></td>
+<td>Batch mode and local web UI</td>
+</tr>
+<tr>
+<td><code>fixtures/</code></td>
+<td>Two fictional test sites (<code>well-prepared</code>, <code>minimal-blocking</code>) and a static server</td>
+</tr>
+<tr>
+<td><code>test/</code></td>
+<td><code>node:test</code> suites; no network access, fixtures run on 127.0.0.1</td>
+</tr>
+</tbody></table>
+<p>Code is licensed under Apache-2.0 (see the root <code>LICENSE</code>); this documentation under CC BY 4.0
+(see <code>LICENSE-CONTENT</code>).</p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../data/index.json">Data (JSON)</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

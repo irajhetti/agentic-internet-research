@@ -1,0 +1,99 @@
+{
+  "company": "Flipkart (Walmart)",
+  "slug": "flipkart",
+  "domain": "flipkart.com",
+  "region": "IN",
+  "sector": "ecommerce-marketplace",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "unknown",
+      "summary": "Flipkart launched Flippi, a conversational discovery assistant described as ChatGPT-powered, in October 2023, and a 2025 paper describes its design, but no fetched source shows it is still live in 2026. Separately, Google says Flipkart products are part of agentic shopping in Gemini in India.",
+      "sources": [
+        "src-global-asia-flipkart-flippi-oct2023",
+        "src-global-asia-arxiv-flippi-2025",
+        "src-global-asia-google-gml-india-sep2026"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "Terms of Use forbid any deep-link, page-scrape, robot, spider or other automatic device to access, copy or monitor the platform.",
+      "sources": [
+        "src-global-asia-flipkart-terms"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "Flipkart runs an affiliate programme with APIs for listing Flipkart products and deals on other sites (registration required).",
+      "sources": [
+        "src-global-asia-flipkart-affiliate"
+      ]
+    },
+    "partner_api": {
+      "status": "public-production",
+      "summary": "Documented Marketplace Seller APIs (listings, orders, reports) with OAuth flows for third-party apps, available to registered sellers.",
+      "sources": [
+        "src-global-asia-flipkart-seller-api"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "unknown",
+      "summary": "Not established from sources fetched in this session.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Nothing found.",
+      "sources": []
+    },
+    "delegated_authentication": {
+      "status": "public-production",
+      "summary": "Seller-side only: the authorisation-code flow lets sellers grant third-party applications API access. No buyer-side equivalent was found.",
+      "sources": [
+        "src-global-asia-flipkart-seller-api"
+      ]
+    },
+    "automated_checkout": {
+      "status": "pilot-beta",
+      "summary": "Google tested a Buy button opening a Flipkart-branded checkout inside Gemini and AI Mode for some Indian users (September 2026); broader rollout not verified.",
+      "sources": [
+        "src-global-asia-techcrunch-flipkart-gemini-sep2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "pilot-beta",
+      "summary": "Flipkart-owned super.money began rolling out consumer AI agents for shopping on Flipkart and price-triggered gold purchases (reported September 2026).",
+      "sources": [
+        "src-global-asia-thepaypers-supermoney-sep2026"
+      ]
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "Listing Management API for registered sellers.",
+      "sources": [
+        "src-global-asia-flipkart-seller-api"
+      ]
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "Seller Order Management API exists; no buyer-side order tracking for agents was found.",
+      "sources": [
+        "src-global-asia-flipkart-seller-api"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "unknown",
+      "summary": "Not established from sources fetched in this session.",
+      "sources": []
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "No agent policy found. robots.txt blocks Amazonbot and Amzn-SearchBot but names no OpenAI, Anthropic, Perplexity or Google-Extended agents.",
+      "sources": [
+        "src-global-asia-robots-flipkart"
+      ]
+    }
+  },
+  "notes": "Flipkart is opening to an outside agent (Google Gemini, Google holds a minority stake) under a partnership while its terms still ban unauthorised automation."
+}

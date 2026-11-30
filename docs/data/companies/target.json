@@ -1,0 +1,114 @@
+{
+  "company": "Target Corporation",
+  "slug": "target",
+  "domain": "target.com",
+  "region": "US",
+  "sector": "general-merchandise-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "restricted-partnership",
+      "summary": "Target runs an app in ChatGPT, feeds ChatGPT discovery via ACP and sells in Google AI Mode and Gemini via UCP. robots.txt names no AI agents.",
+      "sources": [
+        "src-global-west-target-chatgpt",
+        "src-global-west-openai-product-discovery",
+        "src-global-west-target-google",
+        "src-global-west-target-robots"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "restricted-partnership",
+      "summary": "Terms allow only named Approved Agents (Target's assistant, OAI, Google, Microsoft); all other agentic commerce tools are prohibited.",
+      "sources": [
+        "src-global-west-target-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public product API was found in the sources read.",
+      "sources": [
+        "src-global-west-target-terms"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Target integrates with Google through UCP, which it co-developed.",
+      "sources": [
+        "src-global-west-target-google",
+        "src-global-west-google-ucp-blog"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "restricted-partnership",
+      "summary": "Approved partner apps (ChatGPT, Google) offer Target's full assortment, fresh food and Drive Up, Order Pickup or shipping choices, which implies live availability; neither source says so directly. Price collection by other agents is prohibited.",
+      "sources": [
+        "src-gap-weak-west-companies-target-google",
+        "src-gap-weak-west-companies-target-chatgpt",
+        "src-gap-weak-west-companies-target-terms"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Terms say Target may apply technical controls to agents but describe no identity scheme.",
+      "sources": [
+        "src-global-west-target-terms"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "restricted-partnership",
+      "summary": "Shoppers sign in to their Target account inside ChatGPT and Google to buy.",
+      "sources": [
+        "src-global-west-target-chatgpt",
+        "src-global-west-target-google"
+      ]
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Approved Agents may place orders; Google AI Mode and Gemini offer a Buy button (single item; multi-item coming).",
+      "sources": [
+        "src-global-west-target-terms",
+        "src-global-west-target-google"
+      ]
+    },
+    "agent_payments": {
+      "status": "restricted-partnership",
+      "summary": "Google Pay with a major card or Target Circle Card in Google surfaces.",
+      "sources": [
+        "src-global-west-target-google"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Not researched in this pass.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "Approved Agent permissions cover sign-in, carts, orders and returns; no source read mentions order status or delivery tracking by agents.",
+      "sources": [
+        "src-gap-weak-west-companies-target-terms",
+        "src-gap-weak-west-companies-target-chatgpt",
+        "src-gap-weak-west-companies-target-google"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "restricted-partnership",
+      "summary": "Terms let Approved Agents initiate returns.",
+      "sources": [
+        "src-global-west-target-terms",
+        "src-gap-weak-west-companies-target-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "restricted-partnership",
+      "summary": "An 'Agentic Commerce' section in the Terms (updated 10 Sep 2026) publishes an allowlist of approved agents.",
+      "sources": [
+        "src-global-west-target-terms",
+        "src-gap-weak-west-companies-target-terms",
+        "src-gap-weak-west-companies-target-robots"
+      ]
+    }
+  },
+  "notes": "Clearest published allowlist model in this sample."
+}

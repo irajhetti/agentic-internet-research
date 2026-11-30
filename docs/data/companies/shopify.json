@@ -1,0 +1,112 @@
+{
+  "company": "Shopify Inc.",
+  "slug": "shopify",
+  "domain": "shopify.com",
+  "region": "global",
+  "sector": "ecommerce-platform",
+  "profile": "platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Catalog API, Global and Storefront Catalog MCP servers and Shop MCP expose products; agentic storefronts are on by default for eligible stores. ChatGPT discovery via Shopify Catalog needs no merchant action; opting out does not stop products appearing via web crawling.",
+      "sources": [
+        "src-global-west-shopify-agents-docs",
+        "src-global-west-shopify-storefront-catalog",
+        "src-global-west-shopify-agentic-help",
+        "src-gap-uk-smb-channels-shopify-chatgpt-help"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "Terms bar robots and scrapers; the shop.app robots policy says buy-for-me agents may not complete payment without a final human review and must use Checkout Kit.",
+      "sources": [
+        "src-global-west-shopify-terms",
+        "src-global-west-shopapp-robots"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "Shop MCP needs no API key for search; Catalog API gives direct catalogue search.",
+      "sources": [
+        "src-global-west-shopify-shopmcp",
+        "src-global-west-shopify-agents-docs"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Completing checkout inside an agent via UCP directly needs Shopify's permission; a direct catalogue feed was 'soon' for select partners.",
+      "sources": [
+        "src-global-west-shopify-ucp-docs",
+        "src-global-west-shopify-winter26"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "unknown",
+      "summary": "Catalog freshness was not verified.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "public-production",
+      "summary": "Agents publish a UCP profile at a well-known URL; it sets trust tier, rate limits and tool access.",
+      "sources": [
+        "src-global-west-shopify-ucp-docs",
+        "src-global-west-shopify-storefront-catalog"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "public-production",
+      "summary": "Buyers can sign in with Shop so agents use saved addresses and Shop Pay; spend requests need buyer approval.",
+      "sources": [
+        "src-global-west-shopify-shopmcp"
+      ]
+    },
+    "automated_checkout": {
+      "status": "public-production",
+      "summary": "With Shop sign-in the agent completes checkout after buyer confirmation; otherwise the buyer pays on the merchant's checkout page. UK: ChatGPT and Copilot checkout need a store that sells to US customers, Google AI Mode/Gemini to US, Canadian or Australian customers; Meta is the only channel listing the UK.",
+      "sources": [
+        "src-global-west-shopify-shopmcp",
+        "src-global-west-shopify-agentic-help",
+        "src-gap-uk-smb-channels-shopify-chatgpt-help",
+        "src-gap-uk-smb-channels-shopify-google-help",
+        "src-gap-uk-smb-channels-shopify-microsoft-help",
+        "src-gap-uk-smb-channels-shopify-meta-help"
+      ]
+    },
+    "agent_payments": {
+      "status": "public-production",
+      "summary": "Shop Pay through personal agents, with agent attribution in the merchant admin.",
+      "sources": [
+        "src-global-west-shopify-agentic-help",
+        "src-global-west-shopify-shopmcp"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Admin API not reviewed in this pass.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "public-production",
+      "summary": "Shop MCP search_orders lets signed-in buyers' agents track Shop-tracked orders.",
+      "sources": [
+        "src-global-west-shopify-shopmcp"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "unknown",
+      "summary": "Not researched in this pass.",
+      "sources": []
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Published agent documentation, Agentic Storefronts supplemental terms and a robots-level 'checkouts are for humans' policy.",
+      "sources": [
+        "src-global-west-shopify-agents-docs",
+        "src-global-west-shopify-terms",
+        "src-global-west-shopapp-robots"
+      ]
+    }
+  },
+  "notes": "Copilot Checkout live and Google AI Mode/Gemini announced in Jan 2026. A Forrester analyst estimated roughly 30 Shopify merchants were available on ChatGPT Instant Checkout in February 2026, before OpenAI scaled it back. UK (30 Nov 2026): agentic checkout in ChatGPT is on by default for eligible stores (changelog 23 Nov 2026) but eligibility requires selling to US customers, so UK-only sellers are excluded; Shopify charges no AI-channel fee beyond payment processing."
+}

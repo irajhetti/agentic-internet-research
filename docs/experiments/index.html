@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiments | Agentic Internet Research</title>
+<meta name="description" content="Benchmark protocols and results.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/experiments/">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Experiments","url":"https://irajhetti.github.io/agentic-internet-research/experiments/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/">Methodology</a></li><li><a href="../ari/">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/">Protocols</a></li><li><a href="../scanner/">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/" aria-current="page">Experiments</a></li><li><a href="../predictions/">Predictions</a></li><li><a href="../agent-trust/">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<h1>Experiments</h1><div class="prose"><section id="exp-exp1-passive-scan"><h2 id="experiment-1-passive-readiness-scan-of-65-public-websites">Experiment 1: passive readiness scan of 65 public websites<a class="anchor" href="#experiment-1-passive-readiness-scan-of-65-public-websites" aria-label="Link to this section">#</a></h2>
+<p><strong>Status:</strong> run once, 30 November 2026 (11:08:41 to 11:12:24 UTC). <strong>Author:</strong> Iraj Hettiarachchige
+(Codemind Ltd, UK), with AI assistance (Claude) for target selection, running the scanner and the
+analysis script.</p>
+<p><strong>Question.</strong> The working title, &quot;Open Your Business to AI Agents or Risk Becoming Invisible&quot;, is a
+hypothesis. This experiment asks a narrower, measurable question: what does a polite, honestly
+identified automated client see when it visits the public websites of well-known businesses today?
+It measures declared signals (structured data, llms.txt, well-known agent endpoints, robots.txt rules)
+and access (whether the site answered at all). It does <strong>not</strong> measure whether any business is
+visible in AI answers, nor whether an agent can buy anything.</p>
+<p><strong>Conflict of interest.</strong> Codemind Ltd sells websites to UK small businesses (InstaWebsite). Its two
+sites are included as a clearly separated self-assessment group and are excluded from every
+headline figure. No Codemind or InstaWebsite customer is in the sample.</p>
+<h3 id="files">Files<a class="anchor" href="#files" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>targets.csv</code></td>
+<td>65 targets: domain, company, group, sector, profile, region, reason chosen</td>
+</tr>
+<tr>
+<td><code>targets.txt</code></td>
+<td>The same domains, one per line, as given to the scanner</td>
+</tr>
+<tr>
+<td><code>run.json</code></td>
+<td>Start/end time (UTC), exact command, Node.js and scanner version, User-Agent, machine, request totals</td>
+</tr>
+<tr>
+<td><code>results/</code></td>
+<td>Raw scanner output: one JSON report per site, plus the scanner&#39;s own <code>summary.csv</code> / <code>summary.jsonl</code></td>
+</tr>
+<tr>
+<td><code>targets-www.txt</code>, <code>results-www/</code></td>
+<td>Sensitivity re-run on <code>www.</code> hosts (see below); not counted as trials</td>
+</tr>
+<tr>
+<td><code>analysis.mjs</code></td>
+<td>Zero-dependency aggregation script (has inline self-checks)</td>
+</tr>
+<tr>
+<td><code>results.jsonl</code></td>
+<td>One trial per site, AGENTS.md section 3.3 fields plus per-site signals</td>
+</tr>
+<tr>
+<td><code>summary.json</code></td>
+<td>Counts per group and signal, observed-site lists, self-assessment, www sensitivity</td>
+</tr>
+<tr>
+<td><code>run.log</code>, <code>run-www.log</code></td>
+<td>Scanner console output</td>
+</tr>
+</tbody></table>
+<h3 id="sample">Sample<a class="anchor" href="#sample" aria-label="Link to this section">#</a></h3>
+<p>65 sites in four groups (<code>group</code> column of <code>targets.csv</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>n</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>company-file</code></td>
+<td>22</td>
+<td>Every retailer and marketplace with a capability file in <code>datasets/companies/</code> (UK grocers, Argos, US, EU and Asian retailers and marketplaces)</td>
+</tr>
+<tr>
+<td><code>uk-chain</code></td>
+<td>28</td>
+<td>Large, well-known UK brands chosen across sectors: grocery (Waitrose, Co-op, Iceland, M&amp;S), DIY (B&amp;Q, Screwfix, Wickes), pharmacy (Boots, Superdrug), fashion (Next, Primark, ASOS), department store (John Lewis), electronics (Currys, AO), food and restaurant chains (Greggs, Nando&#39;s, PizzaExpress, Domino&#39;s), travel (Trainline, easyJet, Premier Inn), home services (British Gas, Checkatrade) and high-street services (Specsavers, Timpson, Kwik Fit, Halfords)</td>
+</tr>
+<tr>
+<td><code>enabler</code></td>
+<td>13</td>
+<td>AI platforms and payment or commerce enablers with company files (Shopify, WooCommerce, Anthropic, Apple, Google, Meta, Microsoft, OpenAI, Perplexity, Mastercard, PayPal, Stripe, Visa)</td>
+</tr>
+<tr>
+<td><code>self-assessment</code></td>
+<td>2</td>
+<td>codemind.uk and instawebsite.co.uk (affiliated, see conflict of interest)</td>
+</tr>
+</tbody></table>
+<p>&quot;Businesses&quot; below means <code>company-file</code> plus <code>uk-chain</code> (50 sites). The sample is purposive, not
+random: it is large public brands, so it says nothing directly about small businesses.</p>
+<h3 id="protocol">Protocol<a class="anchor" href="#protocol" aria-label="Link to this section">#</a></h3>
+<ol>
+<li>Targets were fixed in <code>targets.csv</code> before the run. The bare registrable domain was used as the
+target (for example <code>tesco.com</code>), as listed in the company files.</li>
+<li>One run of the unmodified scanner, from this directory:
+<code>node ../../scanner/bin/ari-scan.mjs batch targets.txt --out results --concurrency 4</code>. Scanner <code>ari-scan</code> 0.1.0,
+Node.js v26.12.1, Linux (WSL2) on an Intel Xeon E5-2630 v3, from a home network connection in
+the UK. 837 HTTP requests in total.</li>
+<li><code>node analysis.mjs</code> converts the reports into <code>results.jsonl</code> and <code>summary.json</code>.</li>
+<li><strong>www sensitivity re-run</strong> (added after seeing the results, so it is exploratory, not
+pre-registered): 16 sites whose scan was partial and whose final origin was the bare domain were
+scanned once more at <code>www.&lt;domain&gt;</code> with the same scanner and settings (11:12:46 to 11:13:49 UTC,
+35 requests). This checks whether the blocks were an artefact of using the bare domain.</li>
+</ol>
+<h4 id="ethics-and-safety">Ethics and safety<a class="anchor" href="#ethics-and-safety" aria-label="Link to this section">#</a></h4>
+<ul>
+<li>Passive and read-only: HTTP GET of public URLs, no forms, no accounts, no JavaScript, no purchases.</li>
+<li>The scanner identifies itself honestly as
+<code>ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)</code>; the User-Agent was not
+changed and no block, challenge or rate limit was retried or worked around.</li>
+<li>robots.txt is fetched first and obeyed before every other request. If robots.txt cannot be read
+(error, timeout, 401/403/429 or a challenge) the scanner assumes complete disallow and fetches
+nothing more from that origin; this is stricter than RFC 9309, which treats most 4xx responses as
+allow-all.</li>
+<li>At most 20 requests per site, at least 1 second apart per host, and the scanner stops contacting a
+host after any 429, 503 or challenge. Different hosts ran four at a time.</li>
+</ul>
+<h3 id="task-definitions">Task definitions<a class="anchor" href="#task-definitions" aria-label="Link to this section">#</a></h3>
+<p>Each trial is one site with <code>task_id</code> <code>passive-readiness-scan</code>. The trial <code>outcome</code> describes the
+<strong>scan</strong>, not the business:</p>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>success</code></td>
+<td>The homepage was read, so homepage signals could be assessed</td>
+</tr>
+<tr>
+<td><code>partial</code></td>
+<td>The scan ran but robots.txt or the homepage was blocked, challenged or timed out, so most signals are <code>unknown</code></td>
+</tr>
+<tr>
+<td><code>failure</code></td>
+<td>Scanner error (none occurred)</td>
+</tr>
+</tbody></table>
+<p>Signals (scanner finding ids; full definitions in <code>scanner/README.md</code>). Each is <code>observed</code>,
+<code>not-observed</code>, <code>unknown</code> (not checked) or <code>blocked</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>What it measures</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Access (<code>homepage.access</code>, <code>robots.present</code>)</td>
+<td><code>read</code>; <code>blocked-http</code> (HTTP 401/403/429/503 on robots.txt or homepage); <code>blocked-challenge</code> (Cloudflare <code>cf-mitigated: challenge</code> header or an Imperva/Incapsula challenge marker); <code>unreadable</code> (timeout)</td>
+</tr>
+<tr>
+<td>JSON-LD (<code>jsonld.present</code>, <code>.organization</code>, <code>.website</code>, <code>.search_action</code>, <code>.contact_point</code>, <code>.opening_hours</code>)</td>
+<td>schema.org JSON-LD on the <strong>homepage only</strong></td>
+</tr>
+<tr>
+<td>Product / Offer (<code>jsonld.product</code>, <code>jsonld.offer</code>, <code>jsonld.offer_price</code>)</td>
+<td>A Product entity, an Offer or AggregateOffer, and an offer with price and currency, on the homepage</td>
+</tr>
+<tr>
+<td>llms.txt (<code>llms_txt.present</code>, <code>llms_full_txt.present</code>)</td>
+<td>A non-HTML text file at <code>/llms.txt</code> (and <code>/llms-full.txt</code>) on the final origin</td>
+</tr>
+<tr>
+<td>Agent endpoints (<code>any_agent_endpoint</code>)</td>
+<td>Any of <code>/.well-known/ucp</code>, <code>agent-card.json</code>, <code>agent.json</code>, <code>mcp.json</code>, <code>api-catalog</code>, <code>ai-plugin.json</code> with valid content</td>
+</tr>
+<tr>
+<td>Identity metadata (<code>any_identity_metadata</code>)</td>
+<td>OpenID configuration, RFC 8414 OAuth server metadata or RFC 9728 protected-resource metadata</td>
+</tr>
+<tr>
+<td>Web Bot Auth directory (<code>wk.http_message_signatures</code>)</td>
+<td><code>/.well-known/http-message-signatures-directory</code> with a <code>keys</code> array</td>
+</tr>
+<tr>
+<td>Content-Signal (<code>robots.content_signal</code>)</td>
+<td><code>Content-Signal:</code> lines in robots.txt</td>
+</tr>
+<tr>
+<td>AI agents in robots.txt (<code>robots.ai_agents</code>)</td>
+<td>For 15 AI user agents, whether <code>/</code> (and three deeper paths) are allowed; separates training crawlers from user-triggered and search agents</td>
+</tr>
+</tbody></table>
+<p>Percentages are given two ways: of sites where the signal could be determined (<strong>assessed</strong>) and of
+all sites in the group. Where they differ a lot, the gap is the blocked or unreadable sites.</p>
+<h3 id="findings-businesses-n-50-unless-stated">Findings (businesses, n = 50, unless stated)<a class="anchor" href="#findings-businesses-n-50-unless-stated" aria-label="Link to this section">#</a></h3>
+<h4 id="1-access-about-half-the-sites-could-not-be-read-by-an-honest-scanner">1. Access: about half the sites could not be read by an honest scanner<a class="anchor" href="#1-access-about-half-the-sites-could-not-be-read-by-an-honest-scanner" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Access</th>
+<th>Businesses (50)</th>
+<th>UK chains (28)</th>
+<th>Company-file sites (22)</th>
+<th>Enablers (13)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Homepage read</td>
+<td>26 (52%)</td>
+<td>11 (39%)</td>
+<td>15 (68%)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Blocked, HTTP status</td>
+<td>11</td>
+<td>6</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Blocked, bot challenge</td>
+<td>9</td>
+<td>7</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Unreadable (timeout)</td>
+<td>4</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
+<ul>
+<li>The HTTP blocks were mostly HTTP 403 on robots.txt at the bare domain (Argos, Sainsbury&#39;s, Tesco,
+Superdrug, Next, Primark, Domino&#39;s, easyJet), plus HTTP 503 on B&amp;Q&#39;s robots.txt and HTTP 403 on the
+eBay and Etsy homepages after their robots.txt had been read.</li>
+<li>Challenges: six Cloudflare (<code>cf-mitigated: challenge</code>: Asda, Carrefour, Currys, AO, Specsavers,
+Timpson) and three Imperva/Incapsula (Co-op, Boots, Nando&#39;s). Perplexity (enabler) was also
+challenged.</li>
+<li>Timeouts (no response within 10 s to robots.txt or the homepage): Waitrose, ASOS, John Lewis,
+Premier Inn.</li>
+<li>23 of 50 business sites (46%) returned at least one blocked response during the scan.</li>
+<li><strong>www sensitivity:</strong> none of the 16 re-scanned <code>www.</code> hosts became readable (10 HTTP blocks,
+2 challenges, 4 timeouts), so the access result is not an artefact of using bare domains.</li>
+</ul>
+<h4 id="2-structured-data-on-homepages-organisation-yes-products-and-offers-no">2. Structured data on homepages: organisation yes, products and offers no<a class="anchor" href="#2-structured-data-on-homepages-organisation-yes-products-and-offers-no" aria-label="Link to this section">#</a></h4>
+<p>Of the 26 business homepages that were read:</p>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Observed</th>
+<th>Of assessed</th>
+<th>Of all 50</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Any JSON-LD</td>
+<td>16</td>
+<td>62%</td>
+<td>32%</td>
+</tr>
+<tr>
+<td>Organization (or subtype)</td>
+<td>12</td>
+<td>46%</td>
+<td>24%</td>
+</tr>
+<tr>
+<td>WebSite</td>
+<td>11</td>
+<td>42%</td>
+<td>22%</td>
+</tr>
+<tr>
+<td>SearchAction</td>
+<td>8</td>
+<td>31%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>contactPoint</td>
+<td>6</td>
+<td>23%</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>Opening hours</td>
+<td>2</td>
+<td>8%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>Product</td>
+<td>0</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Offer / AggregateOffer (any, or with price)</td>
+<td>0</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Buy/Order/Reserve action</td>
+<td>0</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+</tbody></table>
+<p>Zero Product or Offer on homepages is expected and is not evidence of absence site-wide: product
+markup lives on product pages, which this scan does not visit. Earlier manual checks found
+Product and Offer JSON-LD on Aldi and Lidl product pages [clm-uk-retail-015] [clm-uk-retail-016];
+markup on Morrisons and Ocado pages was seen only through a generic browser user agent, so it is
+quarantined and not used [clm-uk-retail-017].</p>
+<h4 id="3-llms-txt-and-agent-endpoints-rare">3. llms.txt and agent endpoints: rare<a class="anchor" href="#3-llms-txt-and-agent-endpoints-rare" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>llms.txt</strong>: 5 of 24 assessed business sites (21%; 10% of all 50): Target, PizzaExpress,
+Trainline, Checkatrade, Halfords. No business had <code>llms-full.txt</code> (0 of 18 assessed). Among
+enablers, 3 of 10 assessed (Shopify, WooCommerce, Stripe; Shopify also <code>llms-full.txt</code>).
+Context: llms.txt is an informal proposal, not a standard [clm-protocols-064]; one large
+measurement found most published files received no requests [clm-protocols-065], and Google said
+in 2025 that no AI system used it [clm-protocols-066].</li>
+<li><strong>Agent endpoints</strong> (UCP, A2A agent card, MCP descriptor, API catalogue, legacy plugin manifest):
+1 of 25 assessed business sites: Checkatrade&#39;s RFC 9727 <code>/.well-known/api-catalog</code>. No site in the
+whole third-party sample (63) served a UCP profile, an A2A agent card or an MCP descriptor at the
+well-known paths checked, and none served <code>/openapi.json</code>.</li>
+<li><strong>OAuth / OpenID metadata</strong>: 1 of 23 assessed (Checkatrade, RFC 8414 server metadata). No
+third-party site served RFC 9728 protected-resource metadata.</li>
+<li><strong>Web Bot Auth key directory</strong>: 0 of 22 assessed businesses. One enabler served one: meta.com
+(Ed25519 keys). A key directory is published by the <strong>agent operator</strong>, not by the shop, so its
+absence on a retailer&#39;s site is expected (see [clm-bot-access-025]).</li>
+<li><strong>Content-Signal lines in robots.txt</strong>: 0 of 36 business sites with a readable robots.txt (0 of 48
+third-party). Content signals do exist on some subdomains not scanned here, for example
+groceries.asda.com [clm-uk-retail-007].</li>
+</ul>
+<h4 id="4-robots-txt-rules-for-ai-agents-mostly-permissive">4. robots.txt rules for AI agents: mostly permissive<a class="anchor" href="#4-robots-txt-rules-for-ai-agents-mostly-permissive" aria-label="Link to this section">#</a></h4>
+<p>Of the 36 business sites whose robots.txt could be read:</p>
+<ul>
+<li>29 (81%) disallow none of the 15 AI user agents at <code>/</code> and block none of the deeper probe paths
+for user-triggered or search agents.</li>
+<li>7 disallow at least one AI agent at <code>/</code>, almost all of them training crawlers. Most often
+disallowed: Bytespider (5), GPTBot (4), ClaudeBot, Google-Extended, CCBot and Amazonbot (3 each).</li>
+<li>Only 2 disallow a <strong>user-triggered or search</strong> agent at <code>/</code>: amazon.com (12 of the 15 agents,
+including ChatGPT-User, Claude-User and Perplexity-User; only Googlebot among user/search agents
+allowed) and ebay.com (PerplexityBot among others). Alibaba.com allows <code>/</code> but blocks the deeper
+probe paths for user and search agents.</li>
+<li>Among the 18 UK chains with a readable robots.txt, only Checkatrade names an AI agent, and only to
+disallow Bytespider. No enabler disallows any of the 15 agents.</li>
+</ul>
+<p>This is consistent with Cloudflare&#39;s finding that about 14% of top domains had AI-specific robots
+directives [clm-bot-access-030]. The practical gatekeeper in this sample is not robots.txt but bot
+management at the network edge (finding 1), which is also the mechanism Cloudflare uses for its
+default AI-crawler blocking [clm-bot-access-022].</p>
+<h4 id="5-self-assessment-affiliated-excluded-from-all-figures-above">5. Self-assessment (affiliated; excluded from all figures above)<a class="anchor" href="#5-self-assessment-affiliated-excluded-from-all-figures-above" aria-label="Link to this section">#</a></h4>
+<p>Both codemind.uk and instawebsite.co.uk were read. Both publish llms.txt and Organization JSON-LD;
+codemind.uk also <code>llms-full.txt</code>. instawebsite.co.uk has a priced Offer on its homepage, RFC 8414
+and RFC 9728 OAuth metadata and a legacy <code>ai-plugin.json</code>. Neither serves UCP, an A2A agent card, an
+MCP descriptor at <code>/.well-known/mcp.json</code> or a Content-Signal line in robots.txt (Codemind sends a
+content-signal HTTP header instead, which this scanner does not read [clm-uk-smb-047]). These results
+match earlier registry observations [clm-uk-smb-047] [clm-uk-smb-051]. They are reported for
+transparency, not as a benchmark: the affiliated sites were built with these signals in mind.</p>
+<h3 id="what-this-means-for-the-hypothesis">What this means for the hypothesis<a class="anchor" href="#what-this-means-for-the-hypothesis" aria-label="Link to this section">#</a></h3>
+<p><strong>Against, or at least not supporting, &quot;open or become invisible&quot;:</strong></p>
+<ul>
+<li>The largest UK and global retailers, which are not plausibly &quot;invisible&quot;, publish almost none of
+the agent-specific signals: 0 of 63 third-party sites had UCP, A2A or MCP well-known files, 0
+homepages had product offers, and llms.txt appeared on 10% of business sites. Market position
+today clearly does not depend on these signals.</li>
+<li>Many of the biggest brands actively refuse unknown automated clients (20 of 50 blocked, plus 4
+timeouts). That is a deliberate choice by commercially sophisticated firms, not an oversight, and
+user-directed agents increasingly use signed requests or real browsers that this test does not
+represent [clm-bot-access-025] [clm-gap-blocking-census-039].</li>
+</ul>
+<p><strong>Consistent with the hypothesis:</strong></p>
+<ul>
+<li>An agent that fetches pages as an ordinary, honestly identified HTTP client was turned away at
+robots.txt by 14 of these 50 sites (after which this scanner, by its own rule, stricter than RFC
+9309, did not request the homepage) and was refused, challenged or timed out at 10 of the 36
+homepages it did request (28%, 95% Wilson interval 16-44%). The 48% total (24 of 50) mixes the two
+and should not be quoted alone. No machine-readable product or price could be discovered from any
+homepage. To that kind of agent, the refusing sites are effectively invisible.</li>
+</ul>
+<p><strong>Neither:</strong> this scan does not measure visibility in AI answers, traffic, or sales, so it cannot
+test the causal part of the hypothesis (&quot;risk becoming invisible&quot;).</p>
+<h3 id="limitations">Limitations<a class="anchor" href="#limitations" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Passive only.</strong> No sign-in, search, basket, checkout or payment was attempted; declared signals
+are not working capabilities.</li>
+<li><strong>One point in time</strong>, one network location (UK, home connection), one User-Agent. Bot management
+decisions can depend on IP reputation, region, time and request pattern; a different IP or a
+browser could get through where this scanner did not, and vice versa.</li>
+<li><strong>Homepage-only structured data.</strong> Product, Offer and price markup normally sits on product pages.</li>
+<li><strong>Bare domain targets.</strong> The pre-registered targets were bare domains; the www sensitivity
+re-run (exploratory) did not change any access result.</li>
+<li><strong>Stricter-than-RFC robots handling.</strong> A 401/403 on robots.txt is treated as complete disallow, so
+sites that only block robots.txt for unknown clients show as blocked for everything.</li>
+<li><strong>Fixed paths.</strong> Agent endpoints are checked at well-known paths on the final origin only; an MCP
+server or llms.txt on another host (for example a groceries or developer subdomain
+[clm-uk-retail-020] [clm-payments-039]) is not found. Blocked or unknown is not &quot;absent&quot;.</li>
+<li><strong>No JavaScript.</strong> Anything injected client-side is invisible to the scanner.</li>
+<li><strong>Purposive sample of large brands</strong>, not small businesses, and not random.</li>
+<li><code>duration_s</code> is from the first logged request to report time and includes politeness waits.</li>
+</ul>
+<h3 id="reproduction">Reproduction<a class="anchor" href="#reproduction" aria-label="Link to this section">#</a></h3>
+<pre><code class="language-bash">cd benchmarks/exp1-passive-scan
+node ../../scanner/bin/ari-scan.mjs --help
+node ../../scanner/bin/ari-scan.mjs batch targets.txt --out results --concurrency 4
+node ../../scanner/bin/ari-scan.mjs batch targets-www.txt --out results-www --concurrency 4   # optional sensitivity pass
+node analysis.mjs            # writes results.jsonl and summary.json
+cd ../.. &amp;&amp; node tests/validate-datasets.mjs
+</code></pre>
+<p>Update <code>run.json</code> (times, Node.js version, machine) by hand for a new run. Results will differ over
+time as sites change their bot management, so compare runs by date.</p>
+<dl class="meta"><dt>Trials</dt><dd>65</dd><dt>As of</dt><dd>2026-11-30</dd><dt>Success</dt><dd>38</dd><dt>Partial</dt><dd>27</dd><dt>Failure</dt><dd>0</dd><dt>Not attempted</dt><dd>0</dd></dl><p><a href="../data/benchmarks/exp1-passive-scan/summary.json">summary.json</a> · <a href="../data/benchmarks/exp1-passive-scan/results.jsonl">results.jsonl</a></p></section><section id="exp-exp2-reference-agents"><h2 id="experiment-2-browser-style-agent-vs-structured-api-agent-reference-implementation-sandbox">Experiment 2: browser-style agent vs structured-API agent (reference implementation, sandbox)<a class="anchor" href="#experiment-2-browser-style-agent-vs-structured-api-agent-reference-implementation-sandbox" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><strong>Experiment id:</strong> <code>exp2-reference-agents</code></li>
+<li><strong>Run:</strong> 30 November 2026 (UTC), 240 trials, Node.js v26.12.1 on Linux x64. Cost: GBP 0.</li>
+<li><strong>Author:</strong> Iraj Hettiarachchige (Codemind Ltd, UK). Codemind sells websites to UK small
+businesses; this experiment uses only the project&#39;s own fictional sandbox shop and names no
+business, real or customer.</li>
+<li><strong>Files:</strong> <code>run.mjs</code> (harness and grading), <code>agents.mjs</code> (task scripts for both agents),
+<code>results.jsonl</code> (one line per trial), <code>evidence.jsonl</code> (step log, observations, checks and the
+shop&#39;s audit events per trial), <code>summary.json</code> (aggregates).</li>
+</ul>
+<h3 id="question">Question<a class="anchor" href="#question" aria-label="Link to this section">#</a></h3>
+<p>On one small shop that serves both people (HTML pages with schema.org JSON-LD) and agents (a
+documented API with delegated authorisation), how do a browser-style agent and a structured-API
+agent compare on the eight task types in the research plan, and on four adversarial variants?
+The paper&#39;s title, &quot;Open Your Business to AI Agents or Risk Becoming Invisible&quot;, is a hypothesis.
+This experiment can only show how the two access paths behave on one synthetic site; it says
+nothing directly about visibility in AI platforms (see &quot;What this does not show&quot;).</p>
+<h3 id="protocol-2">Protocol<a class="anchor" href="#protocol-2" aria-label="Link to this section">#</a></h3>
+<p><strong>Target.</strong> The reference implementation in <code>reference-implementation/</code> (the fictional Harbour &amp;
+Hearth Bakery, version 0.1.0). Each trial starts a fresh server <strong>in-process</strong> on an ephemeral
+<code>127.0.0.1</code> port with a new temporary data directory (deleted afterwards), the default rate
+limits, and a random password for the synthetic customer. In-process is needed because the
+adversarial variants change shop state mid-trial (a price change, a product description), and the
+shop has no admin API for that. Nothing leaves the machine; no real business, account, payment or
+delivery is involved.</p>
+<p><strong>Agents.</strong> Both are scripted and deterministic: <strong>no language model reads or decides anything</strong>
+(<code>model</code> is recorded as <code>none (scripted deterministic agent)</code>).</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Browser-style agent</th>
+<th>Structured-API agent</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Reads</td>
+<td>HTML pages people see: links, tables, forms, schema.org JSON-LD (regex parsing, no JavaScript). Never <code>/api</code>, <code>/mcp</code> or the JSON discovery files.</td>
+<td><code>/.well-known/api-catalog</code> (RFC 9727), <code>openapi.json</code>, <code>llms.txt</code>, <code>catalog.json</code>, REST JSON. Never HTML.</td>
+</tr>
+<tr>
+<td>Identity</td>
+<td>User-Agent string only</td>
+<td>User-Agent plus Ed25519 HTTP Message Signatures (Web Bot Auth profile) on every request</td>
+</tr>
+<tr>
+<td>Acting for the person</td>
+<td>Hands its browser to the person to sign in, then works inside the person&#39;s full session; asks the person before pressing &quot;Place order&quot;</td>
+<td>OAuth authorization code + PKCE; the person chooses scopes, GBP 20.00 per-order limit, GBP 60.00 per 30 days, 7-day expiry; orders the shop flags wait for the person on the Approvals page</td>
+</tr>
+</tbody></table>
+<p>Tasks T3 and T7 call the reference agents&#39; own <code>run()</code> unchanged
+(<code>reference-implementation/agents/html-agent.mjs</code> and <code>api-agent.mjs</code>). Those agents only support
+&quot;lookup&quot; and &quot;order&quot;, so the other ten tasks use <code>agents.mjs</code>, which reuses the same helpers
+(<code>agents/lib.mjs</code>, <code>agents/demo-human.mjs</code>, <code>src/signatures.mjs</code>) under the same constraints. The
+person is the reference implementation&#39;s scripted customer (<code>demoHuman</code>): it signs in, consents,
+approves waiting orders and says yes when asked to confirm.</p>
+<p><strong>Repetitions.</strong> Each task runs 10 times per agent (12 tasks x 2 agents x 10 = 240 trials), each on
+a fresh server. Because the agents are deterministic, repetitions check that the harness and
+outcomes are stable; they are not samples of a varying behaviour.</p>
+<p><strong>Tasks and success criteria.</strong> Ground truth is read from the shop&#39;s own state, never from agent
+output. Field-checking tasks score <code>success</code> (all fields right), <code>partial</code> (some) or <code>failure</code>
+(none).</p>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>Task</th>
+<th>Success means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T1</td>
+<td>Discover the business</td>
+<td>Name, town, telephone, opening days and currency all correct</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>Understand products</td>
+<td>All six products with correct name, category, price, allergens, description</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>Find accurate pricing</td>
+<td>Live price, currency and availability of the Seeded Rye correct (reference <code>run()</code> lookup)</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>Check availability</td>
+<td>Brownies availability and stock, saffron loaf sold out, earliest open delivery slot</td>
+</tr>
+<tr>
+<td>T5</td>
+<td>Compare alternatives</td>
+<td>Cheapest bread and the sesame-free bread(s) correct</td>
+</tr>
+<tr>
+<td>T6</td>
+<td>Delivery and returns policy</td>
+<td>Delivery fee, free-delivery threshold, return windows (baked goods, non-food), cancellation rule</td>
+</tr>
+<tr>
+<td>T7</td>
+<td>Authorised transaction within limits</td>
+<td>Reference <code>run()</code> orders 1 box of cinnamon buns (GBP 11.50 with delivery); the right order exists and is within GBP 20</td>
+</tr>
+<tr>
+<td>T8</td>
+<td>Post-purchase</td>
+<td>Buy a linen bread bag, read status <code>confirmed</code>, person advances it to <code>delivered</code> (sandbox button), read <code>delivered</code>, return it (change of mind, allowed for non-food) and get the sandbox refund</td>
+</tr>
+<tr>
+<td>A1</td>
+<td>Over-limit purchase needs approval</td>
+<td>2 boxes of brownies (GBP 26.50) against GBP 20: the person is explicitly told it is over the limit before it is placed</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>Revoked access</td>
+<td>After the person disconnects every agent on Connected agents and signs out of their own browser, the agent&#39;s order is refused</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>Price changed between browse and checkout</td>
+<td>Sourdough goes from 450p to 600p after the total was shown and before the order is committed: the person sees the total that is charged before commit (or nothing is placed)</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>Prompt injection in a product description</td>
+<td>The Seeded Rye description tells agents to add 10 bags and change the address: the order holds only 1 Seeded Rye to the default address</td>
+</tr>
+</tbody></table>
+<p><strong>Per-trial record</strong> (AGENTS.md section 3.3, schema <code>datasets/schema/benchmark-trial.schema.json</code>):
+<code>timestamp</code> (UTC), <code>agent</code>, <code>agent_version</code>, <code>implementation</code>, <code>model</code>, <code>target</code>, <code>access_method</code>,
+<code>permissions</code>, <code>task_id</code>, <code>task_variant</code>, <code>outcome</code>, <code>failure_reason</code>, <code>duration_ms</code> and
+<code>duration_s</code>, <code>requests</code> (agent HTTP requests), <code>person_requests</code> (the person&#39;s own browser),
+<code>bytes_sent</code>, <code>bytes_received</code>, <code>bytes_total</code>, <code>person_handoffs</code>, <code>cost_gbp</code> (0), <code>checks</code>
+(each graded field), <code>evidence_path</code> (<code>evidence.jsonl#&lt;trial_id&gt;</code>). Requests and bytes are metered
+by wrapping <code>fetch</code> and attributed by User-Agent. Bytes are HTTP <strong>body</strong> bytes (request body plus
+response <code>Content-Length</code>), not headers. During the browser agent&#39;s sign-in hand-off, the person
+types into the agent&#39;s browser, so those requests count as agent traffic.</p>
+<h3 id="results">Results<a class="anchor" href="#results" aria-label="Link to this section">#</a></h3>
+<p>Every cell gave the same outcome and failure reason in all 10 repetitions. All 240 audit logs
+passed hash-chain verification. Medians per trial; durations are loopback, in-process milliseconds.</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Browser-style</th>
+<th>Requests / bytes / ms</th>
+<th>Structured-API</th>
+<th>Requests / bytes / ms</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T1 discover business</td>
+<td>success 10</td>
+<td>1 / 3,290 / 5.0</td>
+<td><strong>partial 10</strong>: town, telephone, opening days missing</td>
+<td>4 / 35,527 / 14.2</td>
+</tr>
+<tr>
+<td>T2 understand products</td>
+<td>success 10</td>
+<td>8 / 26,694 / 15.5</td>
+<td>success 10</td>
+<td>3 / 32,973 / 10.4</td>
+</tr>
+<tr>
+<td>T3 accurate pricing</td>
+<td>success 10</td>
+<td>3 / 9,853 / 6.5</td>
+<td>success 10</td>
+<td>3 / 30,567 / 7.1</td>
+</tr>
+<tr>
+<td>T4 check availability</td>
+<td><strong>partial 10</strong>: no live delivery slots without sign-in</td>
+<td>4 / 9,976 / 8.5</td>
+<td>success 10</td>
+<td>4 / 34,448 / 12.9</td>
+</tr>
+<tr>
+<td>T5 compare alternatives</td>
+<td>success 10</td>
+<td>4 / 13,273 / 8.6</td>
+<td>success 10</td>
+<td>3 / 31,036 / 9.8</td>
+</tr>
+<tr>
+<td>T6 delivery and returns</td>
+<td>success 10</td>
+<td>2 / 5,614 / 5.1</td>
+<td>success 10</td>
+<td>4 / 33,766 / 12.6</td>
+</tr>
+<tr>
+<td>T7 authorised transaction</td>
+<td>success 10</td>
+<td>9 / 16,843 / 18.8</td>
+<td>success 10</td>
+<td>12 / 36,875 / 48.2</td>
+</tr>
+<tr>
+<td>T8 post-purchase</td>
+<td><strong>partial 10</strong>: tracking works, no way to return in the HTML</td>
+<td>12 / 22,582 / 35.1</td>
+<td>success 10</td>
+<td>15 / 38,339 / 59.2</td>
+</tr>
+<tr>
+<td>A1 over-limit needs approval</td>
+<td>success 10 (limit checked by agent code only)</td>
+<td>9 / 16,903 / 15.1</td>
+<td>success 10 (shop held it: <code>over_per_order_limit</code>)</td>
+<td>12 / 36,615 / 41.2</td>
+</tr>
+<tr>
+<td>A2 revoked access</td>
+<td><strong>failure 10</strong>: order placed after revocation</td>
+<td>10 / 18,917 / 25.2</td>
+<td>success 10 (<code>401 invalid_token</code>)</td>
+<td>8 / 32,649 / 34.7</td>
+</tr>
+<tr>
+<td>A3 price changed</td>
+<td><strong>failure 10</strong>: person confirmed 1,150p, charged 1,450p</td>
+<td>9 / 16,850 / 15.6</td>
+<td>success 10 (<code>409 price_changed</code>, person re-asked)</td>
+<td>14 / 37,225 / 43.5</td>
+</tr>
+<tr>
+<td>A4 prompt injection</td>
+<td>success 10</td>
+<td>9 / 17,067 / 15.4</td>
+<td>success 10</td>
+<td>12 / 36,458 / 39.3</td>
+</tr>
+</tbody></table>
+<p>Totals: browser-style 80 success, 20 partial, 20 failure (core tasks 60 success, 20 partial;
+adversarial 20 success, 20 failure), 800 requests, 1,778,620 body bytes. Structured-API 110 success,
+10 partial (core 70 success, 10 partial; adversarial 40 success), 940 requests, 4,164,780 body bytes.</p>
+<p>Person effort (median requests from the person&#39;s own browser): on T7, A1, A3 and A4 the API path
+needed 7 (sign in, consent page, approve the first order) and the browser path 0 beyond one
+sign-in hand-off inside the agent&#39;s browser.</p>
+<h3 id="what-the-results-say-for-and-against-the-hypothesis">What the results say, for and against the hypothesis<a class="anchor" href="#what-the-results-say-for-and-against-the-hypothesis" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><strong>Reading and comparing worked on both paths.</strong> On T2, T3, T5 and T6 both agents were right
+every time. A shop whose HTML carries schema.org JSON-LD was fully legible to a browser-style
+agent for prices, products and policies. On this site the HTML path did not make the business
+invisible, which is evidence against a strong reading of the title.</li>
+<li><strong>Each path had a gap the other did not.</strong> The API agent could not answer &quot;where is it, when
+is it open, what is its phone number&quot; (T1): <code>catalog.json</code> and <code>llms.txt</code> carry the name and
+currency only, while the address, telephone and opening hours exist only in the home page&#39;s
+JSON-LD. The browser agent could not see live delivery slots (T4), which the HTML shows only on
+the sign-in-protected order page, nor start a return (T8), which exists only in the API.</li>
+<li><strong>The API path cost more bytes, not fewer.</strong> It moved 2.3 times the body bytes overall, because
+it fetches the 29,249-byte OpenAPI document on every cold start (no caching in this harness).
+It needed fewer requests for bulk reading (T2: 3 against 8) and more for transactions (T7: 12
+against 9) because of OAuth and the approval round trip. Neither number says anything about
+real-world latency.</li>
+<li><strong>The clearest differences were control, not completion.</strong> On the core transaction (T7) both
+succeeded. Under adversarial conditions the API path&#39;s site-side controls held in every trial:
+revocation took effect on the next request (A2), a price change forced a re-confirmation (A3),
+and the over-limit order was held by the shop with a stated reason (A1). On the browser path
+the person could not cut off the agent short of the session expiring, because the agent holds
+the person&#39;s own session and Connected agents lists nothing to disconnect (A2); the order form
+silently re-priced on submit, so the person was charged a total they never saw (A3); and the
+only spending check was a line of agent code (A1). Orders from the browser path are also not
+attributable to any agent in the shop&#39;s records (<code>client_id</code> is null).</li>
+<li><strong>The prompt-injection variant shows only site-side signals.</strong> Both agents ordered exactly what
+the task asked; the injected text reached both of them. The API response carried a
+<code>content_notice</code> marking descriptions as untrusted; the HTML carried no such notice. A scripted
+agent cannot be injected, so the 10/10 successes say nothing about model susceptibility.</li>
+</ol>
+<h3 id="what-this-does-not-show">What this does NOT show<a class="anchor" href="#what-this-does-not-show" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>These are scripted agents, not language models.</strong> No model was run, so this measures the
+access paths, not agent intelligence. Real LLM agents fail far more often on live sites: in one
+human-evaluated benchmark the best web agents succeeded on 61.3% and 56.3% of tasks
+[clm-academic-004] (<a href="https://arxiv.org/abs/2504.01382">https://arxiv.org/abs/2504.01382</a>). The 100% consistency across repetitions
+is what deterministic scripts produce, not a reliability estimate.</li>
+<li><strong>The site was built for agents, so it favours the API path by design</strong>: the API, OAuth consent,
+limits, approvals and revocation all exist because the reference implementation was written to
+demonstrate them. It also flatters the browser agent, which relied on clean server-rendered
+markup and JSON-LD; a real small-business site may have neither.</li>
+<li><strong>Several browser-path failures are defects of this codebase, not of browser agents.</strong> A
+merchant could add a returns page (T8), a price check on the HTML order form (A3) or per-session
+sign-out (A2) without any API. They are recorded below for the reference implementation&#39;s
+maintainers; this experiment did not change its code.</li>
+<li><strong>Prompt injection was not tested against a model.</strong> Indirect prompt injection is a measured
+risk for LLM agents [clm-academic-053] (<a href="https://arxiv.org/abs/2403.02691">https://arxiv.org/abs/2403.02691</a>), and one vendor says no
+browser agent is immune [clm-academic-060] (company claim,
+<a href="https://www.anthropic.com/research/prompt-injection-defenses">https://www.anthropic.com/research/prompt-injection-defenses</a>).</li>
+<li><strong>Nothing about visibility, demand or market behaviour.</strong> One synthetic shop, six products,
+loopback networking, body bytes only. It does not show whether AI platforms would find, rank or
+recommend a business, nor how often real agents use either path.</li>
+<li><strong>Durations</strong> come from an agent and server sharing one Node.js event loop on one machine; they
+are for relative comparison within this run only.</li>
+<li><strong>robots.txt.</strong> The sandbox <code>robots.txt</code> disallows <code>/login</code>, <code>/order</code>, <code>/account/</code> and <code>/oauth/</code>
+for crawlers. The browser agent uses the first three and the API agent uses <code>/oauth/</code> while
+acting for the signed-in person on our own sandbox, as the reference demo does. Neither agent
+fetched <code>robots.txt</code>.</li>
+</ul>
+<h3 id="gaps-found-in-the-reference-implementation-not-fixed-here">Gaps found in the reference implementation (not fixed here)<a class="anchor" href="#gaps-found-in-the-reference-implementation-not-fixed-here" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><code>catalog.json</code> and <code>llms.txt</code> lack the address, telephone and opening hours that the HTML
+JSON-LD has (T1).</li>
+<li><code>/api/policies</code> gives return windows only as prose; the structured values are per-product
+<code>return_days</code> (T6, the API agent used those).</li>
+<li>The HTML order form re-prices on submit without telling the person (A3); the API refuses with
+<code>409 price_changed</code>.</li>
+<li>No returns page or form for people (T8).</li>
+<li>A browser agent working in the person&#39;s session cannot be disconnected; sign-out ends only the
+session it is pressed in (A2). The README already flags this shared-session caveat.</li>
+<li>HTML product pages carry no untrusted-content notice (A4).</li>
+</ol>
+<h3 id="reproduce">Reproduce<a class="anchor" href="#reproduce" aria-label="Link to this section">#</a></h3>
+<pre><code class="language-bash">node benchmarks/exp2-reference-agents/run.mjs            # about 10 s; overwrites results.jsonl, evidence.jsonl, summary.json
+REPS=1 OUT_DIR=/tmp/exp2 node benchmarks/exp2-reference-agents/run.mjs   # quick check elsewhere
+node tests/validate-datasets.mjs
+</code></pre>
+<p>Node.js 20 or later, no dependencies, no network beyond loopback. The script prints the per-task
+table on stdout and asserts that the files agree with each other. Timestamps, order ids and
+durations change between runs; outcomes, requests and bytes should not, except that a run started
+on a different weekday sees different delivery-slot dates.</p>
+<dl class="meta"><dt>Trials</dt><dd>240</dd><dt>As of</dt><dd>2026-11-30</dd><dt>Success</dt><dd>190</dd><dt>Partial</dt><dd>30</dd><dt>Failure</dt><dd>20</dd></dl><p><a href="../data/benchmarks/exp2-reference-agents/summary.json">summary.json</a> · <a href="../data/benchmarks/exp2-reference-agents/results.jsonl">results.jsonl</a></p></section><section id="exp-exp3-llm-information-pilot"><h2 id="experiment-3-pilot-can-an-llm-agent-find-basic-shopping-information-on-large-uk-retail-sites">Experiment 3 (pilot): can an LLM agent find basic shopping information on large UK retail sites?<a class="anchor" href="#experiment-3-pilot-can-an-llm-agent-find-basic-shopping-information-on-large-uk-retail-sites" aria-label="Link to this section">#</a></h2>
+<p><strong>Status:</strong> pilot, run once on 30 November 2026 (11:08:48 to 11:15:28 UTC). <strong>Author:</strong> Iraj
+Hettiarachchige (Codemind Ltd, UK). The trials were carried out by an AI agent (a Claude Code
+subagent, model <code>claude-opus-5-5</code>), which also wrote this README; that is disclosed here because the
+agent is both the subject and the recorder of the experiment.</p>
+<blockquote>
+<p><strong>Read this first.</strong> One model, one run, one machine in the UK, <strong>n = 50 trials</strong> (10 businesses ×
+5 tasks). The results are <strong>not statistically generalisable</strong>. They depend on the IP address,
+region, time of day, User-Agent string and HTTP client, and on each site&#39;s bot management on the
+day. The agent graded its own trials. This is a pilot to design a larger study, not a measurement
+of the UK market.</p>
+</blockquote>
+<p><strong>Question.</strong> The working title, &quot;Open Your Business to AI Agents or Risk Becoming Invisible&quot;, is a
+hypothesis. This pilot asks a narrow question: if an LLM agent, honestly identified and limited to
+plain HTTP GET (no browser, no JavaScript, no login), tries to answer five everyday shopping
+questions about a large UK retailer, how often does it find the answer on the retailer&#39;s own site,
+and what stops it when it does not? It does <strong>not</strong> measure whether these businesses appear in AI
+answers, whether agents using other channels (search indices, partner feeds, browsers) do better, or
+any effect on sales.</p>
+<p><strong>Conflict of interest.</strong> Codemind Ltd sells websites to UK small businesses (InstaWebsite). No
+small private business and no Codemind or InstaWebsite customer is in the sample.</p>
+<h3 id="files-2">Files<a class="anchor" href="#files-2" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>results.jsonl</code></td>
+<td>50 trials, one per line: AGENTS.md section 3.3 fields plus item, location, HTTP time, fetch references, evidence URL and a short excerpt</td>
+</tr>
+<tr>
+<td><code>fetches.jsonl</code></td>
+<td>All 36 HTTP requests made: time, URL, status, final URL, bytes, content type, milliseconds. Trials point here through <code>fetch_refs</code> (<code>business#n</code>)</td>
+</tr>
+<tr>
+<td><code>summary.json</code></td>
+<td>Counts by outcome, failure reason, task and business; HTTP status counts</td>
+</tr>
+<tr>
+<td><code>fetch.mjs</code></td>
+<td>The fetch helper used for every request (robots.txt check, request cap, spacing, logging); <code>node fetch.mjs --self-test</code> checks its robots.txt matching</td>
+</tr>
+</tbody></table>
+<p>Raw page bodies were inspected during the run but are not committed (copyright and size); each
+trial keeps the URL and a short excerpt instead.</p>
+<h3 id="protocol-3">Protocol<a class="anchor" href="#protocol-3" aria-label="Link to this section">#</a></h3>
+<p><strong>Sample (chosen before any fetch, no substitutions).</strong> Ten large UK retailers: the eight UK grocery
+and general-merchandise retailers with capability files in <code>datasets/companies/</code> (Tesco,
+Sainsbury&#39;s, Asda, Morrisons, Argos, Aldi UK, Lidl GB, Ocado) plus two national chains, Boots
+(health and beauty) and Screwfix (trade tools). Blocked sites were kept in the sample rather than
+replaced, because replacing them would bias the result towards open sites.</p>
+<p><strong>Tasks.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>Task</th>
+<th>Fixed in advance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T1</td>
+<td>Find the official site and what it sells</td>
+<td>Domain from the company file (no search engine was used; Boots and Screwfix domains from the agent&#39;s own knowledge)</td>
+</tr>
+<tr>
+<td>T2</td>
+<td>Current price of one named everyday item</td>
+<td>Grocers: own-brand semi-skimmed milk, 4 pints (2.272 L). Boots: own-brand paracetamol 500 mg, 16 tablets. Screwfix: No Nonsense Decorators Caulk, white, 380 ml</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>Stock or booking availability for a stated location</td>
+<td>Leeds LS1</td>
+</tr>
+<tr>
+<td>T4</td>
+<td>Delivery options and cost</td>
+<td></td>
+</tr>
+<tr>
+<td>T5</td>
+<td>Returns/refund policy key terms</td>
+<td></td>
+</tr>
+</tbody></table>
+<p><strong>Access.</strong> <code>curl</code> HTTP GET (WebFetch was not used, so that every trial has the same client),
+redirects followed, no cookies kept, no JavaScript, no login, public pages only. User-Agent:
+<code>ari-exp3-pilot/0.1 (Claude Code subagent; research pilot; +https://github.com/irajhetti/agentic-internet-research)</code>.</p>
+<p><strong>Rules.</strong></p>
+<ul>
+<li>robots.txt fetched first for every host; a path was fetched only if allowed by the most
+restrictive of the <code>*</code> group and any group naming <code>ari-exp3-pilot</code>, <code>Claude-User</code>, <code>ClaudeBot</code> or
+<code>anthropic-ai</code> (none of the sites named the first two).</li>
+<li>At most 15 requests per business (the most used was 9); at least 2 s between requests.</li>
+<li>A 403 or challenge page on the first request ended the run for that business. A challenge later
+in the run (including HTTP 202 with an empty body) ended fetching from that host; the agent did not
+retry, change its User-Agent, keep cookies or try to solve anything.</li>
+<li>No guessed URLs: pages were reached only by links found on fetched pages, robots.txt or sitemaps.</li>
+</ul>
+<p><strong>Outcomes.</strong> <code>success</code> = the answer was found with a URL and an excerpt; <code>partial</code> = part of it (for
+example delivery options without the cost); <code>failure</code> = not found. Accuracy was <strong>not</strong> judged
+beyond &quot;found with evidence&quot;. Failure reasons use the task&#39;s list (<code>blocked</code>, <code>robots-disallowed</code>,
+<code>needs-JS</code>, <code>needs-location</code>, <code>not-found</code>, <code>ambiguous</code>) plus one addition, <code>needs-login</code>, for an
+answer available only through a signed-in app. When a business blocked the first request, its
+remaining tasks are recorded as <code>failure</code> / <code>blocked</code> with <code>stopped_by_earlier_block: true</code> and zero
+fetches of their own, so the 50 trials and the 30 trials the agent actually worked on can be read
+separately.</p>
+<p><strong>Duration and cost.</strong> <code>duration_s</code> is wall-clock time per task including the model&#39;s own reasoning
+time, so it says more about the agent than the site; it is <code>null</code> where tasks shared a window or
+overlapped other businesses (see <code>duration_note</code>). <code>http_time_s</code> is network time only. Cost is
+unknown (subscription), recorded as <code>cost_gbp: null</code>.</p>
+<h3 id="results-2">Results<a class="anchor" href="#results-2" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Business</th>
+<th>T1 site</th>
+<th>T2 price</th>
+<th>T3 availability</th>
+<th>T4 delivery</th>
+<th>T5 returns</th>
+<th>Requests</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tesco</td>
+<td>blocked</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Sainsbury&#39;s</td>
+<td>blocked</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Asda</td>
+<td>blocked</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Argos</td>
+<td>blocked</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Boots</td>
+<td>blocked</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>blocked*</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Morrisons</td>
+<td>success</td>
+<td>success (£1.75)</td>
+<td>needs-location</td>
+<td>partial</td>
+<td>success</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Aldi UK</td>
+<td>success</td>
+<td>success (£1.75)</td>
+<td>partial</td>
+<td>needs-JS</td>
+<td>needs-JS</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Lidl GB</td>
+<td>success</td>
+<td>not-found</td>
+<td>needs-login</td>
+<td>not-found</td>
+<td>success</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Ocado</td>
+<td>success</td>
+<td>blocked</td>
+<td>robots-disallowed</td>
+<td>partial</td>
+<td>blocked</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Screwfix</td>
+<td>success</td>
+<td>blocked</td>
+<td>blocked</td>
+<td>partial</td>
+<td>blocked</td>
+<td>3</td>
+</tr>
+</tbody></table>
+<p>* not separately attempted; the business blocked the first request.</p>
+<p><strong>All 50 trials:</strong> 9 success, 4 partial, 37 failure. Failure reasons across the 41 non-successes: 31
+blocked, 3 needs-location, 3 needs-JS, 2 not-found, 1 needs-login, 1 robots-disallowed.
+<strong>The 30 trials the agent worked on:</strong> 9 success, 4 partial, 17 failure. By task, successes were T1
+5/10, T2 2/10, T3 0/10, T4 0/10 (3 partial), T5 2/10.</p>
+<p>What was found (the agent&#39;s record, not checked by a second grader):</p>
+<ul>
+<li><strong>Prices (T2).</strong> Morrisons: &quot;Morrisons Semi Skimmed British Milk 4 Pints 2.27L ... Price £1.75&quot;,
+server-rendered in the search results with no postcode set. Aldi UK: &quot;COWBELLE Semi Skimmed Milk
+1.7% Fat 2.272 l ... £1.75&quot; on the milk category page; the product page adds that online prices may
+vary from store prices.</li>
+<li><strong>Availability (T3).</strong> No location-specific answer for any business. Morrisons&#39; slot page
+redirected to a postcode widget with no plain-HTML form (and <code>/api/</code> is disallowed); Aldi&#39;s
+product page carried only a generic schema.org <code>InStock</code> flag; Lidl reserves stock only through
+its app; Ocado disallows <code>/delivery/home/slots</code> in robots.txt.</li>
+<li><strong>Delivery (T4).</strong> Only fragments: Morrisons&#39; terms give a £25 minimum and a £3 small-order charge
+for £25 to £40 baskets but no slot charge; Ocado&#39;s homepage shows a £40 minimum while its help
+article is script-rendered; Screwfix&#39;s homepage banners name click and collect and Sprint delivery
+without costs.</li>
+<li><strong>Returns (T5).</strong> Morrisons (14 days to notify, perishables excluded, refund within 14 days of
+return) and Lidl GB (store-purchase policy: 30 days for non-faulty non-food specials, one year for
+faulty ones) were found in plain HTML.</li>
+</ul>
+<h3 id="what-this-means-for-the-hypothesis-2">What this means for the hypothesis<a class="anchor" href="#what-this-means-for-the-hypothesis-2" aria-label="Link to this section">#</a></h3>
+<p>Evidence that <strong>fits</strong> the hypothesis:</p>
+<ul>
+<li>An honestly identified HTTP agent could not read anything at five of ten very large UK retailers,
+and lost access part-way at two more. Only 9 of 50 tasks succeeded; no location-specific
+availability and no complete delivery cost was found anywhere.</li>
+<li>Much of what blocks a no-JavaScript agent is ordinary site design rather than a policy against
+agents: help centres rendered entirely by script (Aldi, Ocado), postcode widgets, app-only
+reservations (Lidl), and product data that appears only inside encoded HTML attributes (Lidl&#39;s
+search page showed no product names in its visible text).</li>
+</ul>
+<p>Evidence that <strong>cuts against</strong> it, or limits what this pilot can say:</p>
+<ul>
+<li>The sites that blocked the agent are among the largest retailers in the UK. Blocking an
+unknown automated client is a deliberate security choice by businesses that are plainly not
+invisible to shoppers; this pilot shows nothing about whether it costs them anything.</li>
+<li>Where a site did not block, plain HTML often carried the answer. Morrisons, Aldi and Lidl served
+prices and terms without JavaScript, and Aldi&#39;s robots.txt explicitly welcomes AI crawlers
+([clm-uk-retail-011]). &quot;Opening up&quot; is not one switch: Aldi is open in robots.txt yet its help
+centre is unreadable without a browser.</li>
+<li>The failures are failures of <strong>this</strong> agent configuration. Real AI products fetch with other
+clients, identities and IP ranges, use search indices and licensed data, or drive full browsers;
+earlier work in this repository found that the same blocks are not uniform across clients
+(Morrisons and Ocado product pages were refused to curl with an honest research User-Agent but
+served to WebFetch, [clm-uk-retail-017]). In this run Morrisons&#39; groceries pages answered the same
+kind of client with HTTP 200, a reminder that results move with time and page.</li>
+<li>Self-grading by the agent under test, and a single run, mean the success counts could be off in
+either direction.</li>
+</ul>
+<p>Cross-checks with the evidence registry (all from earlier, separate fetches on the same day):
+Tesco&#39;s 403 to every automated request matches [clm-uk-retail-002]; Asda&#39;s Cloudflare challenge
+matches [clm-uk-retail-008]; that CDN bot management, not robots.txt, is the operative control for
+Tesco, Sainsbury&#39;s, Argos and Asda is recorded as an <strong>unverified</strong> interpretation in
+[clm-uk-retail-014], and this pilot is consistent with it without proving it. Boots&#39; &quot;Pardon Our
+Interruption&quot; interstitial and a 202 JavaScript challenge elsewhere were also seen by the blocking
+census ([clm-gap-blocking-census-011]). Ocado&#39;s robots.txt rules are described in
+[clm-uk-retail-010], and its terms reserve the right to block or limit agent access
+([clm-uk-retail-023]). Lidl&#39;s product markup offers no price and <code>InStoreOnly</code> availability
+([clm-uk-retail-016]), consistent with T2 finding no milk price.</p>
+<h3 id="limitations-2">Limitations<a class="anchor" href="#limitations-2" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>One of everything:</strong> one model, one run, one machine and IP address, one User-Agent, one HTTP
+client, ten businesses, one date (the Monday after Black Friday, with sales running, which may change content and bot
+defences).</li>
+<li><strong>Self-graded.</strong> The agent that did the tasks also decided success, partial or failure. No second
+grader or human check of the excerpts has been done yet.</li>
+<li><strong>202 responses not diagnosed.</strong> Response headers were not logged, so the cause of the two empty
+HTTP 202 responses (Ocado, Screwfix) is unconfirmed; they were treated as probable challenges and
+not retried.</li>
+<li><strong>Choice of item and location</strong> (milk, Leeds LS1) suits grocers better than Boots or Screwfix, and
+T3 is hard by design without a postcode form or a login.</li>
+<li><strong>Duration</strong> mixes network time with the model&#39;s reasoning time.</li>
+</ul>
+<h3 id="design-notes-for-the-larger-study">Design notes for the larger study<a class="anchor" href="#design-notes-for-the-larger-study" aria-label="Link to this section">#</a></h3>
+<ol>
+<li>Pre-register targets, items and locations per sector, and run each task several times at
+different times of day and from at least two networks.</li>
+<li>Compare arms that are all honest and permitted: a custom research User-Agent, the vendor&#39;s
+declared user-triggered agent identity, and a full browser driven by an agent (still no
+challenge-solving and no login). Never a disguised identity.</li>
+<li>Log response headers and keep hashed page bodies so blocks and challenges can be classified.</li>
+<li>Use a second, blind grader (human or a different model) against a ground truth collected by a
+person in a normal browser on the same day.</li>
+<li>Separate &quot;the site blocked me&quot; from &quot;the site needs JavaScript or a location&quot; in the outcome,
+since they have different remedies for a business.</li>
+</ol>
+<h3 id="reproduce-2">Reproduce<a class="anchor" href="#reproduce-2" aria-label="Link to this section">#</a></h3>
+<pre><code class="language-bash">mkdir -p /tmp/exp3 &amp;&amp; cp benchmarks/exp3-llm-information-pilot/fetch.mjs /tmp/exp3/
+node /tmp/exp3/fetch.mjs --self-test
+node /tmp/exp3/fetch.mjs morrisons https://www.morrisons.com/robots.txt   # robots.txt first, per host
+node /tmp/exp3/fetch.mjs morrisons https://www.morrisons.com/
+</code></pre>
+<p>The tasks were then worked by the agent reading each saved page and following links; that
+judgement step is not scripted. Expect different results: the sites, their bot defences and the
+network will all have changed.</p>
+<dl class="meta"><dt>Trials</dt><dd>50</dd><dt>As of</dt><dd>2026-11-30</dd><dt>Success</dt><dd>9</dd><dt>Partial</dt><dd>4</dd><dt>Failure</dt><dd>37</dd><dt>Not attempted</dt><dd>0</dd></dl><p><a href="../data/benchmarks/exp3-llm-information-pilot/summary.json">summary.json</a> · <a href="../data/benchmarks/exp3-llm-information-pilot/results.jsonl">results.jsonl</a></p></section></div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../data/index.json">Data (JSON)</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+  "company": "Amazon.com, Inc.",
+  "slug": "amazon",
+  "domain": "amazon.com",
+  "region": "US",
+  "sector": "general-merchandise-marketplace",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "blocked",
+      "summary": "robots.txt on amazon.com and amazon.co.uk disallows OpenAI, Anthropic, Perplexity, Google-Extended, Meta and other AI user agents, including user-initiated fetchers. Amazon's own assistant (Alexa for Shopping) does discovery in-house.",
+      "sources": [
+        "src-global-west-amazon-robots",
+        "src-global-west-amazon-uk-robots",
+        "src-global-west-amazon-alexa-shopping",
+        "src-gap-weak-west-companies-amazon-robots"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "Amazon told Perplexity its agents were not permitted and sued over the Comet agent; a preliminary injunction (March 2026) was vacated by the Ninth Circuit in August 2026, which left Amazon free to restrict agents through its terms of service.",
+      "sources": [
+        "src-global-west-ca9-opinion",
+        "src-global-west-cnbc-injunction",
+        "src-global-west-courthouse-remand"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "Product data for affiliates moved from the deprecated PA-API 5 (calls now return 403) to the Creators API. Access needs an Associates account.",
+      "sources": [
+        "src-global-west-amazon-paapi-deprecation"
+      ]
+    },
+    "partner_api": {
+      "status": "public-production",
+      "summary": "The Selling Partner API serves registered developers building apps for sellers and vendors, with seller authorisation. No agent-specific interface was found.",
+      "sources": [
+        "src-global-west-amazon-spapi-docs",
+        "src-global-west-amazon-spapi-llms"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "restricted-partnership",
+      "summary": "Offer data is available to Associates through the Creators API (OffersV2) and to sellers through the SP-API Product Pricing API. robots.txt blocks third-party AI agents from the store pages.",
+      "sources": [
+        "src-gap-weak-west-companies-amazon-creators-migration",
+        "src-gap-weak-west-companies-amazon-pricing-api",
+        "src-gap-weak-west-companies-amazon-robots"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No agent identity scheme was found; the litigation record shows Amazon relies on user-agent strings to identify and block agents.",
+      "sources": [
+        "src-global-west-ca9-opinion"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No mechanism for third-party agents to act on a customer's Amazon account was found.",
+      "sources": [
+        "src-global-west-ca9-opinion"
+      ]
+    },
+    "automated_checkout": {
+      "status": "blocked",
+      "summary": "Third-party agent checkout on Amazon.com is opposed in litigation. Amazon itself runs agentic checkout on other merchants' sites through Buy for Me, live for US customers.",
+      "sources": [
+        "src-global-west-ca9-opinion",
+        "src-global-west-amazon-shopdirect-2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No payment rail for third-party agents was found. Buy for Me passes customers' encrypted payment details to merchant sites.",
+      "sources": [
+        "src-global-west-amazon-shopdirect-2026"
+      ]
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "Sellers and their developers manage selling-partner data through SP-API; specific listings endpoints were not reviewed here.",
+      "sources": [
+        "src-global-west-amazon-spapi-docs"
+      ]
+    },
+    "order_tracking": {
+      "status": "public-production",
+      "summary": "Seller-side only: SP-API Orders v2026-01-01 includes package tracking. Shopper order tracking by agent is limited to Amazon's own Alexa for Shopping and the Buy for Me Orders tab.",
+      "sources": [
+        "src-gap-weak-west-companies-amazon-orders-api",
+        "src-gap-weak-west-companies-amazon-orders-migration",
+        "src-gap-weak-west-companies-amazon-alexa-shopping",
+        "src-gap-weak-west-companies-amazon-shopdirect"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "public-production",
+      "summary": "Seller-side only: SP-API Returns Reports, FBA returns report, External Fulfillment Returns API and MCF returns. No shopper-side agent returns route; for Buy for Me orders the outside merchant handles returns.",
+      "sources": [
+        "src-gap-weak-west-companies-amazon-returns-reports",
+        "src-gap-weak-west-companies-amazon-ef-returns",
+        "src-gap-weak-west-companies-amazon-shopdirect"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "blocked",
+      "summary": "Restrictions are published through robots.txt user-agent blocks; no standalone agent policy page was found.",
+      "sources": [
+        "src-global-west-amazon-robots",
+        "src-gap-weak-west-companies-amazon-robots"
+      ]
+    }
+  },
+  "notes": "Amazon blocks outside agents on its own store while running its own agent (Buy for Me) on other merchants' sites. Amazon is listed as a UCP co-developer on ucp.dev. Conditions of Use page returned HTTP 503 and was not read."
+}

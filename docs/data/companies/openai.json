@@ -1,0 +1,113 @@
+{
+  "company": "OpenAI",
+  "slug": "openai",
+  "domain": "openai.com",
+  "region": "US",
+  "sector": "artificial-intelligence",
+  "profile": "ai-platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "ChatGPT shopping and shopping research (launched 24 Nov 2025) recommend products and send users to retailers. OpenAI's merchant page says shopping is live only in the US.",
+      "sources": [
+        "src-ai-platforms-openai-shopping-research",
+        "src-ai-platforms-openai-merchants"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "public-production",
+      "summary": "ChatGPT agent (July 2025) runs a cloud browser that acts for users, asking permission before purchases. The Atlas browser (Oct 2025) has since been retired.",
+      "sources": [
+        "src-ai-platforms-openai-agent",
+        "src-ai-platforms-openai-atlas",
+        "src-ai-platforms-openai-atlas-retired"
+      ]
+    },
+    "public_api": {
+      "status": "pilot-beta",
+      "summary": "The Apps SDK (Oct 2025, built on MCP) lets developers build apps inside ChatGPT; it launched in preview and was not available in the EEA, Switzerland or UK at launch.",
+      "sources": [
+        "src-ai-platforms-openai-apps"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Merchants share product feeds via SFTP, APIs or supported commerce platforms (Shopify and Etsy integrated); OpenAI says a self-serve merchant portal is still to come.",
+      "sources": [
+        "src-ai-platforms-openai-merchants"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "unknown",
+      "summary": "Not established from fetched sources whether merchant feeds carry real-time price and stock into ChatGPT.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "public-production",
+      "summary": "The cloud browser signs requests with RFC 9421 HTTP Message Signatures (Signature-Agent https://chatgpt.com); Akamai, Cloudflare, HUMAN and Vercel verify them. Crawlers GPTBot, OAI-SearchBot and ChatGPT-User are documented.",
+      "sources": [
+        "src-ai-platforms-openai-agent-allowlisting",
+        "src-ai-platforms-openai-bots"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No delegated sign-in standard found; the agent relies on the user taking over the browser to log in.",
+      "sources": [
+        "src-ai-platforms-openai-agent"
+      ]
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Instant Checkout (US, Sept 2025) was scaled back by March 2026 in favour of merchant-site checkout. Shopify's changelog says agentic checkout for ChatGPT was enabled by default for eligible Shopify stores on 23 Nov 2026 (company claim, region not stated). No UK availability found.",
+      "sources": [
+        "src-ai-platforms-openai-instant-checkout",
+        "src-ai-platforms-cnbc-openai-pivot",
+        "src-ai-platforms-openai-merchants",
+        "src-ai-platforms-shopify-changelog-chatgpt"
+      ]
+    },
+    "agent_payments": {
+      "status": "restricted-partnership",
+      "summary": "The Agentic Commerce Protocol (Apache-2.0, with Stripe) defines delegated payment tokens; OpenAI is its first implementer.",
+      "sources": [
+        "src-ai-platforms-acp-site",
+        "src-ai-platforms-openai-instant-checkout"
+      ]
+    },
+    "listing_management": {
+      "status": "restricted-partnership",
+      "summary": "Listings arrive via product feeds from supported platforms or direct feeds; no self-serve portal yet.",
+      "sources": [
+        "src-ai-platforms-openai-merchants"
+      ]
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "No ChatGPT order-tracking feature found; merchants handle fulfilment.",
+      "sources": [
+        "src-ai-platforms-openai-instant-checkout"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-applicable",
+      "summary": "The merchant remains merchant of record and handles returns and support.",
+      "sources": [
+        "src-ai-platforms-openai-instant-checkout"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "OpenAI documents its crawlers and agent signing; its Europe Terms of Use (which cover the UK) ban programmatic extraction from its services. chatgpt.com robots.txt blocks CCBot, Google-Extended, anthropic-ai, Claude-Web, Bytespider and PerplexityBot; openai.com has no AI-specific rules.",
+      "sources": [
+        "src-ai-platforms-openai-bots",
+        "src-ai-platforms-openai-agent-allowlisting",
+        "src-ai-platforms-openai-terms",
+        "src-ai-platforms-robots-chatgpt",
+        "src-ai-platforms-robots-openai"
+      ]
+    }
+  },
+  "notes": "Profile ai-platform: capabilities describe what the platform offers as an agent operator to users and merchants (discovery, browser agents, checkout, identity), except published_agent_policy, which covers its documentation of its own crawlers/agents, its robots.txt and its terms on automated access to its own services. Researched 2026-11-30 for topic ai-platforms; statuses refer to the best-available region (usually the US) and the summary states UK availability where known. Atlas browser launched Oct 2025 and was later retired. Instant Checkout was the first big in-chat checkout and the first to be scaled back."
+}

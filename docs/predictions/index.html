@@ -1,0 +1,1437 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predictions | Agentic Internet Research</title>
+<meta name="description" content="Adoption scenarios with stated assumptions.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/predictions/">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Predictions","url":"https://irajhetti.github.io/agentic-internet-research/predictions/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/">Methodology</a></li><li><a href="../ari/">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/">Protocols</a></li><li><a href="../scanner/">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/">Experiments</a></li><li><a href="../predictions/" aria-current="page">Predictions</a></li><li><a href="../agent-trust/">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<h1>Predictions</h1><div class="prose"><section id="doc-readme"><h2 id="predictions-agentic-commerce-adoption-scenarios">Predictions: agentic commerce adoption scenarios<a class="anchor" href="#predictions-agentic-commerce-adoption-scenarios" aria-label="Link to this section">#</a></h2>
+<p><em>As of 30 November 2026. Author: Iraj Hettiarachchige (Codemind Ltd, UK).</em></p>
+<blockquote>
+<p><strong>Conflict of interest.</strong> Codemind Ltd sells websites to UK small businesses through InstaWebsite.
+Higher adoption scenarios would suit that business. The scenarios below are therefore built only
+from inputs in the evidence registry, show their arithmetic, give the low and stall cases the same
+space as the high ones, and say where the evidence runs against the project&#39;s hypothesis.</p>
+</blockquote>
+<p>This folder holds the project&#39;s adoption scenarios for agentic commerce in the UK and globally. They
+are <strong>hypotheses to be tested</strong>, not forecasts. No source in the registry has made them. The project
+derived them from cited inputs.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../predictions/#doc-scenarios"><code>scenarios.md</code></a></td>
+<td>Definitions, 2026 baselines, historical analogues, conservative / moderate / accelerated scenarios for 2027, 2030 and 2035, counter-scenarios (capture by incumbents; a stall like voice commerce), and impacts on twelve areas, each with evidence for, against and a confidence level</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/predictions/scenarios.json"><code>scenarios.json</code></a></td>
+<td>The same ranges in machine-readable form: one row per scenario, year, metric and region, with <code>low</code>, <code>high</code>, the arithmetic, the assumptions and the claim ids used as inputs</td>
+</tr>
+<tr>
+<td><a href="../predictions/#doc-tracking"><code>tracking.md</code></a></td>
+<td>How to check the scenarios each year: indicators, sources, the threshold that would move the UK between scenarios, and the dated third-party forecasts that can be scored</td>
+</tr>
+</tbody></table>
+<h3 id="the-three-metrics">The three metrics<a class="anchor" href="#the-three-metrics" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><strong>(a) Agent-influenced share of online retail.</strong> The share of online retail purchase value where an
+AI assistant or agent materially shaped the choice or placed the order.</li>
+<li><strong>(b) AI-assistant discovery-start share.</strong> The share of online product-discovery journeys whose
+first step is an AI assistant rather than a search results page, marketplace, social feed or
+retailer site.</li>
+<li><strong>(c) Agent-executed share of online retail.</strong> The share of online retail purchase value where an
+agent, not the person, submits the order. This is a subset of (a).</li>
+</ol>
+<p>Full definitions are in <a href="../predictions/#1-what-is-being-estimated"><code>scenarios.md</code></a> and in the <code>metrics</code>
+block of <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/predictions/scenarios.json"><code>scenarios.json</code></a>.</p>
+<h3 id="headline-uk-2030">Headline (UK, 2030)<a class="anchor" href="#headline-uk-2030" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Conservative</th>
+<th>Moderate</th>
+<th>Accelerated</th>
+<th>Stall counter-scenario</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>(a) Influenced or executed</td>
+<td>9-25%</td>
+<td>15-35%</td>
+<td>25-50%</td>
+<td>5-15%</td>
+</tr>
+<tr>
+<td>(b) Discovery starts in an AI assistant</td>
+<td>7-25%</td>
+<td>10-35%</td>
+<td>25-45%</td>
+<td>not modelled</td>
+</tr>
+<tr>
+<td>(c) Agent-executed</td>
+<td>0-3%</td>
+<td>3-8%</td>
+<td>10-20%</td>
+<td>under 1%</td>
+</tr>
+</tbody></table>
+<p>The pattern in every scenario is the same. AI is already changing <strong>where people look</strong>. It is
+changing <strong>who presses &quot;buy&quot;</strong> far more slowly. For the hypothesis, that means the measurable risk of
+&quot;invisibility&quot; sits in discovery: in the feeds, listings, reviews and pages that assistants read. It
+does not sit in agent checkout, which stays a minority channel to 2030 in all but the accelerated
+scenario. Confidence in any 2030 or 2035 figure is <strong>low</strong> (see
+<a href="../predictions/#9-confidence-and-limits"><code>scenarios.md</code></a>).</p>
+<h3 id="method-in-one-paragraph">Method in one paragraph<a class="anchor" href="#method-in-one-paragraph" aria-label="Link to this section">#</a></h3>
+<p>Each metric starts from a 2026 baseline range built from registry claims. A yearly change in
+percentage points is then added for each scenario, taken from a named historical analogue: the
+pre-2020 UK online share of retail (about 1.3 points a year), mobile&#39;s share of US holiday
+transactions (about 3 points a year on average), and UK smartphone take-up (about 7 points a year).
+Ranges are capped where a source gives a ceiling and rounded outward. Third-party forecasts
+(Morgan Stanley, BCG, McKinsey, Forrester) are not the central case, but some are inputs: Forrester&#39;s
+2027 forecast anchors metric (c), multiplied by assumed shares with no source, and BCG and Morgan
+Stanley set caps. Of the dated forecasts that can already be checked, one (Salesforce) measurably
+overshot; for the other two no outcome near the forecast was found. Sensitivity checks for a lower
+2026 baseline and for (c) without the Forrester anchor are in section 5 of the scenarios.</p>
+<h3 id="relationship-to-the-evidence-notes">Relationship to the evidence notes<a class="anchor" href="#relationship-to-the-evidence-notes" aria-label="Link to this section">#</a></h3>
+<p>These scenarios replace the provisional table in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/evidence/industry/economics.md"><code>evidence/industry/economics.md</code> section 6</a>. They use the same
+inputs plus discovery and voice-commerce evidence added on 30 November 2026
+(<code>clm-paper-additions-004</code> to <code>008</code> in
+<a href="../data/evidence/paper-additions.json"><code>datasets/evidence/paper-additions.json</code></a>).</p>
+</section><section id="doc-scenarios"><h2 id="agentic-commerce-scenarios-for-2027-2030-and-2035">Agentic commerce scenarios for 2027, 2030 and 2035<a class="anchor" href="#agentic-commerce-scenarios-for-2027-2030-and-2035" aria-label="Link to this section">#</a></h2>
+<p><em>As of 30 November 2026. Author: Iraj Hettiarachchige (Codemind Ltd, UK). Machine-readable version:
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/predictions/scenarios.json"><code>scenarios.json</code></a>. Annual checks: <a href="../predictions/#doc-tracking"><code>tracking.md</code></a>.</em></p>
+<blockquote>
+<p><strong>Conflict of interest.</strong> Codemind Ltd sells websites to UK small businesses (InstaWebsite). A
+finding that agent adoption will be fast would suit that business. Every number below is derived
+from registry claims with the arithmetic shown. Low and stall cases get the same space as high
+ones. Nothing here is advice to buy anything.</p>
+</blockquote>
+<blockquote>
+<p><strong>Status.</strong> The title &quot;Open Your Business to AI Agents or Risk Becoming Invisible&quot; is a hypothesis.
+These scenarios are the project&#39;s own hypotheses, built to be tested against it. They are not
+predictions made by any source.</p>
+</blockquote>
+<h3 id="contents-2">Contents<a class="anchor" href="#contents-2" aria-label="Link to this section">#</a></h3>
+<ol>
+<li>What is being estimated</li>
+<li>Where 2026 starts</li>
+<li>Historical analogues and their pace</li>
+<li>Why agent adoption may differ</li>
+<li>The scenarios</li>
+<li>Checks against published forecasts</li>
+<li>Counter-scenarios and the &quot;agent rather than marketplace&quot; question</li>
+<li>Impacts on twelve areas</li>
+<li>Confidence and limits</li>
+</ol>
+<h3 id="1-what-is-being-estimated">1. What is being estimated<a class="anchor" href="#1-what-is-being-estimated" aria-label="Link to this section">#</a></h3>
+<p>Published forecasts use incompatible units: McKinsey&#39;s &quot;orchestrated&quot; revenue, Salesforce&#39;s
+&quot;influenced&quot; orders, Morgan Stanley&#39;s &quot;agentic shopper&quot; spend, BCG&#39;s &quot;assisted&quot; and &quot;autonomous&quot;
+spend ([clm-economics-001], [clm-economics-003], [clm-economics-010], [clm-economics-027]). Putting
+them side by side overstates agreement. This document therefore uses three metrics with fixed
+definitions.</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Definition</th>
+<th>Unit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>(a) Influenced or executed</strong></td>
+<td>Share of online retail purchase value (B2C) where an AI assistant or agent materially shaped the choice or placed the order. &quot;Materially shaped&quot; means the research started in an AI assistant, an AI search mode or a retailer&#39;s own AI assistant, or the shortlist came from one. Includes (c).</td>
+<td>% of online retail value</td>
+</tr>
+<tr>
+<td><strong>(b) Discovery starts in an AI assistant</strong></td>
+<td>Share of online product-discovery journeys whose first step is an AI assistant (ChatGPT, Gemini app, Copilot, Perplexity, Claude, Meta AI, Google AI Mode) rather than a search results page, marketplace search box, social feed or retailer site.</td>
+<td>% of journeys</td>
+</tr>
+<tr>
+<td><strong>(c) Agent-executed</strong></td>
+<td>Share of online retail purchase value where an AI agent, not the person, submits the order. This includes cases where the person gives a one-tap confirmation. It covers an assistant&#39;s own checkout, a platform agent buying on a merchant&#39;s site, and a browser agent.</td>
+<td>% of online retail value</td>
+</tr>
+</tbody></table>
+<p>All three are shares <strong>of online retail</strong>, not of all retail. The UK online share of retail has
+been nearly flat since 2022: 26.6-27.5% a year in 2022-25, and 27.5-29.3% a month in January-October
+2026 ([clm-gap-uk-demand-economics-025], [clm-gap-uk-demand-economics-026]). Nothing in the registry shows agents increasing it. Agents may
+redistribute existing online spending more than they add to it. B2B purchasing, travel and local
+service bookings are discussed under impacts but not modelled.</p>
+<p><strong>Regions.</strong> &quot;UK&quot; means the UK market. &quot;Global&quot; is a judgement band anchored on US data. US data
+make up most of the registry, and China appears in it only through company claims. No global
+survey of these metrics was found.</p>
+<h3 id="2-where-2026-starts">2. Where 2026 starts<a class="anchor" href="#2-where-2026-starts" aria-label="Link to this section">#</a></h3>
+<h4 id="a-influenced-or-executed-2026">(a) Influenced or executed, 2026<a class="anchor" href="#a-influenced-or-executed-2026" aria-label="Link to this section">#</a></h4>
+<p>Three independent kinds of input put bounds on the 2026 level.</p>
+<table>
+<thead>
+<tr>
+<th>Bound</th>
+<th>Input</th>
+<th>Arithmetic</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Floor: orders arriving by a click from an AI assistant</td>
+<td>AI supplies under 1% of retailer traffic ([clm-economics-013]) and 0.17% of the average site&#39;s traffic ([clm-gap-uk-demand-economics-018]). AI visits convert 68% better ([clm-economics-032]).</td>
+<td>0.17% x 1.68 = 0.3%; 1% x 1.68 = 1.7%</td>
+<td>about 0.3-1.7% of orders</td>
+</tr>
+<tr>
+<td>Survey middle: research starts in AI (US)</td>
+<td>7.26% name ChatGPT as their first stop for shopping searches ([clm-paper-additions-005]). 19% of US adults begin retail research with AI, including Google&#39;s AI features ([clm-paper-additions-004]).</td>
+<td>If those shoppers buy online at average rates and the assistant shaped those purchases</td>
+<td>about 7-19% (US)</td>
+</tr>
+<tr>
+<td>Ceiling: vendor &quot;influenced&quot; share</td>
+<td>Salesforce: AI and agents influenced 20% of global Cyber Week 2025 orders ([clm-economics-027]). This definition includes on-site recommendations and service chat, so it over-counts &quot;material&quot; influence.</td>
+<td>taken as is</td>
+<td>about 20% (global, peak week)</td>
+</tr>
+</tbody></table>
+<p>The floor understates the level, because many people research in an assistant and then go
+directly to a shop or a search engine. That is why some AI traffic appears as &quot;direct&quot;
+([clm-gap-uk-demand-economics-018]). The survey middle and the vendor ceiling agree on roughly
+<strong>7-20%</strong> for the US and the world. The low end is set at <strong>5%</strong> by judgement: a journey that starts
+in AI does not always end in a purchase the AI shaped, and survey samples skew towards people who use
+AI. That judgement puts the low end roughly 3 to 17 times above the behavioural floor (0.3-1.7%); a
+lower base is tested in section 5.</p>
+<p>For the UK, Salesforce found 25% of UK AI shoppers say general assistants often introduce them to
+new brands, against 31% in the US ([clm-economics-026]). The ratio is 25 / 31 = 0.8. It comes from
+a company survey question about brand introduction, not from a measure of spending, and is used for
+want of a UK spending measure.
+Applying it gives 7 x 0.8 = 5.6% and 20 x 0.8 = 16%, rounded to <strong>UK 5-15%</strong>.</p>
+<p><strong>2026 base: UK 5-15%; global 5-20%.</strong></p>
+<h4 id="b-discovery-starts-in-an-ai-assistant-2026">(b) Discovery starts in an AI assistant, 2026<a class="anchor" href="#b-discovery-starts-in-an-ai-assistant-2026" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>US surveys.</strong> 7.26% named ChatGPT as their first stop ([clm-paper-additions-005]). That survey
+did not report other assistants, so the true figure is higher. 19% begin with AI, counting
+Google&#39;s own AI features ([clm-paper-additions-004]). That gives a US range of <strong>7-19%</strong>.</li>
+<li><strong>UK proxy from Ofcom.</strong> ChatGPT had 252 million UK visits in August 2025, against about 3 billion
+monthly Google searches ([clm-gap-uk-demand-economics-012]). 252 / (3,000 + 252) = <strong>7.7%</strong> of
+combined sessions. Visits and searches are different units, so this is an order of magnitude only.
+Weighting by shopping intent: e-commerce was about 4.5% of ChatGPT&#39;s outbound UK referrals and
+2.2% of Google&#39;s ([clm-gap-uk-demand-economics-013]). Then 0.077 x 4.5 / (0.077 x 4.5 + 0.923 x
+2.2) = 0.35 / 2.38 = <strong>about 15%</strong> of shopping-related starts. This assumes both platforms send
+the same number of referrals per session, which is not known. It is an upper estimate.</li>
+<li><strong>UK from US.</strong> Applying the 0.8 UK/US ratio from (a) to 7-19% gives 6-15%.</li>
+</ul>
+<p><strong>2026 base: UK 5-15%; global 5-20%.</strong> The global upper end allows for China. There, ByteDance&#39;s
+Doubao had about 345 million and Alibaba&#39;s Qwen about 166 million monthly users in Q1 2026
+([clm-global-asia-013]). Alibaba says 250 million users have had their first AI-driven shopping
+experience through Qwen ([clm-global-asia-009], company claim).</p>
+<h4 id="c-agent-executed-2026">(c) Agent-executed, 2026<a class="anchor" href="#c-agent-executed-2026" aria-label="Link to this section">#</a></h4>
+<ul>
+<li>8% of consumers in the US, UK, Canada and Australia have had a personal agent buy something
+for them. Only 19% of agent users have used one at checkout ([clm-economics-025], company claim).
+Forrester calls true autonomy &quot;rare&quot; ([clm-economics-020]).</li>
+<li><strong>Assumption (not sourced):</strong> those consumers put 1-5% of their online spending through agents.
+This fits the hands-on record, where a human stepped in during 39 of 54 published tests
+([clm-gap-shopping-experiences-077]). The arithmetic is 8% x 1-5% = <strong>0.08-0.4%</strong>, rounded to
+<strong>0.1-0.5%</strong> for the four-country group and the world.</li>
+<li><strong>UK:</strong> no native in-assistant checkout from OpenAI, Google, Microsoft or Perplexity is open to
+UK consumers ([clm-ai-platforms-065]). Sellers who sell only to UK customers cannot use the
+in-chat checkout routes ([clm-gap-uk-smb-channels-059]). Amazon&#39;s Alexa for Shopping launched in
+the UK on 11 November 2026 ([clm-ai-platforms-060]). Visa and Mastercard have disclosed no
+volumes ([clm-payments-011]). The UK figure is therefore below the four-country one.</li>
+</ul>
+<p><strong>2026 base: UK 0-0.2%; global 0.1-0.5%.</strong></p>
+<h3 id="3-historical-analogues-and-their-pace">3. Historical analogues and their pace<a class="anchor" href="#3-historical-analogues-and-their-pace" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Shift</th>
+<th>Data</th>
+<th>Pace (percentage points a year)</th>
+<th>Claims</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>UK online share of retail, 2007-2019</td>
+<td>3.4% to 19.2%</td>
+<td>about 1.3</td>
+<td>[clm-economics-046]</td>
+</tr>
+<tr>
+<td>UK online share of retail, 2022-2025</td>
+<td>26.6% to 27.5%</td>
+<td>about 0.3</td>
+<td>[clm-gap-uk-demand-economics-025]</td>
+</tr>
+<tr>
+<td>US mobile share of holiday online transactions</td>
+<td>56.4% in 2025 (54.5% in 2024)</td>
+<td>about 3 on average, <strong>assuming</strong> near zero in 2007; about 2 in the latest year</td>
+<td>[clm-economics-051]</td>
+</tr>
+<tr>
+<td>UK smartphone take-up (adults)</td>
+<td>27% (2011) to 78% (2018)</td>
+<td>about 7.3</td>
+<td>[clm-economics-048]</td>
+</tr>
+<tr>
+<td>UK AI tool use (adults)</td>
+<td>31% to 54% in a year</td>
+<td>about 23, but Ofcom changed its survey method, so treat with caution</td>
+<td>[clm-economics-044], [clm-gap-uk-demand-economics-007]</td>
+</tr>
+<tr>
+<td>US use of AI for local recommendations</td>
+<td>6% to 45% in a year</td>
+<td>about 39 (vendor survey)</td>
+<td>[clm-gap-uk-demand-economics-024]</td>
+</tr>
+<tr>
+<td>Salesforce &quot;AI-influenced&quot; Cyber Week share</td>
+<td>20% (2025) to 21% forecast (2026)</td>
+<td>about 1</td>
+<td>[clm-economics-027], [clm-economics-029]</td>
+</tr>
+<tr>
+<td>Google mobile-friendly ranking</td>
+<td>85% of pages in mobile results compliant about 16 months after launch</td>
+<td>sites adapted quickly</td>
+<td>[clm-economics-049], [clm-gap-uk-demand-economics-043]</td>
+</tr>
+<tr>
+<td>Voice shopping (Alexa)</td>
+<td>under 1% of online spend in 2017; forecast to reach US$40bn (US) by 2022; about 2% of device owners bought by voice in 2018 (disputed); targets dropped by 2020</td>
+<td>stalled</td>
+<td>[clm-paper-additions-006], [clm-paper-additions-007], [clm-paper-additions-008], [clm-gap-uk-demand-economics-046]</td>
+</tr>
+<tr>
+<td>Google Duplex bookings</td>
+<td>about 1 million in about two years</td>
+<td>slow, despite Google&#39;s distribution</td>
+<td>[clm-gap-uk-demand-economics-045]</td>
+</tr>
+<tr>
+<td>ChatGPT Instant Checkout</td>
+<td>launched September 2025; scaled back to discovery by March 2026</td>
+<td>rolled back</td>
+<td>[clm-ai-platforms-003], [clm-ai-platforms-005], [clm-protocols-021]</td>
+</tr>
+</tbody></table>
+<p><strong>Reading.</strong> Two kinds of curve appear. <strong>Tool adoption</strong> (smartphones, AI tools, AI for
+recommendations) moves 7 to 40 points a year. <strong>Share of spending through a new channel</strong> (online
+retail, mobile transactions, voice) moves 0 to 3 points a year. Metric (b) is about using a tool.
+Metric (a) is defined as a share of spending, yet the scenarios give it rates at or above the fastest
+spending analogue in the moderate case (3-5 points a year) and the tool-adoption pace in the
+accelerated case, on the assumption that AI influence on purchases spreads with AI use. That is a
+judgement, tested in section 5. Metric (c) is about spending, so it gets slower rates and a stall
+case. The mobile-friendly episode also shows that ranking rules <em>followed</em> majority
+usage ([clm-economics-050]) and that most sites adapted within about 16 months. That is evidence
+against lasting mass invisibility.</p>
+<h3 id="4-why-agent-adoption-may-differ">4. Why agent adoption may differ<a class="anchor" href="#4-why-agent-adoption-may-differ" aria-label="Link to this section">#</a></h3>
+<h4 id="reasons-it-may-be-slower-than-smartphones-or-ecommerce">Reasons it may be slower than smartphones or ecommerce<a class="anchor" href="#reasons-it-may-be-slower-than-smartphones-or-ecommerce" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Trust and control.</strong> 73% of consumers in the US, UK, Canada and Australia are not comfortable
+giving an agent payment details, and 49% are not interested in agents buying for them
+([clm-economics-023]). In the UK, 48% fear losing control of what an agent buys
+([clm-gap-uk-demand-economics-002]). People want to approve the final decision
+([clm-economics-053]). 62% of UK online adults buy only from companies they recognise
+([clm-gap-uk-demand-economics-006]). UK trust in big technology firms&#39; handling of data is
+falling ([clm-economics-054]). In one survey 24% said they would never delegate
+([clm-payments-048]).</li>
+<li><strong>Errors.</strong> 27% of agent users say an agent bought something too expensive, and 22% had a
+purchase blocked ([clm-economics-024]). Shopping benchmarks remain below 50-65% success on harder
+tasks ([clm-academic-014], [clm-academic-015]). No browser agent is immune to prompt injection
+([clm-academic-060]).</li>
+<li><strong>Liability.</strong> No liability shift exists yet for agent transactions ([clm-payments-049]). Amex&#39;s
+agent purchase protection covers only certain US cards ([clm-gap-uk-agent-payments-law-034]).
+UK firms report uncertainty about liability and consent ([clm-regulation-032],
+[clm-regulation-029]).</li>
+<li><strong>Platform gatekeeping.</strong> Amazon blocks third-party agents while running its own buying agent on
+other merchants&#39; sites ([clm-global-west-007], [clm-community-017], [clm-community-024]).
+Booking.com does not authorise AI assistants to book ([clm-gap-blocking-census-023]). In a census,
+14 of 45 large UK sites refused or challenged a single honestly identified request
+([clm-gap-blocking-census-011]). Ecommerce and smartphones did not face a gatekeeper deciding
+whether the shopper&#39;s tool could enter the shop.</li>
+<li><strong>Payments rules.</strong> UK strong customer authentication is unchanged
+([clm-gap-uk-agent-payments-law-001]). The Treasury response and FCA rules are scheduled for
+2027-28 ([clm-gap-uk-agent-payments-law-003]). Commercial variable recurring payments do not yet
+cover e-commerce ([clm-gap-uk-agent-payments-law-017], [clm-gap-uk-agent-payments-law-018]).</li>
+<li><strong>Regulation of the contract itself.</strong> Under the Consumer Contracts Regulations, the consumer
+must explicitly acknowledge the obligation to pay ([clm-gap-uk-agent-payments-law-046]). The EU&#39;s
+Digital Fairness Act proposal would let consumers choose which contracts an agent may conclude
+without confirmation ([clm-regulation-047]).</li>
+<li><strong>UK availability lag.</strong> Most agentic features launch in the US first ([clm-ai-platforms-065],
+[clm-gap-uk-smb-channels-010]).</li>
+</ul>
+<h4 id="reasons-it-may-be-faster">Reasons it may be faster<a class="anchor" href="#reasons-it-may-be-faster" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>No new device or network.</strong> Agents use existing websites, card rails and accounts
+([clm-economics-002], opinion; [clm-payments-051], [clm-payments-023]). Smartphones needed
+hardware and 4G.</li>
+<li><strong>Defaults favour exposure.</strong> Shopify turns ChatGPT discovery and checkout on by default for
+eligible stores ([clm-gap-uk-smb-channels-002], [clm-ai-platforms-009]). Cloudflare&#39;s default for
+new domains is to allow agents ([clm-gap-blocking-census-037]). Akamai reports that its commerce
+customers mostly only monitor AI bots ([clm-gap-blocking-census-041]).</li>
+<li><strong>The base is already large.</strong> UK AI tool use has passed half of adults ([clm-economics-044]).
+40% of UK adults say they would let an agent handle routine purchases up to about £200
+([clm-gap-uk-demand-economics-001], company-sponsored poll).</li>
+<li><strong>Incumbents are pushing it.</strong> Amazon&#39;s Alexa for Shopping is free to signed-in UK customers
+([clm-ai-platforms-060]), and Amazon says Rufus helped over 300 million customers in 2025
+([clm-global-west-010]). Price-drop auto-buy in Alexa+ and Rufus already completes orders with the default address
+and card ([clm-gap-shopping-experiences-062]).</li>
+<li><strong>The legal barrier fell in one US case.</strong> The Ninth Circuit held that the user, not the agent&#39;s
+maker, accessed Amazon ([clm-ai-platforms-057]).</li>
+</ul>
+<h3 id="5-the-scenarios">5. The scenarios<a class="anchor" href="#5-the-scenarios" aria-label="Link to this section">#</a></h3>
+<h4 id="method">Method<a class="anchor" href="#method" aria-label="Link to this section">#</a></h4>
+<p>For each metric and region: <strong>2026 base range + (yearly change in points x years since 2026)</strong>.
+The low end uses the low base and low rate. The high end uses the high base and high rate. Caps
+apply where a source gives a ceiling. Each end is rounded outward by its own size: to 5 points at 10%
+or more, to 1 point from 2% to 10%, and to 0.5 points below that. Rounding outward widens a range
+and never narrows it. The full arithmetic for every cell is in <code>scenarios.json</code> (<code>arithmetic</code> field).</p>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Story</th>
+<th>Rate for (a)</th>
+<th>Rate for (b)</th>
+<th>Rule for (c)</th>
+<th>Analogue</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Conservative</strong></td>
+<td>AI is a research aid. Trust and payment reluctance persist. Google keeps most starts. Agent buying stays with repeat items inside incumbents&#39; own assistants.</td>
+<td>+1 to +2 points/yr</td>
+<td>+0.5 to +1.5 points/yr</td>
+<td>+0.1 to +0.5 points/yr (UK); +0.2 to +0.6 (global)</td>
+<td>UK online share before 2020 (1.3/yr); Salesforce flat 20-22%; voice commerce</td>
+</tr>
+<tr>
+<td><strong>Moderate</strong></td>
+<td>Assistants become a normal first step. Retailers&#39; own agents carry much of the volume. UK payment rules settle in 2027-28.</td>
+<td>+3 to +5 points/yr</td>
+<td>+2 to +4 points/yr</td>
+<td>2027 anchor of 0.5-2%, then +1 to +2 points/yr (UK); +1.5 to +2.5 (global)</td>
+<td>mobile share of US transactions (about 3/yr)</td>
+</tr>
+<tr>
+<td><strong>Accelerated</strong></td>
+<td>Adoption at smartphone pace. Payments, identity and liability are resolved. Large platforms open to third-party agents. UK checkout routes open by default.</td>
+<td>+6 to +8 points/yr</td>
+<td>+5 to +7 points/yr</td>
+<td>2027 anchor of 1-3%, then +3 to +5 points/yr (UK); +4 to +6 (global)</td>
+<td>UK smartphone take-up (about 7/yr)</td>
+</tr>
+</tbody></table>
+<p><strong>The 2027 anchors for (c).</strong> Forrester predicts that in 2027 one in 20 US and UK consumers will
+replace traditional shopping with conversations, moving commoditised repeat purchases to agents
+([clm-economics-021]). The project assumes, without a source, that those consumers put 10-40% of
+their online spend through agents in the moderate case and 20-60% in the accelerated case. The
+forecast is therefore an input to (c), not only a cross-check:</p>
+<ul>
+<li>5% x 10-40% = <strong>0.5-2%</strong></li>
+<li>5% x 20-60% = <strong>1-3%</strong></li>
+</ul>
+<p><strong>Caps.</strong></p>
+<ul>
+<li>(a) is capped at 55% to 2030, which is BCG&#39;s &quot;agent-assisted&quot; potential ([clm-economics-010]).</li>
+<li>(a) and (b) are capped at 75% in 2035, which is the share of UK online adults who read AI search
+summaries at least sometimes ([clm-economics-044]).</li>
+<li>(c) is capped at 20% in 2030, which is Morgan Stanley&#39;s US bull case. BCG gives 18% as the
+autonomous potential ([clm-economics-003], [clm-economics-010]).</li>
+</ul>
+<h4 id="a-influenced-or-executed-share-of-online-retail-value">(a) Influenced or executed, share of online retail value<a class="anchor" href="#a-influenced-or-executed-share-of-online-retail-value" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Scenario</th>
+<th>2027</th>
+<th>2030</th>
+<th>2035</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>UK</td>
+<td>Conservative</td>
+<td>6-20%</td>
+<td>9-25%</td>
+<td>10-35%</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Moderate</td>
+<td>8-20%</td>
+<td>15-35%</td>
+<td>30-60%</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Accelerated</td>
+<td>10-25%</td>
+<td>25-50%</td>
+<td>55-75% (cap)</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Conservative</td>
+<td>6-25%</td>
+<td>9-30%</td>
+<td>10-40%</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Moderate</td>
+<td>8-25%</td>
+<td>15-40%</td>
+<td>30-65%</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Accelerated</td>
+<td>10-30%</td>
+<td>25-55%</td>
+<td>55-75% (cap)</td>
+</tr>
+</tbody></table>
+<p>Example, UK moderate 2030: low 5% + 3 x 4 = 17%; high 15% + 5 x 4 = 35%; rounded outward to
+15-35%.</p>
+<h4 id="b-discovery-starts-in-an-ai-assistant-share-of-journeys">(b) Discovery starts in an AI assistant, share of journeys<a class="anchor" href="#b-discovery-starts-in-an-ai-assistant-share-of-journeys" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Scenario</th>
+<th>2027</th>
+<th>2030</th>
+<th>2035</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>UK</td>
+<td>Conservative</td>
+<td>5-20%</td>
+<td>7-25%</td>
+<td>9-30%</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Moderate</td>
+<td>7-20%</td>
+<td>10-35%</td>
+<td>20-55%</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Accelerated</td>
+<td>10-25%</td>
+<td>25-45%</td>
+<td>50-75% (cap)</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Conservative</td>
+<td>5-25%</td>
+<td>7-30%</td>
+<td>9-35%</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Moderate</td>
+<td>7-25%</td>
+<td>10-40%</td>
+<td>20-60%</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Accelerated</td>
+<td>10-30%</td>
+<td>25-50%</td>
+<td>50-75% (cap)</td>
+</tr>
+</tbody></table>
+<p>The conservative rate reflects Google&#39;s position. It still handles over 90% of UK searches
+([clm-economics-047]) and is the first stop for 57% of US shoppers ([clm-paper-additions-005]).
+It has also pulled AI answers back from purchase-intent queries before
+([clm-gap-uk-demand-economics-023]). One definitional risk matters here. If Google moves most
+searches into AI Mode, (b) rises by definition without any change in where people go. The tracking
+note asks for AI Mode to be reported separately.</p>
+<h4 id="c-agent-executed-share-of-online-retail-value">(c) Agent-executed, share of online retail value<a class="anchor" href="#c-agent-executed-share-of-online-retail-value" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Scenario</th>
+<th>2027</th>
+<th>2030</th>
+<th>2035</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>UK</td>
+<td>Conservative</td>
+<td>0-1%</td>
+<td>0-3%</td>
+<td>0.5-5%</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Moderate</td>
+<td>0.5-2%</td>
+<td>3-8%</td>
+<td>8-20%</td>
+</tr>
+<tr>
+<td>UK</td>
+<td>Accelerated</td>
+<td>1-3%</td>
+<td>10-20%</td>
+<td>25-45%</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Conservative</td>
+<td>0-1.5%</td>
+<td>0.5-3%</td>
+<td>1.5-6%</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Moderate</td>
+<td>0.5-2%</td>
+<td>5-10%</td>
+<td>10-25%</td>
+</tr>
+<tr>
+<td>Global</td>
+<td>Accelerated</td>
+<td>1-3%</td>
+<td>10-20% (cap)</td>
+<td>30-55%</td>
+</tr>
+</tbody></table>
+<p>Example, UK moderate 2035: low 0.5% + 1 x 8 = 8.5%; high 2% + 2 x 8 = 18%; rounded outward to
+8-20%. Under the moderate case the UK reaches Morgan Stanley&#39;s US 2030 base case of 10% in the early
+to mid 2030s. The lag reflects later UK availability and the 2027-28 payments timetable.</p>
+<h4 id="sensitivity-checks-added-after-internal-review">Sensitivity checks (added after internal review)<a class="anchor" href="#sensitivity-checks-added-after-internal-review" aria-label="Link to this section">#</a></h4>
+<p>The central ranges depend on judgements that the paper&#39;s reviewers questioned. Three checks, using the
+same method and outward rounding:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>UK 2030 result</th>
+<th>Compare with</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>(a) with a 2026 base of 1-15% instead of 5-15%</td>
+<td>conservative 5-25%, moderate 10-35%, accelerated 25-50%</td>
+<td>9-25%, 15-35%, 25-50%</td>
+</tr>
+<tr>
+<td>(a) with a 1-15% base and spending-channel rates (0.3-3 points a year)</td>
+<td>2-30%</td>
+<td>as above</td>
+</tr>
+<tr>
+<td>(c) moderate, starting from the 2026 base (0-0.2%) with the moderate rate, no Forrester anchor</td>
+<td>4-9% (accelerated: 10-20%, unchanged)</td>
+<td>3-8%</td>
+</tr>
+</tbody></table>
+<p>Arithmetic: (a) conservative low 1 + 1 x 4 = 5, high 15 + 2 x 4 = 23, rounded to 25; moderate low 1 +
+3 x 4 = 13, rounded down to 10; accelerated low 1 + 6 x 4 = 25. Spending-channel rates: 1 + 0.3 x 4 =
+2.2, rounded to 2; 15 + 3 x 4 = 27, rounded to 30. (c) moderate: 0 + 1 x 4 = 4; 0.2 + 2 x 4 = 8.2,
+rounded up to 9.</p>
+<p><strong>Reading.</strong> The headline for (c) does not hinge on the Forrester anchor: without it the moderate
+case is slightly higher, because the rate runs for four years instead of three. It does hinge on growth
+rates that are themselves judgements. The low end of (a) is sensitive to the baseline: a base nearer
+the behavioural floor widens the 2030 range downwards by four or five points, and spending-channel
+rates widen it further.</p>
+<h4 id="what-the-three-metrics-show-together">What the three metrics show together<a class="anchor" href="#what-the-three-metrics-show-together" aria-label="Link to this section">#</a></h4>
+<p>In every scenario, (c) is a small fraction of (a). By 2030 AI shapes between about one in ten and
+one in two UK online purchases, depending on the scenario. Agents place between none and one in
+five. The commercial question for a business through 2030 is therefore mainly <strong>whether
+assistants find and describe it correctly</strong>, not whether an agent can complete its checkout. This
+supports the narrow form of the hypothesis (discovery visibility) much more than the broad form
+(agent transactability).</p>
+<h3 id="6-checks-against-published-forecasts">6. Checks against published forecasts<a class="anchor" href="#6-checks-against-published-forecasts" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Forecast</th>
+<th>Horizon</th>
+<th>Where it sits in these scenarios</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Morgan Stanley: agentic shoppers 10% (likely) to 20% (optimistic) of US e-commerce ([clm-economics-003])</td>
+<td>2030</td>
+<td>10%: top of global moderate (c). 20%: top of accelerated (c). If it is read as &quot;influenced&quot;, it sits inside conservative-to-moderate (a).</td>
+</tr>
+<tr>
+<td>BCG: 55% agent-assisted, 18% autonomous ([clm-economics-010])</td>
+<td>undated</td>
+<td>Used as caps, not as targets</td>
+</tr>
+<tr>
+<td>McKinsey: up to US$1tn &quot;orchestrated&quot; US B2C retail revenue ([clm-economics-001])</td>
+<td>2030</td>
+<td>A different unit; not converted</td>
+</tr>
+<tr>
+<td>Forrester: 1 in 20 US and UK consumers replace shopping with conversations ([clm-economics-021])</td>
+<td>2027</td>
+<td>Used as the 2027 anchor for (c)</td>
+</tr>
+<tr>
+<td>Gartner: 90% of B2B purchases agent-intermediated ([clm-economics-018])</td>
+<td>2028</td>
+<td>B2B; not modelled</td>
+</tr>
+</tbody></table>
+<p><strong>Why vendor forecasts are not the central case.</strong> Forecasts still enter the scenarios as anchors
+(Forrester for (c) in 2027) and caps (BCG, Morgan Stanley), but not as the central path. Three dated
+forecasts in the registry can be checked against outcomes, and only one measurably overshot:</p>
+<ul>
+<li>Salesforce forecast US$73bn of AI-influenced Cyber Week 2025 sales and later reported US$67bn
+([clm-economics-028]). This is the one measured shortfall.</li>
+<li>Gartner predicted a 25% fall in search volume &quot;by 2026&quot;. The year has not ended, and the registry
+holds referral-traffic data, not search volumes: Similarweb&#39;s figures show a fall of about 6.7% in
+search referrals to 1,000 domains in a year ([clm-economics-016], [clm-economics-017],
+[clm-economics-041]). No outcome near the forecast was found.</li>
+<li>OC&amp;C forecast that voice shopping would grow more than twentyfold by 2022. By 2020 Amazon&#39;s team
+had reportedly stopped setting voice-shopping targets, but no measured 2022 total was found, so the
+gap cannot be put into numbers ([clm-paper-additions-006], [clm-paper-additions-008]).</li>
+</ul>
+<p>Every 2030 forecast in the registry comes from a party with an interest in AI adoption, and none
+publishes a full model ([clm-economics-055]). Measured 2026 behaviour is far below what the 2030
+forecasts imply ([clm-economics-056]).</p>
+<h3 id="7-counter-scenarios-and-the-agent-rather-than-marketplace-question">7. Counter-scenarios and the &quot;agent rather than marketplace&quot; question<a class="anchor" href="#7-counter-scenarios-and-the-agent-rather-than-marketplace-question" aria-label="Link to this section">#</a></h3>
+<h4 id="7-1-do-consumers-choose-an-agent-rather-than-a-marketplace">7.1 Do consumers choose an agent rather than a marketplace?<a class="anchor" href="#7-1-do-consumers-choose-an-agent-rather-than-a-marketplace" aria-label="Link to this section">#</a></h4>
+<p>The strongest version of the hypothesis has the consumer&#39;s loyalty moving from a marketplace
+(Amazon, eBay) to a personal agent (ChatGPT, Gemini, Perplexity). The agent would then compare
+across all merchants, so a business that agents cannot read or buy from would lose out.</p>
+<p><strong>Evidence for:</strong></p>
+<ul>
+<li>Agents could pressure business models that profit from search friction and help competitively
+priced sellers reach more buyers ([clm-economics-008], opinion).</li>
+<li>Forrester predicted a third of retail marketplace projects would be abandoned as answer engines
+take traffic ([clm-economics-019]).</li>
+<li>The Ninth Circuit lowered the legal barrier to agents shopping on platforms with the user&#39;s
+permission ([clm-ai-platforms-057]).</li>
+<li>One user moved some purchases to agent-friendly shops after Amazon blocked their agent
+([clm-community-021], a single anecdote).</li>
+<li>Shopify exposes its merchants to several assistants by default ([clm-global-west-048]).</li>
+</ul>
+<p><strong>Evidence against:</strong></p>
+<ul>
+<li>In 2026 the marketplace is still the bigger starting point: 29% of US shoppers start on Amazon
+against 7% on ChatGPT ([clm-paper-additions-005]).</li>
+<li>Consumers trust retailers&#39; own agents about three times more than third-party ones
+([clm-economics-014]).</li>
+<li>Amazon is turning the marketplace into the agent. It blocks outside agents and runs Alexa for
+Shopping and Shop Direct, which lists products from over 400,000 outside merchants, tens of
+millions of them buyable through Buy for Me ([clm-global-west-007], [clm-global-west-004],
+[clm-ai-platforms-060]).</li>
+<li>An agent that is shut out of the biggest marketplace can give worse deals. Which?&#39;s Muse
+purchase at Currys cost about £15 more than Amazon, which blocks Muse
+([clm-gap-shopping-experiences-044], anecdote). That weakens the reason to choose the agent.</li>
+<li>In-assistant checkout has underperformed. Walmart reportedly saw conversion three times lower
+inside ChatGPT ([clm-protocols-022]), and Etsy described volumes as relatively low
+([clm-global-west-059]).</li>
+</ul>
+<p><strong>Assessment (low confidence).</strong> The 2026 evidence fits &quot;marketplaces become agents&quot; better than
+&quot;agents replace marketplaces&quot;. The deciding signals are Amazon&#39;s next step (keep blocking or open
+to identified agents, [clm-community-018]) and whether AI-assistant starts overtake marketplace
+starts in repeated surveys. Both are in <a href="../predictions/#doc-tracking"><code>tracking.md</code></a>.</p>
+<h4 id="7-2-counter-scenario-agents-captured-by-incumbent-platforms">7.2 Counter-scenario: agents captured by incumbent platforms<a class="anchor" href="#7-2-counter-scenario-agents-captured-by-incumbent-platforms" aria-label="Link to this section">#</a></h4>
+<p><strong>Story.</strong> Volumes follow roughly the moderate path. Most influence and execution, however, happens
+inside assistants owned by incumbents: Amazon&#39;s Alexa for Shopping, Google&#39;s AI Mode and Gemini,
+Walmart&#39;s Sparky and retailers&#39; own agents. Independent agents reach only merchants who opt in
+through Shopify, Stripe or card-network programmes.</p>
+<p><strong>Evidence for:</strong></p>
+<ul>
+<li>Amazon blocks outside agents while running its own ([clm-global-west-007]).</li>
+<li>Google AI Mode cites google.com in 70% of restaurant answers ([clm-gap-uk-demand-economics-022]).</li>
+<li>Google&#39;s checkout protocol uses a waitlist and approved merchants ([clm-protocols-031]).</li>
+<li>Retailers&#39; own agents are trusted more ([clm-economics-014]).</li>
+<li>UK retail media grew 32% in a year ([clm-economics-052]).</li>
+<li>Walmart&#39;s own agent, Sparky, is scaling ([clm-gap-weak-west-companies-047]).</li>
+</ul>
+<p><strong>Evidence against:</strong></p>
+<ul>
+<li>The EU requires Google to give rival assistants equal access to Android features
+([clm-regulation-052]).</li>
+<li>The CMA&#39;s strategic market status designation covers Google&#39;s AI Overviews and AI Mode
+([clm-economics-047]).</li>
+<li>Shopify&#39;s default channels include several assistants ([clm-global-west-048]).</li>
+<li>US case law currently favours user-directed agents ([clm-ai-platforms-057]).</li>
+</ul>
+<p><strong>Consequence for the hypothesis.</strong> In this world &quot;invisible&quot; means &quot;absent from the incumbents&#39;
+catalogues and listings&quot;, not &quot;closed to agents&quot;. For a UK micro business, the route in is
+marketplace and booking-platform listings, at those platforms&#39; existing commissions: for example
+20% on Fresha, 35% plus VAT on Treatwell and 30% on Booksy Boost for a new client
+([clm-gap-uk-smb-channels-037], [clm-gap-uk-smb-channels-041], [clm-gap-uk-smb-channels-043]).
+Building its own agent interface would change little.</p>
+<p><strong>Numbers.</strong> The same totals as the moderate case for (a) to (c). This counter-scenario changes who
+captures the volume, not how much of it there is, and the registry has no data on how the volume
+would split between platforms.</p>
+<h4 id="7-3-counter-scenario-agentic-commerce-stalls-as-voice-commerce-did">7.3 Counter-scenario: agentic commerce stalls, as voice commerce did<a class="anchor" href="#7-3-counter-scenario-agentic-commerce-stalls-as-voice-commerce-did" aria-label="Link to this section">#</a></h4>
+<p><strong>Story.</strong> Discovery through AI keeps its 2026 level. Delegated buying repeats voice shopping: a
+small, mostly one-off behaviour that stays under 1% of online spend.</p>
+<p><strong>The voice precedent.</strong></p>
+<ul>
+<li>In March 2018 OC&amp;C forecast US voice shopping would grow from US$1.8bn in 2017 (under 1% of
+online spending) to about US$40bn by 2022, with the UK growing from US$200m to US$5bn
+([clm-paper-additions-006]).</li>
+<li>In August 2018 The Information reported that about 2% of Alexa device owners had bought by voice
+that year and about 90% of those did not do it again. Amazon disputed the figures
+([clm-paper-additions-007]).</li>
+<li>By 2020 the Alexa team had reportedly stopped setting voice-shopping targets
+([clm-gap-uk-demand-economics-046]). The devices unit was reported to be on course to lose US$10bn
+in 2022 ([clm-gap-uk-demand-economics-047]).</li>
+<li>No measured 2022 total was found, so the size of the miss cannot be stated
+([clm-paper-additions-008]).</li>
+</ul>
+<p><strong>Evidence that agents are following the same path:</strong></p>
+<ul>
+<li>ChatGPT&#39;s Instant Checkout was scaled back within six months ([clm-ai-platforms-005],
+[clm-protocols-021]).</li>
+<li>Salesforce&#39;s &quot;influenced&quot; share was flat across 2025-26 ([clm-economics-029]).</li>
+<li>Duplex made about a million bookings in two years ([clm-gap-uk-demand-economics-045]).</li>
+<li>Most hands-on tests ended with a human finishing the purchase
+([clm-gap-shopping-experiences-077]).</li>
+<li>Payment reluctance is high ([clm-economics-023]).</li>
+</ul>
+<p><strong>Evidence that agents differ from voice:</strong></p>
+<ul>
+<li>One plausible reason voice stalled (the project&#39;s reading, not a sourced finding) is that
+shoppers could not see what they were buying. Chat and browser agents show products on a screen.</li>
+<li>Discovery through AI is already measurable, which it never was for voice: 7-19% of US shoppers
+start with AI ([clm-paper-additions-004], [clm-paper-additions-005]), and AI-referred visits
+convert better ([clm-economics-032]).</li>
+<li>Payment networks, Shopify and Stripe are building agent checkout into existing rails
+([clm-payments-051], [clm-ai-platforms-009]). Nobody did that for voice.</li>
+</ul>
+<p><strong>Numbers (in <code>scenarios.json</code> as <code>counter-stall</code>).</strong> UK (a) is held at 5-15% through 2035. UK (c)
+stays under 1%. A stall is more plausible for (c) than for (a) or (b).</p>
+<h3 id="8-impacts-on-twelve-areas">8. Impacts on twelve areas<a class="anchor" href="#8-impacts-on-twelve-areas" aria-label="Link to this section">#</a></h3>
+<p>Each area gives the likely direction under the moderate scenario, the evidence for and against,
+and a confidence level. &quot;Confidence&quot; refers to the direction, not the size.</p>
+<h4 id="8-1-search-traffic-to-websites">8.1 Search traffic to websites<a class="anchor" href="#8-1-search-traffic-to-websites" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> fewer clicks from search to informational pages. Local and transactional queries
+are hit later and less.</li>
+<li><strong>For:</strong><ul>
+<li>Users clicked 8% of the time with an AI summary against 15% without ([clm-economics-034]).</li>
+<li>Position-one click-through fell 34.5%, then 58%, where an AI Overview appeared
+([clm-economics-037], [clm-economics-038]).</li>
+<li>Organic click-through on informational queries fell 65% ([clm-economics-039]).</li>
+<li>Search referrals to 1,000 domains fell 6.7% ([clm-economics-041]).</li>
+<li>In US data used as a UK proxy, Google clicks fell 26% after users started using ChatGPT
+([clm-economics-043]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>Google says aggregate clicks are stable, though this is disputed ([clm-economics-036]).</li>
+<li>Gartner&#39;s 25% search-drop forecast failed ([clm-economics-016]).</li>
+<li>Google still handles about 3bn UK searches a month and over 90% share ([clm-economics-042],
+[clm-economics-047]).</li>
+<li>AI Overviews appear on only 14-17% of local-intent keywords, against 93-99% for the map pack
+([clm-gap-uk-demand-economics-019]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> high for informational queries; low for local and transactional queries.</li>
+</ul>
+<h4 id="8-2-advertising">8.2 Advertising<a class="anchor" href="#8-2-advertising" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> search advertising becomes less efficient, and spend moves towards retail media
+and platform-owned assistants.</li>
+<li><strong>For:</strong><ul>
+<li>Paid click-through fell 78% on AI Overview queries ([clm-economics-039]).</li>
+<li>Morgan Stanley sees retail media at greater risk than retail transactions ([clm-economics-007],
+opinion).</li>
+<li>In experiments, agents penalise &quot;sponsored&quot; tags ([clm-academic-027]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>The UK digital ad market grew 10% in 2025 and 13% in H1 2026, with retail media up 32%
+([clm-economics-052]).</li>
+<li>65% of retail media spend is still on retailers&#39; own sites ([clm-economics-014]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> medium on search-ad efficiency; low on any fall in total ad spend.</li>
+</ul>
+<h4 id="8-3-affiliate-marketing">8.3 Affiliate marketing<a class="anchor" href="#8-3-affiliate-marketing" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> pressure on comparison and review publishers. Affiliate feeds may become a supply
+of data to agents.</li>
+<li><strong>For:</strong><ul>
+<li>Affiliates drove 20.4% of US holiday online revenue ([clm-economics-051]), largely through
+informational content of the kind most exposed to zero-click answers.</li>
+<li>Zero-click news searches rose to about 69% ([clm-economics-040]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>No measured decline in affiliate revenue was found in the registry.</li>
+<li>AliExpress already exposes product, price and promotion data through affiliate APIs
+([clm-gap-weak-asia-companies-017]). Affiliate infrastructure could feed agents rather than
+lose to them.</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> low. This is an evidence gap.</li>
+</ul>
+<h4 id="8-4-customer-acquisition-cost-cac">8.4 Customer acquisition cost (CAC)<a class="anchor" href="#8-4-customer-acquisition-cost-cac" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> unclear. CAC may fall for businesses that agents favour and rise for the rest.</li>
+<li><strong>For lower CAC:</strong><ul>
+<li>AI-referred visits convert 68% better, by Adobe&#39;s account; reports differ on the comparison base
+([clm-economics-032]).</li>
+<li>Shopify charges no AI-channel fee ([clm-gap-uk-smb-channels-004]).</li>
+<li>Fresha presents agent bookings as a new acquisition channel ([clm-gap-uk-smb-channels-035]).</li>
+</ul>
+</li>
+<li><strong>For higher CAC:</strong><ul>
+<li>Agents concentrate demand on a few products ([clm-academic-025]).</li>
+<li>Agents favour the first proposal they receive ([clm-academic-022]).</li>
+<li>Brand names alone reorder recommendations ([clm-academic-041]).</li>
+<li>Platforms charge 20-35% commission on new clients ([clm-gap-uk-smb-channels-037],
+[clm-gap-uk-smb-channels-041], [clm-gap-uk-smb-channels-043]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> low. No CAC measurement for AI channels is in the registry.</li>
+</ul>
+<h4 id="8-5-marketplace-competition">8.5 Marketplace competition<a class="anchor" href="#8-5-marketplace-competition" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> marketplaces compete by becoming agents and by restricting outside agents (see
+7.1).</li>
+<li><strong>For change:</strong><ul>
+<li>The Ninth Circuit decision ([clm-ai-platforms-057]).</li>
+<li>Forrester&#39;s prediction on abandoned marketplace projects ([clm-economics-019]).</li>
+<li>Shopify&#39;s multi-assistant defaults ([clm-global-west-048]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>Amazon&#39;s blocking and own agents ([clm-global-west-007]).</li>
+<li>Higher trust in on-site agents ([clm-economics-014]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> low to medium.</li>
+</ul>
+<h4 id="8-6-brand-loyalty">8.6 Brand loyalty<a class="anchor" href="#8-6-brand-loyalty" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> mixed. Loyalty weakens in commodity categories and strengthens for brands that
+models already know.</li>
+<li><strong>For erosion:</strong><ul>
+<li>25% of UK AI shoppers say assistants often introduce new brands ([clm-economics-026]).</li>
+<li>Simple changes to product descriptions shifted market share ([clm-academic-027]).</li>
+<li>Model updates reshuffle shares ([clm-academic-025]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>Brand names alone reorder ChatGPT&#39;s rankings ([clm-academic-041]).</li>
+<li>Which pages the engine retrieves explains far more than page properties: 32% against 2.8%
+([clm-academic-040]).</li>
+<li>62% of UK online adults buy only from companies they recognise
+([clm-gap-uk-demand-economics-006]).</li>
+<li>Familiarity is a top condition for letting an agent buy ([clm-economics-011]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> low to medium.</li>
+</ul>
+<h4 id="8-7-price-transparency">8.7 Price transparency<a class="anchor" href="#8-7-price-transparency" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> more comparison in principle, limited by blocking, bias and fees.</li>
+<li><strong>For:</strong><ul>
+<li>Agents can pressure profits that depend on search friction ([clm-economics-008]).</li>
+<li>Price cues rarely misled shopping models when information was free to obtain
+([clm-academic-029]).</li>
+<li>Price-drop auto-buy exists ([clm-gap-shopping-experiences-062]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>Blocked agents miss the cheapest offer ([clm-gap-shopping-experiences-044]).</li>
+<li>When information costs effort to obtain, agents skip attributes ([clm-academic-029]).</li>
+<li>First-proposal bias ([clm-academic-022]).</li>
+<li>Users worry that merchant fees steer recommendations ([clm-community-065], anecdote).</li>
+<li>27% of agent users report an agent overpaying ([clm-economics-024]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> low to medium.</li>
+</ul>
+<h4 id="8-8-small-business-smb-competitiveness">8.8 Small business (SMB) competitiveness<a class="anchor" href="#8-8-small-business-smb-competitiveness" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> the risk lies in data quality and platform presence more than in agent interfaces.</li>
+<li><strong>For risk:</strong><ul>
+<li>In one BCC/VistaPrint survey (VistaPrint sells small-business marketing; fieldwork dates not
+given), only 9% of UK firms had acted on AI search, and 47% of the 35% that had checked (about 16%
+of all firms) reported problems, including wrong or missing information or competitors recommended
+ahead of them ([clm-gap-uk-demand-economics-037], [clm-gap-uk-demand-economics-038]).</li>
+<li>AI answers cite platforms more than businesses&#39; own sites ([clm-gap-uk-demand-economics-022]).</li>
+<li>UK-only sellers are excluded from in-chat checkout ([clm-gap-uk-smb-channels-059]).</li>
+<li>In French data, smaller firms gained more than larger ones from cloud software, but only
+where they already had ICT skills ([clm-paper-additions-001], [clm-paper-additions-002]; cloud
+rather than agents). A gain that depends on in-house skills may pass many micro businesses by.</li>
+</ul>
+</li>
+<li><strong>For opportunity:</strong><ul>
+<li>Agents may help competitively priced local sellers reach buyers ([clm-economics-008], opinion).</li>
+<li>Intermediaries expose micro businesses without effort on their part
+([clm-gap-uk-smb-channels-002]; [clm-gap-uk-smb-channels-060], hypothesis).</li>
+<li>Google says no special files are needed ([clm-uk-smb-017]).</li>
+<li>78% of UK businesses said they had a website in DSIT&#39;s 2025-26 survey, against 68% in its
+2023-24 survey, on different samples ([clm-uk-smb-008], [clm-paper-additions-009]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> medium that correct data in listings and feeds matters; low on the net effect.</li>
+</ul>
+<h4 id="8-9-conversion-rates">8.9 Conversion rates<a class="anchor" href="#8-9-conversion-rates" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> AI-referred visits convert better. Checkout inside the assistant has so far
+converted worse.</li>
+<li><strong>For:</strong><ul>
+<li>AI-referred visits converted 68% better in 2026 (38% in 2025), with 126% more revenue per visit
+([clm-economics-032], vendor data; reports differ on whether the comparison is with non-AI visits
+or with a year earlier).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>Walmart reportedly saw conversion three times lower inside ChatGPT ([clm-protocols-022]).</li>
+<li>Agent errors and blocks are common ([clm-economics-024]).</li>
+<li>The uplift may be a selection effect: AI visitors arrive with high intent.</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> medium for click-outs (vendor data); low for in-assistant checkout.</li>
+</ul>
+<h4 id="8-10-website-interfaces">8.10 Website interfaces<a class="anchor" href="#8-10-website-interfaces" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> machine-readable catalogues and checkout profiles spread through platforms.
+Bespoke agent files matter little.</li>
+<li><strong>For:</strong><ul>
+<li>21 of 22 sampled UK Shopify stores already serve a UCP profile ([clm-gap-blocking-census-017]).</li>
+<li>Shopify&#39;s robots.txt now sets terms for agents rather than banning them
+([clm-gap-blocking-census-015]).</li>
+<li>Wix ships a per-site MCP server ([clm-uk-smb-041]).</li>
+<li>WebMCP is in a Chrome origin trial ([clm-protocols-081]).</li>
+<li>The EU proposal provides for machine-readable pre-contract information
+([clm-regulation-050]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>97% of llms.txt files received no requests ([clm-protocols-065]).</li>
+<li>WebMCP is a draft, not a standard ([clm-protocols-073]).</li>
+<li>Google says no AI files are needed ([clm-uk-smb-017]).</li>
+<li>Browser agents read ordinary pages, if less accurately ([clm-gap-uk-smb-channels-028]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> medium.</li>
+</ul>
+<h4 id="8-11-business-software">8.11 Business software<a class="anchor" href="#8-11-business-software" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> commerce and booking platforms add agent channels. Businesses&#39; own agentic use
+stays rare for years.</li>
+<li><strong>For:</strong><ul>
+<li>UK business AI use rose from 9% to 30% (ONS) ([clm-gap-uk-demand-economics-028]).</li>
+<li>Shopify opened its catalogue to brands not using Shopify for their store
+([clm-global-west-047]).</li>
+<li>Forrester predicts agents play a role in 75% of B2B purchase decisions ([clm-economics-022]).</li>
+<li>Gartner predicts 90% of B2B buying will be agent-intermediated ([clm-economics-018]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>Agentic AI is used by about 1% of UK firms ([clm-gap-uk-demand-economics-032]). In BCC&#39;s
+survey only 3% use platforms that &quot;decide and execute&quot; ([clm-gap-uk-demand-economics-035]).</li>
+<li>77% of adopters have seen no revenue change ([clm-gap-uk-demand-economics-033]).</li>
+<li>Adoption estimates vary threefold between sources ([clm-gap-uk-demand-economics-039]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> high that platforms add channels; low on the benefit to small businesses.</li>
+</ul>
+<h4 id="8-12-payment-infrastructure">8.12 Payment infrastructure<a class="anchor" href="#8-12-payment-infrastructure" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Direction:</strong> agent payments ride existing card and processor rails. The open issues are
+authentication and liability rules.</li>
+<li><strong>For:</strong><ul>
+<li>Seven UK issuers have completed live agent transactions in Visa&#39;s pilot
+([clm-gap-uk-agent-payments-law-025]).</li>
+<li>Merchants can accept agent payments through their existing card acceptance ([clm-payments-051]).</li>
+<li>Stripe routes network agent tokens ([clm-payments-023]).</li>
+<li>A Visa B2B agent-payment pilot is live ([clm-protocols-044]).</li>
+<li>UK reform is scheduled ([clm-gap-uk-agent-payments-law-003], [clm-regulation-030]).</li>
+</ul>
+</li>
+<li><strong>Against:</strong><ul>
+<li>Visa and Mastercard have disclosed no volumes ([clm-payments-011]).</li>
+<li>Liability is unresolved ([clm-payments-049]).</li>
+<li>Strong customer authentication is unchanged ([clm-gap-uk-agent-payments-law-001]).</li>
+<li>Agent purchase protection is US-only ([clm-gap-uk-agent-payments-law-034]).</li>
+</ul>
+</li>
+<li><strong>Confidence:</strong> high that the rails exist in pilot; low on volumes.</li>
+</ul>
+<h3 id="9-confidence-and-limits">9. Confidence and limits<a class="anchor" href="#9-confidence-and-limits" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Medium confidence:</strong> the 2026 baselines for (a) and (b), as ranges. Several independent kinds
+of evidence (traffic, surveys, vendor data) bound them, but the surveys are US-weighted and most
+are vendor-run.</li>
+<li><strong>Low confidence:</strong><ul>
+<li>Every 2030 and 2035 cell.</li>
+<li>The 2026 baseline for (c), which rests on an unsourced spend-share assumption.</li>
+<li>All &quot;global&quot; figures, which are anchored on US data.</li>
+</ul>
+</li>
+<li><strong>Assumptions with no source.</strong> These are marked in <code>scenarios.json</code> and should be replaced
+first when data arrive:<ul>
+<li>The 1-5% share of spend delegated by consumers who have used an agent to buy.</li>
+<li>The 10-40% and 20-60% delegated shares used for the 2027 anchors.</li>
+<li>Mobile commerce starting near zero in 2007.</li>
+<li>The use of US-to-UK ratios from one Salesforce question.</li>
+</ul>
+</li>
+<li><strong>Structural risk.</strong> All three metrics depend on definitions that vendors and platforms change.
+An AI Mode default in Google Search would inflate (b), and a broad &quot;AI-influenced&quot; definition
+inflates (a). <a href="../predictions/#doc-tracking"><code>tracking.md</code></a> sets out how to keep the definitions fixed.</li>
+<li><strong>What would most improve these scenarios:</strong> a UK, independent, repeated measurement of where
+shopping journeys start and of agent-placed orders. No such series exists as of 30 November 2026
+([clm-gap-uk-demand-economics-005], [clm-gap-uk-demand-economics-011]).</li>
+</ul>
+</section><section id="doc-tracking"><h2 id="tracking-the-scenarios">Tracking the scenarios<a class="anchor" href="#tracking-the-scenarios" aria-label="Link to this section">#</a></h2>
+<p><em>As of 30 November 2026. Companion to <a href="../predictions/#doc-scenarios"><code>scenarios.md</code></a> and <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/predictions/scenarios.json"><code>scenarios.json</code></a>.</em></p>
+<p>The scenarios are only useful if they are scored. This note sets out what to measure, where to get
+it, when, and what result would move the UK from one scenario to another. A check that cannot
+be made from a public source is recorded as &quot;not measured&quot;. It is not filled in by inference.</p>
+<h3 id="annual-procedure-each-december-after-the-black-friday-and-cyber-week-data">Annual procedure (each December, after the Black Friday and Cyber Week data)<a class="anchor" href="#annual-procedure-each-december-after-the-black-friday-and-cyber-week-data" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><strong>Collect.</strong> For each indicator below, fetch the latest release, add it to the evidence
+registry as a claim with its source (AGENTS.md section 3.1), and run <code>npm run validate</code>.</li>
+<li><strong>Place.</strong> For each metric, region and scenario row in <code>scenarios.json</code> for the coming
+checkpoint year, record which scenario range the observed value or proxy falls in. A value in
+none of them is a miss, and the miss is reported.</li>
+<li><strong>Score dated third-party forecasts</strong> (table at the end). Record &quot;met&quot;, &quot;missed (overshot)&quot;,
+&quot;missed (undershot)&quot; or &quot;not checkable&quot;, with the claim id of the outcome.</li>
+<li><strong>Revise in the open.</strong> Do not overwrite a previous range. Add a new <code>as_of</code> version of
+<code>scenarios.json</code>, explain each change in <code>scenarios.md</code>, and log it in <code>CHANGELOG.md</code>. Replace
+the unsourced assumptions listed in <code>scenarios.md</code> section 9 first, as soon as data exist.</li>
+<li><strong>Keep definitions fixed.</strong> If a source changes its definition (for example, what &quot;AI-influenced&quot;
+covers, or whether Google AI Mode counts as search), record the series break. Do not splice the
+two series together.</li>
+</ol>
+<h3 id="metric-a-influenced-or-executed-share-of-online-retail">Metric (a): influenced or executed share of online retail<a class="anchor" href="#metric-a-influenced-or-executed-share-of-online-retail" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Source</th>
+<th>Cadence</th>
+<th>Registry baseline</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>AI-&quot;influenced&quot; share of Cyber Week orders (global)</td>
+<td>Salesforce Shopping Index holiday results</td>
+<td>Annual, December</td>
+<td>20% (2025), 21% forecast (2026): [clm-economics-027], [clm-economics-029]</td>
+<td>Vendor definition, broad. Track the trend, not the level. Two years flat point to conservative or stall.</td>
+</tr>
+<tr>
+<td>AI-referred share of retail visits, and its conversion premium</td>
+<td>Adobe Analytics holiday report; Bain/Similarweb</td>
+<td>Annual</td>
+<td>under 1% of visits; converts 68% better: [clm-economics-013], [clm-economics-032]</td>
+<td>Gives the floor for (a). A share above 3% of retail visits would point to moderate or accelerated.</td>
+</tr>
+<tr>
+<td>UK AI referral share for retail and local services</td>
+<td>No public retail series found; Ofcom Online Nation if it adds one</td>
+<td>Annual</td>
+<td>not measured; the only UK sector figure is finance, about 0.03% of visits ([clm-gap-uk-demand-economics-016])</td>
+<td>The main UK gap. A first-party measurement with referrer and &quot;direct&quot; caveats would fill it.</td>
+</tr>
+<tr>
+<td>UK AI shoppers introduced to new brands</td>
+<td>Salesforce consumer survey, UK cut</td>
+<td>Annual</td>
+<td>25% UK against 31% US: [clm-economics-026]</td>
+<td>Drives the UK/US ratio used in the baselines.</td>
+</tr>
+<tr>
+<td>UK online share of retail</td>
+<td>ONS series J4MC</td>
+<td>Monthly</td>
+<td>27.5% (2025), 27.5-29.3% (Jan-Oct 2026): [clm-gap-uk-demand-economics-025], [clm-gap-uk-demand-economics-026]</td>
+<td>Context. A break above about 30% outside November would suggest agents are adding online spending, not only moving it.</td>
+</tr>
+</tbody></table>
+<h3 id="metric-b-discovery-starts-in-an-ai-assistant">Metric (b): discovery starts in an AI assistant<a class="anchor" href="#metric-b-discovery-starts-in-an-ai-assistant" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Source</th>
+<th>Cadence</th>
+<th>Registry baseline</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Share of shoppers who begin product research with AI (US)</td>
+<td>PYMNTS Intelligence; Smarty Marketing or a similar repeated survey</td>
+<td>Annual</td>
+<td>19% (any AI, including Google AI features); 7.26% (ChatGPT first choice): [clm-paper-additions-004], [clm-paper-additions-005]</td>
+<td>Ask for Google AI Mode to be reported separately from stand-alone assistants. Assistants overtaking Amazon (29%) as first stop would point to accelerated and to the &quot;agent rather than marketplace&quot; path.</td>
+</tr>
+<tr>
+<td>UK AI-assistant visits against Google searches</td>
+<td>Ofcom Online Nation (Similarweb)</td>
+<td>Annual</td>
+<td>252m ChatGPT visits against about 3bn Google searches a month: [clm-gap-uk-demand-economics-012]</td>
+<td>The ratio feeds the UK proxy. Use a like-for-like unit if Ofcom publishes one.</td>
+</tr>
+<tr>
+<td>Shopping share of AI referrals (UK)</td>
+<td>Ofcom Online Nation referral chart</td>
+<td>Annual</td>
+<td>about 4.5% of ChatGPT&#39;s against 2.2% of Google&#39;s: [clm-gap-uk-demand-economics-013]</td>
+<td>Shopping weight in the UK proxy.</td>
+</tr>
+<tr>
+<td>UK adult AI tool use</td>
+<td>Ofcom Adults&#39; Media Use and Attitudes</td>
+<td>Annual</td>
+<td>54%: [clm-economics-044], method change [clm-gap-uk-demand-economics-007]</td>
+<td>Ceiling input for 2035 caps.</td>
+</tr>
+<tr>
+<td>AI for local recommendations</td>
+<td>BrightLocal Local Consumer Review Survey (US)</td>
+<td>Annual</td>
+<td>45%: [clm-gap-uk-demand-economics-024]</td>
+<td>US only; look for a UK equivalent.</td>
+</tr>
+<tr>
+<td>AI Overview coverage on local and commerce queries</td>
+<td>BrightEdge (US)</td>
+<td>Periodic</td>
+<td>14-17% local; about 9% commerce: [clm-gap-uk-demand-economics-019], [clm-gap-uk-demand-economics-023]</td>
+<td>Rising coverage on transactional queries would extend click losses to small businesses.</td>
+</tr>
+<tr>
+<td>CMA conduct requirements on Google search, including AI Overviews and AI Mode</td>
+<td>CMA</td>
+<td>On publication</td>
+<td>SMS designation 10 Oct 2025: [clm-economics-047]</td>
+<td>Could change how AI answers treat businesses&#39; own sites.</td>
+</tr>
+</tbody></table>
+<h3 id="metric-c-agent-executed-share-of-online-retail">Metric (c): agent-executed share of online retail<a class="anchor" href="#metric-c-agent-executed-share-of-online-retail" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Source</th>
+<th>Cadence</th>
+<th>Registry baseline</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Consumers who have had an agent buy for them; agent use at checkout</td>
+<td>Salesforce consumer survey (US, UK, CA, AU)</td>
+<td>Annual</td>
+<td>8%; 19% of agent users: [clm-economics-025]</td>
+<td>Above about 20% of consumers by 2027 would point to accelerated.</td>
+</tr>
+<tr>
+<td>Forrester&#39;s 2027 heavy-adopter share</td>
+<td>Forrester predictions and benchmark surveys</td>
+<td>2027-28</td>
+<td>1 in 20 US and UK consumers predicted: [clm-economics-021]</td>
+<td>Sets the 2027 anchor directly.</td>
+</tr>
+<tr>
+<td>Disclosed agent-transaction counts or values</td>
+<td>Visa, Mastercard, Amex, Stripe, PayPal results and announcements</td>
+<td>Quarterly</td>
+<td>none disclosed: [clm-payments-011]</td>
+<td>The first disclosed volumes become the base for (c).</td>
+</tr>
+<tr>
+<td>UK availability of in-assistant checkout</td>
+<td>OpenAI, Google, Microsoft, Perplexity, Shopify help centres</td>
+<td>Twice yearly</td>
+<td>none open to UK consumers or UK-only sellers: [clm-ai-platforms-065], [clm-gap-uk-smb-channels-059]</td>
+<td>A UK launch is a precondition for UK moderate.</td>
+</tr>
+<tr>
+<td>Amazon agent services in the UK</td>
+<td>Amazon announcements</td>
+<td>On publication</td>
+<td>Alexa for Shopping UK, 11 Nov 2026; no Buy for Me mentioned: [clm-ai-platforms-060]</td>
+<td>Buy for Me or auto-buy reaching the UK would lift (c) inside the incumbent-capture counter-scenario.</td>
+</tr>
+<tr>
+<td>UK payments law: Treasury response, FCA rules, statutory instrument on SCA and agents</td>
+<td>HM Treasury, FCA</td>
+<td>2026 Q4 to 2028</td>
+<td>scheduled: [clm-gap-uk-agent-payments-law-003]</td>
+<td>Delay beyond 2028 points to conservative for the UK.</td>
+</tr>
+<tr>
+<td>Commercial VRP for e-commerce</td>
+<td>UKPI</td>
+<td>On publication</td>
+<td>not yet e-commerce: [clm-gap-uk-agent-payments-law-018]</td>
+<td>An alternative rail for agent payments.</td>
+</tr>
+<tr>
+<td>Liability rules for agent errors</td>
+<td>EMVCo, card scheme rules, FCA</td>
+<td>On publication</td>
+<td>unresolved: [clm-payments-049]</td>
+<td>Resolution is an accelerated precondition.</td>
+</tr>
+<tr>
+<td>Platform access for third-party agents</td>
+<td>Amazon robots.txt and terms; Amazon v Perplexity on remand</td>
+<td>Twice yearly</td>
+<td>blocking in steps; injunction vacated: [clm-community-018], [clm-gap-blocking-census-031]</td>
+<td>Amazon opening to identified agents would weaken the incumbent-capture counter-scenario.</td>
+</tr>
+<tr>
+<td>This project&#39;s own transaction experiments</td>
+<td><code>benchmarks/</code></td>
+<td>Each run</td>
+<td>see benchmark summaries</td>
+<td>Success without a human stepping in is a supply-side check on (c).</td>
+</tr>
+</tbody></table>
+<h3 id="signals-that-would-move-the-uk-between-scenarios">Signals that would move the UK between scenarios<a class="anchor" href="#signals-that-would-move-the-uk-between-scenarios" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Towards accelerated</th>
+<th>Towards conservative or stall</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Disclosed agent-payment volumes growing quarter on quarter</td>
+<td>Networks still disclose no volumes by end-2027</td>
+</tr>
+<tr>
+<td>In-assistant checkout open to UK consumers and UK-only sellers</td>
+<td>UK still excluded by end-2027</td>
+</tr>
+<tr>
+<td>AI-assistant starts overtake marketplace starts in repeated surveys</td>
+<td>Salesforce &quot;influenced&quot; share stays at 20-22% for a third year</td>
+</tr>
+<tr>
+<td>Liability shift or agent purchase protection for UK cards</td>
+<td>FCA and Treasury agent rules slip beyond 2028</td>
+</tr>
+<tr>
+<td>Amazon opens to identified third-party agents</td>
+<td>More large UK sites block or challenge agents (14 of 45 in 2026: [clm-gap-blocking-census-011])</td>
+</tr>
+<tr>
+<td>ONS online share rises clearly above its 2022-26 level (26.6-27.5% a year; 27.5-29.3% a month in 2026)</td>
+<td>Repeated reports of agent errors and refunds; more consumers say they would never delegate (24%: [clm-payments-048])</td>
+</tr>
+</tbody></table>
+<h3 id="dated-third-party-forecasts-to-score">Dated third-party forecasts to score<a class="anchor" href="#dated-third-party-forecasts-to-score" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Forecast</th>
+<th>Claim</th>
+<th>Check due</th>
+<th>Outcome source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Salesforce: AI influences US$75.8bn (21%) of Cyber Week 2026</td>
+<td>[clm-economics-029]</td>
+<td>December 2026</td>
+<td>Salesforce results; compare with its 2025 shortfall ([clm-economics-028])</td>
+</tr>
+<tr>
+<td>Forrester: 1 in 20 US and UK consumers replace shopping with conversations</td>
+<td>[clm-economics-021]</td>
+<td>2027-28</td>
+<td>Forrester data; Salesforce agent-purchase share</td>
+</tr>
+<tr>
+<td>Forrester: a third of retail marketplace projects abandoned</td>
+<td>[clm-economics-019]</td>
+<td>2027</td>
+<td>Trade press and company announcements</td>
+</tr>
+<tr>
+<td>Gartner: 90% of B2B purchases agent-intermediated, over US$15tn</td>
+<td>[clm-economics-018]</td>
+<td>2028-29</td>
+<td>No independent measure exists; record &quot;not checkable&quot; unless one appears</td>
+</tr>
+<tr>
+<td>Morgan Stanley: agentic shoppers 10-20% of US e-commerce</td>
+<td>[clm-economics-003]</td>
+<td>2030-31</td>
+<td>US Census e-commerce plus agent-volume disclosures</td>
+</tr>
+<tr>
+<td>McKinsey: up to US$1tn orchestrated US B2C revenue</td>
+<td>[clm-economics-001]</td>
+<td>2030-31</td>
+<td>Probably not checkable, because the unit is undefined</td>
+</tr>
+<tr>
+<td>Not yet scorable in numbers</td>
+<td>Gartner search volume -25% by 2026 ([clm-economics-016]); OC&amp;C voice US$40bn by 2022 ([clm-paper-additions-006], [clm-paper-additions-008])</td>
+<td>Gartner: after 2026 ends; OC&amp;C: done</td>
+<td>No outcome near either forecast was found, but neither shortfall can be measured: 2026 has not ended and the registry holds referral traffic, not search volumes ([clm-economics-041]); no measured 2022 voice-commerce total was found. Only Salesforce&#39;s Cyber Week 2025 forecast is a measured overshoot ([clm-economics-028])</td>
+</tr>
+</tbody></table>
+<h3 id="what-would-count-as-evidence-against-the-whole-framework">What would count as evidence against the whole framework<a class="anchor" href="#what-would-count-as-evidence-against-the-whole-framework" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>(a) and (b) stay flat for two years while AI tool use keeps rising. That would mean people use
+assistants but not for shopping.</li>
+<li>(c) stays under 1% through 2030 even after UK checkout routes and payment rules are in place.
+That would be the voice-commerce pattern.</li>
+<li>Businesses absent from agent channels show no measurable loss against comparable businesses that
+are present. This is the direct test of &quot;invisible&quot;. No such study exists in the registry. It is
+the highest-value study this project could run.</li>
+</ul>
+</section></div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../data/index.json">Data (JSON)</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

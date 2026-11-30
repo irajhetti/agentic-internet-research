@@ -1,0 +1,107 @@
+{
+  "company": "J Sainsbury plc",
+  "slug": "sainsburys",
+  "domain": "sainsburys.co.uk",
+  "region": "UK",
+  "sector": "grocery-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "restricted-partnership",
+      "summary": "Since 24 Nov 2026 Meta’s Muse agent can browse Sainsbury’s products as a customer would under a direct partnership (company claim, untested). SmartLists (Oct 2026) is Sainsbury’s own in-app AI list builder, not third-party agent discovery. Product pages refused our automated fetches.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse",
+        "src-uk-retail-sainsburys-smartlists",
+        "src-uk-retail-obs-sainsburys-pdp"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "restricted-partnership",
+      "summary": "Sainsbury's worked directly with Meta so that Muse 'shops the Sainsbury's website and Tu.co.uk as a customer would'. This applies to one named agent; no general authorisation for other agents was found.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "public_api": {
+      "status": "unknown",
+      "summary": "Not examined: sainsburys.co.uk refused every automated request (HTTP 403), so the site could not be searched for developer documentation.",
+      "sources": [
+        "src-uk-retail-obs-sainsburys-pdp"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "No partner API documentation found; the Muse integration is described as the agent using the website, not an API.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "restricted-partnership",
+      "summary": "Sainsbury's says Muse sees the same products, prices and offers (Aldi Price Match, Nectar Prices) as a customer; company claim, not independently tested.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "The Muse announcement does not say how the agent is identified to Sainsbury's systems.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "restricted-partnership",
+      "summary": "Customers 'decide the access Muse gets' and can disconnect it at any time; the mechanism (credentials or tokens) is not described.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Muse can build the basket and orders go through Sainsbury's own checkout with the usual confirmation; customers can choose to see basket and total before ordering. Company claim only; not tested.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "Payment handling for agent orders is not described.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "Sainsbury's grocery site is first-party retail; the marketplace sits with Argos, which is being sold.",
+      "sources": [
+        "src-uk-retail-sainsburys-argos-sale"
+      ]
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "No agent-facing order tracking described; Muse orders are handled like any other order.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "Sainsbury's says its usual customer service handles problems with Muse orders; no agent-facing returns interface found.",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "robots.txt (archived May 2026) names no AI agents; the terms could not be read (HTTP 403). The Muse release sets out principles (customer control, final say on every order) but is not a general agent policy.",
+      "sources": [
+        "src-uk-retail-sainsburys-robots",
+        "src-uk-retail-obs-terms-blocked",
+        "src-uk-retail-sainsburys-muse"
+      ]
+    }
+  },
+  "notes": "First UK grocer found with a named third-party AI-agent partnership (Meta Muse, launched UK 24 Nov 2026). Microsoft partnership since May 2024. Nectar (24m+ members) feeds the Nectar360 Pollen retail media platform. Argos is being sold to Swift Partners (completion expected Feb 2027). sainsburys.co.uk returned HTTP 403 to all automated fetches."
+}

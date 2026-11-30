@@ -1,0 +1,108 @@
+{
+  "company": "Rakuten Group",
+  "slug": "rakuten",
+  "domain": "rakuten.co.jp",
+  "region": "JP",
+  "sector": "ecommerce-marketplace",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-found",
+      "summary": "No access for outside agents was found. The first-party Rakuten AI concierge in the Ichiba app (January 2026; Super SALE selection from June 2026, company claims) earns no credit under the first-party rule.",
+      "sources": [
+        "src-global-asia-rakuten-ichiba-ai-jan2026",
+        "src-gap-weak-asia-companies-rakuten-ichiba-ai-jan2026",
+        "src-gap-weak-asia-companies-rakuten-supersale-ai-jun2026"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "No programme authorising third-party agents was found. Membership terms ban external tools with unintended effects and excessive server load, done directly or through a third party, but say nothing about robots or AI.",
+      "sources": [
+        "src-global-asia-rakuten-member-terms",
+        "src-gap-weak-asia-companies-rakuten-member-terms"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "Rakuten Web Service documents public Ichiba APIs (item, genre, attribute, ranking, product search) for developers with an approved application ID; the live portal returned HTTP 503 and was read from an archive.",
+      "sources": [
+        "src-global-asia-rakuten-webservice",
+        "src-gap-weak-asia-companies-rws-docs-wayback",
+        "src-gap-weak-asia-companies-rws-live-503"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "The RMS Web Service for Ichiba merchants sits behind the merchant login; its scope could not be read.",
+      "sources": [
+        "src-gap-weak-asia-companies-rms-login"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "public-production",
+      "summary": "The Ichiba Item Search API (version 2026-04-01) returns item prices and an availability flag and can filter to in-stock items.",
+      "sources": [
+        "src-gap-weak-asia-companies-rws-itemsearch-wayback"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Nothing found.",
+      "sources": []
+    },
+    "delegated_authentication": {
+      "status": "unknown",
+      "summary": "Not established from sources fetched in this session.",
+      "sources": []
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "No checkout for outside agents was found. Rakuten Travel's own AI agent completes hotel (April 2026) and car-rental (November 2026) bookings for logged-in members (company claims); first-party, so no credit under the first-party rule.",
+      "sources": [
+        "src-global-asia-rakuten-ichiba-ai-jan2026",
+        "src-global-asia-rakuten-superagent-sep2026",
+        "src-gap-weak-asia-companies-rakuten-travel-booking-apr2026",
+        "src-gap-weak-asia-companies-rakuten-travel-car-nov2026",
+        "src-gap-weak-asia-companies-rakuten-ichiba-ai-jan2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "unknown",
+      "summary": "Not established from sources fetched in this session.",
+      "sources": []
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "Rakuten Rakuma offers sellers in-app AI listing suggestions from a photo (October 2025). A reported per-merchant AI store manager on Ichiba remains unverified (page 404, no archive).",
+      "sources": [
+        "src-global-asia-rakuten-superagent-sep2026",
+        "src-gap-weak-asia-companies-rakuma-ai-listing-oct2025",
+        "src-gap-weak-asia-companies-rakuten-superagent-404"
+      ]
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "Not examined: the merchant RMS documentation sits behind a login, and no buyer-side source on order tracking was read.",
+      "sources": [
+        "src-gap-weak-asia-companies-rms-login"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "No returns or refunds API or agent feature was found.",
+      "sources": []
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "Neither rakuten.co.jp nor rakuten.com robots.txt names any AI crawler or agent, so all fall under path-level wildcard rules; no agent policy page was found.",
+      "sources": [
+        "src-global-asia-robots-rakuten",
+        "src-gap-weak-asia-companies-robots-rakuten-jp",
+        "src-gap-weak-asia-companies-robots-rakuten-com"
+      ]
+    }
+  },
+  "notes": "Rakuten builds first-party agents (Ichiba concierge, Rakuten Travel booking agent) and keeps a public product API with price and stock, but publishes no rules for outside agents. The \"super agent\" and AI store-manager reports (clm-global-asia-048) remain unverified. Rakuten Card's AI agent is informational (src-global-asia-rakuten-card-agent-feb2026). A Rakuten Insight survey found 25.6% had used AI for shopping (src-gap-weak-asia-companies-rakuten-insight-survey-nov2026)."
+}

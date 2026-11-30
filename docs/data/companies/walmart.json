@@ -1,0 +1,124 @@
+{
+  "company": "Walmart Inc.",
+  "slug": "walmart",
+  "domain": "walmart.com",
+  "region": "US",
+  "sector": "general-merchandise-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "restricted-partnership",
+      "summary": "Discovery runs through partner surfaces: a Walmart app in ChatGPT and a Gemini experience announced in January 2026. robots.txt names no AI agents.",
+      "sources": [
+        "src-global-west-openai-product-discovery",
+        "src-global-west-walmart-google",
+        "src-global-west-walmart-robots",
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-sparky-2026"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "restricted-partnership",
+      "summary": "Terms (26 Oct 2026, Section 16.L) allow agents the customer has authorised that meet Walmart's Agentic Access Terms and registration requirements; other robots and agents are prohibited and their orders may be cancelled.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public shopper-facing product API was found on the developer portal.",
+      "sources": [
+        "src-global-west-walmart-developer"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Marketplace APIs serve sellers and approved Solution Providers. The MCP-based Walmart Agent Gateway opened as a beta for companies and developers in late 2026 and powers Meta's Muse.",
+      "sources": [
+        "src-global-west-walmart-developer",
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-mp-orders"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "restricted-partnership",
+      "summary": "Agents on the Agent Gateway (beta) get Walmart's search and prices, which Walmart says match what humans see. Sparky, its own agent, shows local store stock. No open price or stock API.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-muse",
+        "src-gap-weak-west-companies-walmart-sparky-2026"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "restricted-partnership",
+      "summary": "Terms require agents to identify themselves as agents, not conceal automation, register and meet technical requirements. Each authorised agent gets its own Agent Profile in the customer's account. The Agentic Access Terms text was not found.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-terms",
+        "src-gap-weak-west-companies-walmart-agent-gateway"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "restricted-partnership",
+      "summary": "Agent Profiles link an agent to a customer account through Walmart sign-in, with spending limits and revocation that invalidates tokens. Live with Meta's Muse from 24 Nov 2026; the ChatGPT app also supports account linking (company claims).",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-terms",
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-muse",
+        "src-global-west-openai-product-discovery"
+      ]
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Meta's Muse completes Walmart purchases in conversation through the Agent Gateway (24 Nov 2026), and the ChatGPT app supports Walmart payments. Walmart lists a Gemini integration, but live checkout there was not confirmed.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-muse",
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-global-west-openai-product-discovery",
+        "src-global-west-walmart-google"
+      ]
+    },
+    "agent_payments": {
+      "status": "restricted-partnership",
+      "summary": "Agents pay with a card saved in the customer's Walmart account; Walmart says agents never receive card details and cannot change payment methods.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-muse",
+        "src-gap-weak-west-companies-walmart-agent-gateway"
+      ]
+    },
+    "listing_management": {
+      "status": "restricted-partnership",
+      "summary": "Marketplace sellers manage items, prices and orders through Marketplace APIs.",
+      "sources": [
+        "src-global-west-walmart-developer"
+      ]
+    },
+    "order_tracking": {
+      "status": "restricted-partnership",
+      "summary": "Customers see agent purchases separately in their Agent Profiles. Sellers and approved Solution Providers track orders through the Marketplace Orders API. No agent-facing order-status call was documented.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-mp-orders"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "restricted-partnership",
+      "summary": "Walmart's agent rules apply its normal returns process, including when an agent misbehaves. Sellers handle returns and refunds through the Marketplace Returns API.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-muse",
+        "src-gap-weak-west-companies-walmart-mp-returns"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "restricted-partnership",
+      "summary": "Published: Terms Section 16.L Authorized Agents (26 Oct 2026) and agent rules announced on 21 Oct 2026. The separate Agentic Access Terms were not publicly linked. robots.txt names no AI agents.",
+      "sources": [
+        "src-gap-weak-west-companies-walmart-terms",
+        "src-gap-weak-west-companies-walmart-agent-gateway",
+        "src-gap-weak-west-companies-walmart-robots"
+      ]
+    }
+  },
+  "notes": "Gap-fill pass (2026-11-30): Walmart now has the most complete published agent framework in this sample (terms, Agent Profiles, Agent Gateway, live Muse checkout). Its effects are company claims and were not tested."
+}

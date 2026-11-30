@@ -1,0 +1,109 @@
+{
+  "company": "Apple Inc.",
+  "slug": "apple",
+  "domain": "apple.com",
+  "region": "US",
+  "sector": "consumer-technology",
+  "profile": "ai-platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-found",
+      "summary": "Siri AI (beta since 14 Sep 2026) has no shopping or product-discovery feature in Apple's announcements; a developer-preview example lets an app answer whether liked items are on sale.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-wwdc",
+        "src-gap-meta-apple-muse-apple-siri-ai-here",
+        "src-gap-meta-apple-muse-apple-siri-devpreview-docs"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "Siri AI uses the web for answers but no browser agent that completes website tasks was found; Applebot documentation describes no user-triggered fetcher.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-wwdc",
+        "src-gap-meta-apple-muse-applebot-docs"
+      ]
+    },
+    "public_api": {
+      "status": "pilot-beta",
+      "summary": "App Intents (since iOS 16) exposes app actions to Siri, Spotlight and Shortcuts. Custom actions for Siri AI are a Developer Preview opened to all developers on 3 Nov 2026, with App Store submission due in spring 2027.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-appintents-docs",
+        "src-gap-meta-apple-muse-apple-siri-devpreview-docs",
+        "src-gap-meta-apple-muse-apple-dev-siri-open"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "No separate partner programme was found; named third-party integrations (WhatsApp, Audible; Outlook, Notability, Tripsy coming soon) are presented as using Siri AI features.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-here"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No price or stock interface for agents found; app schema domains include no shopping or commerce domain.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-schema-domains"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "public-production",
+      "summary": "Applebot can be verified by reverse DNS (applebot.apple.com) and published IP ranges; Applebot-Extended is a training-use control, not a crawler. This covers Apple's crawler, not any acting agent.",
+      "sources": [
+        "src-gap-meta-apple-muse-applebot-docs"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "Siri AI acts inside the user's own apps through App Intents, so no delegated sign-in to third-party sites is described.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-appintents-docs",
+        "src-gap-meta-apple-muse-apple-siri-devpreview-docs"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "No agent checkout found in Siri AI announcements or documentation.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-wwdc",
+        "src-gap-meta-apple-muse-apple-siri-ai-here",
+        "src-gap-meta-apple-muse-apple-schema-domains"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "Apple Pay's iOS 27 additions (enhanced payment sheet, Tap to Share) include no agent payments; the only Siri AI payment feature is splitting a bill with Apple Cash in the US.",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-pay-whats-new",
+        "src-gap-meta-apple-muse-apple-siri-ai-wwdc"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Not researched in this topic (Apple Business, which manages Maps listings, is covered in the uk-smb topic).",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "Not researched.",
+      "sources": []
+    },
+    "returns_refunds_support": {
+      "status": "unknown",
+      "summary": "Not researched.",
+      "sources": []
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Apple documents Applebot and Applebot-Extended; apple.com robots.txt gives OpenAI agents an allow-only group; Apple's site terms ban robots, spiders and page-scraping. Siri AI terms and usage policies for developers are promised but not yet published.",
+      "sources": [
+        "src-gap-meta-apple-muse-applebot-docs",
+        "src-gap-meta-apple-muse-robots-apple",
+        "src-gap-meta-apple-muse-apple-site-terms",
+        "src-gap-meta-apple-muse-apple-dev-siri-open"
+      ]
+    }
+  },
+  "notes": "Profile ai-platform. Researched 2026-11-30 for gap-fill topic gap-meta-apple-muse. Siri AI is in beta for users (English since 14 Sep 2026, more languages from 26 Oct) and unavailable on iOS, iPadOS and watchOS in the EU; Apple's statements do not exclude the UK. Third-party custom Siri AI actions are developer-preview only. Apple's route to agents is app-mediated (App Intents), not web browsing."
+}

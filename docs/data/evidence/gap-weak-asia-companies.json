@@ -1,0 +1,925 @@
+{
+  "topic": "gap-weak-asia-companies",
+  "title": "Gap fill: Temu, AliExpress, Rakuten and Alibaba agent capabilities, APIs and access policies",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-gap-weak-asia-companies-robots-temu-live",
+      "title": "temu.com/robots.txt (live request from a plain HTTP client returned an obfuscated JavaScript challenge, not the file)",
+      "url": "https://www.temu.com/robots.txt",
+      "publisher": "Temu (Whaleco)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-robots-temu-wayback",
+      "title": "temu.com/robots.txt, Internet Archive capture of 24 November 2026",
+      "url": "https://web.archive.org/web/20261124084134/https://www.temu.com/robots.txt",
+      "publisher": "Temu (Whaleco), via Internet Archive",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-temu-terms-us-dec2026",
+      "title": "Temu Terms of Use (US, Whaleco Inc.), version effective 7 December 2026, Internet Archive capture of 29 November 2026",
+      "url": "https://web.archive.org/web/20261129112854/https://www.temu.com/terms-of-use.html",
+      "publisher": "Whaleco Inc. (Temu), via Internet Archive",
+      "author": null,
+      "published": "2026-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-temu-terms-us-sep2026",
+      "title": "Temu Terms of Use (US), Internet Archive capture of 30 September 2026",
+      "url": "https://web.archive.org/web/20260930023732/https://www.temu.com/terms-of-use.html",
+      "publisher": "Whaleco Inc. (Temu), via Internet Archive",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-temu-terms-uk-sep2026",
+      "title": "Temu Terms of Use (UK, Whaleco UK Limited), Internet Archive capture of 21 September 2026",
+      "url": "https://web.archive.org/web/20260921101819/https://www.temu.com/uk/terms-of-use.html",
+      "publisher": "Whaleco UK Limited (Temu), via Internet Archive",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-temu-seller",
+      "title": "Temu Seller Center: Start selling with Temu (page text and embedded integration-partner list)",
+      "url": "https://seller.temu.com/",
+      "publisher": "Temu (Whaleco)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-temu-partner-docs",
+      "title": "Temu Partner Platform documentation (JavaScript-only single-page app; live and archived copies contain no readable content)",
+      "url": "https://partner.temu.com/documentation",
+      "publisher": "Temu (Whaleco)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-robots-aliexpress",
+      "title": "aliexpress.com/robots.txt",
+      "url": "https://www.aliexpress.com/robots.txt",
+      "publisher": "AliExpress (Alibaba Group)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-aliexpress-home-challenge",
+      "title": "aliexpress.com home page (plain HTTP request redirected to an anti-bot verification page)",
+      "url": "https://www.aliexpress.com/",
+      "publisher": "AliExpress (Alibaba Group)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-aliexpress-tou",
+      "title": "AliExpress.com Terms of Use (new version updated 26 August 2026, effective 26 September 2026; old version effective 1 July 2026)",
+      "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_aliexpress/suit_bu1_aliexpress202204182115_66077.html",
+      "publisher": "AliExpress (Alibaba Group)",
+      "author": null,
+      "published": "2026-08-26",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-aliexpress-api-catalogue",
+      "title": "AliExpress Open Platform API Reference (catalogue of 18 categories and 203 APIs, read from the page's public documentation data endpoint)",
+      "url": "https://openservice.aliexpress.com/doc/api.htm",
+      "publisher": "AliExpress (Alibaba Group)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-robots-rakuten-jp",
+      "title": "rakuten.co.jp/robots.txt",
+      "url": "https://www.rakuten.co.jp/robots.txt",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-robots-rakuten-com",
+      "title": "rakuten.com/robots.txt (Rakuten US)",
+      "url": "https://www.rakuten.com/robots.txt",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-ichiba-ai-jan2026",
+      "title": "Rakuten Integrates Cutting-Edge Agentic AI Tool \"Rakuten AI\" into Rakuten Ichiba Mobile App",
+      "url": "https://global.rakuten.com/corp/news/press/2026/0105_02.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-01-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-ai-vision-jul2025",
+      "title": "Rakuten Announces Full-Scale Launch of Rakuten AI, Unveils Vision for Agentic Ecosystem",
+      "url": "https://global.rakuten.com/corp/news/press/2025/0730_01.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2025-07-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-travel-booking-apr2026",
+      "title": "Rakuten Travel Adds New Booking Feature to Enhance Hotel Recommendation AI Agent",
+      "url": "https://global.rakuten.com/corp/news/press/2026/0430_01.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-04-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-travel-car-nov2026",
+      "title": "Rakuten Travel Adds Car Rental Search and Booking to AI Agent",
+      "url": "https://global.rakuten.com/corp/news/press/2026/1117_01.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-ichiba-youtube-feb2026",
+      "title": "Rakuten Ichiba Partners with Google to Offer Seamless Shopping Experiences via YouTube",
+      "url": "https://global.rakuten.com/corp/news/press/2026/0219_01.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-02-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-supersale-ai-jun2026",
+      "title": "「楽天市場」、AI活用による「楽天スーパーSALE」のお買い物体験を強化 (Rakuten Ichiba strengthens Super SALE shopping with AI)",
+      "url": "https://corp.rakuten.co.jp/news/press/2026/0602_01.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-06-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-insight-survey-nov2026",
+      "title": "「生活者のAI活用購買における調査」結果 (Rakuten Insight survey on consumers' AI-assisted purchasing)",
+      "url": "https://corp.rakuten.co.jp/news/press/2026/1105_03.html",
+      "publisher": "Rakuten Insight (Rakuten Group)",
+      "author": null,
+      "published": "2026-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuma-ai-listing-oct2025",
+      "title": "Rakuten Rakuma Launches AI-Powered Product Listing Support",
+      "url": "https://global.rakuten.com/corp/news/press/2025/1009_01.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2025-10-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-ai-page",
+      "title": "Rakuten AI (corporate overview and FAQ)",
+      "url": "https://global.rakuten.com/corp/ai/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-press-index",
+      "title": "Rakuten Group press release indexes for 2025 and 2026 (English and Japanese), scanned for AI, agent and platform-partner titles",
+      "url": "https://corp.rakuten.co.jp/news/press/2026/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-superagent-404",
+      "title": "Rakuten Today article reportedly on a Rakuten \"super agent\" (returns HTTP 404; no Internet Archive capture)",
+      "url": "https://global.rakuten.com/corp/innovation/rakuten_today/2026/0907-7910/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rakuten-member-terms",
+      "title": "楽天会員規約 (Rakuten membership terms), revised 19 December 2025",
+      "url": "https://corp.rakuten.co.jp/terms/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2025-12-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rws-live-503",
+      "title": "Rakuten Web Service developer portal (live requests returned HTTP 503 on 30 November 2026)",
+      "url": "https://webservice.rakuten.co.jp/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rws-docs-wayback",
+      "title": "Rakuten Web Service: API list, Internet Archive capture of 5 October 2026",
+      "url": "https://web.archive.org/web/20261005130824/https://webservice.rakuten.co.jp/documentation",
+      "publisher": "Rakuten Group, via Internet Archive",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rws-itemsearch-wayback",
+      "title": "Rakuten Ichiba Item Search API (version 2026-04-01), Internet Archive capture of 15 June 2026",
+      "url": "https://web.archive.org/web/20260615194942/https://webservice.rakuten.co.jp/documentation/ichiba-item-search",
+      "publisher": "Rakuten Group, via Internet Archive",
+      "author": null,
+      "published": "2026-04-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-rms-login",
+      "title": "Rakuten RMS Web Service merchant portal (redirects to the RMS merchant login error page)",
+      "url": "https://webservice.rms.rakuten.co.jp/merchant-portal/view?contents=/en/common/1-1_service_index",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-robots-alibaba",
+      "title": "alibaba.com/robots.txt",
+      "url": "https://www.alibaba.com/robots.txt",
+      "publisher": "Alibaba Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-alibaba-openapi-catalogue",
+      "title": "Alibaba.com Open Platform API catalogue (8 categories, 76 APIs, read from the portal's public documentation data endpoint)",
+      "url": "https://openapi.alibaba.com/",
+      "publisher": "Alibaba Group (Alibaba.com)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-alibaba-6k-nov2026",
+      "title": "Alibaba Group announces September Quarter 2026 results (Form 6-K, Exhibit 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+      "publisher": "Alibaba Group Holding Ltd (SEC filing)",
+      "author": null,
+      "published": "2026-11-19",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-financialit-alipay-actp-feb2026",
+      "title": "Alipay AI payment exceeds 120 million transactions in one week (Financial IT)",
+      "url": "https://financialit.net/news/payments/alipay-ai-payment-exceeds-120-million-transactions-one-week-agentic-commerce",
+      "publisher": "Financial IT",
+      "author": null,
+      "published": "2026-02-16",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-alipayplus-amp",
+      "title": "Alipay+ Agentic Mobile Protocol (product page)",
+      "url": "https://www.alipayplus.com/agentic-mobile-protocol/",
+      "publisher": "Ant International (Alipay+)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-amp-site",
+      "title": "Agentic Mobile Protocol (AMP) official site (JavaScript-rendered; text read from its published script bundle)",
+      "url": "https://amp-protocol.io/",
+      "publisher": "Ant International",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-amp-github",
+      "title": "ant-intl/AMP GitHub repository (Agentic Mobile Protocol specification, Python libraries and reference implementation)",
+      "url": "https://github.com/ant-intl/AMP",
+      "publisher": "Ant International",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-ucp-site",
+      "title": "Universal Commerce Protocol (UCP) home page, endorser logos",
+      "url": "https://ucp.dev/",
+      "publisher": "UCP project (Google and co-developers)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-gap-weak-asia-companies-acp-site",
+      "title": "Agentic Commerce Protocol home page, partner logos",
+      "url": "https://www.agenticcommerce.dev/",
+      "publisher": "ACP project (OpenAI and Stripe)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-gap-weak-asia-companies-001",
+      "statement": "A plain HTTP request for temu.com/robots.txt on 30 November 2026 returned an obfuscated JavaScript challenge instead of the file, so a crawler that does not run JavaScript cannot read Temu's crawler rules.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-robots-temu-live"
+      ],
+      "notes": "The challenge was not bypassed. The file was read from an Internet Archive capture instead.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-002",
+      "statement": "Temu's robots.txt (Internet Archive capture, 24 November 2026) names GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-User, Claude-SearchBot and Google-Extended in the same group as Googlebot and Bingbot, so they get the same path-level rules as search engines rather than a site-wide block.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-robots-temu-wayback"
+      ],
+      "notes": "The group carries about 100 path-level Disallow lines (account, checkout-type and parameter URLs); the paths are not reproduced here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-003",
+      "statement": "Temu's robots.txt disallows Bytespider (ByteDance) and a set of Yahoo Japan crawlers from the whole site, while its wildcard group contains only an Allow rule for /.well-known/.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-robots-temu-wayback"
+      ],
+      "notes": "Perplexity-User, Amazonbot, Applebot-Extended, Meta-ExternalAgent and CCBot are not named, so they fall under the permissive wildcard group.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-004",
+      "statement": "Temu's US Terms of Use version effective 7 December 2026 prohibits using ordering, payments, promotions, rewards or account management through automated or non-human means, naming buy-for-me agents and large language model-driven bots.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-temu-terms-us-dec2026"
+      ],
+      "notes": "The prohibition applies \"where such use interferes with, circumvents, or undermines Temu's technical measures, security controls, or the intended operation\" of the service, \"except as expressly permitted by Temu\".",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-005",
+      "statement": "The same Temu clause names \"any end-to-end flow that attempts to place orders without human review\" as a prohibited automated means.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-temu-terms-us-dec2026"
+      ],
+      "notes": "This is the most explicit anti-agentic-checkout wording found among the four companies in this task.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-006",
+      "statement": "The agent clause is new: Temu's US Terms of Use captured on 14 January and 30 September 2026 contain the older ban on automated crawling, scraping and spidering but no mention of buy-for-me agents or LLM-driven bots.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-temu-terms-us-sep2026",
+        "src-gap-weak-asia-companies-temu-terms-us-dec2026"
+      ],
+      "notes": "The 14 January 2026 capture (web.archive.org/web/20260114121755) was also checked; it is not listed as a separate source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-007",
+      "statement": "Temu's UK Terms of Use (Whaleco UK Limited, Internet Archive capture of 21 September 2026) prohibit manual or automated software used to crawl, scrape or spider the service but do not mention AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-temu-terms-uk-sep2026"
+      ],
+      "notes": "Whether the UK terms will gain the US agent clause is not known.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-008",
+      "statement": "Temu's seller site embeds a list of integration (\"ERP\") apps for sellers: Temu Connector for Shopify, Rithum, ShipStation, GoFlow, LitCommerce and Base.com.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-temu-seller"
+      ],
+      "notes": "Evidence of a partner API used by approved third-party software; the API's scope was not documented in readable form.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-009",
+      "statement": "Temu's seller site tells sellers they can match existing listings or create new ones, manage orders, and use flexible return options, and invites them to integrate through supported partners.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-temu-seller"
+      ],
+      "notes": "Seller-side tooling, not a consumer-agent interface.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-010",
+      "statement": "Temu's partner platform (partner.temu.com, including partner-us and partner-eu hosts) serves only a JavaScript application shell; neither live nor archived copies expose readable API documentation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-temu-partner-docs"
+      ],
+      "notes": "Partner API scope (listings, orders, returns) therefore remains unverified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-011",
+      "statement": "No Temu consumer AI shopping assistant, public product API, or integration with ChatGPT, Gemini, Perplexity, UCP or ACP was verified in this session.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [],
+      "notes": "The session's shared web-search budget was exhausted before Temu-specific searches could run; treat this as not-yet-found rather than absent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-012",
+      "statement": "aliexpress.com's robots.txt (fetched 30 November 2026) disallows GPTBot, CCBot, Google-Extended, ClaudeBot, Amazonbot, Bytespider and SemrushBot from the whole site.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-robots-aliexpress"
+      ],
+      "notes": "ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Applebot-Extended and Meta-ExternalAgent are not named and fall under the wildcard group, which has only path-level rules.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-013",
+      "statement": "A plain HTTP request for the aliexpress.com home page was redirected to an anti-bot verification page rather than the storefront.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-home-challenge"
+      ],
+      "notes": "Bot protection, not a published policy; the challenge was not bypassed.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-014",
+      "statement": "AliExpress's Terms of Use (version effective 26 September 2026) prohibit systematic retrieval of site content into a collection or database through robots, spiders or automatic devices without written permission.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-tou"
+      ],
+      "notes": "Clause 3.2(a); a separate exception covers researchers under the EU Digital Services Act.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-015",
+      "statement": "AliExpress's Terms of Use list detected or suspected \"automated or bot-like activities\" and purchasing patterns inconsistent with ordinary consumers as grounds for treating a member as in breach.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-tou"
+      ],
+      "notes": "Clause 6.3(f); present in both the 1 July 2026 and 26 September 2026 versions. It does not name AI agents but would plausibly catch an agent buying on a consumer account.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-016",
+      "statement": "The AliExpress Open Platform API reference lists 203 APIs in 18 categories, including Affiliate, Dropshipper, Product Management, Order & Transaction, Logistics and Refund & Return.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ],
+      "notes": "Read from the documentation page's public JSON data endpoint; calls require an app key and an OAuth access token (System Tool APIs), and approval rules were not read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-017",
+      "statement": "AliExpress's Affiliate APIs include product search, product detail, SKU-level price and delivery detail, real-time promotion and coupon lookup, and shipping information.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ],
+      "notes": "This is the most agent-usable discovery surface found for AliExpress, but it is built for affiliate publishers, not for agents acting for buyers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-018",
+      "statement": "AliExpress's Dropshipper APIs let a registered app place orders (aliexpress.ds.order.create), pay after ordering, and fetch order tracking (aliexpress.ds.order.tracking.get).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ],
+      "notes": "Programmatic ordering exists for dropshipping software; this is API-based buying by approved businesses, not consumer-agent checkout.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-019",
+      "statement": "AliExpress's seller APIs cover posting and editing products, batch price and inventory updates, order lists and details, and dispute handling (list, detail, evidence upload, accept or propose a solution).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ],
+      "notes": "Refund & Return category has five dispute APIs, all seller-side.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-020",
+      "statement": "No AliExpress consumer AI shopping agent and no AliExpress integration with ChatGPT, Gemini, Perplexity, UCP or ACP was verified in this session.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [],
+      "notes": "Search budget exhausted; not-yet-found. AliExpress is not among the logos on the UCP or ACP home pages (see clm-gap-weak-asia-companies-036).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-021",
+      "statement": "rakuten.co.jp's robots.txt (fetched 30 November 2026) names only the wildcard group, AdsBot-Google and Googlebot; none of GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Google-Extended, Amazonbot, Applebot-Extended, Meta-ExternalAgent, CCBot or Bytespider is named.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-robots-rakuten-jp"
+      ],
+      "notes": "All AI agents therefore get the wildcard group's path-level rules; there is no site-wide block.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-022",
+      "statement": "rakuten.com (Rakuten US) robots.txt names no AI crawler or agent and has no site-wide disallow.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-robots-rakuten-com"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-023",
+      "statement": "Rakuten's membership terms (revised 19 December 2025) prohibit using, creating or distributing external tools with unintended effects and placing excessive load on Rakuten's servers, whether done directly or through a third party, but do not mention robots, scraping or AI.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-member-terms"
+      ],
+      "notes": "Article 8(1) items 9 and 10; suspension without notice under Article 9.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-024",
+      "statement": "Rakuten AI in the Rakuten Ichiba app (launched 5 January 2026) is described as a concierge that recommends products from about 500 million items; the release does not mention adding to cart, purchasing, order tracking or returns.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-ichiba-ai-jan2026"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-025",
+      "statement": "For the June 2026 Rakuten Super SALE, Rakuten Ichiba added an AI concierge to help choose sale items by text or voice and a \"Discovery Recommendation\" feed; no AI cart, checkout or merchant feature was mentioned.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-supersale-ai-jun2026"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-026",
+      "statement": "On 30 April 2026 Rakuten Travel added an end-to-end booking feature to its hotel AI agent: users choose from the agent's suggestions and complete the reservation, and logged-in members need not re-enter name, contact or card details.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-travel-booking-apr2026"
+      ],
+      "notes": "First-party agentic booking in production (smartphone web and app); whether payment happens inside the chat is not stated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-027",
+      "statement": "On 17 November 2026 Rakuten Travel added car-rental search and booking to the same AI agent, free on its smartphone site and app.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-travel-car-nov2026"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-028",
+      "statement": "Rakuten's July 2025 announcement presented an \"Agentic Ecosystem\" vision with Rakuten AI as the gateway to Rakuten services, but gave no dates and did not describe purchasing on users' behalf, merchant AI or opening to third-party agents.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-ai-vision-jul2025"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-029",
+      "statement": "The Rakuten page reportedly describing a cross-service \"super agent\" and per-merchant AI store-manager avatars returns HTTP 404 and has no Internet Archive capture, and no 2025-2026 Rakuten press-release title about either was found.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-superagent-404",
+        "src-gap-weak-asia-companies-rakuten-press-index"
+      ],
+      "notes": "Leaves clm-global-asia-048 unverified. The press-index scan covers titles only.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-030",
+      "statement": "Rakuten Rakuma (Rakuten's C2C marketplace) launched an in-app AI tool in October 2025 that suggests category, product name and description from a product photo.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuma-ai-listing-oct2025"
+      ],
+      "notes": "AI listing help for sellers; not an API open to outside agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-031",
+      "statement": "Rakuten Web Service lists public Ichiba APIs (Item Search, Genre, Attribute, Ranking and Product search) that require an approved application ID.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-rws-docs-wayback"
+      ],
+      "notes": "Read from an Internet Archive capture of 5 October 2026 because the live portal returned HTTP 503 (clm-gap-weak-asia-companies-033).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-032",
+      "statement": "The Rakuten Ichiba Item Search API (version 2026-04-01) returns item prices and an availability flag (0 out of stock, 1 available) and can filter to in-stock items.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-rws-itemsearch-wayback"
+      ],
+      "notes": "Gives price and stock data to any approved developer, including an agent builder; freshness guarantees were not stated in the parts read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-033",
+      "statement": "The live Rakuten Web Service portal returned HTTP 503 to every request on 30 November 2026, and the RMS merchant API portal redirects to a merchant-login error page.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-weak-asia-companies-rws-live-503",
+        "src-gap-weak-asia-companies-rms-login"
+      ],
+      "notes": "The 503 may be regional or temporary. RMS API scope (listings, orders, returns) could not be read without a merchant login, which was not attempted.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-034",
+      "statement": "Rakuten Ichiba's February 2026 partnership with Google lets YouTube viewers open Rakuten Ichiba product pages from videos through YouTube Shopping; the release mentions no Gemini, AI agent, UCP or agentic checkout.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-ichiba-youtube-feb2026"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-035",
+      "statement": "A Rakuten Insight survey (1,003 respondents, July 2026) found that 25.6% of those surveyed had used AI for shopping in the past year, and only 13.4% followed the AI when it conflicted with their own judgement.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-rakuten-insight-survey-nov2026"
+      ],
+      "notes": "Screening sample 5,000 aged 20-69; online panel. Evidence of modest uptake and limited delegation, which tempers the hypothesis.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-036",
+      "statement": "Neither the UCP home page nor the ACP home page shows Temu, AliExpress, Alibaba or Rakuten among its endorser or partner logos; UCP lists Ant International and Shopee.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-weak-asia-companies-ucp-site",
+        "src-gap-weak-asia-companies-acp-site"
+      ],
+      "notes": "Logo lists are snapshots and may lag announcements.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-037",
+      "statement": "alibaba.com's robots.txt disallows GPTBot and Google-Extended from the whole site and names no other AI crawler or user-triggered agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-robots-alibaba"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-038",
+      "statement": "The Alibaba.com Open Platform documents \"Buyer\" APIs for partners covering product search, image search, product detail, inventory checks, BuyNow order creation, payment, order lists and logistics tracking.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-openapi-catalogue"
+      ],
+      "notes": "Descriptions repeatedly say the APIs enable \"partners\"; access terms were not read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-039",
+      "statement": "None of the 76 APIs in the Alibaba.com Open Platform catalogue handles refunds, returns or disputes.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-openapi-catalogue"
+      ],
+      "notes": "Contrast with AliExpress, which has seller-side dispute APIs.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-040",
+      "statement": "Alibaba said in its September-quarter 2026 results that it launched QwenWork E-commerce in October 2026 to automate merchant store operations, analytics, advertising and customer service, connected to Taobao and Tmall data.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-6k-nov2026"
+      ],
+      "notes": "Filed with the SEC on 19 November 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-041",
+      "statement": "Alibaba said the Qwen app now assists across more than 20 service categories including shopping, and that in October 2026 it launched Qwen Go!, a cloud-based personal agent that executes multi-step tasks across platforms.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-6k-nov2026"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-042",
+      "statement": "Alibaba's September-quarter 2026 results attribute an 8% fall in International E-commerce revenue mainly to AliExpress and the EU customs reform, and mention no AliExpress AI agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-6k-nov2026"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-043",
+      "statement": "Alipay's Agentic Commerce Trust Protocol (ACTP) was launched with partners in January 2026 and the Qwen app was its first adopter; the report names no non-Alibaba adopter and no published specification.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-weak-asia-companies-financialit-alipay-actp-feb2026"
+      ],
+      "notes": "No ACTP specification, repository or external adopter was found in this session (search budget exhausted).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-044",
+      "statement": "Ant International publishes the Agentic Mobile Protocol (AMP), described as an open-source, application-layer trust protocol that opens digital-wallet capabilities to AI agents, under the Apache 2.0 licence.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-weak-asia-companies-amp-site",
+        "src-gap-weak-asia-companies-amp-github",
+        "src-gap-weak-asia-companies-alipayplus-amp"
+      ],
+      "notes": "Unlike ACTP, AMP has a public repository with a docs folder (specification and glossary), Python libraries (SD-JWT mandate chain) and a reference implementation; launch date not stated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-weak-asia-companies-045",
+      "statement": "AMP and Alipay+ say agents are registered and verified before wallet access, users bind an agent once with spending limits and a passkey, and each payment uses a one-time credential.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-weak-asia-companies-alipayplus-amp",
+        "src-gap-weak-asia-companies-amp-site"
+      ],
+      "notes": "No named production wallet, merchant or agent adopter was found; the GitHub repository showed about 184 stars and 6 forks when read.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

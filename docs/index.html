@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic Internet Research</title>
+<meta name="description" content="Open, evidence-led research into the agentic internet, personal AI agents and business readiness.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<link rel="api-catalog" href=".well-known/api-catalog">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"The Agentic Internet: Open Your Business to AI Agents or Risk Becoming Invisible","url":"https://irajhetti.github.io/agentic-internet-research/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}},{"@context":"https://schema.org","@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","author":{"@type":"Person","name":"Iraj Hettiarachchige","url":"https://hetti.co.uk","affiliation":{"@type":"Organization","name":"Codemind Ltd"}}}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="" aria-current="page">Home</a></li><li><a href="paper/">Paper</a></li><li><a href="methodology/">Methodology</a></li><li><a href="ari/">Readiness Index</a></li><li><a href="companies/">Companies</a></li><li><a href="evidence/">Evidence</a></li><li><a href="protocols/">Protocols</a></li><li><a href="scanner/">Scanner</a></li><li><a href="reference-implementation/">Reference implementation</a></li><li><a href="experiments/">Experiments</a></li><li><a href="predictions/">Predictions</a></li><li><a href="agent-trust/">Agent trust</a></li><li><a href="roadmap/">Roadmap</a></li><li><a href="contribute/">Contribute</a></li><li><a href="cite/">Cite</a></li><li><a href="changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<h1>The Agentic Internet: Open Your Business to AI Agents or Risk Becoming Invisible</h1>
+<p class="notice"><strong>Status:</strong> Working paper — not peer-reviewed. Findings may change as evidence is added or corrected; see the <a href="changelog/">changelog</a>.</p>
+<div class="prose"><p class="lede">An open research project on how personal AI agents discover, compare and transact with businesses on a person's behalf, and what a business needs in place for that to work safely.</p>
+<p>Every claim is tied to sources in a public <a href="evidence/">evidence registry</a> and classified as fact, company claim, opinion, hypothesis or prediction. Text and data are licensed CC BY 4.0 and code Apache-2.0.</p></div>
+<ul class="stats" aria-label="Registry size"><li><strong>1041</strong> sources</li><li><strong>1249</strong> claims</li><li><strong>37</strong> companies assessed</li><li><strong>3</strong> experiments</li></ul>
+<h2 id="key-findings">Key findings</h2>
+<div class="prose"><h3 id="abstract">Abstract<a class="anchor" href="#abstract" aria-label="Link to this section">#</a></h3>
+<p>Personal AI agents that search, compare and buy for people are moving from demonstrations into
+products. This working paper tests the hypothesis in its title: that businesses which do not open
+themselves to such agents risk becoming invisible. It draws on an evidence registry of 1,202 source
+records and 1,249 classified claims collected on 30 November 2026, capability files for 37 companies
+scored with a draft Agent Readiness Index, three experiments and adoption scenarios. The descriptive
+half of the hypothesis is supported: assistants are changing where people look, AI summaries cut
+clicks to websites, platforms connect businesses to agents by default, and large retailers treat agent
+access as worth controlling, admitting approved agents while refusing unidentified automated clients.
+The causal half is untested: no outcome data link agent capabilities to sales or show that businesses
+which refuse agents lose demand. Direct UK evidence of harm is thin: in one survey run with a
+marketing vendor, about 16% of all firms (47% of the 35% that had checked) reported problems in AI
+search, including competitors being recommended ahead of them. An honestly identified plain-HTTP
+scanner was turned away at robots.txt by 14 of 50 well-known business sites and was refused,
+challenged or timed out at 10 of the 36 homepages it requested; a language-model agent completed 9 of
+50 basic shopping tasks on ten large UK retailers&#39; sites, failing mostly at blocks. In-assistant
+checkout was scaled back once and is largely closed to UK-only sellers. In a sandbox built to
+demonstrate an agent API, scripted agents read products and prices equally well through HTML and the
+API; delegated OAuth with server-side checks enforced limits and revocation, which a shared-session
+agent did not. Our scenarios, which rest on judgement-based baselines and unsourced growth rates, put
+agent-placed orders at 0-8% of UK online retail value in 2030 in the conservative and moderate cases,
+against 9-35% for AI-influenced purchases (5-35% with a lower 2026 baseline); today about 0.3-1.7% of
+orders arrive by a click from an AI assistant. For UK small businesses the practical risk is wrong or
+missing information in listings and platforms, not missing agent checkout. The author&#39;s company sells
+websites to such businesses; this conflict is disclosed throughout.</p>
+<p><em>Working paper v0.1, 30 November 2026, revised after internal AI-assisted review; not peer-reviewed. The title is a hypothesis under test; as worded, the evidence does not support it.</em></p>
+</div>
+<h2 id="sections">Sections</h2>
+<ul class="cards"><li><a href="paper/">Working paper</a><p>The working paper, with contents, anchors and a citation block.</p></li><li><a href="methodology/">Methodology</a><p>How evidence is gathered, classified and verified.</p></li><li><a href="ari/">Agent Readiness Index</a><p>The Agent Readiness Index and an interactive calculator.</p></li><li><a href="companies/">Company assessments</a><p>Capability assessments of companies, each linked to sources.</p></li><li><a href="evidence/">Evidence library</a><p>Every claim in the evidence registry, with status and sources.</p></li><li><a href="protocols/">Protocols and standards</a><p>Comparison of agent protocols and standards.</p></li><li><a href="scanner/">Scanner</a><p>The passive readiness scanner.</p></li><li><a href="reference-implementation/">Reference implementation</a><p>An example agent-ready small business.</p></li><li><a href="experiments/">Experiments</a><p>Benchmark protocols and results.</p></li><li><a href="predictions/">Predictions</a><p>Adoption scenarios with stated assumptions.</p></li><li><a href="agent-trust/">Agent trust research</a><p>Parallel research on agent identity and trust.</p></li><li><a href="roadmap/">Roadmap</a><p>What comes next.</p></li><li><a href="contribute/">Contribute</a><p>How to submit evidence, corrections and replications.</p></li><li><a href="cite/">Cite this work</a><p>Citation metadata and BibTeX.</p></li><li><a href="changelog/">Changelog</a><p>Notable changes by version.</p></li></ul>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="data/index.json">Data (JSON)</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

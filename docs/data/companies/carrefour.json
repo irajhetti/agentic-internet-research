@@ -1,0 +1,112 @@
+{
+  "company": "Carrefour SA",
+  "slug": "carrefour",
+  "domain": "carrefour.fr",
+  "region": "EU",
+  "sector": "grocery-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-found",
+      "summary": "No third-party agent discovery integration was found. Carrefour runs its own assistant, Hopla, on carrefour.fr (ChatGPT/GPT-4 based since 2023, expanded in 2026). Robots files name no AI agents; carrefour.es explicitly allows Google-CloudVertexBot.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-openai-2023",
+        "src-gap-weak-west-companies-carrefour-hopla-2026",
+        "src-gap-weak-west-companies-carrefour-fr-robots",
+        "src-gap-weak-west-companies-carrefour-es-robots"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "carrefour.fr, carrefour.com and carrefour.es served HTTP 403 bot challenges to honestly identified fetches in two separate passes. This is bot protection rather than a published agent policy; the terms themselves could not be read.",
+      "sources": [
+        "src-global-west-carrefour-challenge",
+        "src-gap-weak-west-companies-carrefour-fr-cgu"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public developer API for Carrefour France or Spain was found; obvious developer-portal hostnames did not resolve. Web search was unavailable, so this is a weak absence finding.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-fr-cgu"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "No partner or agent API was found. Carrefour is listed as a UCP endorser, but no Carrefour UCP endpoint or live integration was found.",
+      "sources": [
+        "src-gap-weak-west-companies-ucp-site",
+        "src-gap-weak-west-companies-carrefour-newsroom"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No machine-readable price or stock feed for agents was found. Hopla is connected to carrefour.fr search for Carrefour's own shoppers.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-openai-2023"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No agent identity scheme found; robots files distinguish crawlers only by user-agent token.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-fr-robots",
+        "src-gap-weak-west-companies-carrefour-es-robots"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No mechanism for outside agents to act on a Carrefour customer account was found.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-newsroom"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "No third-party agent checkout was found. Hopla suggests products up to purchase inside Carrefour's own site, which is first-party assistance rather than agent checkout.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-openai-2023",
+        "src-gap-weak-west-companies-carrefour-hopla-2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No agent payment mechanism was found.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-newsroom"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Not researched: whether carrefour.fr marketplace sellers have an API could not be checked because the site blocks automated fetches.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "No agent-facing order tracking was found, but account and help pages could not be read because of bot protection.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-fr-cgu"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "unknown",
+      "summary": "Not verifiable: help and terms pages returned HTTP 403.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-fr-cgu"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "No AI-specific robots rules on carrefour.fr, carrefour.com or carrefour.es, and no published agent policy was found. Terms could not be read because of bot protection. Listed as a UCP endorser.",
+      "sources": [
+        "src-gap-weak-west-companies-carrefour-fr-robots",
+        "src-gap-weak-west-companies-carrefour-com-robots",
+        "src-gap-weak-west-companies-carrefour-es-robots",
+        "src-gap-weak-west-companies-carrefour-fr-cgu",
+        "src-gap-weak-west-companies-ucp-site"
+      ]
+    }
+  },
+  "notes": "Gap-fill pass (2026-11-30): Carrefour's AI work found is first-party (Hopla). Mistral and Google partnerships could not be verified: web search was unavailable and live Carrefour sites block automated fetches, so official pages were read only through Wayback copies."
+}

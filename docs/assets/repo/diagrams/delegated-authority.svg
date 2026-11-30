@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 700" width="880" height="700" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Delegated authority: how a person lets an agent buy within limits</title>
+  <desc id="d">A sequence between three parties: the person, the agent and the business, as built in the reference implementation. 1. The agent finds the business's authorisation details and sends the person to the business's consent page. 2. The business shows the person the scopes, a 20 pound per-order limit, a 60 pound limit per 30 days and a 7-day expiry. 3. The person allows it. 4. The business gives the agent a one-hour access token and a rotating refresh token; the agent never sees the password. 5. The agent creates a checkout and confirms it. 6. The business re-prices, checks the 30-day limit (over it, the order is refused), and decides whether the person must approve: a first order, an order over the per-order limit or a new address needs approval. 7. The person approves or denies; otherwise the order completes. 8. The person can revoke the grant at any time, which ends every token at once. A box below contrasts the shared-session route, where the agent signs in as the person: the business sees only the person, so limits and revocation depend on what the site checks for people. Sources: reference-implementation/docs/architecture.md and section 7.2 of the working paper.</desc>
+  <rect width="880" height="700" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker>
+  </defs>
+
+  <!-- lane heads -->
+  <g font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">
+    <rect x="60" y="16" width="160" height="40" rx="8" fill="#e8eefc" stroke="#2f4a8a" stroke-width="1.5"/>
+    <text x="140" y="41">Person</text>
+    <rect x="360" y="16" width="160" height="40" rx="8" fill="#f4f4f4" stroke="#555555" stroke-width="1.5"/>
+    <text x="440" y="41">Agent</text>
+    <rect x="660" y="16" width="160" height="40" rx="8" fill="#e9f3f1" stroke="#2c6e63" stroke-width="1.5"/>
+    <text x="740" y="41">Business</text>
+  </g>
+  <g stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="140" y1="56" x2="140" y2="530"/>
+    <line x1="440" y1="56" x2="440" y2="530"/>
+    <line x1="740" y1="56" x2="740" y2="530"/>
+  </g>
+
+  <g font-size="13" fill="#1a1a1a" stroke-width="1.5">
+    <!-- 1 -->
+    <line x1="440" y1="90" x2="146" y2="90" stroke="#333333" marker-end="url(#a)"/>
+    <text x="290" y="82" text-anchor="middle">1. Opens the consent page</text>
+    <!-- 2 -->
+    <line x1="740" y1="128" x2="146" y2="128" stroke="#333333" marker-end="url(#a)"/>
+    <text x="443" y="120" text-anchor="middle">2. Consent page: scopes, £20 per order, £60 per 30 days, expires in 7 days</text>
+    <!-- 3 -->
+    <line x1="140" y1="166" x2="734" y2="166" stroke="#333333" marker-end="url(#a)"/>
+    <text x="443" y="158" text-anchor="middle">3. Allow</text>
+    <!-- 4 -->
+    <line x1="740" y1="204" x2="446" y2="204" stroke="#333333" marker-end="url(#a)"/>
+    <text x="590" y="196" text-anchor="middle">4. Access token (1 hour) + refresh token</text>
+    <text x="590" y="222" text-anchor="middle" font-size="12" fill="#444444">the agent never holds the person's password</text>
+    <!-- 5 -->
+    <line x1="440" y1="256" x2="734" y2="256" stroke="#333333" marker-end="url(#a)"/>
+    <text x="590" y="248" text-anchor="middle">5. Create checkout, confirm (signed, with token)</text>
+    <!-- 6 -->
+    <rect x="560" y="272" width="300" height="86" rx="6" fill="#e9f3f1" stroke="#2c6e63"/>
+    <text x="572" y="294" font-weight="700">6. Business checks, server side</text>
+    <text x="572" y="313">re-price; over the 30-day limit: refused</text>
+    <text x="572" y="332">first order, over £20 or new address:</text>
+    <text x="572" y="350">needs the person's approval</text>
+    <!-- 7 -->
+    <line x1="734" y1="386" x2="146" y2="386" stroke="#333333" marker-end="url(#a)"/>
+    <text x="443" y="378" text-anchor="middle">7. Approval request (only when step 6 says so)</text>
+    <line x1="140" y1="420" x2="734" y2="420" stroke="#333333" marker-end="url(#a)"/>
+    <text x="443" y="412" text-anchor="middle">Approve or deny; otherwise the order completes</text>
+    <!-- 8 -->
+    <line x1="140" y1="480" x2="734" y2="480" stroke="#a61b1b" stroke-width="2" marker-end="url(#a)"/>
+    <text x="443" y="472" text-anchor="middle" fill="#8a1616" font-weight="700">8. Revoke the grant at any time</text>
+    <text x="443" y="500" text-anchor="middle" font-size="12" fill="#444444">every token ends at once, because each request re-reads the grant</text>
+  </g>
+
+  <!-- contrast -->
+  <rect x="20" y="548" width="840" height="136" rx="6" fill="#fff4e0" stroke="#a65e00" stroke-width="1.5"/>
+  <text font-size="13" fill="#1a1a1a">
+    <tspan x="34" y="572" font-weight="700">The alternative: a shared session</tspan>
+    <tspan x="34" y="594">The agent signs in as the person, or works inside the person's own browser. The business sees only the person,</tspan>
+    <tspan x="34" y="613">so it cannot tell the agent apart, set limits for it or revoke it alone; limits and revocation depend on what the</tspan>
+    <tspan x="34" y="632">site already checks for people. In Experiment 2 those failures came from fixable gaps in the sandbox's HTML path,</tspan>
+    <tspan x="34" y="651">not a fixed property of browser agents (section 7.2).</tspan>
+    <tspan x="34" y="673" font-size="11" fill="#555555">Source: reference-implementation/docs/architecture.md (sandbox only: fake money, synthetic data).</tspan>
+  </text>
+</svg>

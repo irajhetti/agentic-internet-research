@@ -1,0 +1,103 @@
+{
+  "company": "Wm Morrison Supermarkets Ltd",
+  "slug": "morrisons",
+  "domain": "morrisons.com",
+  "region": "UK",
+  "sector": "grocery-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "groceries.morrisons.com publishes an llms.txt for language models (refreshed Oct 2026). Product pages refused curl and the project's research user agent; product-page JSON-LD seen only through a generic browser user agent is quarantined and not used.",
+      "sources": [
+        "src-uk-retail-morrisons-llms"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "No authorisation of third-party agents found; the terms make the customer responsible for all account activity.",
+      "sources": [
+        "src-uk-retail-morrisons-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public developer API found; robots.txt disallows internal API paths.",
+      "sources": [
+        "src-uk-retail-morrisons-groceries-robots"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Morrisons uses Instaleap (Instacart) to manage orders from Uber Eats, Just Eat and Deliveroo, and runs its webshop on the Ocado Smart Platform.",
+      "sources": [
+        "src-uk-retail-morrisons-instaleap",
+        "src-uk-retail-morrisons-llms"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No real-time feed found; llms.txt says prices are set by country and availability depends on postcode.",
+      "sources": [
+        "src-uk-retail-morrisons-llms"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-morrisons-groceries-robots"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "blocked",
+      "summary": "The terms say a password 'must not' be disclosed 'to any third party', which rules out sharing credentials with an AI agent.",
+      "sources": [
+        "src-uk-retail-morrisons-terms"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-morrisons-terms"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-morrisons-terms"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "First-party grocery retail.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "Not found for agents; llms.txt describes order management in the customer account and app.",
+      "sources": [
+        "src-uk-retail-morrisons-llms"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "Not found for agents; llms.txt summarises the 24-hour refund policy for humans.",
+      "sources": [
+        "src-uk-retail-morrisons-llms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "robots.txt names no AI agents. llms.txt gives citation guidance to models but no access or transaction policy.",
+      "sources": [
+        "src-uk-retail-morrisons-groceries-robots",
+        "src-uk-retail-morrisons-llms"
+      ]
+    }
+  },
+  "notes": "Chief AI Officer appointment announced 24 Sep 2026 (in post from 1 Oct). Morrisons More / More Card loyalty and Morrisons Media Group retail media (MoreViu data; ~1,700 convenience stores from Nov 2026). Online grows through 'immediacy partners'. Morrisons' terms take the opposite line on credential sharing to Ocado's, on the same platform."
+}

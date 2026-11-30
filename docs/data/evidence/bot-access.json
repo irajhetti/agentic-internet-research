@@ -1,0 +1,1351 @@
+{
+  "topic": "bot-access",
+  "title": "Bot access: why and how sites restrict AI agents, and secure alternatives",
+  "as_of": "2026-11-30",
+  "description": "Evidence on measured bot and AI-agent traffic, the reasons businesses restrict automated access (fraud, scraping cost, ad revenue, customer relationship, data protection, security, competition, legal liability, inventory abuse), how AI platforms identify their crawlers and agents, robots.txt adoption studies, and mechanisms (signed requests, delegated OAuth, scoped APIs, allowlists, rate limits) that protect businesses without excluding authorised agents. Vendor traffic statistics come from each vendor's own customer network and are not independent samples.",
+  "sources": [
+    {
+      "id": "src-bot-access-imperva-bbr-2026",
+      "title": "Bad Bot Report 2026: Bot Traffic Stats & Trends",
+      "url": "https://www.imperva.com/bad-bot-report/",
+      "publisher": "Imperva (Thales)",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Report landing page with headline figures for 2025 data. Imperva sells bot management. Full PDF not read."
+    },
+    {
+      "id": "src-bot-access-imperva-blog-2026",
+      "title": "Bad Bot Report 2026: The Internet Is No Longer Human and It's Changing How Business Works",
+      "url": "https://www.imperva.com/blog/bad-bot-report-2026-bots-agentic-age/",
+      "publisher": "Imperva (Thales)",
+      "author": "Tim Chang",
+      "published": "2026-04-29",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-human-2026",
+      "title": "The 2026 State of AI Traffic & Cyberthreat Benchmark Report",
+      "url": "https://www.humansecurity.com/wp-content/uploads/HUMAN_Report_2026-State-of-AI-Traffic-and-Cyberthreat-Benchmark.pdf",
+      "publisher": "HUMAN Security",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "PDF downloaded and text extracted. HUMAN's newsroom page for the report returned HTTP 403 to our fetcher, so the exact release date was not confirmed from a primary page. HUMAN sells bot and agent trust products."
+    },
+    {
+      "id": "src-bot-access-human-newsroom-2026",
+      "title": "HUMAN Security's 2026 State of AI Traffic & Cyberthreat Benchmark Report Signals a New Internet Era",
+      "url": "https://www.humansecurity.com/newsroom/2026-state-of-ai-traffic-cyberthreat-benchmark-report/",
+      "publisher": "HUMAN Security",
+      "author": null,
+      "published": "2026-03-26",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Returned HTTP 403 to both our honestly identified fetcher and the WebFetch tool on 2026-11-30. Not used as support for any figure."
+    },
+    {
+      "id": "src-bot-access-datadome-report-2026",
+      "title": "The State of Bot & Agent Security Report 2026 Findings",
+      "url": "https://datadome.co/threat-research/state-of-bot-and-agent-security-report-2026-key-takeaways/",
+      "publisher": "DataDome",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": false,
+      "notes": "Returned HTTP 403 to our fetcher and WebFetch on 2026-11-30; DataDome's robots.txt also returned 403. Figures are taken from Help Net Security's reports of the DataDome data instead."
+    },
+    {
+      "id": "src-bot-access-hns-datadome-2026-09",
+      "title": "Nearly two-thirds of tested websites fail every bot test",
+      "url": "https://www.helpnetsecurity.com/2026/09/23/datadome-growing-bad-bot-traffic-report/",
+      "publisher": "Help Net Security",
+      "author": "Anamarija Pogorelec",
+      "published": "2026-09-23",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Secondary report of DataDome's State of Bot & Agent Security Report 2026."
+    },
+    {
+      "id": "src-bot-access-hns-datadome-2026-10",
+      "title": "Half the AI bot traffic hammering your website comes from Meta",
+      "url": "https://www.helpnetsecurity.com/2026/10/19/datadome-ai-agent-traffic-report/",
+      "publisher": "Help Net Security",
+      "author": "Anamarija Pogorelec",
+      "published": "2026-10-19",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Secondary report of DataDome's AI Traffic Report Q3 2026."
+    },
+    {
+      "id": "src-bot-access-akamai-soti-2026",
+      "title": "Akamai Research: Commerce Becomes the Epicenter for AI Bot Attacks and Agentic Fraud in 2026",
+      "url": "https://www.akamai.com/newsroom/press-release/akamai-research-commerce-becomes-the-epicenter-for-ai-bot-attacks-and-agentic-fraud-in-2026",
+      "publisher": "Akamai Technologies",
+      "author": null,
+      "published": "2026-07-15",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Press release for the State of the Internet report 'Securing the Agentic Storefront: Attacks on Commerce'. Full PDF not read. Read via WebFetch on 2026-11-30; a later direct curl request returned HTTP 403."
+    },
+    {
+      "id": "src-bot-access-fastly-q2-2025",
+      "title": "AI Bots in Q2 2025: Trends from Fastly's Threat Insights Report",
+      "url": "https://www.fastly.com/blog/ai-bots-q2-2025-trends-fastlys-threat-insights-report",
+      "publisher": "Fastly",
+      "author": "Matthew Mathur; David King",
+      "published": "2025-08-19",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-content-independence",
+      "title": "Content Independence Day: no AI crawl without compensation!",
+      "url": "https://blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/",
+      "publisher": "Cloudflare",
+      "author": "Matthew Prince",
+      "published": "2025-07-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-press-2025-07",
+      "title": "Cloudflare Just Changed How AI Crawlers Scrape the Internet-at-Large; Permission-Based Approach Makes Way for A New Business Model",
+      "url": "https://cloudflare.com/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-07-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-pay-per-crawl",
+      "title": "Introducing pay per crawl: Enabling content owners to charge AI crawlers for access",
+      "url": "https://blog.cloudflare.com/introducing-pay-per-crawl/",
+      "publisher": "Cloudflare",
+      "author": "Will Allen",
+      "published": "2025-07-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-ppc-docs",
+      "title": "What is Pay Per Crawl? (Cloudflare AI Crawl Control docs)",
+      "url": "https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-web-bot-auth",
+      "title": "Forget IPs: using cryptography to verify bot and agent traffic",
+      "url": "https://blog.cloudflare.com/web-bot-auth/",
+      "publisher": "Cloudflare",
+      "author": "Thibault Meunier",
+      "published": "2025-05-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-signed-agents",
+      "title": "The age of agents: cryptographically recognizing agent traffic",
+      "url": "https://blog.cloudflare.com/signed-agents/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-08-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-verified-bots-docs",
+      "title": "Verified bots (Cloudflare bot solutions docs)",
+      "url": "https://developers.cloudflare.com/bots/concepts/bot/verified-bots/policy/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "URL served the consolidated 'Verified bots' page, which describes the BotBase taxonomy effective 1 July 2026."
+    },
+    {
+      "id": "src-bot-access-cf-perplexity",
+      "title": "Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives",
+      "url": "https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/",
+      "publisher": "Cloudflare",
+      "author": "Reid Tatoris",
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-perplexity-response",
+      "title": "Agents or Bots? Making Sense of AI on the Open Web",
+      "url": "https://www.perplexity.ai/hub/blog/agents-or-bots-making-sense-of-ai-on-the-open-web",
+      "publisher": "Perplexity AI",
+      "author": null,
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Read via WebFetch; a direct curl request returned HTTP 403."
+    },
+    {
+      "id": "src-bot-access-cf-crawlers-2025",
+      "title": "From Googlebot to GPTBot: Who's crawling your site in 2025",
+      "url": "https://blog.cloudflare.com/from-googlebot-to-gptbot-whos-crawling-your-site-in-2025/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-07-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-crawl-refer",
+      "title": "The crawl before the fall… of referrals: understanding AI's impact on content providers",
+      "url": "https://blog.cloudflare.com/ai-search-crawl-refer-ratio-on-radar/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-07-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-yir-2025",
+      "title": "The 2025 Cloudflare Radar Year in Review: the rise of AI, post-quantum, and record-breaking DDoS attacks",
+      "url": "https://blog.cloudflare.com/radar-2025-year-in-review/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-12-15",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-content-signals",
+      "title": "Giving users choice with Cloudflare's new Content Signals Policy",
+      "url": "https://blog.cloudflare.com/content-signals-policy/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cf-labyrinth",
+      "title": "Trapping misbehaving bots in an AI Labyrinth",
+      "url": "https://blog.cloudflare.com/ai-labyrinth/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-03-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-ietf-webbotauth-charter",
+      "title": "WG Action: Formed Web Bot Auth (webbotauth)",
+      "url": "https://mailarchive.ietf.org/arch/msg/ietf-announce/4KzSkxT7SqWCtMKcksC5dh5J1Gs/",
+      "publisher": "IETF (IESG)",
+      "author": null,
+      "published": "2025-10-23",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-ietf-webbotauth-docs",
+      "title": "Web Bot Auth (webbotauth) working group documents",
+      "url": "https://datatracker.ietf.org/group/webbotauth/documents/",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-ietf-httpsig-protocol",
+      "title": "HTTP Message Signatures for automated traffic (draft-ietf-webbotauth-httpsig-protocol)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-10-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true,
+      "notes": "Working-group Internet-Draft (revision -01), not an RFC."
+    },
+    {
+      "id": "src-bot-access-ietf-anon-wba",
+      "title": "Anonymous Bot Authentication: Authorization and Rate Limiting for Web Agents (draft-rescorla-anonymous-webbotauth)",
+      "url": "https://datatracker.ietf.org/doc/draft-rescorla-anonymous-webbotauth/",
+      "publisher": "IETF",
+      "author": "E. Rescorla",
+      "published": "2026-07-19",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true,
+      "notes": "Individual Internet-Draft, not adopted by the working group."
+    },
+    {
+      "id": "src-bot-access-openai-agent-allowlist",
+      "title": "ChatGPT Work's Cloud browser allowlisting (formerly ChatGPT agent allowlisting)",
+      "url": "https://help.openai.com/en/articles/11845367-chatgpt-agent-allowlisting",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Page showed only a relative update date ('4 days ago') on 2026-11-30."
+    },
+    {
+      "id": "src-bot-access-openai-bots",
+      "title": "Overview of OpenAI Crawlers",
+      "url": "https://developers.openai.com/api/docs/bots",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "platform.openai.com/docs/bots redirects here."
+    },
+    {
+      "id": "src-bot-access-google-user-fetchers",
+      "title": "Google's user-triggered fetchers",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/google-user-triggered-fetchers",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-11-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Date is the page's 'last updated' date."
+    },
+    {
+      "id": "src-bot-access-google-wba",
+      "title": "Authenticate requests with Web Bot Auth (experimental)",
+      "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/web-bot-auth",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-10-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Date is the page's 'last updated' date."
+    },
+    {
+      "id": "src-bot-access-google-agent-allow",
+      "title": "Allow Google-Agent traffic",
+      "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Date is the page's 'last updated' date."
+    },
+    {
+      "id": "src-bot-access-perplexity-bots",
+      "title": "Perplexity Crawlers",
+      "url": "https://docs.perplexity.ai/guides/bots",
+      "publisher": "Perplexity AI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-anthropic-bots",
+      "title": "Does Anthropic crawl data from the web, and how can site owners block the crawler?",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-rfc9309",
+      "title": "RFC 9309: Robots Exclusion Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9309.html",
+      "publisher": "IETF / RFC Editor",
+      "author": "M. Koster; G. Illyes; H. Zeller; L. Sassman",
+      "published": "2022-09",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-mcp-auth-2025-11-25",
+      "title": "Model Context Protocol Specification (2025-11-25): Authorization",
+      "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "2025-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-visa-tap-dev",
+      "title": "Trusted Agent Protocol: Getting started",
+      "url": "https://developer.visa.com/capabilities/trusted-agent-protocol",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-visa-tap-github",
+      "title": "visa/trusted-agent-protocol (GitHub repository README)",
+      "url": "https://github.com/visa/trusted-agent-protocol",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-uk-ticket-regs-2018",
+      "title": "The Breaching of Limits on Ticket Sales Regulations 2018 (SI 2018/735)",
+      "url": "https://www.legislation.gov.uk/uksi/2018/735/made",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "2018-06-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-ico-scraping-2024",
+      "title": "Global privacy authorities issue follow-up joint statement on data scraping after industry engagement",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/10/global-privacy-authorities-issue-follow-up-joint-statement-on-data-scraping-after-industry-engagement/",
+      "publisher": "Information Commissioner's Office",
+      "author": null,
+      "published": "2024-10-28",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-reuters-2024",
+      "title": "How many news websites block AI crawlers?",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/how-many-news-websites-block-ai-crawlers",
+      "publisher": "Reuters Institute for the Study of Journalism",
+      "author": "Richard Fletcher",
+      "published": "2024-02-22",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-consent-in-crisis",
+      "title": "Consent in Crisis: The Rapid Decline of the AI Data Commons",
+      "url": "https://arxiv.org/abs/2407.14933",
+      "publisher": "arXiv (Data Provenance Initiative)",
+      "author": "Shayne Longpre et al.",
+      "published": "2024-07-20",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true,
+      "notes": "Abstract read; preprint."
+    },
+    {
+      "id": "src-bot-access-almanac-2025-seo",
+      "title": "SEO | 2025 | The Web Almanac by HTTP Archive",
+      "url": "https://almanac.httparchive.org/en/2025/seo",
+      "publisher": "HTTP Archive",
+      "author": null,
+      "published": "2026-01-15",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-tollbit-2026h1",
+      "title": "State of the Bots 2026 Q1 & Q2: The Bad Bots",
+      "url": "https://tollbit.com/bots/",
+      "publisher": "TollBit (Novoscribe, Inc.)",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Text read from the page's embedded content. TollBit sells content licensing to AI companies, so it has an interest in showing robots.txt is insufficient; its sample is publishers on its own platform."
+    },
+    {
+      "id": "src-bot-access-wikimedia-2025",
+      "title": "How crawlers impact the operations of the Wikimedia projects",
+      "url": "https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/",
+      "publisher": "Wikimedia Foundation (Diff blog)",
+      "author": null,
+      "published": "2025-04-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-rtd-2024",
+      "title": "AI crawlers need to be more respectful",
+      "url": "https://about.readthedocs.com/blog/2024/07/ai-crawlers-abuse/",
+      "publisher": "Read the Docs",
+      "author": null,
+      "published": "2024-07-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-pew-2025",
+      "title": "Do people click on links in Google AI summaries?",
+      "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+      "publisher": "Pew Research Center",
+      "author": null,
+      "published": "2025-07-22",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-cnbc-amazon-2026-03",
+      "title": "Amazon wins court order to block Perplexity's AI shopping agent",
+      "url": "https://www.cnbc.com/2026/03/10/amazon-wins-court-order-to-block-perplexitys-ai-shopping-agent.html",
+      "publisher": "CNBC",
+      "author": null,
+      "published": "2026-03-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-geekwire-amazon-2026-03",
+      "title": "Judge blocks Perplexity's AI bot from shopping on Amazon in early test of agentic commerce",
+      "url": "https://www.geekwire.com/2026/judge-blocks-perplexitys-ai-bot-from-shopping-on-amazon-in-early-test-of-agentic-commerce/",
+      "publisher": "GeekWire",
+      "author": null,
+      "published": "2026-03-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-adbeacon-9thcir",
+      "title": "A Federal Court Just Made It Harder for Amazon to Block AI Shopping Agents",
+      "url": "https://www.adbeacon.com/federal-court-just-made-it-harder-for-amazon-to-block-ai-shopping-agents/",
+      "publisher": "AdBeacon",
+      "author": null,
+      "published": "2026-08-13",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Vendor blog summarising the Ninth Circuit ruling and citing Cooley, PYMNTS and EFF. The court opinion itself was not fetched."
+    },
+    {
+      "id": "src-bot-access-robots-amazon-uk",
+      "title": "amazon.co.uk robots.txt",
+      "url": "https://www.amazon.co.uk/robots.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Only AI user-agent groups analysed; path rules deliberately not reproduced."
+    },
+    {
+      "id": "src-bot-access-robots-nytimes",
+      "title": "nytimes.com robots.txt",
+      "url": "https://www.nytimes.com/robots.txt",
+      "publisher": "The New York Times Company",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Only AI user-agent groups and the header comment analysed; path rules deliberately not reproduced."
+    },
+    {
+      "id": "src-bot-access-cooley-9thcir",
+      "title": "Ninth Circuit Rules on AI Agent 'Access' to Third-Party Websites Under CFAA",
+      "url": "https://www.cooley.com/news/insight/2026/2026-08-06-ninth-circuit-rules-on-ai-agent-access-to-third-party-websites-under-cfaa",
+      "publisher": "Cooley LLP",
+      "author": null,
+      "published": "2026-08-06",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-bot-access-eff-9thcir",
+      "title": "Appeals Court Agrees with EFF that Building a Web Browser Doesn't Violate the CFAA",
+      "url": "https://www.eff.org/deeplinks/2026/08/appeals-court-agrees-eff-building-web-browser-doesnt-violate-cfaa",
+      "publisher": "Electronic Frontier Foundation",
+      "author": null,
+      "published": "2026-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-bot-access-001",
+      "statement": "Imperva reports that automated traffic made up 53% of web traffic in 2025, with bad bots at 40% (up from 37% in 2024), good bots at 13% and humans at 47%.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-imperva-bbr-2026",
+        "src-bot-access-imperva-blog-2026"
+      ],
+      "notes": "Measured on Imperva's own customer network; Imperva sells bot mitigation. Not comparable with Cloudflare's HTML-only measures (clm-bot-access-031).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-002",
+      "statement": "Imperva says AI-enabled bot attacks it blocked rose about 12.5-fold, to around 25 million per day in 2025.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-imperva-bbr-2026"
+      ],
+      "notes": "Definition of 'AI-enabled' not examined in the full report.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-003",
+      "statement": "Imperva treats AI agents as a third category of traffic alongside good and bad bots, and reports that more than 10% of AI fetcher sessions and about 9% of AI crawler sessions triggered its bad-bot rules in 2025.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-imperva-bbr-2026",
+        "src-bot-access-imperva-blog-2026"
+      ],
+      "notes": "Could reflect spoofed user agents rather than misbehaviour by the named operators; Imperva's page does not separate these.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-004",
+      "statement": "In Imperva's 2025 data, AI crawlers accounted for 85% of AI bot traffic and AI fetchers 15%, with ChatGPT-User making up 88% of fetcher traffic.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-imperva-bbr-2026",
+        "src-bot-access-fastly-q2-2025"
+      ],
+      "notes": "Fastly independently reports a crawler-dominated mix (about 80/20 in Q2 2025) and OpenAI generating 98% of fetcher requests, so the direction is corroborated though exact shares differ. Status set to company-claim by verifier: the exact shares come only from Imperva; Fastly corroborates the direction, not the figures.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-005",
+      "statement": "Imperva reports financial services took 24% of bot attacks and 46% of account takeover incidents in 2025, account takeover grew 70% between July 2024 and July 2025, and 27% of bot attacks targeted APIs.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-imperva-bbr-2026",
+        "src-bot-access-imperva-blog-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-006",
+      "statement": "HUMAN Security reports that in 2025 automated traffic grew eight times faster than human traffic and traffic from AI agents and agentic browsers grew 7,851% year on year.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-human-2026"
+      ],
+      "notes": "HUMAN itself cautions that 2024 volumes started from a very low base, so the multiplier reflects early-stage adoption.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-007",
+      "statement": "HUMAN reports that 77% of agentic AI activity in 2025 was on product and search pages, 8.8% on account pages, about 5% on authentication flows and 2.3% on checkout pages.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-human-2026"
+      ],
+      "notes": "Shows agents already operate inside logged-in sessions and checkouts, the areas businesses most protect.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-008",
+      "statement": "HUMAN reports that across its data only half of one percentage point separates the rate of benign automation from the rate of malicious automation, and argues that an agent completing a checkout may be a shopping assistant or a fraud operation with identical behaviour.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-human-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-009",
+      "statement": "HUMAN found that a significant portion of requests claiming to be ChatGPT, Mistral and Perplexity crawlers did not originate from those operators' infrastructure, so allowlisting by user-agent string admits impostors.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-human-2026",
+        "src-bot-access-cf-web-bot-auth",
+        "src-bot-access-fastly-q2-2025"
+      ],
+      "notes": "Cloudflare says user-agent headers are easily spoofed and Fastly warns bad actors can masquerade as legitimate AI bots; HUMAN gives no exact spoofing rate in the summary read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-010",
+      "statement": "HUMAN reports that for a typical organisation nearly one in five site visits in 2025 was a scraping attempt (about double 2022), post-login account compromise attempts more than quadrupled to an average of 402,000 per organisation, and carding volume rose 250% since 2022.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-human-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-011",
+      "statement": "HUMAN attributes about 69% of observed AI bot traffic in 2025 to OpenAI, about 16% to Meta and about 11% to Anthropic, and finds more than 95% of AI-driven traffic concentrated in retail and e-commerce, streaming and media, and travel and hospitality.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-human-2026"
+      ],
+      "notes": "Other vendors give different operator shares (Fastly and DataDome put Meta first), which reflects differing customer bases and bot categories.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-012",
+      "statement": "HUMAN states that agentic traffic offers retailers a high-converting channel and that businesses accessible to agents capture demand that others miss.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-human-2026"
+      ],
+      "notes": "Supports the working-paper hypothesis but is an assertion by a vendor selling agent-trust products; no conversion data was given in the sections read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-013",
+      "statement": "According to DataDome data reported by Help Net Security, malicious bot activity rose 124% between July 2025 and June 2026 against 13.2% growth in human traffic, AI agent and LLM crawler traffic rose 82.3%, and scraping was 70.9% of bad bot traffic across more than 75,000 customer sites.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-hns-datadome-2026-09"
+      ],
+      "notes": "DataDome's own report page returned HTTP 403 (src-bot-access-datadome-report-2026), so figures are from secondary reporting. The article also says scraping, scalping, spamming and DDoS activity increased while credential stuffing was flat year on year. Vendor data reported second-hand by Help Net Security; reclassified company-claim by verifier.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-014",
+      "statement": "In a DataDome test of the homepages of 21,491 popular websites, about 65.3% failed to detect any of 10 simulated bots (including bots posing as recognised AI services) and only 2.4% stopped or challenged every type.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-hns-datadome-2026-09"
+      ],
+      "notes": "Evidence against the idea that most sites block agents: most popular sites did not detect simulated bots at all. Homepage-only test; protection on login or payment pages was out of scope. Vendor data reported second-hand by Help Net Security; reclassified company-claim by verifier.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-015",
+      "statement": "DataDome reported that monthly AI bot traffic to login pages increased more than eightfold during the first half of 2026.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-hns-datadome-2026-09"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Vendor data reported second-hand by Help Net Security; reclassified company-claim by verifier."
+    },
+    {
+      "id": "clm-bot-access-016",
+      "statement": "DataDome recorded nearly 25 billion AI agent requests in Q3 2026 (up 41.5% on Q2), with Meta's bots accounting for 49.7%, and found 99.3% of sampled requests from Meta's Muse agent came from cloud and CDN infrastructure.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-hns-datadome-2026-10"
+      ],
+      "notes": "Agents running in cloud virtual machines look like data-centre traffic, which many bot rules treat as suspicious. Vendor data reported second-hand by Help Net Security; reclassified company-claim by verifier.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-017",
+      "statement": "Separate named bots for training, search and user-requested fetching let site owners refuse training while staying visible to AI answers, but those controls do not cover agents that browse through an ordinary browser without a bot name.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-hns-datadome-2026-10",
+        "src-bot-access-openai-bots",
+        "src-bot-access-anthropic-bots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-018",
+      "statement": "Akamai reports that commerce accounted for 47.9% of AI bot activity on its network in July-December 2025, that training crawlers drive over 70% of AI bot triggers in commerce, and that OpenAI, ByteDance and Anthropic were the most observed AI bots.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-akamai-soti-2026"
+      ],
+      "notes": "Secondary coverage sometimes describes 47.9% as the AI-bot share of commerce traffic; the press release frames it as commerce's share of AI bot activity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-019",
+      "statement": "Akamai found commerce organisations placed more than 90% of their AI bot activity in a 'monitor' category and allowed about three-quarters of the remainder through unrestricted.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-akamai-soti-2026"
+      ],
+      "notes": "Evidence against a picture of blanket blocking: large merchants mostly observe AI bots rather than block them.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-020",
+      "statement": "Akamai reports threat actors hijacking legitimate AI assistants to abuse stored payment credentials and using LLMs to create synthetic accounts that evade static defences.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-akamai-soti-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-021",
+      "statement": "Fastly reports AI fetcher traffic reaching 39,000 requests per minute against single sites in Q2 2025, and warns that even well-intentioned spikes can resemble DDoS conditions and strain origin infrastructure.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-fastly-q2-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-022",
+      "statement": "On 1 July 2025 Cloudflare began blocking AI crawlers by default, asking each new domain whether to allow them; more than one million customers had already chosen its one-click AI-crawler block introduced in September 2024.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-cf-press-2025-07",
+        "src-bot-access-cf-content-independence"
+      ],
+      "notes": "The default applies to AI crawlers (training etc.), not to every user-directed agent; existing customers' settings were not forcibly changed.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-023",
+      "statement": "Cloudflare's CEO argued in July 2025 that getting traffic from OpenAI was 750 times harder, and from Anthropic 30,000 times harder, than from the Google of old.",
+      "classification": "opinion",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-cf-content-independence"
+      ],
+      "notes": "Rhetorical framing derived from Cloudflare's crawl-to-refer data, made by a company launching a paid-access product.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-024",
+      "statement": "Cloudflare's pay per crawl lets a site allow, charge or block each crawler, returns HTTP 402 with a crawler-price header, requires paying crawlers to sign requests with Web Bot Auth, and was still described as a closed beta in Cloudflare's documentation on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-cf-pay-per-crawl",
+        "src-bot-access-cf-ppc-docs"
+      ],
+      "notes": "Status: pilot-beta, not public production. Some third-party blogs claim general availability in 2026; Cloudflare's own docs contradict this.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-025",
+      "statement": "Cloudflare argues user-agent headers are easily spoofed and IP-range verification is brittle, and proposes Web Bot Auth, in which agents sign requests with HTTP Message Signatures (RFC 9421) and publish public keys in a directory referenced by a Signature-Agent header.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-cf-web-bot-auth",
+        "src-bot-access-ietf-httpsig-protocol"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-026",
+      "statement": "Cloudflare distinguishes crawlers, which perform repetitive fetching for their operator, from signed agents, which are directed by an end user and sign requests via Web Bot Auth; the August 2025 launch list included ChatGPT agent, Goose, Browserbase and Anchor Browser.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-signed-agents"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-027",
+      "statement": "Cloudflare's documentation states that from 1 July 2026 signed agents count as Verified bots labelled 'Direct' or 'Intermediary', classifies bots by behaviours including Agent, Training and Transact, and says it is experimenting with forwarding end-user information via the Forwarded header (RFC 7239).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-verified-bots-docs"
+      ],
+      "notes": "The 'Intermediary' label acknowledges transitive trust: a site may trust the agent operator but not every end user driving it.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-028",
+      "statement": "To be Verified by Cloudflare a bot or agent must identify itself deterministically (Web Bot Auth signature, published IP list with stable user agent, or reverse DNS) and behave non-abusively, including obeying robots.txt and reasonable request rates; status can be revoked for an operator's repeated violations.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-verified-bots-docs"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-029",
+      "statement": "Cloudflare reported in August 2025 that Perplexity used undeclared crawlers impersonating Chrome on macOS and rotating IPs and ASNs, generating 3-6 million daily requests to evade blocks, and delisted Perplexity as a verified bot; Perplexity disputed this, attributing the traffic to the third-party service BrowserBase.",
+      "classification": "reported-claim",
+      "status": "disputed",
+      "sources": [
+        "src-bot-access-cf-perplexity",
+        "src-bot-access-perplexity-response"
+      ],
+      "notes": "Cloudflare also reported that ChatGPT-User fetched robots.txt and stopped when disallowed. Perplexity argued user-driven agents are not bots and that Cloudflare's methodology was opaque.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-030",
+      "statement": "Of 3,816 domains in Cloudflare's top 10,000 with a robots.txt file on 6 June 2025, 546 (about 14%) had directives aimed at AI bots, and GPTBot was the most frequently disallowed (312 domains).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-crawlers-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-031",
+      "statement": "Cloudflare measured that in 2025 AI bots other than Googlebot generated 4.2% of HTML requests and Googlebot alone 4.5%, and that as of 2 December 2025 humans generated 47% and non-AI bots 44% of HTML requests.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-yir-2025"
+      ],
+      "notes": "HTML-only measure on Cloudflare's network; differs from Imperva's all-traffic composition.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-032",
+      "statement": "Cloudflare reports AI 'user action' crawling grew more than 15-fold in 2025 (over 21-fold from January to December, closely tracking ChatGPT-User), while training crawling remained dominant at up to 32 times user-action volume at peak.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-yir-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-033",
+      "statement": "Cloudflare found that AI crawlers (GPTBot, ClaudeBot, CCBot) were the user agents most often fully disallowed in top-domain robots.txt files in 2025, and that Anthropic's crawl-to-refer ratio reached as high as 500,000:1.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-yir-2025",
+        "src-bot-access-cf-crawl-refer"
+      ],
+      "notes": "Cloudflare notes referral counts include only web-based referrals, which may overstate ratios by an unknown amount.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-034",
+      "statement": "Cloudflare's Content Signals Policy (September 2025) adds search, ai-input and ai-train preferences to robots.txt, and Cloudflare said its managed robots.txt was already enabled on over 3.8 million domains.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-content-signals"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-035",
+      "statement": "Cloudflare reported in March 2025 that AI crawlers generated more than 50 billion requests a day on its network (just under 1% of requests) and launched AI Labyrinth, which serves decoy AI-generated pages to bots that ignore no-crawl directives.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-cf-labyrinth"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-036",
+      "statement": "The IETF formed the Web Bot Auth working group on 23 October 2025 to standardise cryptographic authentication of automated clients to websites; authenticating the end user of an agent, and tracking or assigning reputation to bots, are explicitly out of scope.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-ietf-webbotauth-charter"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-037",
+      "statement": "As of 30 November 2026 the working group's core specification, draft-ietf-webbotauth-httpsig-protocol, was at revision -01 (29 October 2026) and had not become an RFC, although the charter set an April 2026 milestone for sending it to the IESG.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-ietf-webbotauth-docs",
+        "src-bot-access-ietf-httpsig-protocol",
+        "src-bot-access-ietf-webbotauth-charter"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-038",
+      "statement": "An individual IETF draft proposes Anonymous Bot Authentication so sites can distinguish wanted from unwanted bot traffic and apply rate limits without tying a request to a specific sender.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-ietf-anon-wba"
+      ],
+      "notes": "Proposal only; shows privacy-preserving alternatives to per-operator identity are being explored.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-039",
+      "statement": "OpenAI's cloud browser agent signs requests with Web Bot Auth using Signature-Agent \"https://chatgpt.com\" and a published key directory, and OpenAI states that Akamai, Cloudflare, HUMAN and Vercel verify these signatures automatically.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-openai-agent-allowlist",
+        "src-bot-access-cf-perplexity",
+        "src-bot-access-cf-signed-agents"
+      ],
+      "notes": "Cloudflare independently confirms ChatGPT agent signs with Web Bot Auth. Akamai, HUMAN and Vercel support rests on OpenAI's page. OpenAI publishes no user-agent string or IP ranges for this agent on that page. On 30 November 2026 the OpenAI page was titled for ChatGPT Work's Cloud browser and showed as updated four days earlier.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-040",
+      "statement": "OpenAI separates GPTBot (training), OAI-SearchBot (search) and ChatGPT-User (user-initiated actions) and states that robots.txt rules may not apply to ChatGPT-User because its actions are initiated by a user.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-openai-bots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-041",
+      "statement": "Google states that user-triggered fetchers generally ignore robots.txt because the fetch was requested by a user, and lists Google-Agent, used by agents on Google infrastructure to navigate the web and perform actions on user request.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-google-user-fetchers"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-042",
+      "statement": "Perplexity states that Perplexity-User generally ignores robots.txt because a user requested the fetch, while PerplexityBot is for search indexing and not for training foundation models.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-perplexity-bots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-043",
+      "statement": "Anthropic states that its three robots (ClaudeBot, Claude-SearchBot and Claude-User) honour robots.txt and do not attempt to bypass CAPTCHAs, and that from 30 October 2026 it began recognising a machine-readable AI-training preference based on IETF aipref work, rolling out across its services over time.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-anthropic-bots"
+      ],
+      "notes": "Contrasts with OpenAI, Google and Perplexity, which say robots.txt may not apply to user-initiated fetches. Compliance was not independently tested here. Anthropic-hosted browsers that Claude uses to complete tasks (Claude-Agent) are covered by a separate help page not reviewed here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-044",
+      "statement": "Google is experimentally signing a subset of Google-Agent requests with Web Bot Auth under the identity https://agent.bot.goog and advises sites to keep using IP, reverse DNS and user-agent verification alongside it.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-google-wba",
+        "src-bot-access-google-agent-allow"
+      ],
+      "notes": "Status: pilot-beta (Google calls it experimental).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-045",
+      "statement": "Google advises sites that verified Google-Agent requests should skip CAPTCHAs and JavaScript challenges, be allowed through add-to-cart, booking and API calls, and be exempted from per-IP rate limits because many users share its egress IPs.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-google-agent-allow"
+      ],
+      "notes": "Shows the tension: platforms ask sites to relax exactly the controls that stop fraud and inventory abuse, in exchange for verifiable identity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-046",
+      "statement": "RFC 9309 states that robots.txt rules are not a form of access authorisation; they are requests that crawlers are asked to honour.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-rfc9309",
+        "src-bot-access-cf-yir-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-047",
+      "statement": "TollBit reports that about 15% of AI scrapes on European and North American publisher sites in H1 2026 ignored an active robots.txt disallow, and that ChatGPT-User, Bytespider and YouBot bypassed disallows on nearly 50% of European sites that had disallowed them.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-tollbit-2026h1"
+      ],
+      "notes": "TollBit sells licensed access, and its sample is publishers on its platform. For ChatGPT-User, 'bypass' is consistent with OpenAI's stated position that robots.txt may not apply to user-initiated fetches (clm-bot-access-040). The report frames the ~15% figure as covering European and North American sites in one place and European sites only in another.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-048",
+      "statement": "Among publishers on TollBit, European sites disallow training crawlers more often than North American ones (GPTBot 60% vs 41%, CCBot 63% vs 46%), but far fewer disallow real-time user agents (Claude-User 9% in Europe vs 26% in North America).",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-tollbit-2026h1"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-049",
+      "statement": "HTTP Archive's 2025 Web Almanac found GPTBot named in robots.txt on 4.5% of desktop sites (up from 2.9% in 2024), ClaudeBot on 3.6% and ChatGPT-User on 2.8%, so the large majority of websites set no AI-specific robots.txt rules.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-almanac-2025-seo"
+      ],
+      "notes": "Key evidence against the idea that the web broadly blocks AI agents: restriction is concentrated among large publishers and retailers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-050",
+      "statement": "The Reuters Institute found that by the end of 2023, 48% of the most widely used news websites across ten countries blocked OpenAI's crawlers and 24% blocked Google's AI crawler.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-reuters-2024"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-051",
+      "statement": "The Data Provenance Initiative's audit of 14,000 web domains found that in 2023-2024 robots.txt restrictions made about 5% of all C4 tokens, and 28% or more of its most critical sources, fully restricted, and that terms of service restricted crawling for 45% of C4.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-consent-in-crisis"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-052",
+      "statement": "The Wikimedia Foundation reported that at least 65% of its most resource-expensive traffic came from bots although bots accounted for about 35% of pageviews, and that multimedia bandwidth grew 50% from January 2024, largely from scrapers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-wikimedia-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-053",
+      "statement": "Read the Docs reported that one AI crawler downloaded 73 TB of files in May 2024, costing it over US$5,000 in bandwidth, because of a crawler bug and absent rate limiting.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-rtd-2024"
+      ],
+      "notes": "Read the Docs said it was working with the crawler operator on reimbursement; the post does not confirm the cost was repaid.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-054",
+      "statement": "Pew Research found that Google users who saw an AI summary clicked a traditional result link in 8% of visits, against 15% for those who did not, based on browsing data from 900 US adults in March 2025.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-pew-2025"
+      ],
+      "notes": "Evidence for the ad-revenue and referral motive for restricting AI access; concerns search summaries, not agents directly.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-055",
+      "statement": "Amazon sued Perplexity in November 2025 alleging its Comet agent concealed itself to access Amazon including password-protected customer accounts and imposed costs on its advertising business, and in March 2026 a US district judge granted a preliminary injunction, finding Comet acted at the user's direction but without Amazon's authorisation.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-cnbc-amazon-2026-03",
+        "src-bot-access-geekwire-amazon-2026-03"
+      ],
+      "notes": "Court filings were not fetched directly.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-056",
+      "statement": "Amazon alleged that Perplexity disguised Comet as a Chrome browser, that it warned Perplexity at least five times from November 2024, and that a technical block it deployed in August 2025 was circumvented by a Perplexity update within 24 hours; Perplexity argued Amazon's real motive was to eliminate a competitor to its own AI shopping tools.",
+      "classification": "reported-claim",
+      "status": "disputed",
+      "sources": [
+        "src-bot-access-geekwire-amazon-2026-03"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-057",
+      "statement": "On 4 August 2026 a US Ninth Circuit panel vacated the preliminary injunction and remanded the case, holding that under the CFAA the user rather than Perplexity accessed Amazon's computers given Comet's architecture, and limiting the holding to CFAA and California CDAFA claims.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-cooley-9thcir",
+        "src-bot-access-eff-9thcir",
+        "src-bot-access-adbeacon-9thcir"
+      ],
+      "notes": "A law-firm alert (Cooley) and EFF corroborate the AdBeacon account; the court opinion itself was not fetched. Cooley notes the court left open claims in tort or contract, so terms of use may still matter. EFF had argued for this outcome.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-058",
+      "statement": "On 30 November 2026 amazon.co.uk's robots.txt fully disallowed about 100 named AI user agents, including training crawlers and user-directed agents such as ChatGPT-User, Claude-User, Perplexity-User, GoogleAgent-Shopping, GoogleAgent-Mariner, Copilot and Manus-User.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-robots-amazon-uk"
+      ],
+      "notes": "Google's newer 'Google-Agent' token was not named. robots.txt is advisory and several of these agents say they may not apply it to user-initiated fetches.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-059",
+      "statement": "On 30 November 2026 nytimes.com's robots.txt fully disallowed GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Meta-ExternalAgent, CCBot and Bytespider, and its header states that automated scraping is prohibited without written permission, citing text and data mining under Article 4 of the EU DSM Directive.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-robots-nytimes"
+      ],
+      "notes": "Example of robots.txt used as a legal rights reservation as well as a crawler instruction. Amazonbot is only partly disallowed.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-060",
+      "statement": "In England, Wales and Scotland it is a criminal offence to use software designed to complete ticket purchases with intent to obtain tickets beyond a sales limit for financial gain (Breaching of Limits on Ticket Sales Regulations 2018).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-uk-ticket-regs-2018"
+      ],
+      "notes": "Gives sellers of limited inventory a legal reason to restrict automated purchasing, including by agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-061",
+      "statement": "The UK ICO and 16 other data protection authorities said in October 2024 that organisations should deploy a combination of safeguards, regularly reviewed, to protect personal information on their platforms from unlawful scraping.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-ico-scraping-2024"
+      ],
+      "notes": "Creates a regulatory expectation that platforms holding personal data restrict mass automated extraction.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-062",
+      "statement": "The MCP authorisation specification (2025-11-25) builds on OAuth 2.1, requires clients to use RFC 8707 resource indicators and servers to validate that tokens were issued for them as the intended audience, giving a scoped, delegated alternative to agents driving human web interfaces.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-bot-access-mcp-auth-2025-11-25"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-063",
+      "statement": "Visa's Trusted Agent Protocol has agents present RFC 9421 signatures bound to the merchant's domain and the specific operation, so merchants can verify a recognised agent acting for an authenticated user; Visa frames the alternative as a choice between blocking valuable agent commerce and accepting unverified-agent risk.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-visa-tap-dev",
+        "src-bot-access-visa-tap-github"
+      ],
+      "notes": "Developer documentation and sample code are public; adoption by merchants was not measured here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-064",
+      "statement": "On 30 November 2026 DataDome's research page and robots.txt returned HTTP 403 to this project's openly identified research fetcher on two separate attempts, while HUMAN's newsroom returned 403 on a first attempt but 200 on a later re-fetch.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-bot-access-datadome-report-2026",
+        "src-bot-access-human-newsroom-2026"
+      ],
+      "notes": "Illustrates that coarse blocking can exclude benign, honestly declared automation. Few observations; no evasion attempted.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-065",
+      "statement": "Akamai's security CTO argued that leaders should adopt 'agentic readiness', welcoming legitimate AI agents while shutting out malicious bots.",
+      "classification": "opinion",
+      "status": "company-claim",
+      "sources": [
+        "src-bot-access-akamai-soti-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-bot-access-066",
+      "statement": "Automated traffic is growing faster than human traffic according to several bot-management vendors measuring different networks in 2025-2026.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-bot-access-imperva-bbr-2026",
+        "src-bot-access-human-2026",
+        "src-bot-access-hns-datadome-2026-09"
+      ],
+      "notes": "All three sources sell bot mitigation, so independence is limited even though their networks differ.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

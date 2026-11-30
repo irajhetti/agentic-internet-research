@@ -1,0 +1,1293 @@
+{
+  "topic": "gap-uk-agent-payments-law",
+  "title": "Gap fill: UK agent payments and legal questions",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-gap-uk-agent-payments-law-hmt-mpr-page",
+      "title": "Modernising Payment Services Regulation (consultation page)",
+      "url": "https://www.gov.uk/government/consultations/modernising-payment-services-regulation",
+      "publisher": "HM Treasury",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Read via the GOV.UK page and its Content API on 30 Nov 2026: closing date 6 Oct 2026, no outcome/response attached."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-hmt-mpr-doc",
+      "title": "Modernising Payment Services Regulation: consultation",
+      "url": "https://www.gov.uk/government/consultations/modernising-payment-services-regulation/modernising-payment-services-regulation-consultation",
+      "publisher": "HM Treasury",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-hmt-pfp",
+      "title": "Payments Forward Plan (accessible version)",
+      "url": "https://www.gov.uk/government/publications/payments-forward-plan/payments-forward-plan-accessible-version",
+      "publisher": "HM Treasury / Payments Vision Delivery Committee",
+      "author": null,
+      "published": "2026-02-26",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psr-consolidation",
+      "title": "The PSR's response to HMT Consultation: A Streamlined Approach to Payment Systems Regulation",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/the-psrs-response-to-hmt-consultation-a-streamlined-approach-to-payment-systems-regulation/",
+      "publisher": "Payment Systems Regulator",
+      "author": null,
+      "published": "2026-04-21",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psr-plan-2026",
+      "title": "PSR to press ahead on card fees, fraud and payments reform in 2026/27",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/psr-to-press-ahead-on-card-fees-fraud-and-payments-reform-in-202627/",
+      "publisher": "Payment Systems Regulator",
+      "author": null,
+      "published": "2026-03-26",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psr-news",
+      "title": "PSR latest news (listing)",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/",
+      "publisher": "Payment Systems Regulator",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Listing read on 30 Nov 2026; newest item 30 Jul 2026."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psr-jroc",
+      "title": "Open Banking - Joint Regulatory Oversight Committee",
+      "url": "https://www.psr.org.uk/our-work/joint-regulatory-oversight-committee/",
+      "publisher": "Payment Systems Regulator",
+      "author": null,
+      "published": "2024-10",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Page says last updated October 2024."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-fca-ob-progress",
+      "title": "Open banking: 2025 progress (news story)",
+      "url": "https://www.fca.org.uk/news/news-stories/open-banking-2025-progress",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2025-12-16",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Page updated 12 Feb 2026."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-fca-approach-doc",
+      "title": "Payment Services and Electronic Money - Our Approach (version 8)",
+      "url": "https://www.fca.org.uk/publication/finalised-guidance/fca-approach-payment-services-electronic-money-2017.pdf",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2026-05",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-fca-sca",
+      "title": "Strong Customer Authentication",
+      "url": "https://www.fca.org.uk/firms/strong-customer-authentication",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2019-09-01",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Last updated 15 Feb 2023."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-fca-agentic",
+      "title": "Our approach to Agentic AI",
+      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-fca-ailt2",
+      "title": "FCA announces second cohort for AI Live Testing",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-announces-second-cohort-ai-live-testing",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2026-04-21",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-fca-mills",
+      "title": "Mills Review to consider how AI will reshape retail financial services",
+      "url": "https://www.fca.org.uk/news/press-releases/mills-review-consider-how-ai-will-reshape-retail-financial-services",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2026-01-27",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-cma-research",
+      "title": "Agentic AI and consumers",
+      "url": "https://www.gov.uk/government/publications/agentic-ai-and-consumers/agentic-ai-and-consumers",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-03-09",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Updated 30 Oct 2026."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-cma-guidance",
+      "title": "Using AI agents: complying with consumer law",
+      "url": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-03-09",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Updated 30 Oct 2026."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ho-cma90",
+      "title": "Review of the Computer Misuse Act 1990: analysis of responses",
+      "url": "https://www.gov.uk/government/consultations/review-of-the-computer-misuse-act-1990/outcome/analysis-of-responses-accessible",
+      "publisher": "Home Office",
+      "author": null,
+      "published": "2023-11-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-lawcom-ai",
+      "title": "AI and the Law: a discussion paper (PDF)",
+      "url": "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/07/AI-paper-PDF.pdf",
+      "publisher": "Law Commission of England and Wales",
+      "author": null,
+      "published": "2025-07",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ukjt-ai",
+      "title": "Liability for AI Harms under the private law of England and Wales",
+      "url": "https://lawtechuk.io/ukjt/liability-for-ai-harms-under-the-private-law-of-england-and-wales/",
+      "publisher": "LawtechUK / UK Jurisdiction Taskforce",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Landing page read; the Legal Statement itself (download) was not located or read."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psrs-reg67",
+      "title": "Payment Services Regulations 2017, regulation 67 (consent and withdrawal of consent)",
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/67",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2017",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psrs-reg77",
+      "title": "Payment Services Regulations 2017, regulation 77 (payer liability for unauthorised transactions)",
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/77",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2017",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psrs-reg79",
+      "title": "Payment Services Regulations 2017, regulation 79 (refunds for payee-initiated transactions)",
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/79",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2017",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-psrs-reg100",
+      "title": "Payment Services Regulations 2017, regulation 100 (authentication)",
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/100",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2017",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": "Page states it is up to date with changes in force on or before 29 Nov 2026."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ccr-reg5",
+      "title": "Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulation 5 (definitions)",
+      "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/5",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2013",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ccr-reg14",
+      "title": "Consumer Contracts Regulations 2013, regulation 14 (electronic contracts)",
+      "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/14",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2013",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ccr-reg29",
+      "title": "Consumer Contracts Regulations 2013, regulation 29 (right to cancel)",
+      "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2013",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-dmcc-s225",
+      "title": "Digital Markets, Competition and Consumers Act 2024, section 225",
+      "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/225",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2024",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-dmcc-s254",
+      "title": "Digital Markets, Competition and Consumers Act 2024, section 254 (meaning of subscription contract)",
+      "url": "https://www.legislation.gov.uk/ukpga/2024/13/section/254",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2024",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ep-oeil-psr",
+      "title": "Procedure file 2023/0210(COD): Payment services in the internal market (PSR)",
+      "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0210(COD)",
+      "publisher": "European Parliament (Legislative Observatory)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ep-oeil-psd3",
+      "title": "Procedure file 2023/0209(COD): Payment services and electronic money services (PSD3)",
+      "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0209(COD)",
+      "publisher": "European Parliament (Legislative Observatory)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-consilium-403",
+      "title": "Council of the EU: payment services policy page",
+      "url": "https://www.consilium.europa.eu/en/policies/payment-services/",
+      "publisher": "Council of the European Union",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": false,
+      "notes": "HTTP 403 to our client on 30 Nov 2026; Council press releases also returned 403."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-obl-cvrp",
+      "title": "An Industry First: The UK's New Commercial Open Banking Scheme",
+      "url": "https://www.openbanking.org.uk/news/an-industry-first-the-uks-new-commercial-open-banking-scheme/",
+      "publisher": "Open Banking Limited",
+      "author": null,
+      "published": "2025-12-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-obl-1bn",
+      "title": "Open Banking surpasses one billion payments and 100 billion API calls",
+      "url": "https://www.openbanking.org.uk/news/open-banking-surpasses-one-billion-payments-and-100-billion-api-calls/",
+      "publisher": "Open Banking Limited",
+      "author": null,
+      "published": "2026-07-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ukpi-ready",
+      "title": "UKPI is ready for business",
+      "url": "https://www.ukpaymentsinitiative.co.uk/ukpi-is-ready-for-business/",
+      "publisher": "UK Payments Initiative Ltd",
+      "author": null,
+      "published": "2026-06-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ukpi-next",
+      "title": "Building the next chapter of UK payments",
+      "url": "https://www.ukpaymentsinitiative.co.uk/building-the-next-chapter-of-uk-payments/",
+      "publisher": "UK Payments Initiative Ltd",
+      "author": null,
+      "published": "2026-09-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-ukpi-cvrp",
+      "title": "About cVRP",
+      "url": "https://www.ukpaymentsinitiative.co.uk/about-cvrp/",
+      "publisher": "UK Payments Initiative Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-sep-2025",
+      "title": "Mastercard Unveils New Tools and Collaborations to Power Smarter, Safer Agentic Commerce",
+      "url": "https://investor.mastercard.com/investor-news/investor-news-details/2025/Mastercard-Unveils-New-Tools-and-Collaborations-to-Power-Smarter-Safer-Agentic-Commerce/default.aspx",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2025-09-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-sep-2026",
+      "title": "Mastercard Advances Agentic Commerce With New Trust and Intelligence Services",
+      "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-Advances-Agentic-Commerce-With-New-Trust-and-Intelligence-Services/default.aspx",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-proto",
+      "title": "How Mastercard is helping the UK get AI-ready",
+      "url": "https://newsroom.mastercard.com/news/europe/en-uk/perspectives/en-gb/helping-the-uk-get-ai-ready/",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-uk-newsroom",
+      "title": "Mastercard UK newsroom (listing)",
+      "url": "https://newsroom.mastercard.com/news/europe/en-uk/",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Listing read 30 Nov 2026 for any later Proto or UK Agent Pay announcement."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-investor-feed",
+      "title": "Mastercard investor press-release list, 2026",
+      "url": "https://investor.mastercard.com/investor-news/default.aspx",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Read through the site's own press-release feed for 2025 and 2026 (headlines and dates)."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-newsroom-tou",
+      "title": "Mastercard Newsroom Terms of Use",
+      "url": "https://newsroom.mastercard.com/news/europe/en-uk/terms-of-use/",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-dev-robots",
+      "title": "developer.mastercard.com robots.txt",
+      "url": "https://developer.mastercard.com/robots.txt",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-dev-llms",
+      "title": "Mastercard Developers llms.txt",
+      "url": "https://developer.mastercard.com/llms.txt",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-mc-www-robots",
+      "title": "www.mastercard.com robots.txt",
+      "url": "https://www.mastercard.com/robots.txt",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false,
+      "notes": "HTTP 403 on 30 Nov 2026 (also www.mastercard.co.uk/robots.txt)."
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-visa-mar-2026",
+      "title": "Visa Launches 'Agentic Ready' Programme to Advance Agentic Commerce in Europe",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3437886.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-03-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-visa-jul-2026",
+      "title": "Visa and Banks Across Europe Reach the Next Phase of Agentic Commerce, Unlocking Secure Access to Merchants",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3457328.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-07-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-visa-nov-acceptance",
+      "title": "Visa Expands Agentic Ready to Help Scale Trusted AI Commerce across Europe",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3478924.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-visa-nov-ukresearch",
+      "title": "New Visa UK Research Finds Consumer Trust is Accelerating the Path to Agentic Commerce",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3479303.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-11-19",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-amex-agentic",
+      "title": "American Express: agentic commerce (ACE Developer Kit and Amex Agent Purchase Protection)",
+      "url": "https://www.americanexpress.com/en-us/company/agentic-commerce/",
+      "publisher": "American Express",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-amex-playbook",
+      "title": "American Express Launches Playbook to Help Businesses Prepare for Agentic Commerce",
+      "url": "https://www.americanexpress.com/en-us/newsroom/amex-for-business/agentic-commerce-business-playbook/",
+      "publisher": "American Express",
+      "author": null,
+      "published": "2026-10-06",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-emvco-tf",
+      "title": "EMVCo Working on How Global Specifications Can Support Agentic Payments",
+      "url": "https://www.emvco.com/news-publications/emvco-working-on-how-global-specifications-can-support-agentic-payments/",
+      "publisher": "EMVCo",
+      "author": null,
+      "published": "2025-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-emvco-framework",
+      "title": "EMVCo Requests Feedback on Framework for Secure, Interoperable and Scalable Card-Based Agentic Payments",
+      "url": "https://www.emvco.com/news-publications/emvco-requests-feedback-on-framework-for-secure-interoperable-and-scalable-card-based-agentic-payments/",
+      "publisher": "EMVCo",
+      "author": null,
+      "published": "2026-09-01",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-emvco-insight",
+      "title": "How EMVCo is Working to Enable Secure, Interoperable and Scalable Card-Based Agentic Payments",
+      "url": "https://www.emvco.com/news-publications/how-emvco-is-working-to-enable-secure-interoperable-and-scalable-card-based-agentic-payments/",
+      "publisher": "EMVCo",
+      "author": null,
+      "published": "2026-09-01",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-monzo-ailt",
+      "title": "Helping people save with AI: what we learned through the FCA's AI Live Testing programme",
+      "url": "https://monzo.com/blog/fca-ai-live-testing-insights",
+      "publisher": "Monzo",
+      "author": null,
+      "published": "2026-09-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "src-gap-uk-agent-payments-law-paypal-ua",
+      "title": "PayPal User Agreement (UK)",
+      "url": "https://www.paypal.com/uk/legalhub/paypal/useragreement-full",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false,
+      "notes": "HTTP 403 on 30 Nov 2026 to curl and to the WebFetch tool; also 403 for the /gb, /us, acceptable-use, developer-agreement and legal-hub home URLs. Wayback was not used."
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-gap-uk-agent-payments-law-001",
+      "statement": "Regulation 100 of the Payment Services Regulations 2017, which requires strong customer authentication when a payer initiates an electronic payment, was still in force on legislation.gov.uk as at 29 November 2026; SCA has not yet been revoked.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-psrs-reg100"
+      ],
+      "notes": "legislation.gov.uk lists only a power to amend (Financial Services Act 2021 s.23) among outstanding effects.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-002",
+      "statement": "HM Treasury's July 2026 consultation restates that the government has committed to begin revoking the SCA regulations in the PSRs so the FCA can make more outcomes-based authentication rules.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-hmt-mpr-doc"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-003",
+      "statement": "The Payments Forward Plan (26 February 2026) schedules HM Treasury's response to the payment services law consultation for Q4 2026, followed by FCA consultations and a Treasury statutory instrument in 2027-2028; the work explicitly includes updates to the SCA regime and whether regulation must change to support agentic AI payments.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-hmt-pfp"
+      ],
+      "notes": "On this timetable any SCA change for agents is unlikely to take legal effect before 2027-2028.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-004",
+      "statement": "As at 30 November 2026 HM Treasury had published no response to its 'Modernising Payment Services Regulation' consultation, which closed on 6 October 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-hmt-mpr-page"
+      ],
+      "notes": "Absence finding from the consultation page and GOV.UK Content API; a response could appear at any time (planned Q4 2026).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-005",
+      "statement": "Question 15 of the HM Treasury consultation asks whether PSR provisions on authentication, consent and liability for unauthorised transactions need updating to support agentic payments; the consultation states the PSRs were designed before AI and may not fully facilitate agentic AI.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-hmt-mpr-doc"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-006",
+      "statement": "The FCA's Payment Services Approach Document (version 8, May 2026) says payee-initiated transactions, including 'merchant initiated transactions' under a mandate, are outside SCA only where no action of the payer is needed to trigger them, and that setting up a mandate remotely requires SCA.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-fca-approach-doc"
+      ],
+      "notes": "Paragraph 20.9. The document does not mention AI agents, so the treatment of agent-triggered payments rests on this general test.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-007",
+      "statement": "No FCA, PSR or HM Treasury publication found in this review states whether a payment triggered by a consumer's AI agent is payer-initiated (needing SCA) or merchant-initiated (outside SCA).",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-gap-uk-agent-payments-law-fca-approach-doc",
+        "src-gap-uk-agent-payments-law-fca-sca",
+        "src-gap-uk-agent-payments-law-fca-agentic",
+        "src-gap-uk-agent-payments-law-hmt-mpr-doc"
+      ],
+      "notes": "Absence finding. The web-search budget was exhausted, so only known primary pages were read; status left unverified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-008",
+      "statement": "The FCA's Strong Customer Authentication page was last updated on 15 February 2023 and still contains no material on AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-fca-sca"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-009",
+      "statement": "The FCA's agentic AI page (24 November 2026) tells firms to consider whether it is appropriate to accept payments instructed by an AI agent, or from a wallet an agent controls, but gives no SCA classification for such payments.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-fca-agentic"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-010",
+      "statement": "Visa says every transaction in its European Agentic Ready programme was authenticated with Visa Payment Passkeys in support of issuers' SCA compliance, i.e. the networks are treating agent card payments as consumer-authenticated rather than relying on a merchant-initiated exemption.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-visa-jul-2026"
+      ],
+      "notes": "Our inference about exemption use is drawn from Visa's description; Visa does not discuss MIT treatment.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-011",
+      "statement": "Under PSRs regulation 67 a payment is authorised only if the payer consented in the form and procedure agreed with its PSP, and consent may be given via the payee or a payment initiation service provider; the regulation does not mention software agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-psrs-reg67"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-012",
+      "statement": "PSRs regulation 77(4)(d) makes a payer not liable, except for fraud, for unauthorised transactions where the payment instrument was used in connection with a distance contract, so a consumer is protected if an agent's purchase is held unauthorised.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-psrs-reg77"
+      ],
+      "notes": "Whether an agent's out-of-mandate purchase counts as \"unauthorised\" under reg 67 is untested.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-013",
+      "statement": "PSRs regulation 79 gives a payer a refund right for payee-initiated transactions where the authorisation did not specify the exact amount and the amount exceeded what the payer could reasonably expect, a rule that would apply to open-amount agent mandates structured as payee-initiated.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-psrs-reg79"
+      ],
+      "notes": "Application to agent mandates is our analysis, not regulator guidance.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-014",
+      "statement": "The PSR's 2026/27 plan (March 2026) and its news listing to 30 November 2026 contain no statement on agentic or AI-initiated payments; its stated priorities are card fees, APP fraud, infrastructure, open banking and consolidation into the FCA.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-psr-plan-2026",
+        "src-gap-uk-agent-payments-law-psr-news"
+      ],
+      "notes": "Absence finding limited to these two pages.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-015",
+      "statement": "The government responded in April 2026 to its consultation on consolidating the PSR into the FCA; the Payments Forward Plan says implementation requires primary legislation when parliamentary time allows.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-psr-consolidation",
+        "src-gap-uk-agent-payments-law-hmt-pfp"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-016",
+      "statement": "The FCA said in December 2025 that UK Payments Initiative (UKPI), a company formed by 31 firms, would operate a commercial VRP scheme, with first live payments expected in Q1 2026; VRPs were then about 16% of open banking transactions.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-fca-ob-progress",
+        "src-gap-uk-agent-payments-law-obl-cvrp"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-017",
+      "statement": "UKPI said on 4 June 2026 that it had launched, was overseeing live consumer payments and had published its rulebook, with Wave 1 use cases limited to charities, government, utilities and financial services.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ukpi-ready"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-018",
+      "statement": "UKPI said in September 2026 that it had 25 shareholders, including the nine largest UK banks and 16 payment initiation providers, and was moving into retail and e-commerce while defining purchase protection, dispute resolution and pricing.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ukpi-next"
+      ],
+      "notes": "E-commerce cVRP was therefore not yet live as at our access date.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-019",
+      "statement": "None of UKPI's published pages reviewed (home, About cVRP, June and September 2026 updates) mentions AI agents or agent mandates.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ukpi-ready",
+        "src-gap-uk-agent-payments-law-ukpi-next",
+        "src-gap-uk-agent-payments-law-ukpi-cvrp"
+      ],
+      "notes": "Absence finding on four pages only.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-020",
+      "statement": "UKPI describes cVRPs as letting customers authorise regulated providers to initiate payments within customer-set parameters, authenticated through the customer's bank, with settlement in under a second.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ukpi-cvrp"
+      ],
+      "notes": "These features (limits, bank authentication, revocable mandates) are what an agent spending mandate would need, which is why VRP is discussed as a funding route; no scheme yet offers it for agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-021",
+      "statement": "HM Treasury proposes a new statutory right of access for variable recurring payments, not required to be free of charge (except sweeping), and does not propose to let the FCA mandate bank participation in commercial open banking schemes.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-hmt-mpr-doc"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-022",
+      "statement": "The Payments Forward Plan scheduled the first live VRPs under an industry-led scheme for Q1 2026 and a Data (Use and Access) Act statutory instrument for Q4 2026 to give the FCA powers over open banking schemes, paving the way to revoke the CMA Order.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-hmt-pfp"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-023",
+      "statement": "Open Banking Limited reported on 30 July 2026 that more than one billion open banking payments had been initiated through the major UK banks since launch.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-obl-1bn"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-024",
+      "statement": "The PSR's JROC page, last updated October 2024, describes VRP expansion work and future-entity design but nothing on agent-initiated payments.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-psr-jroc"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-025",
+      "statement": "Visa named Barclays, HSBC UK, Lloyds Banking Group, Nationwide Building Society, NatWest, Revolut and Vanquis Bank among issuers that had completed live agent-executed transactions at participating European merchants by 2 July 2026.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-visa-jul-2026"
+      ],
+      "notes": "No volumes disclosed. Contrast clm-payments-016: Mastercard's June 2026 list of 36 banks contained no UK-headquartered bank.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-026",
+      "statement": "Visa said Agentic Ready launched in March 2026 'first in Europe, including the UK' as a phased, controlled-production programme focused on issuer readiness.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-visa-mar-2026"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-027",
+      "statement": "On 18 November 2026 Visa extended Agentic Ready to acquirers and PSPs with more than 85 European participants, including UK-relevant Barclaycard Payments, Lloyds Cardnet, Revolut, Checkout.com, PayPal, Stripe and Worldline, and said more than 40 European issuers were participating.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-visa-nov-acceptance"
+      ],
+      "notes": "Participation is testing, not general availability; Visa expects more participants through 2027.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-028",
+      "statement": "A Visa-commissioned Harris Poll of 1,019 UK adults (fielded 7-9 July 2026) found 77% use generative AI but only 10% are comfortable sharing financial information with AI assistants, and 27% would let AI buy regularly purchased household items.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-visa-nov-ukresearch"
+      ],
+      "notes": "Commissioned by a network that sells agentic products; also reports 70% would trust Visa to handle agent payments.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-029",
+      "statement": "Mastercard's 10 September 2025 release said all US Mastercard cardholders would be enabled for Agent Pay by the 2025 holiday season, with global rollout to follow 'shortly thereafter'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-sep-2025"
+      ],
+      "notes": "Now read from Mastercard's investor site, resolving the 403 noted at clm-payments-013. We found no later release confirming completion.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-030",
+      "statement": "Mastercard said on 14 July 2026 that Proto, its agentic-commerce sandbox, 'will be live in the UK in August' for retailers to test agent discoverability, payment experience and dispute handling.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-proto"
+      ],
+      "notes": "Same source as clm-payments-017.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-031",
+      "statement": "Neither Mastercard's investor press-release list for 2026 nor its UK newsroom listing contained any announcement, to 30 November 2026, that Proto had gone live or that UK issuers had been enabled for Agent Pay.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-investor-feed",
+        "src-gap-uk-agent-payments-law-mc-uk-newsroom"
+      ],
+      "notes": "Absence finding; Proto may have launched quietly or been announced on www.mastercard.com, which returned 403.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-032",
+      "statement": "Mastercard's 30 September 2026 Agent Pay expansion introduced a probability score for AI-initiated transactions 'rolling out for testing in the U.S.', with Cloudflare and Skyfire as partners.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-sep-2026"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-033",
+      "statement": "Mastercard said its Virtual CFO module for small businesses is expected in the UK in 2027.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-proto"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-034",
+      "statement": "American Express's published terms for Amex Agent Purchase Protection cover only US credit cards issued by American Express National Bank and American Express TRS, require the agent to be registered and integrated with the ACE kit, and say full terms will come in future.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-amex-agentic"
+      ],
+      "notes": "So no UK availability as at 30 Nov 2026. Claims are excluded where intent is subjective (e.g. \"best\").",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-035",
+      "statement": "American Express described Agent Purchase Protection in October 2026 as an intention to protect eligible Card Members and merchants from charges caused by registered AI agent error, rather than a live product.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-amex-playbook",
+        "src-gap-uk-agent-payments-law-amex-agentic"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-036",
+      "statement": "EMVCo announced in November 2025 that it was working on how EMV 3DS, Payment Tokenisation and Secure Remote Commerce could support card-based agentic payments, through a dedicated Agentic Payments Task Force.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-emvco-tf",
+        "src-gap-uk-agent-payments-law-emvco-insight"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-037",
+      "statement": "On 1 September 2026 EMVCo published a draft framework for card-based agentic payments built around shared 'Intent Services' for registering and retrieving consumer-authorised intent, open for comment until 30 September 2026.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-emvco-framework",
+        "src-gap-uk-agent-payments-law-emvco-insight"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-038",
+      "statement": "EMVCo's agentic publications address intent, authentication and interoperability but do not allocate liability for agent errors; liability remains a matter for scheme rules and law.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-emvco-framework",
+        "src-gap-uk-agent-payments-law-emvco-insight"
+      ],
+      "notes": "Absence of liability content in the two pages read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-039",
+      "statement": "The FCA's second AI Live Testing cohort (April 2026) includes Barclays, Lloyds Banking Group (Scottish Widows) and GoCardless; the first cohort included NatWest, Monzo and Santander.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-fca-ailt2"
+      ],
+      "notes": "Use cases are not all payments; GoCardless's agentic Direct Debit test is recorded at clm-regulation-028.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-040",
+      "statement": "Monzo's AI Live Testing work (reported September 2026) was a deliberately narrow savings-goal assistant, not agent-initiated payments.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-agent-payments-law-monzo-ailt"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-041",
+      "statement": "The FCA launched the Mills Review in January 2026 on how advanced and agentic AI could reshape retail financial services, with recommendations due to its Board in summer 2026 and a later external publication.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-fca-mills"
+      ],
+      "notes": "We did not locate the review's published output.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-042",
+      "statement": "The Home Office's November 2023 Computer Misuse Act review response called the Act technology-neutral and listed whether AI is adequately covered as a raised issue, but proposed no AI- or automation-specific change.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ho-cma90"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-043",
+      "statement": "No UK government, Law Commission or court statement was found on whether an AI agent accessing a website against its terms or robots.txt commits 'unauthorised access' under the Computer Misuse Act 1990.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ho-cma90",
+        "src-gap-uk-agent-payments-law-lawcom-ai"
+      ],
+      "notes": "Absence finding; search budget exhausted, so this is weaker than a systematic search.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-044",
+      "statement": "The Law Commission's July 2025 AI discussion paper discusses AI agents and legal personality but contains no discussion of the Computer Misuse Act or consumer contract formation by agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-lawcom-ai"
+      ],
+      "notes": "Text search of the PDF for \"computer misuse\", \"contract\" and agency terms.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-045",
+      "statement": "The UK Jurisdiction Taskforce has coordinated a Legal Statement on liability for non-deliberate AI harms under English private law.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ukjt-ai"
+      ],
+      "notes": "Only the landing page was read; content, date and treatment of agent contracts not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-046",
+      "statement": "Regulation 14 of the Consumer Contracts Regulations requires the consumer, when placing an electronic order, to explicitly acknowledge the obligation to pay, and if the trader does not secure this the consumer is not bound.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ccr-reg14"
+      ],
+      "notes": "The regulation assumes a human pressing a button; whether an agent's action counts as the consumer's acknowledgement is untested.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-047",
+      "statement": "The Consumer Contracts Regulations give a consumer a right to cancel a distance contract without reason during the cancellation period, and define a distance contract by use of distance communication without simultaneous physical presence; neither definition depends on who or what placed the order.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ccr-reg29",
+        "src-gap-uk-agent-payments-law-ccr-reg5"
+      ],
+      "notes": "On the text, an agent-placed online order by a consumer appears to keep cancellation rights; no authority confirms this.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-048",
+      "statement": "The CMA's agent guidance tells businesses deploying AI agents to respect consumers' cancellation rights under the Consumer Contracts Regulations, and its research paper lists clear accountability, including liability where an agent acts outside customer instructions, as a condition of trust.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-cma-guidance",
+        "src-gap-uk-agent-payments-law-cma-research"
+      ],
+      "notes": "Both address business-deployed agents; neither says whether a consumer is bound by an order their own agent placed.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-049",
+      "statement": "Under the DMCC Act 2024 a 'trader' includes a person acting in the name of, or on behalf of, a business, so a business's agent's commercial practices fall within the CMA's directly enforced unfair-practices regime.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-dmcc-s225"
+      ],
+      "notes": "The unfairness test is framed around the \"average consumer\" taking a transactional decision; how it applies when a consumer's agent takes that decision is an open question.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-050",
+      "statement": "The DMCC Act's subscription contracts regime (Part 4, Chapter 2, from section 254) was still shown as prospective, not in force, on legislation.gov.uk on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-dmcc-s254"
+      ],
+      "notes": "legislation.gov.uk can lag commencement; check the latest commencement regulations.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-051",
+      "statement": "PSD3 and the Payment Services Regulation were not yet adopted at 30 November 2026: the Council's first-reading positions were published on 5 November 2026 and the European Parliament's second-reading plenary was forecast for 14 December 2026.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-ep-oeil-psr",
+        "src-gap-uk-agent-payments-law-ep-oeil-psd3"
+      ],
+      "notes": "Supersedes the open question in regulation.md; Council pages returned 403.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-052",
+      "statement": "Mastercard's Newsroom Terms of Use state that users may not use automated systems such as robots or spiders to access the site, and separately bar using any robot or spider to monitor, copy or extract site content.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-newsroom-tou"
+      ],
+      "notes": "Scope is newsroom.mastercard.com; terms for www.mastercard.com could not be read (403).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-053",
+      "statement": "developer.mastercard.com's robots.txt has no rules naming AI crawlers or agents (it blocks a list of legacy scrapers), and the portal publishes an llms.txt that lists an 'Agent Suite for Merchants' product and an Agent Toolkit with MCP documentation.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-dev-robots",
+        "src-gap-uk-agent-payments-law-mc-dev-llms"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-054",
+      "statement": "On 30 November 2026 www.mastercard.com and www.mastercard.co.uk robots.txt, and every PayPal legal-hub URL tried, returned HTTP 403 to our clients, so their terms on automated access remain unread.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-www-robots",
+        "src-gap-uk-agent-payments-law-paypal-ua"
+      ],
+      "notes": "Likely generic bot management, not necessarily an agent policy.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-agent-payments-law-055",
+      "statement": "The European Council's payment services and press-release pages returned HTTP 403 to our client on 30 November 2026.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-uk-agent-payments-law-consilium-403"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    }
+  ]
+}

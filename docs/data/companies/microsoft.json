@@ -1,0 +1,100 @@
+{
+  "company": "Microsoft",
+  "slug": "microsoft",
+  "domain": "microsoft.com",
+  "region": "US",
+  "sector": "artificial-intelligence",
+  "profile": "ai-platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "announced",
+      "summary": "Copilot shopping with checkout was announced on 8 Jan 2026 as rolling out to US users on Copilot.com, per a secondary source; general availability was not verified from a primary source.",
+      "sources": [
+        "src-ai-platforms-ppc-copilot-checkout"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "pilot-beta",
+      "summary": "Copilot Mode in Edge (July 2025) is experimental and opt-in; using history and credentials to complete bookings was announced as coming later. Current status not verified.",
+      "sources": [
+        "src-ai-platforms-ms-edge-copilot-mode"
+      ]
+    },
+    "public_api": {
+      "status": "pilot-beta",
+      "summary": "NLWeb (May 2025) is an open project that turns a site into a conversational endpoint and MCP server; it now lives in the nlweb-ai GitHub organisation.",
+      "sources": [
+        "src-ai-platforms-ms-nlweb",
+        "src-ai-platforms-gh-nlweb"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Copilot Checkout merchants join via PayPal or Stripe applications or are auto-enrolled from Shopify after an opt-out window (US).",
+      "sources": [
+        "src-ai-platforms-ppc-copilot-checkout"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "unknown",
+      "summary": "Not established from fetched sources.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No Microsoft documentation of signed agent identity was found; microsoft.com robots.txt has no AI-specific rules.",
+      "sources": [
+        "src-ai-platforms-robots-microsoft"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "announced",
+      "summary": "Edge Copilot Mode announced that users could grant Copilot access to stored credentials to finish tasks.",
+      "sources": [
+        "src-ai-platforms-ms-edge-copilot-mode"
+      ]
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Copilot Checkout (announced 8 Jan 2026) lets US users buy inside Copilot.com from participating merchants, who stay merchant of record.",
+      "sources": [
+        "src-ai-platforms-ppc-copilot-checkout",
+        "src-ai-platforms-sel-copilot-checkout"
+      ]
+    },
+    "agent_payments": {
+      "status": "restricted-partnership",
+      "summary": "PayPal, Shopify and Stripe process Copilot Checkout payments; Mastercard and Visa integrations were reported as planned.",
+      "sources": [
+        "src-ai-platforms-ppc-copilot-checkout"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Not established from fetched sources.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "Not established from fetched sources.",
+      "sources": []
+    },
+    "returns_refunds_support": {
+      "status": "not-applicable",
+      "summary": "Merchants remain merchant of record.",
+      "sources": [
+        "src-ai-platforms-ppc-copilot-checkout"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "The Microsoft Services Agreement (published 30 Jul 2026) bans scraping its AI services unless permitted. No published policy on third-party agents visiting microsoft.com was found.",
+      "sources": [
+        "src-ai-platforms-ms-services-agreement",
+        "src-ai-platforms-robots-microsoft"
+      ]
+    }
+  },
+  "notes": "Profile ai-platform: capabilities describe what the platform offers as an agent operator to users and merchants (discovery, browser agents, checkout, identity), except published_agent_policy, which covers its documentation of its own crawlers/agents, its robots.txt and its terms on automated access to its own services. Researched 2026-11-30 for topic ai-platforms; statuses refer to the best-available region (usually the US) and the summary states UK availability where known. Copilot Checkout evidence is secondary (Search Engine Land returned 403; Microsoft primary post not fetched). Verifier 2026-11-30: agent_product_discovery downgraded from public-production to announced (secondary source only)."
+}

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" width="880" height="640" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Layers an agent crosses to reach a business</title>
+  <desc id="d">A stack of seven layers between an AI agent acting for a person (top) and a business (bottom). From top to bottom: access preferences (robots.txt, IETF AI Preferences draft, Content Signals), discovery and content (product feeds, Schema.org and JSON-LD, llms.txt), identity (HTTP Message Signatures RFC 9421, Web Bot Auth draft), delegated authorisation (OAuth 2.1 draft, MCP authorisation), tools and agent exchange (MCP, A2A, WebMCP origin trial), checkout (ACP and UCP, vendor-led and overlapping), and payment (AP2 draft, card-network agent tokens, x402). A side note says platforms gate checkout and payment: Google's checkout waitlist, Shopify permission and card-network registration. A journey breaks at whichever layer is missing. Status as of 30 November 2026; source: protocols/README.md.</desc>
+  <rect width="880" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker>
+  </defs>
+
+  <!-- Agent -->
+  <rect x="140" y="16" width="480" height="52" rx="8" fill="#e8eefc" stroke="#2f4a8a" stroke-width="1.5"/>
+  <text x="380" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">AI agent or assistant</text>
+  <text x="380" y="59" text-anchor="middle" font-size="13" fill="#333333">acting for a person: finds, compares, books, pays</text>
+  <line x1="380" y1="68" x2="380" y2="92" stroke="#333333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <g font-size="13" fill="#1a1a1a">
+    <!-- header -->
+    <text x="30" y="110" font-weight="700" font-size="12" fill="#444444">LAYER</text>
+    <text x="262" y="110" font-weight="700" font-size="12" fill="#444444">EXAMPLES (STATUS, NOVEMBER 2026)</text>
+
+    <rect x="20" y="118" width="600" height="56" rx="6" fill="#f4f4f4" stroke="#999999"/>
+    <text x="30" y="142" font-weight="700">1. Access preferences</text>
+    <text x="30" y="161" font-size="12" fill="#444444">wishes, not access control</text>
+    <text x="262" y="142">robots.txt (RFC 9309), IETF AI Preferences</text>
+    <text x="262" y="161">(draft), Cloudflare Content Signals</text>
+
+    <rect x="20" y="180" width="600" height="56" rx="6" fill="#ffffff" stroke="#999999"/>
+    <text x="30" y="204" font-weight="700">2. Discovery and content</text>
+    <text x="30" y="223" font-size="12" fill="#444444">what is sold, at what price</text>
+    <text x="262" y="204">Product feeds (Google, OpenAI),</text>
+    <text x="262" y="223">Schema.org, JSON-LD, llms.txt (informal)</text>
+
+    <rect x="20" y="242" width="600" height="56" rx="6" fill="#f4f4f4" stroke="#999999"/>
+    <text x="30" y="266" font-weight="700">3. Identity</text>
+    <text x="30" y="285" font-size="12" fill="#444444">who runs the agent</text>
+    <text x="262" y="266">HTTP Message Signatures (RFC 9421),</text>
+    <text x="262" y="285">Web Bot Auth (IETF draft -01)</text>
+
+    <rect x="20" y="304" width="600" height="56" rx="6" fill="#ffffff" stroke="#999999"/>
+    <text x="30" y="328" font-weight="700">4. Delegated authorisation</text>
+    <text x="30" y="347" font-size="12" fill="#444444">what the person allowed</text>
+    <text x="262" y="328">OAuth 2.1 (draft), MCP authorisation profile;</text>
+    <text x="262" y="347">no finished standard for spend limits</text>
+
+    <rect x="20" y="366" width="600" height="56" rx="6" fill="#f4f4f4" stroke="#999999"/>
+    <text x="30" y="390" font-weight="700">5. Tools and agent exchange</text>
+    <text x="30" y="409" font-size="12" fill="#444444">calling business functions</text>
+    <text x="262" y="390">MCP, A2A (stable, Linux Foundation),</text>
+    <text x="262" y="409">WebMCP (Chrome origin trial)</text>
+
+    <rect x="20" y="428" width="600" height="56" rx="6" fill="#ffffff" stroke="#999999"/>
+    <text x="30" y="452" font-weight="700">6. Checkout</text>
+    <text x="30" y="471" font-size="12" fill="#444444">cart, order, confirmation</text>
+    <text x="262" y="452">ACP (OpenAI and Stripe), UCP (Google):</text>
+    <text x="262" y="471">vendor-led, overlapping, no neutral body</text>
+
+    <rect x="20" y="490" width="600" height="56" rx="6" fill="#f4f4f4" stroke="#999999"/>
+    <text x="30" y="514" font-weight="700">7. Payment</text>
+    <text x="30" y="533" font-size="12" fill="#444444">on the person's authority</text>
+    <text x="262" y="514">AP2 (draft), Visa and Mastercard tokens</text>
+    <text x="262" y="533">(restricted), x402 (mainly stablecoins)</text>
+  </g>
+
+  <!-- platform gate note -->
+  <rect x="640" y="428" width="220" height="118" rx="6" fill="#fff4e0" stroke="#a65e00" stroke-width="1.5"/>
+  <text font-size="13" fill="#1a1a1a">
+    <tspan x="652" y="451" font-weight="700">Platform gates</tspan>
+    <tspan x="652" y="472">Google checkout: waitlist</tspan>
+    <tspan x="652" y="491">Shopify: permission needed</tspan>
+    <tspan x="652" y="510">Card networks: registered</tspan>
+    <tspan x="652" y="529">agents only</tspan>
+  </text>
+
+  <rect x="640" y="118" width="220" height="118" rx="6" fill="#f0f7ee" stroke="#3d7a32" stroke-width="1.5"/>
+  <text font-size="13" fill="#1a1a1a">
+    <tspan x="652" y="141" font-weight="700">A journey crosses</tspan>
+    <tspan x="652" y="160" font-weight="700">every layer</tspan>
+    <tspan x="652" y="183">One protocol does not make</tspan>
+    <tspan x="652" y="202">a business agent-ready; a</tspan>
+    <tspan x="652" y="221">missing layer breaks the task.</tspan>
+  </text>
+
+  <line x1="320" y1="546" x2="320" y2="570" stroke="#333333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <!-- Business -->
+  <rect x="20" y="572" width="600" height="52" rx="8" fill="#e9f3f1" stroke="#2c6e63" stroke-width="1.5"/>
+  <text x="320" y="596" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Business</text>
+  <text x="320" y="615" text-anchor="middle" font-size="13" fill="#333333">website, API, catalogue, orders, returns</text>
+  <text x="860" y="615" text-anchor="end" font-size="11" fill="#555555">Source: protocols/README.md, as of 30 Nov 2026</text>
+</svg>

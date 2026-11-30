@@ -1,0 +1,1585 @@
+{
+  "topic": "global-west",
+  "title": "Western marketplaces, retailers and commerce platforms: agent access policies and capabilities",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-global-west-amazon-robots",
+      "title": "amazon.com robots.txt",
+      "url": "https://www.amazon.com/robots.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-uk-robots",
+      "title": "amazon.co.uk robots.txt",
+      "url": "https://www.amazon.co.uk/robots.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-buyforme-2025",
+      "title": "Amazon tests Buy for Me in the Amazon Shopping app",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-shopping-app-buy-for-me-brands",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2025-04-03",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-shopdirect-2026",
+      "title": "Amazon expands Shop Direct to more external stores",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-shop-direct-external-stores",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2026-03-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-agentic-2025",
+      "title": "Amazon agentic and generative AI shopping features",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-agentic-ai-gen-ai-shopping",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2025-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-alexa-shopping",
+      "title": "Meet Alexa for Shopping",
+      "url": "https://www.aboutamazon.com/news/retail/alexa-for-shopping-ai-assistant",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2026-05-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-alexaplus",
+      "title": "Introducing Alexa+ (updated 21 July 2026)",
+      "url": "https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2025-02-26",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-paapi-deprecation",
+      "title": "PA-API 5 deprecation (Creators API documentation)",
+      "url": "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/paapiv5-deprecation",
+      "publisher": "Amazon Associates",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-spapi-docs",
+      "title": "Welcome to Selling Partner API documentation",
+      "url": "https://developer-docs.amazon/sp-api/docs/welcome",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-amazon-spapi-llms",
+      "title": "Selling Partner API documentation llms.txt index",
+      "url": "https://developer-docs.amazon/llms.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ca9-opinion",
+      "title": "Amazon.com Services, LLC v. Perplexity AI, Inc., No. 26-1444 (9th Cir.) opinion",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/04/26-1444.pdf",
+      "publisher": "US Court of Appeals for the Ninth Circuit",
+      "author": null,
+      "published": "2026-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-cnbc-injunction",
+      "title": "Amazon wins court order to block Perplexity's AI shopping agent",
+      "url": "https://www.cnbc.com/2026/03/10/amazon-wins-court-order-to-block-perplexitys-ai-shopping-agent.html",
+      "publisher": "CNBC",
+      "author": null,
+      "published": "2026-03-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-jonesday-ca9",
+      "title": "Ninth Circuit vacates CFAA injunction against Perplexity's Comet AI agent",
+      "url": "https://www.jonesday.com/en/insights/2026/09/ninth-circuit-vacates-cfaa-injunction-against-perplexitys-comet-ai-agent",
+      "publisher": "Jones Day",
+      "author": null,
+      "published": "2026-09",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-courthouse-remand",
+      "title": "Back in lower court, Amazon wants to continue suit against AI assistant",
+      "url": "https://www.courthousenews.com/back-in-lower-court-amazon-wants-to-continue-suit-against-ai-assistant/",
+      "publisher": "Courthouse News Service",
+      "author": null,
+      "published": "2026-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-perplexity-bullying",
+      "title": "Bullying is not innovation",
+      "url": "https://www.perplexity.ai/hub/blog/bullying-is-not-innovation",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "2025-11-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-retailtouchpoints-shopdirect",
+      "title": "Amazon expands Shop Direct program, letting brands sell from Amazon without listing on Amazon",
+      "url": "https://www.retailtouchpoints.com/news/amazon-expands-shop-direct-program-letting-brands-sell-from-amazon-without-listing-on-amazon/617766/",
+      "publisher": "Retail TouchPoints",
+      "author": null,
+      "published": "2026-03-12",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-techcrunch-shopdirect",
+      "title": "Amazon expands a program that lets customers shop from other retailers' sites",
+      "url": "https://techcrunch.com/2026/03/11/amazon-expands-a-program-that-lets-customers-shop-from-other-retailers-sites/",
+      "publisher": "TechCrunch",
+      "author": null,
+      "published": "2026-03-11",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-robots",
+      "title": "ebay.com robots.txt (v30.2_COM_August_2026)",
+      "url": "https://www.ebay.com/robots.txt",
+      "publisher": "eBay",
+      "author": null,
+      "published": "2026-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-uk-robots",
+      "title": "ebay.co.uk robots.txt",
+      "url": "https://www.ebay.co.uk/robots.txt",
+      "publisher": "eBay",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-user-agreement",
+      "title": "eBay User Agreement (effective 28 June 2026 for existing users)",
+      "url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259",
+      "publisher": "eBay",
+      "author": null,
+      "published": "2026-06-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-valueadded-ebay",
+      "title": "eBay explicitly bans AI 'buy for me' agents, updates arbitration and dispute rules in User Agreement update",
+      "url": "https://www.valueaddedresource.net/ebay-bans-ai-agents-updates-arbitration-user-agreement-feb-2026/",
+      "publisher": "Value Added Resource",
+      "author": null,
+      "published": "2026-01-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-order-api",
+      "title": "eBay Buy Order API overview",
+      "url": "https://developer.ebay.com/api-docs/buy/order/overview.html",
+      "publisher": "eBay Developers Program",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-inventory-api",
+      "title": "eBay Sell Inventory API overview",
+      "url": "https://developer.ebay.com/api-docs/sell/inventory/overview.html",
+      "publisher": "eBay Developers Program",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-ai-tools",
+      "title": "eBay Developers: AI Tools",
+      "url": "https://developer.ebay.com/develop/tools/ai-tools",
+      "publisher": "eBay Developers Program",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-mcp-github",
+      "title": "eBay API MCP Server (eBay/npm-public-api-mcp README)",
+      "url": "https://github.com/eBay/npm-public-api-mcp",
+      "publisher": "eBay",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ebay-mcp-npm",
+      "title": "@ebay/npm-public-api-mcp package metadata (npm registry)",
+      "url": "https://registry.npmjs.org/@ebay%2fnpm-public-api-mcp",
+      "publisher": "npm, Inc.",
+      "author": null,
+      "published": "2026-02-18",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-walmart-robots",
+      "title": "walmart.com robots.txt",
+      "url": "https://www.walmart.com/robots.txt",
+      "publisher": "Walmart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-walmart-terms",
+      "title": "Walmart.com Terms of Use (fetch returned a 'Robot or human?' verification screen)",
+      "url": "https://www.walmart.com/help/article/walmart-com-terms-of-use/3b75080af40340d6bbd596f116fae5a0",
+      "publisher": "Walmart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-walmart-openai",
+      "title": "Walmart partners with OpenAI to create AI-first shopping experiences",
+      "url": "https://corporate.walmart.com/news/2025/10/14/walmart-partners-with-openai-to-create-ai-first-shopping-experiences",
+      "publisher": "Walmart",
+      "author": null,
+      "published": "2025-10-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-walmart-google",
+      "title": "Walmart and Google turn AI discovery into effortless shopping experiences",
+      "url": "https://corporate.walmart.com/news/2026/01/11/walmart-and-google-turn-ai-discovery-into-effortless-shopping-experiences",
+      "publisher": "Walmart",
+      "author": null,
+      "published": "2026-01-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-retaildive-walmart-gemini",
+      "title": "Walmart brings shopping to Google's Gemini",
+      "url": "https://www.retaildive.com/news/walmart-google-gemini-ai-assisted-shopping/809307/",
+      "publisher": "Retail Dive",
+      "author": null,
+      "published": "2026-01-12",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-yahoo-walmart-gemini",
+      "title": "Walmart brings Google Gemini into checkout (Simply Wall St via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-brings-google-gemini-161126055.html",
+      "publisher": "Yahoo Finance / Simply Wall St",
+      "author": null,
+      "published": "2026-07-03",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-walmart-developer",
+      "title": "Walmart Developer Portal",
+      "url": "https://developer.walmart.com/",
+      "publisher": "Walmart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-target-robots",
+      "title": "target.com robots.txt",
+      "url": "https://www.target.com/robots.txt",
+      "publisher": "Target",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-target-terms",
+      "title": "Target Terms and Conditions (last updated 10 September 2026)",
+      "url": "https://www.target.com/c/terms-conditions/-/N-4sr7l",
+      "publisher": "Target",
+      "author": null,
+      "published": "2026-09-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-target-chatgpt",
+      "title": "Target launches shopping experience in ChatGPT",
+      "url": "https://corporate.target.com/news-features/article/2025/11/target-chatgpt",
+      "publisher": "Target",
+      "author": null,
+      "published": "2025-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-target-ads-factsheet",
+      "title": "About Target's conversational AI advertising test",
+      "url": "https://corporate.target.com/press/fact-sheet/2026/02/conversational-ai-advertising",
+      "publisher": "Target",
+      "author": null,
+      "published": "2026-02-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-target-google",
+      "title": "Target and Google: buy from Target in Google AI Mode and Gemini",
+      "url": "https://corporate.target.com/press/fact-sheet/2026/01/google-gemini-2026",
+      "publisher": "Target",
+      "author": null,
+      "published": "2026-06-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-costco-robots",
+      "title": "costco.com robots.txt",
+      "url": "https://www.costco.com/robots.txt",
+      "publisher": "Costco",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-costco-terms",
+      "title": "Costco Terms and Conditions of Use (last updated 7 October 2026)",
+      "url": "https://www.costco.com/terms-and-conditions-of-use.html",
+      "publisher": "Costco",
+      "author": null,
+      "published": "2026-10-07",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-carrefour-fr-robots",
+      "title": "carrefour.fr robots.txt",
+      "url": "https://www.carrefour.fr/robots.txt",
+      "publisher": "Carrefour",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-carrefour-com-robots",
+      "title": "carrefour.com robots.txt",
+      "url": "https://www.carrefour.com/robots.txt",
+      "publisher": "Carrefour",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-carrefour-challenge",
+      "title": "carrefour.com and carrefour.fr home pages (human-verification challenge returned to automated fetch)",
+      "url": "https://www.carrefour.com/en",
+      "publisher": "Carrefour",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-ucp-site",
+      "title": "Universal Commerce Protocol (ucp.dev)",
+      "url": "https://ucp.dev",
+      "publisher": "UCP Authors",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-google-ucp-blog",
+      "title": "New tech and tools for retailers to succeed in an agentic shopping era",
+      "url": "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/",
+      "publisher": "Google",
+      "author": "Vidhya Srinivasan",
+      "published": "2026-01-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-ucp-news",
+      "title": "AI commerce at scale (Shopify news)",
+      "url": "https://www.shopify.com/news/ai-commerce-at-scale",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "2026-01-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-agents-docs",
+      "title": "Shopify: build for agents",
+      "url": "https://shopify.dev/docs/agents",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-ucp-docs",
+      "title": "Shopify: Universal Commerce Protocol for agents",
+      "url": "https://shopify.dev/docs/agents/ucp",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-shopmcp",
+      "title": "Shopify: Shop MCP",
+      "url": "https://shopify.dev/docs/agents/shop-mcp",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-storefront-catalog",
+      "title": "Shopify: Storefront Catalog MCP",
+      "url": "https://shopify.dev/docs/agents/catalog/storefront-catalog",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-checkout-kit",
+      "title": "Shopify Checkout Kit",
+      "url": "https://shopify.dev/docs/storefronts/mobile/checkout-kit",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-terms",
+      "title": "Shopify Terms of Service (last updated 20 October 2026)",
+      "url": "https://www.shopify.com/legal/terms",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "2026-10-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-winter26",
+      "title": "Shopify Winter '26 Edition",
+      "url": "https://www.shopify.com/editions/winter2026",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-agentic-help",
+      "title": "Shopify Help Center: agentic storefronts",
+      "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-bot-protection",
+      "title": "Shopify Help Center: checkout bot protection",
+      "url": "https://help.shopify.com/en/manual/checkout-settings/bot-protection",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopify-robots",
+      "title": "shopify.com robots.txt",
+      "url": "https://www.shopify.com/robots.txt",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-shopapp-robots",
+      "title": "shop.app robots.txt (Shopify robots policy)",
+      "url": "https://shop.app/robots.txt",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-gymshark-robots",
+      "title": "gymshark.com robots.txt (Shopify-hosted store example)",
+      "url": "https://www.gymshark.com/robots.txt",
+      "publisher": "Gymshark",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-allbirds-robots",
+      "title": "allbirds.com robots.txt (Shopify-hosted store example)",
+      "url": "https://www.allbirds.com/robots.txt",
+      "publisher": "Allbirds",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-openai-instant-checkout",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-openai-product-discovery",
+      "title": "Powering product discovery in ChatGPT",
+      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2026-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-cnbc-openai-retreat",
+      "title": "OpenAI's first crack at online shopping stumbled. It's preparing for the next wave",
+      "url": "https://www.cnbc.com/2026/03/20/open-ai-agentic-shopping-etsy-shopify-walmart-amazon.html",
+      "publisher": "CNBC",
+      "author": null,
+      "published": "2026-03-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-etsy-robots",
+      "title": "etsy.com robots.txt",
+      "url": "https://www.etsy.com/robots.txt",
+      "publisher": "Etsy",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-etsy-terms",
+      "title": "Etsy Terms of Use (HTTP 403 to research fetch; not read)",
+      "url": "https://www.etsy.com/legal/terms-of-use",
+      "publisher": "Etsy",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-global-west-etsy-api-docs",
+      "title": "Etsy Open API v3 documentation",
+      "url": "https://developers.etsy.com/documentation/",
+      "publisher": "Etsy",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-woo-robots",
+      "title": "woocommerce.com robots.txt",
+      "url": "https://woocommerce.com/robots.txt",
+      "publisher": "WooCommerce (Automattic)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-woo-mcp-docs",
+      "title": "WooCommerce MCP integration",
+      "url": "https://developer.woocommerce.com/docs/features/mcp/",
+      "publisher": "WooCommerce",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-woo-113-mcp",
+      "title": "WooCommerce 11.3 MCP Adaptor updates",
+      "url": "https://developer.woocommerce.com/2026/10/21/woocommerce-11-3-mcp/",
+      "publisher": "WooCommerce",
+      "author": null,
+      "published": "2026-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-woo-claude-agent",
+      "title": "Running the Claude Commerce Agent on WooCommerce",
+      "url": "https://developer.woocommerce.com/2026/09/16/wc-claude-commerce-agent/",
+      "publisher": "WooCommerce",
+      "author": null,
+      "published": "2026-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-woo-agentic-tools",
+      "title": "woocommerce/agentic-tools README",
+      "url": "https://github.com/woocommerce/agentic-tools",
+      "publisher": "WooCommerce",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-woo-store-api",
+      "title": "WooCommerce Store API",
+      "url": "https://developer.woocommerce.com/docs/apis/store-api/",
+      "publisher": "WooCommerce",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-stripe-agentic",
+      "title": "Stripe docs: Agentic commerce",
+      "url": "https://docs.stripe.com/agentic-commerce",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-stripe-retail",
+      "title": "Stripe docs: Sell products through agents",
+      "url": "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail.md",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-west-woo-wporg",
+      "title": "WooCommerce plugin information (WordPress.org Plugins API)",
+      "url": "https://api.wordpress.org/plugins/info/1.0/woocommerce.json",
+      "publisher": "WordPress.org",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-global-west-001",
+      "statement": "The robots.txt files of amazon.com and amazon.co.uk disallow the whole site to GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Google-Extended, Meta-ExternalAgent, CCBot and Bytespider.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-amazon-robots",
+        "src-global-west-amazon-uk-robots"
+      ],
+      "notes": "Parsed on 2026-11-30. Amazonbot and Applebot-Extended are not named and fall under the wildcard group. Both files are Amazon's, so they are not independent sources. User-initiated fetchers (ChatGPT-User, Claude-User, Perplexity-User) are blocked as well as training crawlers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-002",
+      "statement": "Amazon's robots.txt also disallows agent-specific user agents including GoogleAgent-Mariner, GoogleAgent-Shopping, Gemini-Deep-Research, Google-NotebookLM, Copilot, Devin and MistralAI-User.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-amazon-robots"
+      ],
+      "notes": "Shows that Amazon targets browsing and shopping agents, not only training crawlers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-003",
+      "statement": "Amazon launched Buy for Me in April 2025 as a beta for a subset of US app users, using agentic AI on Amazon Bedrock (Amazon Nova and Anthropic Claude) to buy items on other brands' websites.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-amazon-buyforme-2025"
+      ],
+      "notes": "Amazon says brands \"have the choice\" whether to participate; no opt-out process was described at launch.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-004",
+      "statement": "In March 2026 Amazon said Shop Direct covered over 100 million products from more than 400,000 merchants, with tens of millions purchasable through Buy for Me, for all US customers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-amazon-shopdirect-2026",
+        "src-global-west-techcrunch-shopdirect"
+      ],
+      "notes": "TechCrunch confirms the expansion and feed partners but gives no independent figures. The Nov 2025 Amazon page said Buy for Me covered over half a million products, so the scale changed sharply or is counted differently.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-005",
+      "statement": "Buy for Me has the shopper confirm details on an Amazon checkout page, then Amazon's agent completes the order on the merchant's website with encrypted payment and shipping data; the merchant handles delivery, returns and customer service.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-amazon-shopdirect-2026",
+        "src-global-west-amazon-buyforme-2025"
+      ],
+      "notes": "Merchants join through feed syndicators (Feedonomics, Salsify, CedCommerce) or by email; opt-out is via a Shop Direct merchant page.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-006",
+      "statement": "Some brands reported that Amazon's Buy for Me operated on their websites without their permission.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-retailtouchpoints-shopdirect"
+      ],
+      "notes": "Trade press report (March 2026) summarising merchant complaints; the underlying Modern Retail report was not read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-007",
+      "statement": "Amazon blocks third-party AI agents from its own store through robots.txt and litigation while operating its own buying agent on third-party merchant websites.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-amazon-robots",
+        "src-global-west-amazon-shopdirect-2026",
+        "src-global-west-ca9-opinion"
+      ],
+      "notes": "An analytical juxtaposition of verified facts, not a claim any source makes in these words.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-008",
+      "statement": "On 13 May 2026 Amazon merged Rufus and Alexa+ into 'Alexa for Shopping'; by a 13 November 2026 update it was fully available in 13 countries including the US and UK, and in beta in the UAE and Turkey.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-amazon-alexa-shopping",
+        "src-global-west-amazon-agentic-2025"
+      ],
+      "notes": "Free to signed-in Amazon customers; no Prime or Echo device needed, per Amazon.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-009",
+      "statement": "Alexa for Shopping offers buying at a target price, scheduled actions that add items to a basket for the user to review, and Buy for Me purchases using the user's primary address and card.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-amazon-alexa-shopping",
+        "src-global-west-amazon-agentic-2025"
+      ],
+      "notes": "Amazon described Rufus auto-buy at a set price as already available in November 2025.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-010",
+      "statement": "Amazon says Rufus helped over 300 million customers in 2025.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-amazon-alexa-shopping"
+      ],
+      "notes": "No independent usage data found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-011",
+      "statement": "Amazon says Alexa+ is available to all customers in the US and Canada and in early access in the UK and several EU countries, costs $19.99 a month or is free with Prime, and works with partners such as OpenTable, Grubhub and Uber Eats.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-amazon-alexaplus"
+      ],
+      "notes": "Page updated 21 July 2026. The same page describes Alexa+ using Thumbtack to book a repair as something it \"will be able to\" do, so that is an announced capability, not a live one.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-012",
+      "statement": "Amazon's Product Advertising API 5.0 is deprecated, calls return HTTP 403 with an AccessDeniedException, and the Creators API is the supported successor.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-amazon-paapi-deprecation"
+      ],
+      "notes": "The page gives no cutoff date. Secondary sources cite 30 April or 15 May 2026; not verified here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-013",
+      "statement": "Amazon's Selling Partner API is documented for developers building applications for selling partners, with onboarding through a Solution Provider Portal account and a seller authorisation workflow, and its documentation publishes an llms.txt index.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-amazon-spapi-docs",
+        "src-global-west-amazon-spapi-llms"
+      ],
+      "notes": "No MCP server or agent-specific API was found in the pages read. Docs last updated 25 Nov 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-014",
+      "statement": "Amazon sued Perplexity in November 2025 in the US District Court for the Northern District of California (3:25-cv-09514) under the CFAA and California's CDAFA over the Comet browser agent.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-ca9-opinion",
+        "src-global-west-cnbc-injunction"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-015",
+      "statement": "In March 2026 Judge Maxine Chesney granted Amazon a preliminary injunction barring Comet's agent from Amazon's website, with a seven-day administrative stay for appeal.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-cnbc-injunction",
+        "src-global-west-ca9-opinion"
+      ],
+      "notes": "The Ninth Circuit then stayed the injunction pending appeal.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-016",
+      "statement": "The Ninth Circuit records that a core dispute was Perplexity's decision not to send a user-agent string identifying agent activity, which would let Amazon block it.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ca9-opinion"
+      ],
+      "notes": "The parties dispute whether Perplexity knowingly altered the user-agent string after Amazon first blocked it (footnote 1).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-017",
+      "statement": "On 4 August 2026 the Ninth Circuit (No. 26-1444) vacated the injunction, holding Amazon unlikely to succeed because the user, not Perplexity, 'accessed' Amazon's computers using the agent as a tool, and remanded.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-ca9-opinion",
+        "src-global-west-jonesday-ca9"
+      ],
+      "notes": "Same reasoning applied to the CDAFA claim. The court also found the equitable factors favoured Perplexity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-018",
+      "statement": "The Ninth Circuit stated its outcome does not impair Amazon's ability to regulate access to Amazon.com via private terms of service for its users.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ca9-opinion"
+      ],
+      "notes": "Footnote 5. Contract and terms of service remain the open route for platforms to restrict agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-019",
+      "statement": "On remand, at a hearing reported on 20 November 2026, Judge Chesney stayed discovery while she considers a dismissal motion; no ruling on dismissal had been reported by 30 November 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-courthouse-remand"
+      ],
+      "notes": "Search snippets also claimed an amended complaint (21 Sep 2026) adding tortious interference and a denied petition for rehearing en banc (10 Sep 2026); neither was verified from a fetched source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-020",
+      "statement": "Perplexity says Comet acts only at the user's request with the user's own permissions and that Comet credentials are stored only on the user's device.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-perplexity-bullying"
+      ],
+      "notes": "Published 4 Nov 2025 as a response to Amazon's legal demand.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-021",
+      "statement": "eBay's robots.txt (version labelled August 2026) carries a 'Robots & Agent Policy' saying checkouts are strictly for human users and prohibiting buy-for-me agents, LLM-driven bots and end-to-end ordering flows without human review.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ebay-robots",
+        "src-global-west-ebay-uk-robots"
+      ],
+      "notes": "It also says approved enterprise integrations must use eBay's official API under the API License Agreement.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-022",
+      "statement": "eBay's robots.txt fully disallows GPTBot, ClaudeBot, PerplexityBot, Amazonbot, Applebot-Extended, Meta-ExternalAgent, CCBot and Bytespider (except some help and seller pages), but gives OAI-SearchBot, ChatGPT-User, Claude-SearchBot and Claude-User a path-level rule set rather than a full block.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ebay-robots"
+      ],
+      "notes": "Perplexity-User and Google-Extended are not named. eBay separates training crawlers from search and user-initiated fetchers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-023",
+      "statement": "eBay's User Agreement prohibits robots, scrapers and other automated means, including buy-for-me agents, LLM-driven bots and end-to-end order flows without human review, except with eBay's prior express permission.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-ebay-user-agreement",
+        "src-global-west-valueadded-ebay"
+      ],
+      "notes": "Version read is effective 28 June 2026 for existing users.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-024",
+      "statement": "eBay added the buy-for-me and LLM-bot wording in a User Agreement update posted 20 January 2026 and effective 20 February 2026; the previous wording did not name AI or LLM bots.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-valueadded-ebay"
+      ],
+      "notes": "Secondary trade source. It also reports a December 2025 robots.txt change adding agent guardrails.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-025",
+      "statement": "eBay's Buy Order API, which handles checkout, is a Limited Release API available only to select developers approved by eBay business units.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ebay-order-api"
+      ],
+      "notes": "v2 supports guest checkout; member checkout needs the v1 beta.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-026",
+      "statement": "eBay publishes an official MCP server for its public APIs that is read-only in production (REST GET and GraphQL queries only) and needs eBay developer credentials.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ebay-mcp-github",
+        "src-global-west-ebay-ai-tools",
+        "src-global-west-ebay-mcp-npm"
+      ],
+      "notes": "The repository creation date was not verified (GitHub API rate-limited). The npm package @ebay/npm-public-api-mcp was first published on 18 February 2026 per the npm registry. Supports OAuth user tokens for a user's private data.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-027",
+      "statement": "eBay's robots.txt agent policy closely mirrors the wording of Shopify's shop.app robots policy (checkouts for humans; buy-for-me agents; end-to-end flows without final human review).",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-ebay-robots",
+        "src-global-west-shopapp-robots"
+      ],
+      "notes": "Suggests a shared template for 'human checkout' policies. Which came first is not established.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-028",
+      "statement": "On 14 October 2025 Walmart announced a partnership with OpenAI so Walmart and Sam's Club customers could buy in ChatGPT through Instant Checkout.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-walmart-openai"
+      ],
+      "notes": "Announced as coming soon at the time.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-029",
+      "statement": "About 200,000 Walmart products were purchasable in ChatGPT, and Walmart found conversion three times lower for in-chat purchases than for click-outs to its website.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-cnbc-openai-retreat"
+      ],
+      "notes": "A Walmart executive called Instant Checkout 'a very temporary moment in time'. Evidence against the idea that agent-native checkout beats the retailer's own checkout.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-030",
+      "statement": "In March 2026 OpenAI said the first version of Instant Checkout lacked the flexibility it wanted; merchants could use their own checkout while OpenAI focused on product discovery through the Agentic Commerce Protocol and merchant apps.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-openai-product-discovery",
+        "src-global-west-cnbc-openai-retreat"
+      ],
+      "notes": "CNBC quotes an OpenAI spokesperson: Instant Checkout is 'moving to Apps'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-031",
+      "statement": "OpenAI says Target, Sephora, Nordstrom, Lowe's, Best Buy, The Home Depot and Wayfair integrated into ACP for discovery, Shopify merchants are covered through Shopify Catalog, and Walmart launched a ChatGPT app with account, loyalty and payment linking on the web.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-openai-product-discovery"
+      ],
+      "notes": "Etsy is not named in that post.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-032",
+      "statement": "On 11 January 2026 Walmart and Google announced a Walmart-built shopping experience inside Gemini using UCP, with purchases completed in Walmart and Sam's Club environments, US first.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-walmart-google",
+        "src-global-west-retaildive-walmart-gemini"
+      ],
+      "notes": "Walmart said 'soon' and gave no launch date.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-033",
+      "statement": "July 2026 reports described Walmart as still integrating its inventory and checkout into Gemini; no primary source confirming live in-Gemini checkout was found.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-yahoo-walmart-gemini"
+      ],
+      "notes": "Secondary syndicated analysis.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-034",
+      "statement": "walmart.com's robots.txt names no AI crawler or agent user agents, while its Terms of Use page served a 'Robot or human?' verification screen to an automated fetch.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-walmart-robots",
+        "src-global-west-walmart-terms"
+      ],
+      "notes": "Walmart's agent terms could therefore not be read; enforcement happens through bot protection, not robots.txt.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-035",
+      "statement": "Walmart's developer portal offers Marketplace APIs for sellers and approved solution providers, Supplier APIs and advertising APIs, with no agent or MCP interface mentioned.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-walmart-developer"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-036",
+      "statement": "Target launched an app in ChatGPT in November 2025 that lets shoppers build a multi-item basket and buy with their Target account, choosing Drive Up, Order Pickup or shipping.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-target-chatgpt"
+      ],
+      "notes": "Published 25 Nov 2025.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-037",
+      "statement": "Target's Terms (updated 10 September 2026) permit only named Approved Agents (Target's AI Shopping Assistant, OAI, Google and Microsoft) to act in a user's account, and prohibit all other agentic commerce tools.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-target-terms"
+      ],
+      "notes": "Approved Agents may create or modify carts, place orders and start returns. Target may change the list and apply technical controls.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-038",
+      "statement": "Target says shoppers can buy directly from Target in Google Search AI Mode and the Gemini app via UCP, signing in to their Target account and paying with Google Pay; multi-item purchase was 'coming soon'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-target-google",
+        "src-global-west-google-ucp-blog"
+      ],
+      "notes": "Read from a Target fact sheet first posted in January 2026 (URL path) and updated 18 June 2026; the exact go-live date was not established. Target Circle rewards apply. US shipping only.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-039",
+      "statement": "Target says ChatGPT traffic to Target grew 40% on average each month, and it began testing ads in ChatGPT in February 2026.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-target-ads-factsheet"
+      ],
+      "notes": "No baseline figure given.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-040",
+      "statement": "target.com's robots.txt names no AI crawler or agent user agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-target-robots"
+      ],
+      "notes": "Target controls agents through its terms' allowlist, not through robots.txt.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-041",
+      "statement": "Costco's Terms (updated 7 October 2026) prohibit data mining, robots, agents or similar extraction methods, and software that interacts with its services without prior written consent; its robots.txt has no AI-specific rules.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-costco-terms",
+        "src-global-west-costco-robots"
+      ],
+      "notes": "No Costco agentic commerce partnership, assistant app or public product API was found in this review (searches were limited).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-042",
+      "statement": "carrefour.fr and carrefour.com robots.txt files name no AI crawler or agent user agents; carrefour.fr has only a wildcard group and a group for Google and Microsoft ad bots.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-carrefour-fr-robots",
+        "src-global-west-carrefour-com-robots"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-043",
+      "statement": "carrefour.com and carrefour.fr pages, including legal pages, returned HTTP 403 with a human-verification challenge to an honestly identified automated fetch.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-carrefour-challenge"
+      ],
+      "notes": "Observed 2026-11-30. Robots.txt allows access, but bot protection blocks non-browser clients in practice.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-044",
+      "statement": "ucp.dev lists Carrefour among endorsers of the Universal Commerce Protocol, not among its co-developers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ucp-site"
+      ],
+      "notes": "Google's January 2026 announcement did not name Carrefour.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-045",
+      "statement": "ucp.dev names Google, Shopify, Etsy, Wayfair, Target, Walmart, Amazon, Microsoft, Meta, Salesforce and Stripe among UCP's commerce co-developers, under the Apache 2.0 licence.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-ucp-site"
+      ],
+      "notes": "Amazon's listing as a co-developer contrasts with its robots.txt blocks; whether Amazon.com accepts UCP agents was not found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-046",
+      "statement": "Google and Shopify announced UCP on 11 January 2026, with Google checkout in AI Mode and Gemini for eligible US retailers, who stay the seller of record.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-google-ucp-blog",
+        "src-global-west-shopify-ucp-news"
+      ],
+      "notes": "Google named Shopify, Etsy, Wayfair, Target and Walmart as co-developers. Payment via Google Pay, PayPal 'coming soon'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-047",
+      "statement": "In January 2026 Shopify said Copilot Checkout was live, selling in Google AI Mode and Gemini was coming, and an Agentic plan opened Shopify Catalog to brands not using Shopify for their store.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-shopify-ucp-news"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-048",
+      "statement": "Shopify agentic storefronts are active by default for eligible stores, list ChatGPT, Google AI Mode and Gemini, Microsoft Copilot and Meta as channels, and require the Agentic Storefronts Supplemental Terms.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopify-agentic-help",
+        "src-global-west-shopify-terms"
+      ],
+      "notes": "Merchants manage channels under Sales channels > Agentic. Eligibility needs published terms, privacy and refund policies.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-049",
+      "statement": "Shopify's Shop MCP offers catalogue search, carts, checkout and order tracking; without Shop sign-in the buyer pays on the merchant's checkout page, and with sign-in the agent completes checkout after buyer confirmation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopify-shopmcp",
+        "src-global-west-shopify-agents-docs"
+      ],
+      "notes": "No API key needed for search. Agents can earn commission on promoted placements. Requires the 2026-07-28 MCP spec or Shop CLI.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-050",
+      "statement": "When using UCP directly, completing checkout inside an agent requires Shopify's permission, and an agent's published profile sets its trust tier, rate limits and tool access.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopify-ucp-docs",
+        "src-global-west-shopify-agents-docs"
+      ],
+      "notes": "A form of agent identity: a JSON profile at a well-known URL referenced on every request.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-051",
+      "statement": "Each Shopify store exposes a Storefront Catalog MCP endpoint at /api/ucp/mcp that needs a UCP agent profile on every request.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopify-storefront-catalog"
+      ],
+      "notes": "References UCP spec version 2026-08-25. Whether it is on for every store is not stated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-052",
+      "statement": "Shopify's shop.app robots.txt states that checkouts are for humans, that buy-for-me agents completing payment without a final human review step are not permitted, and that integrators must use Checkout Kit.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopapp-robots",
+        "src-global-west-shopify-robots"
+      ],
+      "notes": "shopify.com's own robots.txt names no AI user agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-053",
+      "statement": "Sampled Shopify-hosted stores disallow checkout and cart paths (/checkout, /checkouts/ and /cart or /cart/) to all user agents in robots.txt without naming AI agents.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-gymshark-robots",
+        "src-global-west-allbirds-robots"
+      ],
+      "notes": "Sample of two large public brands, not a census. Gymshark disallows /cart; Allbirds disallows /cart/ and /cart.js. Allbirds robots.txt returned HTTP 403 to curl but loaded through a standard fetch tool.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-054",
+      "statement": "Shopify's Terms of Service (updated 20 October 2026) bar access by any robot, spider, scraper or other automated means and require stores to use Shopify Checkout.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopify-terms"
+      ],
+      "notes": "Section 9.14 points to separate Agentic Storefronts Supplemental Terms, which were not found at a guessed URL.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-055",
+      "statement": "Shopify checkout bot protection is a merchant-scheduled window of up to 60 minutes using reCAPTCHA or hCaptcha, and merchants can choose to let bots auto-complete checkouts.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopify-bot-protection"
+      ],
+      "notes": "The page does not mention AI agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-056",
+      "statement": "Checkout Kit is an open-source SDK that embeds Shopify checkout in iOS, Android and React Native apps, and Shopify's Winter '26 Edition describes a web version for agentic flows in a browser.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-shopify-checkout-kit",
+        "src-global-west-shopify-winter26"
+      ],
+      "notes": "Winter '26 also lists ChatGPT, Copilot and Perplexity as live agentic storefront channels; the Help Center page lists a different set (no Perplexity).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-057",
+      "statement": "OpenAI said over a million Shopify merchants were coming to Instant Checkout in September 2025, but a Forrester analyst told CNBC that roughly 30 Shopify merchants were available via Instant Checkout as of February 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-openai-instant-checkout",
+        "src-global-west-cnbc-openai-retreat"
+      ],
+      "notes": "The 30 figure is an analyst estimate reported by CNBC (20 March 2026), not a count of all merchants that ever went live.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-058",
+      "statement": "Etsy was the first Instant Checkout partner in September 2025 (US sellers; ChatGPT Plus, Pro and Free users), built on the Agentic Commerce Protocol co-developed with Stripe.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-west-openai-instant-checkout"
+      ],
+      "notes": "Single-item purchases only at launch.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-059",
+      "statement": "Etsy said Instant Checkout purchase volume was relatively low and that it was developing a ChatGPT app.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-cnbc-openai-retreat"
+      ],
+      "notes": "Reported March 2026. Whether the Etsy app has launched was not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-060",
+      "statement": "Etsy is named as a UCP co-developer by both Google and ucp.dev.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-google-ucp-blog",
+        "src-global-west-ucp-site"
+      ],
+      "notes": "Co-development does not show that Etsy checkout runs through UCP in production.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-061",
+      "statement": "Etsy's Open API v3 gives seller apps automatic approval scoped to the seller's own shop, reviews personal apps, manually approves commercial access, and offers a Dev MCP server for AI coding assistants.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-etsy-api-docs"
+      ],
+      "notes": "The MCP server helps developers code against the API; it is not a shopping agent interface.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-062",
+      "statement": "etsy.com's robots.txt names no AI crawler or agent user agents, while Etsy's legal pages returned HTTP 403 to an honestly identified fetch, so its terms on automated access were not verified.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-etsy-robots",
+        "src-global-west-etsy-terms"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-063",
+      "statement": "WooCommerce's MCP integration is in developer preview and exposes product and order abilities through the WordPress Abilities API and MCP Adapter, authenticated with WordPress Application Passwords.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-woo-mcp-docs",
+        "src-global-west-woo-113-mcp",
+        "src-global-west-woo-wporg"
+      ],
+      "notes": "A WooCommerce developer advisory (21 Oct 2026) says 11.3 removes the old /wp-json/woocommerce/mcp endpoint, which then returns HTTP 410; WordPress.org listed WooCommerce 11.3.1 as current on 30 Nov 2026. These are merchant-side tools, not shopper agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-064",
+      "statement": "WooCommerce's Store API is an unauthenticated public API for cart and checkout that can turn a customer's cart into an order.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-woo-store-api"
+      ],
+      "notes": "Store API write endpoints need a nonce or Cart-Token tied to the customer session, which any client can obtain, so an agent can technically run a checkout on a store that has not added extra protection. Since 11.3.1, REST API keys sent to the Store API are not honoured.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-065",
+      "statement": "WooCommerce published an experimental Claude Commerce Agent reference in which the shopper agent hands off to the store's normal checkout and never places orders, and every merchant-agent change needs human approval.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-west-woo-claude-agent",
+        "src-global-west-woo-agentic-tools"
+      ],
+      "notes": "Described as not maintained in an official capacity. The repo also has a snippet that counts AI-agent visits using Web Bot Auth headers and user-agent signatures.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-west-066",
+      "statement": "Stripe's Agentic Commerce Suite offers Stripe-managed checkout for selling through AI agents in the US, Canada and selected European countries, with UCP support and Shared Payment Tokens.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-west-stripe-agentic",
+        "src-global-west-stripe-retail"
+      ],
+      "notes": "Relevant to WooCommerce and other merchants; no WooCommerce-specific ACP or UCP plugin was verified in this review.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

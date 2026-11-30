@@ -1,0 +1,106 @@
+{
+  "company": "Visa Inc.",
+  "slug": "visa",
+  "domain": "visa.co.uk",
+  "region": "Global",
+  "sector": "payments",
+  "profile": "payments",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-applicable",
+      "summary": "Visa is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "Visa's UK and US robots.txt files name no AI crawlers or agents and every rule applies to all user agents; we found no published statement authorising or restricting agent browsing of Visa's own sites.",
+      "sources": [
+        "src-payments-visa-robots-uk",
+        "src-payments-visa-robots-usa"
+      ]
+    },
+    "public_api": {
+      "status": "unknown",
+      "summary": "The Trusted Agent Protocol specification is public on GitHub and via the Visa Developer Center, but we did not verify self-serve, generally available Intelligent Commerce APIs.",
+      "sources": [
+        "src-payments-visa-tap-2025",
+        "src-payments-visa-tap-github"
+      ]
+    },
+    "partner_api": {
+      "status": "pilot-beta",
+      "summary": "Visa Intelligent Commerce is offered as APIs plus a commercial partner programme; Intelligent Commerce Connect (April 2026) is a single integration in pilot with six named partners.",
+      "sources": [
+        "src-payments-visa-vic-2025",
+        "src-payments-visa-icc-2026",
+        "src-payments-worldpay-liability-2026"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-applicable",
+      "summary": "Visa is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "restricted-partnership",
+      "summary": "TAP lets approved agents sign requests (Web Bot Auth / HTTP Message Signatures) so merchants can tell them from bots; Visa says it was used with the Agent Directory, Cloudflare and Akamai in its 2026 European live transactions.",
+      "sources": [
+        "src-payments-visa-tap-2025",
+        "src-payments-cloudflare-agentic-2025",
+        "src-payments-visa-europe-live-2026"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "pilot-beta",
+      "summary": "All Agentic Ready transactions used Visa Payment Passkeys, which Visa says support issuers' SCA compliance, so agent card payments are being run as consumer-authenticated rather than merchant-initiated; consumers set spending limits for agents.",
+      "sources": [
+        "src-gap-uk-agent-payments-law-visa-jul-2026",
+        "src-payments-visa-europe-live-2026",
+        "src-payments-visa-vic-2025"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-applicable",
+      "summary": "Visa is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "agent_payments": {
+      "status": "pilot-beta",
+      "summary": "Visa reported live agent-completed purchases in Europe (July 2026) with 31 issuers including Barclays, HSBC UK, Lloyds Banking Group, Nationwide, NatWest, Revolut and Vanquis Bank, and on 18 November 2026 opened Agentic Ready to 85+ acquirers and PSPs (e.g. Barclaycard Payments, Lloyds Cardnet). Visa calls this controlled testing; no volumes disclosed.",
+      "sources": [
+        "src-gap-uk-agent-payments-law-visa-jul-2026",
+        "src-gap-uk-agent-payments-law-visa-nov-acceptance",
+        "src-gap-uk-agent-payments-law-visa-mar-2026",
+        "src-payments-visa-agentic-ready-2026"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "Visa is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-applicable",
+      "summary": "Visa is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "returns_refunds_support": {
+      "status": "announced",
+      "summary": "Visa says commerce signals shared in real time will help manage disputes, but no agent-specific dispute or liability rules were found; a processor reports no liability shift exists yet.",
+      "sources": [
+        "src-payments-visa-vic-2025",
+        "src-payments-worldpay-liability-2026"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "No AI-agent rules in robots.txt and no automated-access clause found on Visa's UK legal page; TAP is a policy for merchants, not for agents visiting Visa's sites.",
+      "sources": [
+        "src-payments-visa-robots-uk",
+        "src-payments-visa-legal-uk"
+      ]
+    }
+  },
+  "notes": "Strongest UK presence of the four: Barclays, HSBC UK, Lloyds Banking Group, NatWest, Nationwide and Revolut are named as live issuers (company claim). All capability evidence is from Visa or its partners. Gap fill (30 Nov 2026): acceptance-side expansion of Agentic Ready and a Visa-commissioned UK survey (only 10% comfortable sharing financial data with AI assistants) added."
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://irajhetti.github.io/agentic-internet-research/data/schema/company.schema.json",
+  "title": "Company capability file (datasets/companies/<company-slug>.json)",
+  "description": "See AGENTS.md section 3.2. All 13 capability keys are required; use status 'unknown' when not researched.",
+  "type": "object",
+  "required": ["company", "slug", "domain", "region", "sector", "profile", "as_of", "capabilities", "notes"],
+  "additionalProperties": false,
+  "properties": {
+    "company": { "type": "string", "minLength": 1 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "domain": { "type": "string", "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$" },
+    "region": { "type": "string", "minLength": 1 },
+    "sector": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "profile": { "enum": ["retailer", "marketplace", "local-business", "service-provider", "platform", "payments", "ai-platform"] },
+    "as_of": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "capabilities": {
+      "type": "object",
+      "required": [
+        "agent_product_discovery", "authorised_browser_automation", "public_api", "partner_api",
+        "realtime_price_stock", "agent_identity_verification", "delegated_authentication", "automated_checkout",
+        "agent_payments", "listing_management", "order_tracking", "returns_refunds_support", "published_agent_policy"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "agent_product_discovery": { "$ref": "#/$defs/capability" },
+        "authorised_browser_automation": { "$ref": "#/$defs/capability" },
+        "public_api": { "$ref": "#/$defs/capability" },
+        "partner_api": { "$ref": "#/$defs/capability" },
+        "realtime_price_stock": { "$ref": "#/$defs/capability" },
+        "agent_identity_verification": { "$ref": "#/$defs/capability" },
+        "delegated_authentication": { "$ref": "#/$defs/capability" },
+        "automated_checkout": { "$ref": "#/$defs/capability" },
+        "agent_payments": { "$ref": "#/$defs/capability" },
+        "listing_management": { "$ref": "#/$defs/capability" },
+        "order_tracking": { "$ref": "#/$defs/capability" },
+        "returns_refunds_support": { "$ref": "#/$defs/capability" },
+        "published_agent_policy": { "$ref": "#/$defs/capability" }
+      }
+    },
+    "notes": { "type": "string" }
+  },
+  "$defs": {
+    "capability": {
+      "type": "object",
+      "required": ["status", "summary", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "status": { "enum": ["public-production", "restricted-partnership", "pilot-beta", "announced", "not-found", "blocked", "not-applicable", "unknown"] },
+        "summary": { "type": "string" },
+        "sources": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^src-[a-z0-9]+(-[a-z0-9]+)*$" } }
+      }
+    }
+  }
+}

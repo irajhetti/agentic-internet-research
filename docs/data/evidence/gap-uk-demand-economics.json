@@ -1,0 +1,887 @@
+{
+  "topic": "gap-uk-demand-economics",
+  "title": "Gap fill: UK demand, adoption and historical-analogy inputs for economic scenarios",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-gap-uk-demand-economics-dsit-ai-adoption-2025",
+      "title": "AI adoption survey report 2025 (web version)",
+      "url": "https://www.gov.uk/government/publications/ai-adoption-research/ai-adoption-research",
+      "publisher": "Department for Science, Innovation and Technology (IFF Research and Technopolis Group)",
+      "author": null,
+      "published": "2026-01-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ons-bics-2026-10",
+      "title": "Business insights and impact on the UK economy: 8 October 2026",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/8october2026",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ons-bics-2026-04",
+      "title": "Business insights and impact on the UK economy: 2 April 2026",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/2april2026",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-04-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ons-bics-2026-01",
+      "title": "Business insights and impact on the UK economy: 8 January 2026",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/8january2026",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-01-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ons-bics-latest",
+      "title": "Business insights and impact on the UK economy (latest, wave 168)",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/latest",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ons-mes-2023",
+      "title": "Management practices and the adoption of technology and artificial intelligence in UK firms: 2023",
+      "url": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/articles/managementpracticesandtheadoptionoftechnologyandartificialintelligenceinukfirms2023/2025-03-24",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2025-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ons-j4mc-csv",
+      "title": "J4MC: Internet sales as a percentage of total retail sales (ratio) (%), dataset DRSI, CSV download",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ons-retail-2026-10",
+      "title": "Retail sales, Great Britain: October 2026",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-bcc-ai-search-2026",
+      "title": "Only 9% of UK businesses taking action on AI search despite potential to attract more customers",
+      "url": "https://www.britishchambers.org.uk/news/2026/11/only-9-of-uk-businesses-taking-action-on-ai-search-despite-potential-to-attract-more-customers/",
+      "publisher": "British Chambers of Commerce (with VistaPrint)",
+      "author": null,
+      "published": "2026-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-bcc-ai-adoption-2026-11",
+      "title": "Business AI Adoption Rises but Deeper Use Lags",
+      "url": "https://www.britishchambers.org.uk/news/2026/11/business-ai-adoption-rises-but-deeper-use-lags/",
+      "publisher": "British Chambers of Commerce (with TCS)",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-bcc-ai-sme-2026-03",
+      "title": "Half of SMEs Using AI - With Limited Headcount Impact So Far",
+      "url": "https://www.britishchambers.org.uk/news/2026/03/half-of-smes-using-ai-with-limited-headcount-impact-so-far/",
+      "publisher": "British Chambers of Commerce (with Atos and University of Essex MiSoC)",
+      "author": null,
+      "published": "2026-03-18",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-cma-agentic-2026",
+      "title": "Agentic AI and consumers",
+      "url": "https://www.gov.uk/government/publications/agentic-ai-and-consumers/agentic-ai-and-consumers",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-03-09",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ofcom-online-nation-2025",
+      "title": "Online Nation 2025 report",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2025/online-nations-report-2025.pdf",
+      "publisher": "Ofcom",
+      "author": null,
+      "published": "2025-12-10",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ofcom-online-nation-page",
+      "title": "Online Nation (report listing page)",
+      "url": "https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/online-nation",
+      "publisher": "Ofcom",
+      "author": null,
+      "published": "2025-12-10",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ofcom-amu-2026",
+      "title": "Adults’ Media Use and Attitudes Report 2026",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/adults/adults-media-use-and-attitudes-2026/adults-media-use-and-attitudes-2026-report.pdf",
+      "publisher": "Ofcom",
+      "author": null,
+      "published": "2026-04-02",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-dsit-tracker-w4",
+      "title": "Public attitudes to data and AI: Tracker survey (Wave 4) report",
+      "url": "https://www.gov.uk/government/publications/public-attitudes-to-data-and-ai-tracker-survey-wave-4/public-attitudes-to-data-and-ai-tracker-survey-wave-4-report",
+      "publisher": "Department for Science, Innovation and Technology",
+      "author": null,
+      "published": "2024-12-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-dsit-rai-collection",
+      "title": "Responsible AI Toolkit (GOV.UK collection listing the tracker waves)",
+      "url": "https://www.gov.uk/government/collections/responsible-ai-toolkit",
+      "publisher": "Department for Science, Innovation and Technology",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ada-turing-2025",
+      "title": "How do people feel about AI? (2024/25 nationally representative survey)",
+      "url": "https://attitudestoai.uk/",
+      "publisher": "Ada Lovelace Institute and The Alan Turing Institute",
+      "author": null,
+      "published": "2025",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-checkout-2025",
+      "title": "Research from Checkout.com reveals 40% of Brits would let AI agents handle routine shopping tasks",
+      "url": "https://www.checkout.com/newsroom/research-from-checkout-com-reveals-40-of-brits-would-let-ai-agents-handle-routine-shopping-tasks",
+      "publisher": "Checkout.com",
+      "author": null,
+      "published": "2025-10-29",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ibm-ibv-2026",
+      "title": "Own the agentic commerce experience: 2026 Consumer Research Study",
+      "url": "https://www.ibm.com/downloads/documents/us-en/153d3d3ba44fa7db",
+      "publisher": "IBM Institute for Business Value",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-brightedge-local-2026",
+      "title": "Local SEO Still Matters: Where the Map Pack Holds and Which Sources AI Search Cites",
+      "url": "https://www.brightedge.com/resources/weekly-ai-search-insights/local-seo-map-pack-ai-search-citations",
+      "publisher": "BrightEdge",
+      "author": null,
+      "published": "2026-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-brightedge-holiday-2025",
+      "title": "Google AI Overview Holiday Shopping Test: The 57% Pullback That Changes Everything",
+      "url": "https://www.brightedge.com/resources/weekly-ai-search-insights/google-ai-overview-holiday-shopping-test-2025",
+      "publisher": "BrightEdge",
+      "author": null,
+      "published": "2025-11-11",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-brightlocal-lcrs-2026",
+      "title": "Local Consumer Review Survey 2026",
+      "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+      "publisher": "BrightLocal",
+      "author": null,
+      "published": "2026-02-11",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ahrefs-ai-traffic-2025",
+      "title": "63% of Websites Receive AI Traffic (New Study of 3,000 Sites)",
+      "url": "https://ahrefs.com/blog/ai-traffic-study/",
+      "publisher": "Ahrefs",
+      "author": "Louise Linehan",
+      "published": "2025-02-06",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-similarweb-uk-finance-2025",
+      "title": "GenAI and financial services in the UK",
+      "url": "https://www.similarweb.com/blog/insights/ai-news/genai-financial-services-uk/",
+      "publisher": "Similarweb",
+      "author": null,
+      "published": "2025-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-google-mobile-faq-2015",
+      "title": "FAQs about the April 21st mobile-friendly update",
+      "url": "https://developers.google.com/search/blog/2015/04/faqs-april-21st-mobile-friendly",
+      "publisher": "Google Search Central Blog",
+      "author": null,
+      "published": "2015-04-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-google-mobile-rollout-2015",
+      "title": "Rolling out the mobile-friendly update",
+      "url": "https://developers.google.com/search/blog/2015/04/rolling-out-mobile-friendly-update",
+      "publisher": "Google Search Central Blog",
+      "author": null,
+      "published": "2015-04-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-google-mobile-2016-03",
+      "title": "Continuing to make the web more mobile friendly",
+      "url": "https://developers.google.com/search/blog/2016/03/continuing-to-make-web-more-mobile",
+      "publisher": "Google Search Central Blog",
+      "author": null,
+      "published": "2016-03-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-google-mobile-2016-08",
+      "title": "Helping users easily access content on mobile",
+      "url": "https://developers.google.com/search/blog/2016/08/helping-users-easily-access-content-on",
+      "publisher": "Google Search Central Blog",
+      "author": null,
+      "published": "2016-08-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-google-duplex-2018",
+      "title": "Google Duplex: An AI System for Accomplishing Real-World Tasks Over the Phone",
+      "url": "https://research.google/blog/google-duplex-an-ai-system-for-accomplishing-real-world-tasks-over-the-phone/",
+      "publisher": "Google Research",
+      "author": null,
+      "published": "2018-05-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-google-duplex-2020",
+      "title": "Duplex is getting smarter and making life a little easier",
+      "url": "https://blog.google/technology/ai/duplex-helpful-updates/",
+      "publisher": "Google",
+      "author": null,
+      "published": "2020-10-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-uk-demand-economics-ars-alexa-2022",
+      "title": "Amazon Alexa is a “colossal failure,” on pace to lose $10 billion this year",
+      "url": "https://arstechnica.com/gadgets/2022/11/amazon-alexa-is-a-colossal-failure-on-pace-to-lose-10-billion-this-year/",
+      "publisher": "Ars Technica",
+      "author": null,
+      "published": "2022-11-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-gap-uk-demand-economics-001",
+      "statement": "A Checkout.com/OnePoll online survey of 2,000 UK adults (25-26 September 2025) found 40% would be comfortable letting agentic AI handle 'boring' everyday purchases such as groceries, phone bills or household goods, up to an average of about £200.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-checkout-2025"
+      ],
+      "notes": "Payment processor with a commercial interest in agentic commerce; two-day online panel; question wording not published. Stated comfort is not behaviour. Also recorded as clm-payments-047.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-002",
+      "statement": "In the same Checkout.com survey, 48% worried about losing control over what an agent buys and 40% worried about fraud or data misuse, while 70% of 25-34 year olds said they would be happy to let AI agents handle transactions.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-checkout-2025"
+      ],
+      "notes": "Sub-group sizes not published. Age gradient is consistent with Ofcom and Similarweb data that AI users skew young.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-003",
+      "statement": "IBM's Institute for Business Value surveyed more than 18,000 consumers in 23 countries in Q3 2025 and reported that 41% use AI assistants to research products and 31% to search for deals, but published no UK breakout.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-ibm-ibv-2026"
+      ],
+      "notes": "IBM sells retail AI services. This is the only consumer survey the CMA cites in its agentic AI paper (clm-gap-uk-demand-economics-011). Global aggregate, so it cannot be used as a UK input.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-004",
+      "statement": "DSIT's Public Attitudes to Data and AI tracker wave 4 (fieldwork July-August 2024, n=4,947 online) found 40% of UK adults used AI chatbots for personal purposes at least monthly, up from 34% in wave 3, and 28% for work.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-dsit-tracker-w4"
+      ],
+      "notes": "Representative online sample plus a 200-person telephone boost of people with very low digital familiarity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-005",
+      "statement": "The DSIT wave 4 tracker report contains no question on letting AI agents buy or book on a person's behalf, and wave 4 (December 2024) was still the latest wave listed in DSIT's Responsible AI Toolkit collection on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-dsit-tracker-w4",
+        "src-gap-uk-demand-economics-dsit-rai-collection"
+      ],
+      "notes": "Absence finding: wave 5 URLs tried returned 404. A later wave may exist under a different title; not found is not the same as does not exist.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-006",
+      "statement": "Ofcom's Adults' Media Use and Attitudes 2026 (n=7,533 UK adults, 29 September to 28 November 2025) found 62% of online adults only buy from companies they recognise and 55% check that a site looks secure before entering payment details.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ofcom-amu-2026"
+      ],
+      "notes": "Relevant to agents: a brand-recognition heuristic that consumers apply today may transfer to which merchants they let an agent use, favouring known brands over small businesses. That transfer is a hypothesis, not measured.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-007",
+      "statement": "Ofcom's 2026 report found 54% of UK adults say they use AI tools such as ChatGPT, Copilot or Gemini (79% of 16-24s), but warns that a 2025 change from three surveys to one means year-on-year comparisons should be treated with caution.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ofcom-amu-2026"
+      ],
+      "notes": "Same headline as clm-economics-044; this claim adds the method caveat, which weakens the '31% to 54% in a year' growth comparison.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-008",
+      "statement": "Ofcom found that 42% of UK adults without home internet had asked someone else to do something online for them, most commonly to shop online (56%).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ofcom-amu-2026"
+      ],
+      "notes": "An existing form of delegated purchasing (human proxies) among the digitally excluded; a possible but untested analogue for agent delegation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-009",
+      "statement": "The Ada Lovelace Institute and Alan Turing Institute's nationally representative 2024/25 survey found 40% of the UK public said they had used large language models, and nearly three-quarters said laws and regulation would make them more comfortable with AI, up from 62% in 2023.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ada-turing-2025"
+      ],
+      "notes": "No question specific to purchase delegation was found on the summary page; the full PDF reports were not read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-010",
+      "statement": "The CMA's 'Agentic AI and consumers' paper (9 March 2026, updated 30 October 2026) describes consumer-facing agentic AI as at an early stage, mostly narrowly scoped shopping or service agents that act with user confirmation.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-cma-agentic-2026"
+      ],
+      "notes": "Regulator assessment. The CMA also states that UK consumer law applies whether decisions are made by people or by AI.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-011",
+      "statement": "The CMA paper cites no UK consumer survey on delegating purchases to AI agents; its only cited consumer research is IBM's global 2026 study.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-cma-agentic-2026",
+        "src-gap-uk-demand-economics-ibm-ibv-2026"
+      ],
+      "notes": "Supports the finding that independent UK demand data on agent delegation are thin.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-012",
+      "statement": "Ofcom (Similarweb data) reports ChatGPT had 252 million UK web visits in August 2025, up 156% year on year, against about 3 billion monthly UK web searches on Google.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ofcom-online-nation-2025",
+        "src-gap-uk-demand-economics-ofcom-online-nation-page"
+      ],
+      "notes": "Ofcom's listing page showed no 2026 edition on the access date. Visits to ChatGPT are not referrals to businesses; most ChatGPT sessions send no outbound click.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-013",
+      "statement": "In Ofcom's Similarweb chart of outgoing UK referrals for the 12 months to August 2025, excluding computer and technology, E-commerce and Shopping was about 4.5% of ChatGPT's outgoing referrals versus about 2.2% of Google's, and Business and Consumer Services about 2.8% for both.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ofcom-online-nation-2025"
+      ],
+      "notes": "Values read from the chart's data labels in the PDF text layer, matched to series by the News (9%), Health (4.2%) and Lifestyle (4.1%) figures quoted in Ofcom's text; treat the exact values as approximate. These are topic shares of each platform's outbound clicks, not AI's share of retailers' traffic.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-014",
+      "statement": "Ofcom reports that computer and technology topics accounted for 36% of ChatGPT's and 55% of Google's outgoing UK traffic in the 12 months to August 2025.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ofcom-online-nation-2025"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-015",
+      "statement": "Ofcom cites YouGov (18 February 2025) that 53% of UK people say they often see AI summaries in search, and states AI Overviews appear on around 30% of keyword searches (39.9% in a footnote).",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ofcom-online-nation-2025"
+      ],
+      "notes": "Secondary: the YouGov item and the AIO-frequency source were not fetched. The 30% and 39.9% figures are inconsistent within the report.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-016",
+      "statement": "Similarweb reported in March 2025 that UK challenger banks Revolut, Starling and Monzo received more than 3 ChatGPT referrals per 10,000 site visits (roughly 0.03% of visits), more than high-street incumbents.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-similarweb-uk-finance-2025"
+      ],
+      "notes": "The only UK sector-level AI-referral share found. Financial services, not retail or local services. Similarweb sells this data.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-017",
+      "statement": "Similarweb reported GenAI tools (ChatGPT, Gemini, Copilot, Perplexity) had 115.3 million UK visits in 2024 versus 55.3 million in 2023, and were sending UK financial-services sites around 30-40% as much traffic as top broker sites.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-similarweb-uk-finance-2025"
+      ],
+      "notes": "Vendor panel data; method not published in the post.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-018",
+      "statement": "An Ahrefs study of 3,000 anonymised websites (February 2025) found AI chatbots supplied 0.17% of the average site's traffic and 63% of sites received at least one AI-referred visit.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-ahrefs-ai-traffic-2025"
+      ],
+      "notes": "Global, not UK. Ahrefs notes some AI traffic is recorded as direct, so this is a floor. Ahrefs sells SEO and AI-visibility tools.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-019",
+      "statement": "BrightEdge reports that on US local-intent keywords it tracked in October 2026, an AI Overview appeared on 13.9% of 'near me' keywords and 16.6% of local-service keywords, while Google's Local 3-Pack appeared on 94.6% and 93.0%.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-brightedge-local-2026"
+      ],
+      "notes": "US desktop, one fixed location, vendor keyword set; measures feature presence, not clicks or bookings. The closest available evidence on AI answers for local transactional queries; it suggests these queries are so far largely spared AI Overviews.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-020",
+      "statement": "BrightEdge found that 84.2% of city-modified keywords (place name without a proximity word) carried an AI Overview and no local pack, versus 14.0% with a pack and no AI Overview.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-brightedge-local-2026"
+      ],
+      "notes": "BrightEdge attributes this to informational intent (for example 'things to do in Austin'). Shows that the share depends heavily on how a 'local' query is defined.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-021",
+      "statement": "BrightEdge cites Whitespark data (May 2025) showing AI Overviews on 15% of local-intent queries versus 92% of informational queries.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-brightedge-local-2026"
+      ],
+      "notes": "Secondary citation; the Whitespark study itself was not fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-022",
+      "statement": "On restaurant prompts in October 2026, BrightEdge found ChatGPT's citations led by TripAdvisor (24.6%), OpenTable (19.6%) and Yelp (15.5%), while Google AI Mode cited google.com for 70.2%.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-brightedge-local-2026"
+      ],
+      "notes": "Evidence that AI answers about local businesses draw on platforms and Google's own data rather than the business's website; supports a 'listings, not website' version of the invisibility mechanism.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-023",
+      "statement": "BrightEdge reported that AI Overview coverage on the ecommerce keywords it tracked rose from 9% to 26% on 18 September 2025 and then fell back to about 9%, with grocery retaining 56% of peak coverage and furniture 3%.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-brightedge-holiday-2025"
+      ],
+      "notes": "US vendor keyword set. Suggests Google limits AI Overviews on purchase-intent queries, at least in that period.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-024",
+      "statement": "BrightLocal's Local Consumer Review Survey 2026 (1,002 US adults via SurveyMonkey) found use of ChatGPT and other generative AI tools for local business recommendations rose from 6% to 45% in a year, with 40% trusting AI recommendations and 32% not.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-brightlocal-lcrs-2026"
+      ],
+      "notes": "US only; vendor survey. A big rise in stated use, but it measures any use for recommendations, not the share of local purchases or bookings.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-025",
+      "statement": "ONS series J4MC shows internet sales as a share of GB retail sales rose from 3.4% in 2007 to 19.2% in 2019, then 28.1% (2020) and 30.7% (2021), before settling at 26.6% (2022), 26.7% (2023), 27.1% (2024) and 27.5% (2025).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ons-j4mc-csv"
+      ],
+      "notes": "Pre-pandemic trend about 1.3 percentage points a year (2007-2019); since 2022 about 0.3 points a year. Release of 20 November 2026. Extends clm-economics-045 and 046.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-026",
+      "statement": "Monthly J4MC values for January to October 2026 ranged between 27.5% and 29.3%, after a seasonal November 2025 peak of 32.5%.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ons-j4mc-csv"
+      ],
+      "notes": "No sign in the official series of an AI-driven acceleration in the online share up to October 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-027",
+      "statement": "The ONS October 2026 retail bulletin reports online spending values up 8.9% in the three months to October 2026 year on year and the proportion of sales made online at 29.2% in October 2026, up from 29.1% in September.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ons-retail-2026-10"
+      ],
+      "notes": "The bulletin's 29.1%/29.2% differ from the J4MC CSV's 28.6%/29.3% for the same months; the bulletin probably uses seasonally adjusted data (not confirmed). Scenario models should state which series they use.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-028",
+      "statement": "ONS BICS wave 165 (21 September to 4 October 2026, about 9,900 responses) found 30% of UK businesses used at least one AI technology, up from 9% when the question was introduced in September 2023, with 51% of firms with 250+ employees and 29% of firms with fewer than 10.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ons-bics-2026-10"
+      ],
+      "notes": "Voluntary fortnightly survey, weighted; official statistics in development. The January 2026 bulletin implies a 10% starting point ('up 15 points' to 25%), a one-point inconsistency.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-029",
+      "statement": "ONS BICS reported AI use at 25% in late December 2025 and 26% in March 2026, up 8 points from March 2025 (implying 18%), so adoption rose about 12 points in the 18 months to September 2026.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-demand-economics-ons-bics-2026-01",
+        "src-gap-uk-demand-economics-ons-bics-2026-04",
+        "src-gap-uk-demand-economics-ons-bics-2026-10",
+        "src-gap-uk-demand-economics-ons-bics-latest"
+      ],
+      "notes": "Derived from three ONS bulletins. The latest BICS (wave 168, November 2026) did not ask the AI question.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-030",
+      "statement": "Among UK businesses with 10 or more employees in September 2026, the most used AI technologies were LLM text generation (21%) and visual content creation (19%); 60% of information and communication firms used AI.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ons-bics-2026-10"
+      ],
+      "notes": "BICS does not ask about agentic AI or about selling through AI agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-031",
+      "statement": "DSIT's AI adoption survey (3,500 telephone interviews, 12 February to 2 May 2025) found 16% of UK businesses used at least one AI technology, 80% neither used nor planned to, 51% saw AI as not relevant, and 14% of micro businesses used AI.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-dsit-ai-adoption-2025"
+      ],
+      "notes": "Lower than BICS (about 18-21% in the same period). Commercial sample frame (Market Location) with oversampling of AI-heavy sectors; differences in question wording and weighting are likely causes.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-032",
+      "statement": "In the DSIT survey, agentic AI was the least adopted AI technology (7% of AI adopters) and few businesses could define it.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-dsit-ai-adoption-2025"
+      ],
+      "notes": "Implies roughly 1% of all UK businesses used agentic AI in early 2025 (16% x 7%, derived).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-033",
+      "statement": "DSIT found 77% of AI-adopting businesses had not yet seen a change in revenue, 12% reported an increase, and 56% reported higher employee productivity.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-dsit-ai-adoption-2025"
+      ],
+      "notes": "Self-reported.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-034",
+      "statement": "ONS's Management and Expectations Survey (November 2023 to March 2024, about 55,000 firms sampled) found 9% of UK firms had adopted AI in 2023, and the most common barrier was difficulty identifying use cases (39%), ahead of cost (21%).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ons-mes-2023"
+      ],
+      "notes": "Excludes agriculture and finance. Consistent with the BICS September 2023 starting point of 9%.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-035",
+      "statement": "BCC research with TCS (1,300+ business leaders surveyed online, 6 October to 4 November 2026, 87% SMEs) reported 72% of firms using AI, up from 54% in March 2026, including 62% of firms with fewer than 10 staff, but only 3% using platforms that decide and execute.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-bcc-ai-adoption-2026-11"
+      ],
+      "notes": "Self-selected online sample of chamber-network firms; not weighted to the business population as far as the release says. Far higher than ONS BICS (30%) for nearly the same period.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-036",
+      "statement": "BCC reported earlier rounds of its research found 23% of firms using AI in 2023, 25% in 2024, 35% in 2025 and 54% in March 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-bcc-ai-sme-2026-03"
+      ],
+      "notes": "About 94% of surveyed firms were SMEs. Partnered with Atos.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-037",
+      "statement": "BCC research with VistaPrint (1,000+ firms, published 18 November 2026) found 57% of UK businesses expect AI search to bring them more customers within three years, but only 9% have acted to improve their AI-search visibility, 23% plan to and 53% have taken no action.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-bcc-ai-search-2026"
+      ],
+      "notes": "VistaPrint sells small-business marketing and launched an 'AI readiness' guide alongside the research, so it has a commercial interest. Fieldwork dates not given in the release. Only 1% expected a decrease in customers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-038",
+      "statement": "In the BCC/VistaPrint survey, 35% of firms had checked how they appear in AI search and 47% of those found problems such as wrong or missing information or competitors recommended instead; 30% of firms with fewer than 10 employees did not know they could appear in AI search.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-bcc-ai-search-2026"
+      ],
+      "notes": "Direct UK evidence for the narrower form of the hypothesis: inaccurate or missing business information in AI answers. Says nothing about lost sales. Re-checked 30 Nov 2026: the release gives no breakdown of the 47%, listing inaccurate or missing information and competitors being recommended ahead of the firm together as examples, so the share with wrong or missing information is not known. The 47% is of the 35% who checked (about 16% of all firms surveyed). Fieldwork dates, sampling and weighting are not stated, and VistaPrint, which sells small-business marketing, launched an AI readiness quiz and guide alongside the research.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-039",
+      "statement": "Published estimates of UK business AI adoption for 2025-2026 range from 16% (DSIT telephone survey, early 2025) through 25-30% (ONS BICS) to 54-72% (BCC online surveys), so the choice of source changes any adoption input by a factor of three or more.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-uk-demand-economics-dsit-ai-adoption-2025",
+        "src-gap-uk-demand-economics-ons-bics-2026-10",
+        "src-gap-uk-demand-economics-bcc-ai-adoption-2026-11",
+        "src-gap-uk-demand-economics-bcc-ai-sme-2026-03"
+      ],
+      "notes": "Derived comparison. Scenario modelling should prefer ONS BICS (largest weighted sample, regular series) and treat BCC figures as an upper bound for engaged firms.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-040",
+      "statement": "Google said the April 2015 mobile-friendly update was page-level, affected only mobile searches (not tablets or desktop), and that pages are re-assessed each time they are crawled rather than waiting for a further update.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-google-mobile-faq-2015"
+      ],
+      "notes": "The mechanism allowed quick recovery: a business that fixed its pages did not stay demoted.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-041",
+      "statement": "Google's 21 April 2015 rollout post said query intent remained 'a very strong signal', so a page that was not mobile-friendly but had high-quality content could still rank well.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-google-mobile-rollout-2015"
+      ],
+      "notes": "Google gave no figures on the share of sites affected.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-042",
+      "statement": "Google announced on 16 March 2016 that from May 2016 it would increase the effect of the mobile-friendly ranking signal.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-google-mobile-2016-03"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-043",
+      "statement": "Google stated on 23 August 2016 that 85% of all pages in mobile search results met its mobile-friendly criteria, and removed the 'mobile-friendly' label from results.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-google-mobile-2016-08"
+      ],
+      "notes": "About 16 months after the update, most indexed pages had adapted. Evidence against a large, lasting 'invisible' cohort, though it says nothing about which businesses made up the other 15% or what they lost.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-044",
+      "statement": "Google announced Duplex on 8 May 2018 and said it would begin testing it in Google Assistant that summer for restaurant reservations, hair salon appointments and holiday hours.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-google-duplex-2018"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-045",
+      "statement": "Google said in October 2020 that Duplex had completed more than a million bookings since launch, that 99% of Duplex calls were fully automated, and that Duplex had made over 3 million business-listing updates in eight countries, seen over 20 billion times.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-uk-demand-economics-google-duplex-2020"
+      ],
+      "notes": "About a million bookings in roughly two years is small next to restaurant-booking volumes. The larger reach came from updating business data on Maps and Search. Duplex did not require businesses to do anything, so it is not evidence that businesses had to 'open up'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-046",
+      "statement": "Ars Technica, citing Business Insider, reported in November 2022 that Alexa handled about a billion interactions a week by its fourth year, mostly trivial commands, and that by 2020 the team had stopped posting voice-shopping sales targets because so few people used it.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ars-alexa-2022"
+      ],
+      "notes": "Secondary news report of an anonymous-source story; Business Insider original not fetched. The Information's widely cited 2018 report (about 2% of Alexa owners had shopped by voice) and the OC&C 2018 forecast of $40bn voice shopping by 2022 could not be fetched (paywall, 403 or dead URLs) and are not recorded as verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-uk-demand-economics-047",
+      "statement": "The same report said Amazon's Worldwide Digital unit, mostly Alexa, lost $3 billion in Q1 2022 and that the hardware division was on pace to lose $10 billion that year.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-uk-demand-economics-ars-alexa-2022"
+      ],
+      "notes": "Losses are not disclosed in Amazon's segment reporting; treat as reported. A precedent for consumer reluctance to let an assistant spend money unseen.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

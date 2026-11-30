@@ -1,0 +1,1599 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Readiness Index | Agentic Internet Research</title>
+<meta name="description" content="The Agent Readiness Index and an interactive calculator.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/ari/">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agent Readiness Index","url":"https://irajhetti.github.io/agentic-internet-research/ari/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/">Methodology</a></li><li><a href="../ari/" aria-current="page">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/">Protocols</a></li><li><a href="../scanner/">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/">Experiments</a></li><li><a href="../predictions/">Predictions</a></li><li><a href="../agent-trust/">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<h1>Agent Readiness Index</h1><div class="prose"><section id="doc-readme"><h2 id="agent-readiness-index-ari">Agent Readiness Index (ARI)<a class="anchor" href="#agent-readiness-index-ari" aria-label="Link to this section">#</a></h2>
+<p><em>Version 0.1, draft, 30 November 2026. Author: Iraj Hettiarachchige (Codemind Ltd, UK).</em></p>
+<p>The Agent Readiness Index records how much public evidence there is that AI agents acting for a
+customer can find a business, read accurate information about it, reach it with permission, transact
+with it and get help after a purchase. It is a research instrument for testing the project&#39;s
+hypothesis, &quot;Open Your Business to AI Agents or Risk Becoming Invisible&quot;. It is <strong>not</strong> a ranking of
+quality, a measure of visibility, or advice to open up.</p>
+<blockquote>
+<p><strong>Caution.</strong> Scores depend on how much evidence could be found and read. Unknown capabilities are
+left out and shown as coverage; below 50% coverage no score is given. Codemind and InstaWebsite are
+assessed by the affiliated author and carry a conflict of interest.</p>
+</blockquote>
+<h3 id="how-it-works-in-one-paragraph">How it works in one paragraph<a class="anchor" href="#how-it-works-in-one-paragraph" aria-label="Link to this section">#</a></h3>
+<p>Each company file in <code>datasets/companies/</code> gives 13 capabilities a status (public production,
+restricted partnership, pilot or beta, announced, not found, blocked, not applicable, unknown), each
+backed by sources in the evidence registry. The ARI groups the capabilities into eight weighted
+categories, gives full credit for public production and half for partnership or pilot, nothing for
+announced, not found or blocked, and leaves unknowns out of the denominator. A capability that could
+not be examined because the site refused our requests is unknown, and a business&#39;s own assistant earns
+no credit (<a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>, section 1a). Weights differ by profile
+(retailer, marketplace, local business, service provider). Platforms, payment companies and AI
+platforms are enablers and are not scored.</p>
+<h3 id="files">Files<a class="anchor" href="#files" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../ari/#doc-methodology"><code>methodology.md</code></a></td>
+<td>Purpose, categories, weights with the evidence for and against, sensitivity</td>
+</tr>
+<tr>
+<td><a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a></td>
+<td>Status-to-credit mapping, evidence gate, formulas, criteria per category</td>
+</tr>
+<tr>
+<td><a href="../ari/#doc-profiles"><code>profiles.md</code></a></td>
+<td>The four scored profiles and why enablers are not scored</td>
+</tr>
+<tr>
+<td><a href="../ari/#doc-evidence-requirements"><code>evidence-requirements.md</code></a></td>
+<td>What evidence each status needs</td>
+</tr>
+<tr>
+<td><a href="../ari/#doc-limitations"><code>limitations.md</code></a></td>
+<td>What the score cannot tell you, and the conflict of interest</td>
+</tr>
+<tr>
+<td><a href="../ari/#doc-version-history"><code>version-history.md</code></a></td>
+<td>Weights by version, including the provisional set</td>
+</tr>
+<tr>
+<td><a href="../ari/#doc-assessments"><code>assessments.md</code></a></td>
+<td>Scores for every assessed company with coverage and justification</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-readiness-index/weights.json"><code>weights.json</code></a></td>
+<td>Machine-readable weights and criteria (used by the website calculator)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-readiness-index/score.mjs"><code>score.mjs</code></a></td>
+<td>Zero-dependency scorer; writes <code>datasets/ari-scores.json</code></td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-readiness-index/score.test.mjs"><code>score.test.mjs</code></a></td>
+<td>Tests on synthetic companies</td>
+</tr>
+</tbody></table>
+<h3 id="run-it">Run it<a class="anchor" href="#run-it" aria-label="Link to this section">#</a></h3>
+<pre><code class="language-sh">node agent-readiness-index/score.mjs        # writes datasets/ari-scores.json
+node --test agent-readiness-index/          # runs score.test.mjs
+</code></pre>
+<h3 id="v0-1-weights-retailer-and-marketplace">v0.1 weights (retailer and marketplace)<a class="anchor" href="#v0-1-weights-retailer-and-marketplace" aria-label="Link to this section">#</a></h3>
+<p>Discoverability 20, Machine-readable information 15, Authorised agent access 15, Accurate pricing and
+availability 15, Transaction capabilities 10, Identity and delegated permissions 10, Secure payment
+capabilities 5, Post-purchase support 10. The provisional set (15, 15, 15, 10, 15, 10, 10, 10) moved
+ten points from executing a purchase towards being found and described accurately, because the
+registry finds discovery moving to AI now while agent purchasing is not
+(<a href="../ari/#doc-methodology"><code>methodology.md</code></a>).</p>
+</section><section id="doc-assessments"><h2 id="ari-v0-1-assessments">ARI v0.1 assessments<a class="anchor" href="#ari-v0-1-assessments" aria-label="Link to this section">#</a></h2>
+<p><em>Generated from <code>datasets/companies/*.json</code> (as of 30 November 2026) by <code>score.mjs</code>; full breakdown,
+unknowns and sources per company in <a href="../data/ari-scores.json"><code>datasets/ari-scores.json</code></a>.</em></p>
+<blockquote>
+<p><strong>Caution.</strong> These scores depend on how much public evidence could be found and read. They are not
+rankings of quality, of how visible a company is to AI, or of how well it serves customers. Companies
+that refused automated fetches have more unknowns and lower coverage, and companies that work through
+partners rather than public documentation score lower for that reason alone. Compare scores only
+within a profile, and read each with its coverage
+and range. Differences of a few points are not meaningful (<a href="../ari/#doc-methodology"><code>methodology.md</code></a>,
+Sensitivity).</p>
+</blockquote>
+<blockquote>
+<p><strong>Conflict of interest.</strong> Codemind Ltd and its InstaWebsite brand are affiliated with this project
+and were assessed by the affiliated author from their own public pages. They are self-assessments,
+have not been independently reviewed, and must not be used in marketing.</p>
+</blockquote>
+<p>Score is out of 100 over the evidence-backed (known) weight. Coverage is the share of applicable weight
+with known evidence. Range is the score if every unknown turned out absent (low) or fully public (high).
+Negative signals are capabilities recorded as <code>blocked</code>.</p>
+<h3 id="retailers">Retailers<a class="anchor" href="#retailers" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Company</th>
+<th align="right">Score</th>
+<th align="right">Coverage</th>
+<th>Range</th>
+<th>Negative signals</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aldi UK</td>
+<td align="right">23.8</td>
+<td align="right">100%</td>
+<td>23.8</td>
+<td>browser automation</td>
+<td>Product JSON-LD and a robots.txt that allows named AI agents; terms forbid automated data collection without consent; nothing transactional.</td>
+</tr>
+<tr>
+<td>Argos</td>
+<td align="right">insufficient evidence</td>
+<td align="right">38%</td>
+<td>1.9 to 64.4</td>
+<td>none</td>
+<td>The site refused every automated request, so eight capabilities are unknown; what is known is a marketplace seller partnership (partial) and no Muse partnership.</td>
+</tr>
+<tr>
+<td>Asda</td>
+<td align="right">insufficient evidence</td>
+<td align="right">8%</td>
+<td>0 to 92.5</td>
+<td>agent policy</td>
+<td>The site challenged every automated request, so almost nothing could be examined; groceries robots.txt reserves AI training through content signals.</td>
+</tr>
+<tr>
+<td>Carrefour</td>
+<td align="right">0</td>
+<td align="right">90%</td>
+<td>0 to 10</td>
+<td>browser automation</td>
+<td>Its own assistant (Hopla) serves its own shoppers and earns no credit under the first-party rule; no third-party agent access found; post-purchase unknown.</td>
+</tr>
+<tr>
+<td>Costco</td>
+<td align="right">0</td>
+<td align="right">100%</td>
+<td>0</td>
+<td>browser automation, checkout, agent policy</td>
+<td>Terms ban robots and agents; no agent interface found.</td>
+</tr>
+<tr>
+<td>JD.com</td>
+<td align="right">0</td>
+<td align="right">51%</td>
+<td>0 to 48.8</td>
+<td>browser automation</td>
+<td>All earlier credit came from JD&#39;s own assistants (company claims), which earn none under the first-party rule; half the weight is unknown, so the score is unstable.</td>
+</tr>
+<tr>
+<td>Lidl GB</td>
+<td align="right">20</td>
+<td align="right">100%</td>
+<td>20</td>
+<td>none</td>
+<td>Product JSON-LD (no price, in-store only) is the only positive; no agent policy or interface.</td>
+</tr>
+<tr>
+<td>Morrisons</td>
+<td align="right">21.9</td>
+<td align="right">100%</td>
+<td>21.9</td>
+<td>delegated authentication</td>
+<td>llms.txt for discovery (product-page JSON-LD read through a browser user agent is quarantined); partner delivery apps (partial); terms forbid sharing passwords with third parties.</td>
+</tr>
+<tr>
+<td>Ocado</td>
+<td align="right">36.8</td>
+<td align="right">90%</td>
+<td>33.1 to 43.1</td>
+<td>none</td>
+<td>Terms clause 1.8 explicitly lets customers use AI agents on their account; product pages are served to an AI fetch tool that identifies itself (Claude-User); no agent API, price feed or payment support.</td>
+</tr>
+<tr>
+<td>Sainsbury&#39;s</td>
+<td align="right">33.8</td>
+<td align="right">85%</td>
+<td>28.8 to 43.8</td>
+<td>none</td>
+<td>Muse partnership gives partial discovery, pricing, delegated access and checkout (company claims); the site refused our fetches, so a public API is unknown.</td>
+</tr>
+<tr>
+<td>Target</td>
+<td align="right">37.5</td>
+<td align="right">100%</td>
+<td>37.5</td>
+<td>none</td>
+<td>Broad but allowlist-only: approved agents and partner apps (partial credit throughout).</td>
+</tr>
+<tr>
+<td>Tesco</td>
+<td align="right">3.3</td>
+<td align="right">57%</td>
+<td>1.9 to 44.4</td>
+<td>none</td>
+<td>Partner integrations (partial) are the only credit; its own in-app assistant earns none under the first-party rule, and tesco.com refused every automated request, so six capabilities are unknown and the score is unstable.</td>
+</tr>
+<tr>
+<td>Walmart</td>
+<td align="right">42.5</td>
+<td align="right">100%</td>
+<td>42.5</td>
+<td>none</td>
+<td>Every capability present but partner-gated or beta (Agent Gateway, authorised-agent terms), so each earns half.</td>
+</tr>
+</tbody></table>
+<h3 id="marketplaces">Marketplaces<a class="anchor" href="#marketplaces" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Company</th>
+<th align="right">Score</th>
+<th align="right">Coverage</th>
+<th>Range</th>
+<th>Negative signals</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Alibaba</td>
+<td align="right">23.1</td>
+<td align="right">100%</td>
+<td>23.1</td>
+<td>agent policy</td>
+<td>Partner buyer APIs and Alipay agent payments for named partners (partial); Qwen&#39;s own discovery, checkout and order tracking earn no credit under the first-party rule; robots.txt blocks AI crawlers.</td>
+</tr>
+<tr>
+<td>AliExpress</td>
+<td align="right">31.6</td>
+<td align="right">85%</td>
+<td>26.9 to 41.9</td>
+<td>browser automation, agent policy</td>
+<td>Affiliate and seller APIs for registered apps (partial); robots.txt blocks AI crawlers.</td>
+</tr>
+<tr>
+<td>Amazon</td>
+<td align="right">36.3</td>
+<td align="right">100%</td>
+<td>36.3</td>
+<td>discovery, browser automation, checkout, agent policy</td>
+<td>Strong public seller and order APIs, but robots.txt disallows AI agents and Amazon sued Perplexity over its Comet agent; its own agents (Alexa for Shopping, Buy for Me) earn no credit under the first-party rule.</td>
+</tr>
+<tr>
+<td>eBay</td>
+<td align="right">66.9</td>
+<td align="right">100%</td>
+<td>66.9</td>
+<td>browser automation, checkout, agent policy</td>
+<td>Public Browse API with price and availability, OAuth, read-only MCP server; agent policy restricts browser agents and checkout.</td>
+</tr>
+<tr>
+<td>Etsy</td>
+<td align="right">51.9</td>
+<td align="right">100%</td>
+<td>51.9</td>
+<td>browser automation, agent policy</td>
+<td>Open API with listings, price and stock; new terms require agents to have permission.</td>
+</tr>
+<tr>
+<td>Flipkart</td>
+<td align="right">62.5</td>
+<td align="right">50%</td>
+<td>31.3 to 81.3</td>
+<td>browser automation</td>
+<td>Seller and partner APIs plus a Gemini checkout test (partial); exactly at the coverage threshold, so unstable.</td>
+</tr>
+<tr>
+<td>Rakuten</td>
+<td align="right">42.5</td>
+<td align="right">75%</td>
+<td>31.9 to 56.9</td>
+<td>none</td>
+<td>Public Ichiba item API with prices and stock; its own AI concierge and Travel booking agent (company claims) earn no credit under the first-party rule.</td>
+</tr>
+<tr>
+<td>Taobao</td>
+<td align="right">9.5</td>
+<td align="right">79%</td>
+<td>7.5 to 28.8</td>
+<td>browser automation</td>
+<td>Merchant listing tools are the only credit; discovery, checkout, payment and order tracking run through Alibaba&#39;s own Qwen agent, which earns none under the first-party rule.</td>
+</tr>
+<tr>
+<td>Temu</td>
+<td align="right">insufficient evidence</td>
+<td align="right">45%</td>
+<td>5.6 to 60.6</td>
+<td>browser automation, checkout, payments, agent policy</td>
+<td>Pages unreadable to a plain client and search budget ran out; known evidence is mostly restrictions.</td>
+</tr>
+</tbody></table>
+<h3 id="service-providers-self-assessed-conflict-of-interest-unranked">Service providers (self-assessed, conflict of interest; unranked)<a class="anchor" href="#service-providers-self-assessed-conflict-of-interest-unranked" aria-label="Link to this section">#</a></h3>
+<p>These two are assessed by the affiliated author, use the service-provider weights, and are <strong>not
+comparable</strong> with the tables above. They are shown under both the v0.1 and the provisional (v0.0)
+weights, are not reported in the working paper, and must not be quoted until an independent assessment
+has been made.</p>
+<table>
+<thead>
+<tr>
+<th>Company</th>
+<th align="right">Score, v0.1 weights</th>
+<th align="right">Score, v0.0 weights</th>
+<th align="right">Coverage (v0.1)</th>
+<th>Range (v0.1)</th>
+<th>Justification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Codemind</td>
+<td align="right">45.2</td>
+<td align="right">39.5</td>
+<td align="right">88%</td>
+<td>39.6 to 52.1</td>
+<td>llms.txt, Markdown pages, JSON-LD and a content-signal policy; bespoke quoted services, so pricing, checkout, payment and post-purchase are not applicable; no API or agent identity.</td>
+</tr>
+<tr>
+<td>InstaWebsite</td>
+<td align="right">32.8</td>
+<td align="right">25.9</td>
+<td align="right">91%</td>
+<td>29.7 to 39.1</td>
+<td>llms.txt, sitemap, JSON-LD offer and a read-only page-summary endpoint (credited once, under discovery); robots.txt allows AI crawlers; no documented API; sign-up is a human form, with no agent checkout, payment or identity.</td>
+</tr>
+</tbody></table>
+<p>Both scores rest entirely on file-presence signals: with no credit for llms.txt, sitemaps, JSON-LD,
+robots.txt or content signals, both fall to 0 (<a href="../ari/#doc-methodology"><code>methodology.md</code></a>, Sensitivity).
+Elsewhere the registry finds that 97% of llms.txt files got no requests [clm-protocols-065] and that
+Google needs no special files [clm-uk-smb-017], so these points may say little about real agent use.
+InstaWebsite&#39;s <code>public_api</code> was corrected from public production to not found on 30 November 2026: its
+page-summary endpoint is content, already credited under discovery, and its manifest mislabels it.</p>
+<h3 id="enablers-not-scored">Enablers (not scored)<a class="anchor" href="#enablers-not-scored" aria-label="Link to this section">#</a></h3>
+<p>Anthropic, Apple, Google, Meta, Microsoft, OpenAI, Perplexity (<code>ai-platform</code>), Mastercard, PayPal,
+Stripe, Visa (<code>payments</code>), Shopify and WooCommerce (<code>platform</code>) are listed in <code>ari-scores.json</code> with
+status counts only. See <a href="../ari/#doc-profiles"><code>profiles.md</code></a> for why.</p>
+<h3 id="coverage-summary">Coverage summary<a class="anchor" href="#coverage-summary" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>37 company files: 24 in scored profiles, 13 enablers.</li>
+<li>Of the 24: 21 scored, 3 insufficient evidence (Argos 38%, Asda 8%, Temu 45%).</li>
+<li>Coverage: mean 80.4%, median 90%; 10 of 24 have 100% coverage; lowest Asda 8%, Argos 38% and Temu
+45%, then Flipkart 50%, JD.com 51% and Tesco 57%.</li>
+<li>14 of 24 carry at least one negative signal (<code>blocked</code>).</li>
+<li>No local business has been assessed yet.</li>
+</ul>
+<h3 id="reading-across-the-table">Reading across the table<a class="anchor" href="#reading-across-the-table" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>First-party assistants earn no credit</strong> (<a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>, section 1a). Under
+the first draft, which credited them at some companies and not others, Rakuten scored 77.3, Alibaba
+60.6, Taobao 60.3 and JD.com 58.5. Crediting first-party assistants at every company instead would
+lift Amazon from 36.3 to 66.3 and Walmart from 42.5 to 60. The choice of rule moves scores more than
+any weight change (<a href="../ari/#doc-methodology"><code>methodology.md</code></a>, Sensitivity).</li>
+<li><strong>Refused fetches are unknown, not absent.</strong> Argos and Asda now show insufficient evidence and Tesco
+57% coverage, instead of 100% coverage on fetches that were refused. A low score for a UK grocer is
+not evidence that it is closed.</li>
+<li>Several of the most &quot;open&quot; companies by policy (Walmart, Target) are capped by partial credit for
+allowlist models, and several with strong public APIs (Amazon, eBay, Etsy) also publish restrictions
+on browser agents. Readiness and restriction coexist in the same company.</li>
+</ul>
+</section><section id="doc-evidence-requirements"><h2 id="ari-evidence-requirements">ARI evidence requirements<a class="anchor" href="#ari-evidence-requirements" aria-label="Link to this section">#</a></h2>
+<p>An ARI score is only as good as the company file behind it. These rules apply to every assessment,
+in addition to the integrity rules in <code>AGENTS.md</code>.</p>
+<h3 id="sources-2">Sources<a class="anchor" href="#sources-2" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><strong>Registry first.</strong> Every source cited in a company file is in <code>datasets/evidence/*.json</code>, with
+URL, publisher, access date and <code>source_type</code>. A capability cites source ids, never bare URLs.</li>
+<li><strong>Fetched, not searched.</strong> A source may be <code>&quot;verified&quot;: true</code> only if it was retrieved in the session
+that added it and supports the statement. Search snippets do not count. Positive statuses earn
+points only with at least one verified source (see <a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>, section 2).</li>
+<li><strong>Primary where possible.</strong> For a capability, the best evidence is the company&#39;s own documentation,
+terms, robots.txt, developer portal or a dated first-hand test. A press release is a
+<code>company-claim</code>: enough for <code>announced</code>, and for <code>pilot-beta</code> or <code>public-production</code> only if it
+describes something customers or agents can use now. News reports are secondary.</li>
+<li><strong>Dated.</strong> The company file&#39;s <code>as_of</code> and each source&#39;s <code>accessed</code> date fix the point in time.
+An ARI score is a statement about that date only.</li>
+<li><strong>Archived copies are allowed</strong> where the live page refuses automated clients (for example a
+Wayback capture of robots.txt), and the summary must say so.</li>
+</ol>
+<h3 id="statuses">Statuses<a class="anchor" href="#statuses" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Minimum evidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>public-production</code></td>
+<td>Documentation or a test showing general availability to agents or the public.</td>
+</tr>
+<tr>
+<td><code>restricted-partnership</code></td>
+<td>Documentation that the capability exists for named partners or allowlisted agents.</td>
+</tr>
+<tr>
+<td><code>pilot-beta</code></td>
+<td>Documentation of a live beta, preview, pilot or waitlist.</td>
+</tr>
+<tr>
+<td><code>announced</code></td>
+<td>A dated company statement of intent with no evidence of use.</td>
+</tr>
+<tr>
+<td><code>not-found</code></td>
+<td>A cited record of where the researcher looked (the page, file or documentation checked). Without one, the scorer treats it as <code>unknown</code>.</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td>A public restriction on agents: terms clause, robots.txt group, or documented enforcement, with a source. Bot protection that refused <em>our</em> request is evidence for the summary, not by itself <code>blocked</code>.</td>
+</tr>
+<tr>
+<td><code>not-applicable</code></td>
+<td>A one-line reason (for example, a first-party retailer has no seller listings).</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td>Not researched, or the evidence could not be reached. Say which.</td>
+</tr>
+</tbody></table>
+<h3 id="what-a-reviewer-checks">What a reviewer checks<a class="anchor" href="#what-a-reviewer-checks" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Each status matches its summary and the summary matches the cited source.</li>
+<li><code>not-found</code> is not used where the site refused the fetch and nothing else was checked; that is
+<code>unknown</code> (scoring rules, section 1a). A refusal stated in the summary does not turn it into
+<code>not-found</code>.</li>
+<li>A business&#39;s own assistant is recorded in the summary but earns no credit (scoring rules, section 1a).</li>
+<li>No status rests on a read made with a misleading user agent; such reads are quarantined.</li>
+<li>A company claim is not presented as a production capability.</li>
+<li>Region: a capability live only in the US is recorded with that limit in the summary. v0.1 does not
+score by region (see <a href="../ari/#doc-limitations"><code>limitations.md</code></a>).</li>
+<li>Conflict of interest: assessments of Codemind or InstaWebsite are marked as self-assessments, and a
+reviewer without the affiliation should check them before any public use.</li>
+</ul>
+<h3 id="re-scoring">Re-scoring<a class="anchor" href="#re-scoring" aria-label="Link to this section">#</a></h3>
+<p>Scores are regenerated with <code>node agent-readiness-index/score.mjs</code> after any change to a company file,
+the registry or <code>weights.json</code>. A change to weights or rules is a new ARI version
+(<a href="../ari/#doc-version-history"><code>version-history.md</code></a>); <code>datasets/ari-scores.json</code> records the version that
+produced it, and earlier outputs stay in the repository history.</p>
+</section><section id="doc-limitations"><h2 id="ari-limitations">ARI limitations<a class="anchor" href="#ari-limitations" aria-label="Link to this section">#</a></h2>
+<p>Read these before quoting any score.</p>
+<h3 id="what-the-score-is-not">What the score is not<a class="anchor" href="#what-the-score-is-not" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Not a ranking of quality.</strong> The ARI counts public evidence of capabilities. A company that
+documents more publicly scores higher than one that does the same thing quietly or through partners.
+Scores depend on what evidence could be found and read, and differences of a few points are within
+the effect of reasonable weight choices (<a href="../ari/#doc-methodology"><code>methodology.md</code></a>, Sensitivity).</li>
+<li><strong>Not a measure of visibility or sales.</strong> Which pages an AI engine retrieves and which brands a model
+already knows explain more of AI citation than page properties a business controls
+[clm-academic-040] [clm-academic-041]. UK shoppers mostly buy from companies they recognise
+[clm-gap-uk-demand-economics-006]. A low-scoring household name may be far more visible to agents than
+a high-scoring small firm.</li>
+<li><strong>Not evidence for the hypothesis by itself.</strong> A business scoring 0 has not been shown to lose
+anything. The registry&#39;s measured evidence so far fits a narrow form of the hypothesis (wrong or
+missing information in AI answers and listings) better than the broad one
+(see <code>evidence/industry/gap-uk-demand-economics.md</code>).</li>
+<li><strong>Not a recommendation to open up.</strong> Restricting agents has documented reasons, including fraud,
+account takeover and scraping [clm-bot-access-015], and prompt injection against browsing agents is
+unsolved by the vendors&#39; own account [clm-academic-060] [clm-academic-061]. The ARI scores openness;
+it does not say openness is the right choice for a given business.</li>
+</ul>
+<h3 id="measurement-limits">Measurement limits<a class="anchor" href="#measurement-limits" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><strong>&quot;Not found&quot; scores zero but is not &quot;does not exist&quot;.</strong> Where a site refused every automated
+fetch, the capabilities we could not examine are now <code>unknown</code> rather than <code>not-found</code>
+(<a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>, section 1a), so Argos and Asda get no score and Tesco shows
+57% coverage. The first draft coded those refusals as <code>not-found</code>, which counted them as known and
+showed 100% coverage on thin evidence; that version is kept in the sensitivity table.</li>
+<li><strong>Unknowns are excluded, not guessed.</strong> This keeps unresearched capabilities from counting against
+a company, but it means two companies with the same score can rest on very different amounts of
+evidence. Always read the score with its coverage and range. Below 50% coverage no score is given;
+near 50% the score is unstable (Flipkart sits at 50%, JD.com at 51% and Tesco at 57%).</li>
+<li><strong>Different from the website calculator.</strong> The calculator on the site uses the same category
+weights but leads with the figure that treats unknowns as absent and shows a range, and it does not
+apply criterion points or partial credit. <code>datasets/ari-scores.json</code> is the reference output.</li>
+<li><strong>Coarse statuses.</strong> One status per capability hides region, eligibility and quality. Most agentic
+checkout is US-only or partner-gated [clm-ai-platforms-065]; v0.1 does not score by region, so a
+capability live only in the US earns the same credit as one live in the UK.</li>
+<li><strong>Capability set gaps.</strong> The 13 capabilities do not separately record structured data quality,
+accuracy of published prices, or presence on third-party listing platforms for retailers.
+First-party assistants are handled by a coding rule, not by separate capabilities: they earn no
+credit (section 1a of the scoring rules). That rule moves scores more than any weight choice, so the
+sensitivity table also reports scores with first-party assistants credited at every company.</li>
+<li><strong>File-presence signals.</strong> Discovery and published-policy credit can rest on llms.txt, a sitemap,
+JSON-LD or robots.txt alone, signals whose value for AI visibility the registry finds weak
+[clm-academic-040] [clm-protocols-065] [clm-uk-smb-017]. Without them, Aldi UK, Lidl GB and both
+affiliated companies score 0 (<a href="../ari/#doc-methodology"><code>methodology.md</code></a>, Sensitivity).</li>
+<li><strong>Partnership models cap at half.</strong> Allowlist approaches (Walmart, Target) earn partial credit by
+design; see <a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>.</li>
+<li><strong>Weights are judgements.</strong> They are informed by the registry but not estimated from outcome data;
+no dataset yet links capabilities to agent-originated demand.</li>
+<li><strong>Uneven research depth.</strong> Company files were researched by different contributors with different
+search budgets; some summaries record that a budget ran out. The registry&#39;s Asian-company evidence
+is thinner than its UK evidence.</li>
+</ol>
+<h3 id="conflict-of-interest">Conflict of interest<a class="anchor" href="#conflict-of-interest" aria-label="Link to this section">#</a></h3>
+<p>The project is affiliated with Codemind Ltd, whose InstaWebsite brand sells websites to UK small
+businesses and markets &quot;Agent-Ready Websites&quot;. Both are assessed here from their own public pages, by
+the affiliated author. A readiness index could be used to sell &quot;agent-ready&quot; websites; that is not its
+purpose. The v0.1 weight change raised both affiliated scores, and the weights were not fixed before
+those scores were seen (<a href="../ari/#doc-methodology"><code>methodology.md</code></a>). Both scores rest entirely on file-presence
+signals. The working paper reports no affiliated score; the self-assessments are kept, unranked, in
+<a href="../ari/#doc-assessments"><code>assessments.md</code></a> for transparency. Independent review of the weights and of the two
+self-assessments is an open task, and neither score should be quoted in marketing.</p>
+</section><section id="doc-methodology"><h2 id="ari-methodology-v0-1">ARI methodology (v0.1)<a class="anchor" href="#ari-methodology-v0-1" aria-label="Link to this section">#</a></h2>
+<p><em>Status: draft, 30 November 2026. Author: Iraj Hettiarachchige (Codemind Ltd, UK). Machine-readable
+weights: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-readiness-index/weights.json"><code>weights.json</code></a>. Point rules: <a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>.</em></p>
+<h3 id="purpose">Purpose<a class="anchor" href="#purpose" aria-label="Link to this section">#</a></h3>
+<p>The Agent Readiness Index (ARI) records, for one business at one date, how much <strong>public evidence</strong>
+there is that AI agents acting for a customer can find it, read accurate information about it, reach it
+with permission, transact with it, and get help after a purchase. It exists to test the project&#39;s
+hypothesis, &quot;Open Your Business to AI Agents or Risk Becoming Invisible&quot;, not to promote it.</p>
+<p>The ARI measures <strong>readiness</strong>, not <strong>visibility</strong> and not <strong>commercial outcome</strong>. Whether a ready
+business is actually chosen by agents, or an unready one actually loses demand, is a separate empirical
+question. The evidence so far suggests that much of what decides agent visibility is outside the
+business&#39;s control: which pages an AI engine&#39;s own search retrieves and which brands the model already
+knows explain far more than page properties [clm-academic-040] [clm-academic-041]. A high ARI score is
+therefore not a prediction of more sales, and a low one is not proof of invisibility.</p>
+<p>The ARI is separate from the passive scanner (see <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/decisions/0004-passive-scanner-not-a-score.md">decision 0004</a>).
+The scanner reports observations; ARI scores are produced from human-reviewed capability files in
+<code>datasets/companies/</code>, every point traceable to a source in the evidence registry.</p>
+<h3 id="what-is-scored">What is scored<a class="anchor" href="#what-is-scored" aria-label="Link to this section">#</a></h3>
+<p>Each company file records 13 capabilities (see <code>AGENTS.md</code> section 3.2), each with one of eight
+statuses. The ARI groups the 13 capabilities into eight categories. Each capability is counted in
+exactly one category, so nothing is double counted.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Capabilities (criterion id)</th>
+<th>What it asks</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Discoverability</td>
+<td><code>agent_product_discovery</code> (d1)</td>
+<td>Can an agent or AI assistant find the products or services?</td>
+</tr>
+<tr>
+<td>Machine-readable information</td>
+<td><code>public_api</code> (m1), <code>listing_management</code> (m2, not for retailers)</td>
+<td>Is there a documented interface, feed or managed listing data an agent can read?</td>
+</tr>
+<tr>
+<td>Authorised agent access</td>
+<td><code>authorised_browser_automation</code> (a1, 2 points), <code>partner_api</code> (a2), <code>published_agent_policy</code> (a3)</td>
+<td>Are agents permitted, by programme, integration or published policy?</td>
+</tr>
+<tr>
+<td>Accurate pricing and availability</td>
+<td><code>realtime_price_stock</code> (p1)</td>
+<td>Can an agent read current price and stock or slots?</td>
+</tr>
+<tr>
+<td>Transaction capabilities</td>
+<td><code>automated_checkout</code> (t1)</td>
+<td>Can an agent complete a purchase or booking through a supported channel?</td>
+</tr>
+<tr>
+<td>Identity and delegated permissions</td>
+<td><code>agent_identity_verification</code> (i1), <code>delegated_authentication</code> (i2)</td>
+<td>Can an agent prove what it is and act with scoped, revocable permission?</td>
+</tr>
+<tr>
+<td>Secure payment capabilities</td>
+<td><code>agent_payments</code> (y1)</td>
+<td>Can an agent pay with the customer&#39;s authorisation?</td>
+</tr>
+<tr>
+<td>Post-purchase support</td>
+<td><code>order_tracking</code> (s1), <code>returns_refunds_support</code> (s2)</td>
+<td>Can an agent track an order and start a return, refund or cancellation?</td>
+</tr>
+</tbody></table>
+<h3 id="weights">Weights<a class="anchor" href="#weights" aria-label="Link to this section">#</a></h3>
+<h4 id="provisional-set-v0-0-kept-for-comparison">Provisional set (v0.0, kept for comparison)<a class="anchor" href="#provisional-set-v0-0-kept-for-comparison" aria-label="Link to this section">#</a></h4>
+<p>Set before the evidence review, the same for every profile: Discoverability 15, Machine-readable
+information 15, Authorised agent access 15, Accurate pricing and availability 10, Transaction
+capabilities 15, Identity and delegated permissions 10, Secure payment capabilities 10, Post-purchase
+support 10. It is kept in <code>weights.json</code> (<code>provisional_v0_0</code>) and in <a href="../ari/#doc-version-history"><code>version-history.md</code></a>.</p>
+<h4 id="v0-1-default-retailer-and-marketplace">v0.1 default (retailer and marketplace)<a class="anchor" href="#v0-1-default-retailer-and-marketplace" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th align="right">v0.0</th>
+<th align="right">v0.1</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Discoverability</td>
+<td align="right">15</td>
+<td align="right"><strong>20</strong></td>
+<td>+5</td>
+</tr>
+<tr>
+<td>Machine-readable information</td>
+<td align="right">15</td>
+<td align="right">15</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Authorised agent access</td>
+<td align="right">15</td>
+<td align="right">15</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Accurate pricing and availability</td>
+<td align="right">10</td>
+<td align="right"><strong>15</strong></td>
+<td>+5</td>
+</tr>
+<tr>
+<td>Transaction capabilities</td>
+<td align="right">15</td>
+<td align="right"><strong>10</strong></td>
+<td>−5</td>
+</tr>
+<tr>
+<td>Identity and delegated permissions</td>
+<td align="right">10</td>
+<td align="right">10</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Secure payment capabilities</td>
+<td align="right">10</td>
+<td align="right"><strong>5</strong></td>
+<td>−5</td>
+</tr>
+<tr>
+<td>Post-purchase support</td>
+<td align="right">10</td>
+<td align="right">10</td>
+<td>0</td>
+</tr>
+</tbody></table>
+<p>The overall direction is to move ten points from <em>executing</em> a purchase to <em>being found and described
+accurately</em>. The registry consistently finds that discovery is moving to AI now while buying through
+agents is not (see <code>evidence/industry/economics.md</code>). Other profiles are in <a href="../ari/#doc-profiles"><code>profiles.md</code></a>.</p>
+<h4 id="justification-by-category-with-evidence-for-and-against">Justification by category, with evidence for and against<a class="anchor" href="#justification-by-category-with-evidence-for-and-against" aria-label="Link to this section">#</a></h4>
+<p><strong>Discoverability, 15 → 20.</strong> <em>For:</em> AI summaries already cut click-through to websites in measured
+panel data [clm-economics-034]; OpenAI moved ChatGPT shopping towards product discovery, with purchases
+completed on merchants&#39; own sites [clm-ai-platforms-005]; most measured agent activity is on product and
+search pages, not checkout (77% against 2.3%, a vendor figure) [clm-bot-access-007]; seller-side
+presentation changes measurably shift agents&#39; choices [clm-academic-027] [clm-academic-030]. <em>Against:</em>
+retrieval and brand familiarity explain far more of AI citation than page properties
+[clm-academic-040] [clm-academic-041], so a business&#39;s own discovery work may count for less than the
+weight implies. That is why the weight was raised by five and not more.</p>
+<p><strong>Machine-readable information, 15 (unchanged).</strong> <em>For:</em> Google recommends keeping Merchant Center and
+Business Profile data current for its AI features [clm-uk-smb-018]; the EU Digital Fairness Act proposal
+would allow machine-readable pre-contract information for agent-to-agent contracts, a proposal only
+[clm-regulation-050]. <em>Against:</em> Google says no special schema or AI text files are needed to appear in
+its AI features [clm-uk-smb-017]; 97% of published llms.txt files received no requests in Ahrefs&#39; May
+2026 data [clm-protocols-065]. The evidence cuts both ways, so the weight stays. The criteria reward a
+documented interface and maintained listing data, not any particular file format.</p>
+<p><strong>Authorised agent access, 15 (unchanged).</strong> <em>For:</em> in 54 coded hands-on tests (anecdotal), 14
+involved a bot block or CAPTCHA [clm-gap-shopping-experiences-077]; bot management, not robots.txt, was
+the operative restriction on large UK sites [clm-gap-blocking-census-011] [clm-gap-blocking-census-012].
+<em>Against:</em> 38 of 45 large UK sites name no AI agent in robots.txt [clm-gap-blocking-census-002];
+Cloudflare&#39;s default for new domains is to allow agents [clm-gap-blocking-census-037]; robots.txt is not
+access control [clm-bot-access-046], and user-initiated fetchers may ignore it [clm-bot-access-040].
+Restriction also has documented, legitimate reasons, such as AI bot traffic to login pages
+[clm-bot-access-015]. Raising this weight was considered and rejected: the evidence that blocking costs
+a business demand is anecdotal. Inside the category, an authorised browser-agent programme counts
+double, because a published policy alone is a weak signal.</p>
+<p><strong>Accurate pricing and availability, 10 → 15.</strong> <em>For:</em> in one BCC/VistaPrint survey, 47% of the 35%
+of UK firms that had checked (about 16% of all firms) reported problems in AI search, a category that
+mixes wrong or missing information with competitors being recommended; VistaPrint sells small-business
+marketing [clm-gap-uk-demand-economics-038]; Google recommends
+current feed data [clm-uk-smb-018]; agents spend most of their activity on product pages
+[clm-bot-access-007]. <em>Against:</em> real-time price and stock feeds are rarely public (most assessed
+retailers are <code>not-found</code>), so the raised weight mainly lowers scores. This is a judgement that
+accuracy matters more than transaction plumbing, not a measured effect.</p>
+<p><strong>Transaction capabilities, 15 → 10.</strong> <em>Against a higher weight:</em> OpenAI ended its first Instant
+Checkout and moved purchases to retailers&#39; own sites [clm-protocols-021], after Walmart reportedly saw
+conversion three times lower inside ChatGPT [clm-protocols-022]; no native in-assistant checkout was
+available to UK consumers on 30 November 2026 [clm-ai-platforms-065]; ChatGPT agentic checkout through
+Shopify needs a store that sells to US customers [clm-gap-uk-smb-channels-001]; few consumers let agents
+complete purchases [clm-economics-020] [clm-economics-025]. <em>For keeping it at 10:</em> checkout inside
+ChatGPT returned on 23 November 2026 through Shopify defaults (company claim) [clm-protocols-026], and
+UK bookings through platforms are live [clm-uk-smb-030].</p>
+<p><strong>Identity and delegated permissions, 10 (unchanged).</strong> <em>For:</em> the FCA tells regulated firms to plan
+how they will establish they are dealing with an agent and what it may do [clm-regulation-024]; signed
+agent requests are converging on Web Bot Auth [clm-protocols-049] [clm-protocols-040]. <em>Against:</em> the
+standards are unfinished, and MCP authorisation still rests on Internet-Drafts [clm-protocols-006]; most
+of this is run by networks, CDNs and platforms rather than by the business.</p>
+<p><strong>Secure payment capabilities, 10 → 5.</strong> <em>Against a higher weight:</em> merchants can accept agent card
+payments through existing acceptance once an agent is onboarded to the network [clm-payments-051]
+[clm-payments-023], so payment readiness sits mostly with processors; no European agent-payment volumes
+were disclosed [clm-payments-011]; 73% of surveyed shoppers would not give an agent payment details
+(company survey) [clm-economics-023]. <em>For keeping some weight:</em> the FCA asks firms to decide whether to
+accept agent-instructed payments [clm-regulation-025], and liability is unresolved [clm-payments-049].</p>
+<p><strong>Post-purchase support, 10 (unchanged).</strong> <em>For:</em> testers recorded agent errors that needed
+correcting, such as a booking on the wrong day and an order cancelled against instructions
+[clm-gap-shopping-experiences-027] [clm-gap-shopping-experiences-053]; agent-error purchase protection
+is US-only [clm-gap-uk-agent-payments-law-034]. <em>Against:</em> there is little evidence that agents
+currently carry out post-purchase tasks at all, so the weight was not raised.</p>
+<h4 id="sensitivity">Sensitivity<a class="anchor" href="#sensitivity" aria-label="Link to this section">#</a></h4>
+<p>Scores under alternative coding rules and weight sets (same evidence; coverage threshold 50%). Columns:
+<strong>first published</strong> is the draft of 30 November 2026 before internal review; <strong>revised</strong> is the current
+v0.1 (refused fetches coded <code>unknown</code>, first-party assistants uncredited, two browser user-agent reads
+quarantined, one self-assessment corrected); the other columns change one thing at a time from the
+revised data.</p>
+<table>
+<thead>
+<tr>
+<th>Company</th>
+<th align="right">First published</th>
+<th align="right">Revised v0.1</th>
+<th align="right">Refused fetches as not found</th>
+<th align="right">First-party assistants credited</th>
+<th align="right">No file-presence credit</th>
+<th align="right">v0.0 weights</th>
+<th align="right">Equal weights (12.5)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>aldi-uk</td>
+<td align="right">23.8</td>
+<td align="right">23.8</td>
+<td align="right">23.8</td>
+<td align="right">23.8</td>
+<td align="right">0</td>
+<td align="right">18.8</td>
+<td align="right">15.6</td>
+</tr>
+<tr>
+<td>alibaba</td>
+<td align="right">60.6</td>
+<td align="right">23.1</td>
+<td align="right">23.1</td>
+<td align="right">60.6</td>
+<td align="right">23.1</td>
+<td align="right">23.1</td>
+<td align="right">23.4</td>
+</tr>
+<tr>
+<td>aliexpress</td>
+<td align="right">31.6</td>
+<td align="right">31.6</td>
+<td align="right">31.6</td>
+<td align="right">31.6</td>
+<td align="right">31.6</td>
+<td align="right">33.6</td>
+<td align="right">35.4</td>
+</tr>
+<tr>
+<td>amazon</td>
+<td align="right">36.3</td>
+<td align="right">36.3</td>
+<td align="right">36.3</td>
+<td align="right">66.3</td>
+<td align="right">36.3</td>
+<td align="right">33.8</td>
+<td align="right">34.4</td>
+</tr>
+<tr>
+<td>argos</td>
+<td align="right">1.9</td>
+<td align="right">insufficient (38%)</td>
+<td align="right">1.9</td>
+<td align="right">insufficient (38%)</td>
+<td align="right">insufficient (38%)</td>
+<td align="right">insufficient (38%)</td>
+<td align="right">insufficient (31%)</td>
+</tr>
+<tr>
+<td>asda</td>
+<td align="right">0</td>
+<td align="right">insufficient (8%)</td>
+<td align="right">0</td>
+<td align="right">insufficient (8%)</td>
+<td align="right">insufficient (8%)</td>
+<td align="right">insufficient (8%)</td>
+<td align="right">insufficient (6%)</td>
+</tr>
+<tr>
+<td>carrefour</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">22.2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>codemind (self-assessed)</td>
+<td align="right">45.2</td>
+<td align="right">45.2</td>
+<td align="right">45.2</td>
+<td align="right">45.2</td>
+<td align="right">0</td>
+<td align="right">39.5</td>
+<td align="right">35.7</td>
+</tr>
+<tr>
+<td>costco</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>ebay</td>
+<td align="right">66.9</td>
+<td align="right">66.9</td>
+<td align="right">66.9</td>
+<td align="right">66.9</td>
+<td align="right">66.9</td>
+<td align="right">56.9</td>
+<td align="right">57.8</td>
+</tr>
+<tr>
+<td>etsy</td>
+<td align="right">51.9</td>
+<td align="right">51.9</td>
+<td align="right">51.9</td>
+<td align="right">51.9</td>
+<td align="right">51.9</td>
+<td align="right">44.4</td>
+<td align="right">45.3</td>
+</tr>
+<tr>
+<td>flipkart</td>
+<td align="right">62.5</td>
+<td align="right">62.5</td>
+<td align="right">62.5</td>
+<td align="right">62.5</td>
+<td align="right">62.5</td>
+<td align="right">60.4</td>
+<td align="right">61.1</td>
+</tr>
+<tr>
+<td>instawebsite (self-assessed)</td>
+<td align="right">43.1</td>
+<td align="right">32.8</td>
+<td align="right">32.8</td>
+<td align="right">32.8</td>
+<td align="right">0</td>
+<td align="right">25.9</td>
+<td align="right">22.7</td>
+</tr>
+<tr>
+<td>jd-com</td>
+<td align="right">58.5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">58.5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">insufficient (47%)</td>
+</tr>
+<tr>
+<td>lidl-gb</td>
+<td align="right">20</td>
+<td align="right">20</td>
+<td align="right">20</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">15</td>
+<td align="right">12.5</td>
+</tr>
+<tr>
+<td>morrisons</td>
+<td align="right">21.9</td>
+<td align="right">21.9</td>
+<td align="right">21.9</td>
+<td align="right">21.9</td>
+<td align="right">1.9</td>
+<td align="right">16.9</td>
+<td align="right">14.1</td>
+</tr>
+<tr>
+<td>ocado</td>
+<td align="right">36.8</td>
+<td align="right">36.8</td>
+<td align="right">36.8</td>
+<td align="right">36.8</td>
+<td align="right">36.8</td>
+<td align="right">33.1</td>
+<td align="right">26.8</td>
+</tr>
+<tr>
+<td>rakuten</td>
+<td align="right">77.3</td>
+<td align="right">42.5</td>
+<td align="right">39.8</td>
+<td align="right">82.5</td>
+<td align="right">42.5</td>
+<td align="right">38.4</td>
+<td align="right">42.5</td>
+</tr>
+<tr>
+<td>sainsburys</td>
+<td align="right">28.8</td>
+<td align="right">33.8</td>
+<td align="right">28.8</td>
+<td align="right">45.6</td>
+<td align="right">33.8</td>
+<td align="right">30.9</td>
+<td align="right">28.6</td>
+</tr>
+<tr>
+<td>taobao</td>
+<td align="right">60.3</td>
+<td align="right">9.5</td>
+<td align="right">9.5</td>
+<td align="right">60.3</td>
+<td align="right">9.5</td>
+<td align="right">9.5</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td>target</td>
+<td align="right">37.5</td>
+<td align="right">37.5</td>
+<td align="right">37.5</td>
+<td align="right">47.5</td>
+<td align="right">37.5</td>
+<td align="right">37.5</td>
+<td align="right">37.5</td>
+</tr>
+<tr>
+<td>temu</td>
+<td align="right">insufficient (45%)</td>
+<td align="right">insufficient (45%)</td>
+<td align="right">insufficient (45%)</td>
+<td align="right">insufficient (45%)</td>
+<td align="right">insufficient (45%)</td>
+<td align="right">10.2</td>
+<td align="right">9.4</td>
+</tr>
+<tr>
+<td>tesco</td>
+<td align="right">11.9</td>
+<td align="right">3.3</td>
+<td align="right">1.9</td>
+<td align="right">20.7</td>
+<td align="right">3.3</td>
+<td align="right">3</td>
+<td align="right">2.8</td>
+</tr>
+<tr>
+<td>walmart</td>
+<td align="right">42.5</td>
+<td align="right">42.5</td>
+<td align="right">42.5</td>
+<td align="right">60</td>
+<td align="right">42.5</td>
+<td align="right">42.5</td>
+<td align="right">43.8</td>
+</tr>
+</tbody></table>
+<p>How each variant is built:</p>
+<ul>
+<li><strong>Refused fetches as not found</strong> puts back <code>not-found</code> for the 26 statuses recoded <code>unknown</code> because
+the site refused our requests (<a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>, section 1a).</li>
+<li><strong>First-party assistants credited</strong> gives each company&#39;s own assistant the status it would earn if
+outside agents could use it: Tesco discovery pilot-beta; Rakuten discovery and checkout, Taobao and
+Alibaba discovery, checkout, payments and order tracking, Amazon discovery and checkout (Alexa for
+Shopping, Buy for Me), Carrefour discovery (Hopla), Walmart discovery and price and stock (Sparky),
+Sainsbury&#39;s discovery (SmartLists) and Target discovery (its AI Shopping Assistant, named in its terms)
+public production; JD.com discovery and returns public production and checkout pilot-beta.</li>
+<li><strong>No file-presence credit</strong> sets to <code>not-found</code> every discovery or published-policy status that rests
+only on llms.txt, a sitemap, JSON-LD on the business&#39;s own pages, robots.txt or a content signal: Aldi
+UK and Codemind (discovery and policy), InstaWebsite (discovery and policy), Lidl GB and Morrisons
+(discovery).</li>
+</ul>
+<p>What the table shows:</p>
+<ul>
+<li><strong>The first-party rule matters more than any weight choice.</strong> It moves Rakuten by 35 to 40 points,
+Alibaba, Taobao and JD.com by about 38 to 59, and Amazon by 30; no weight set moves any scored
+company by more than about 10. The revised v0.1 follows the ARI&#39;s purpose (readiness for agents acting for a customer,
+not a business&#39;s own assistant); readers who prefer the other reading should use the
+&quot;first-party assistants credited&quot; column, which is applied to every company.</li>
+<li><strong>Coding refused fetches as unknown</strong> removes the false certainty of 100% coverage at Argos, Asda and
+Tesco; the scores barely move, but two of the three no longer get a score.</li>
+<li><strong>File-presence signals carry the affiliated companies.</strong> Without credit for llms.txt, sitemaps,
+JSON-LD, robots.txt or content signals, both self-assessed companies fall to 0, as do Aldi UK and Lidl
+GB, and Morrisons falls to 1.9. This sits uneasily with the registry&#39;s evidence that page properties
+explain 2.8% of AI citation against 32% for retrieval [clm-academic-040], that 97% of llms.txt files
+received no requests [clm-protocols-065] and that Google needs no special files or markup
+[clm-uk-smb-017], and with the working paper&#39;s advice not to pay for llms.txt. The index rewards these
+signals because they are what a business can publish itself; it does not show that they bring agents.</li>
+<li><strong>Conflict of interest:</strong> the v0.1 weights raise both self-assessed, affiliated companies over the
+provisional weights (InstaWebsite 25.9 → 32.8, Codemind 39.5 → 45.2). The weights were <strong>not</strong> fixed
+before the affiliated scores were seen: scores under candidate weight sets, including the withdrawn
+service-provider set, were computed and compared during drafting (<a href="../ari/#doc-version-history"><code>version-history.md</code></a>).
+The change applies to every profile in the same direction, but it favours the author&#39;s employer, and
+independent review of the weights is an open task.</li>
+<li>Coverage near 50% makes a score unstable: Flipkart sits at 50%, JD.com at 51% and Tesco at 57%, and
+Temu and JD.com cross the threshold depending only on the weights.</li>
+<li>Differences of a few points between companies are within the effect of reasonable weight choices and
+should not be read as meaningful.</li>
+</ul>
+<h3 id="procedure">Procedure<a class="anchor" href="#procedure" aria-label="Link to this section">#</a></h3>
+<ol>
+<li>A researcher fills or updates a company file from fetched sources (see
+<a href="../ari/#doc-evidence-requirements"><code>evidence-requirements.md</code></a>); every source goes into the registry first.</li>
+<li><code>node tests/validate-datasets.mjs</code> checks the file against the schema and the registry.</li>
+<li><code>node agent-readiness-index/score.mjs</code> applies <a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a> and writes
+<code>datasets/ari-scores.json</code>.</li>
+<li><a href="../ari/#doc-assessments"><code>assessments.md</code></a> is updated by hand from that output, with a one-line
+justification per company.</li>
+</ol>
+<p>The website calculator uses the same category weights but treats unknowns differently (it shows the
+&quot;unknown counts as absent&quot; figure first, with a range); see <a href="../ari/#doc-limitations"><code>limitations.md</code></a>.</p>
+</section><section id="doc-profiles"><h2 id="ari-profiles-v0-1">ARI profiles (v0.1)<a class="anchor" href="#ari-profiles-v0-1" aria-label="Link to this section">#</a></h2>
+<p>A profile sets the category weights and which criteria apply. The company file&#39;s <code>profile</code> field
+chooses it. Four profiles are scored. Three profiles describe <strong>enablers</strong> and are not scored.</p>
+<h3 id="scored-profiles">Scored profiles<a class="anchor" href="#scored-profiles" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th align="right">Retailer</th>
+<th align="right">Marketplace</th>
+<th align="right">Local business</th>
+<th align="right">Service provider</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Discoverability</td>
+<td align="right">20</td>
+<td align="right">20</td>
+<td align="right">25</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td>Machine-readable information</td>
+<td align="right">15</td>
+<td align="right">15</td>
+<td align="right">20</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td>Authorised agent access</td>
+<td align="right">15</td>
+<td align="right">15</td>
+<td align="right">10</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td>Accurate pricing and availability</td>
+<td align="right">15</td>
+<td align="right">15</td>
+<td align="right">15</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td>Transaction capabilities</td>
+<td align="right">10</td>
+<td align="right">10</td>
+<td align="right">10</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td>Identity and delegated permissions</td>
+<td align="right">10</td>
+<td align="right">10</td>
+<td align="right">5</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td>Secure payment capabilities</td>
+<td align="right">5</td>
+<td align="right">5</td>
+<td align="right">5</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td>Post-purchase support</td>
+<td align="right">10</td>
+<td align="right">10</td>
+<td align="right">10</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td align="right">100</td>
+<td align="right">100</td>
+<td align="right">100</td>
+<td align="right">100</td>
+</tr>
+</tbody></table>
+<p>Within a profile, any criterion whose capability is <code>not-applicable</code> for that company drops out and
+the rest are renormalised (see <a href="../ari/#doc-scoring-rules"><code>scoring-rules.md</code></a>). This, rather than a separate
+weight set, is how a subscription service without stock or returns is handled.</p>
+<h4 id="retailer">Retailer<a class="anchor" href="#retailer" aria-label="Link to this section">#</a></h4>
+<p>Sells its own goods (grocers, department stores, Costco, Walmart). All criteria apply except <strong>m2
+listing data</strong>: in the company files, <code>listing_management</code> for a retailer describes third-party sellers
+on its marketplace arm, which says nothing about whether agents can read the retailer&#39;s own catalogue.
+Weights are the v0.1 default; the reasons are in <a href="../ari/#doc-methodology"><code>methodology.md</code></a>.</p>
+<h4 id="marketplace">Marketplace<a class="anchor" href="#marketplace" aria-label="Link to this section">#</a></h4>
+<p>Hosts other sellers (Amazon, eBay, Etsy, Rakuten, Temu). <strong>Weights are identical to retailer.</strong> No
+evidence in the registry separates how agents use marketplaces from how they use retailers, so a
+different weight set would be invented precision. The only difference is that <strong>m2 listing data
+applies</strong>: a documented seller listings API is how a marketplace&#39;s catalogue reaches agents.</p>
+<h4 id="local-business">Local business<a class="anchor" href="#local-business" aria-label="Link to this section">#</a></h4>
+<p>Trades, salons, restaurants, shops with a local customer base. No local business has been assessed
+yet; the profile exists for the website calculator and for future UK assessments. Changes from the
+default, with evidence:</p>
+<ul>
+<li><strong>Discoverability 25 and machine-readable information 20 (m2 = business listings).</strong> For local
+queries the map pack, not AI answers, still dominates (US vendor data) [clm-gap-uk-demand-economics-019];
+when AI does answer, it cites platforms such as TripAdvisor, OpenTable and Google more than the
+business&#39;s own site [clm-gap-uk-demand-economics-022]; Google&#39;s Duplex reach came largely through
+business-listing updates [clm-gap-uk-demand-economics-045]; Google recommends keeping Business
+Profile current [clm-uk-smb-018]; in one BCC/VistaPrint survey, 47% of the 35% of UK firms that had
+checked (about 16% of all firms) reported problems in AI search, including wrong or missing
+information or competitors recommended ahead of them; VistaPrint sells small-business marketing
+[clm-gap-uk-demand-economics-038].</li>
+<li><strong>Authorised agent access 10, identity 5.</strong> Agents reach UK local businesses mainly through
+intermediaries such as OpenTable, TheFork, Fresha and Checkatrade, not the business&#39;s own site
+[clm-uk-smb-024] [clm-uk-smb-027] [clm-uk-smb-030] [clm-uk-smb-032]. Agent identity schemes are run
+by networks and platforms [clm-protocols-040], so there is little a small business can switch on
+itself.</li>
+<li><strong>Transactions 10.</strong> In-chat checkout is largely closed to UK-only sellers
+[clm-gap-uk-smb-channels-001] [clm-gap-uk-smb-channels-009], and ChatGPT local listings can only be
+claimed in the US [clm-gap-uk-smb-channels-010]. A booking made through a platform the business uses
+counts for t1.</li>
+</ul>
+<p><strong>Evidence against the profile&#39;s premise:</strong> platforms may publish a business&#39;s availability and
+prices to AI apps under their own terms whatever the business does [clm-gap-uk-smb-channels-036]. For
+a local business, much of its &quot;readiness&quot; is therefore its platforms&#39; readiness, and the score partly
+measures which platforms it chose.</p>
+<h4 id="service-provider">Service provider<a class="anchor" href="#service-provider" aria-label="Link to this section">#</a></h4>
+<p>Quoted, subscription or professional services (including Codemind and InstaWebsite). Changes from
+the default:</p>
+<ul>
+<li><strong>Pricing and availability 10.</strong> Many services are quoted individually or sell a fixed price, so
+real-time price data matters less and is often <code>not-applicable</code>.</li>
+<li><strong>Transactions 15.</strong> For services, the action agents are reported to complete is a booking or
+sign-up, and fixed-price service bookings inside AI assistants exist in the UK (company claims)
+[clm-uk-smb-032] [clm-uk-smb-030].</li>
+</ul>
+<p>An earlier draft of this profile raised discoverability to 25 and machine-readable information to 20.
+That was withdrawn before publication: the supporting evidence was generic, Google says no special
+files are needed [clm-uk-smb-017], and the draft gave the self-assessed InstaWebsite 51.7
+against 43.1 under the published weights (Codemind 47.9 against 45.2), figures computed on the
+self-assessments before the review corrections of 30 November 2026. It is recorded in
+<a href="../ari/#doc-version-history"><code>version-history.md</code></a>.</p>
+<h3 id="enablers-not-scored-2">Enablers: not scored<a class="anchor" href="#enablers-not-scored-2" aria-label="Link to this section">#</a></h3>
+<p><code>platform</code> (Shopify, WooCommerce), <code>payments</code> (Visa, Mastercard, PayPal, Stripe) and <code>ai-platform</code>
+(OpenAI, Google, Anthropic, Apple, Meta, Microsoft, Perplexity) are <strong>not scored</strong> in v0.1.</p>
+<p>Reasons:</p>
+<ol>
+<li><strong>The statuses mean something different.</strong> For an enabler, <code>automated_checkout: public-production</code>
+means it offers checkout to merchants or users, and <code>agent_identity_verification</code> means it signs its
+own agent&#39;s requests. These are supply-side capabilities, not readiness to be used by agents.
+Putting them on the same 0 to 100 scale as a grocer would compare unlike things.</li>
+<li><strong>A separate enabler rubric would be unvalidated.</strong> The useful question about an enabler is whether
+a UK business can actually use what it offers (region, eligibility, fees). Most checkout offers are
+US-only or partner-gated [clm-ai-platforms-065] [clm-gap-uk-smb-channels-001]. Building that rubric
+needs its own evidence pass, so it is left for a later version rather than improvised.</li>
+<li><strong>League-table risk.</strong> Ranking the platforms that the affiliated company builds on, or competes
+with, invites misuse (<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/decisions/0004-passive-scanner-not-a-score.md">decision 0004</a>).</li>
+</ol>
+<p><code>score.mjs</code> lists enablers in <code>datasets/ari-scores.json</code> with <code>result: &quot;not scored (enabler)&quot;</code> and a
+count of their capability statuses, for context only.</p>
+</section><section id="doc-scoring-rules"><h2 id="ari-scoring-rules-v0-1">ARI scoring rules (v0.1)<a class="anchor" href="#ari-scoring-rules-v0-1" aria-label="Link to this section">#</a></h2>
+<p><em>These rules are implemented in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-readiness-index/score.mjs"><code>score.mjs</code></a> and tested in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-readiness-index/score.test.mjs"><code>score.test.mjs</code></a>.
+Where the prose and the code disagree, that is a bug; report it.</em></p>
+<h3 id="1-status-to-credit">1. Status to credit<a class="anchor" href="#1-status-to-credit" aria-label="Link to this section">#</a></h3>
+<p>Each criterion maps to one capability in the company file. Its status gives a credit between 0 and 1:</p>
+<table>
+<thead>
+<tr>
+<th>Capability status</th>
+<th align="right">Credit</th>
+<th>Counted in denominator?</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>public-production</code></td>
+<td align="right">1 (full)</td>
+<td>yes</td>
+<td>Generally available to agents or the public.</td>
+</tr>
+<tr>
+<td><code>restricted-partnership</code></td>
+<td align="right">0.5 (partial)</td>
+<td>yes</td>
+<td>Works, but only for approved partners or allowlisted agents.</td>
+</tr>
+<tr>
+<td><code>pilot-beta</code></td>
+<td align="right">0.5 (partial)</td>
+<td>yes</td>
+<td>Live but limited (beta, preview, pilot, waitlist).</td>
+</tr>
+<tr>
+<td><code>announced</code></td>
+<td align="right">0</td>
+<td>yes</td>
+<td>A company statement is not a working capability.</td>
+</tr>
+<tr>
+<td><code>not-found</code></td>
+<td align="right">0</td>
+<td>yes</td>
+<td>Looked for and not found. Not the same as &quot;does not exist&quot; (see limitations).</td>
+</tr>
+<tr>
+<td><code>blocked</code></td>
+<td align="right">0, <strong>negative signal noted</strong></td>
+<td>yes</td>
+<td>The company publicly restricts agents. Listed under <code>negative_signals</code>; no extra penalty in v0.1.</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td align="right">none</td>
+<td><strong>no</strong></td>
+<td>Excluded from the denominator; lowers coverage.</td>
+</tr>
+<tr>
+<td><code>not-applicable</code></td>
+<td align="right">none</td>
+<td><strong>no</strong></td>
+<td>Excluded; the remaining weights are renormalised.</td>
+</tr>
+</tbody></table>
+<p>Each of the 13 capabilities in a company file carries one of these eight statuses (<code>AGENTS.md</code>
+section 3.2), and the same mapping applies to all of them.</p>
+<p>Two consequences are deliberate:</p>
+<ul>
+<li><strong>Partnership models cap at half.</strong> A business that lets in only allowlisted agents (for example
+Walmart&#39;s authorised-agent terms or Target&#39;s approved-agent list) earns 0.5 per criterion even when
+the programme is mature. The ARI measures openness to agents generally; a business may have good
+reasons to restrict, and a lower score is not a judgement that it chose wrongly.</li>
+<li><strong>Blocked is not penalised below zero.</strong> A blocked status already earns nothing. A negative score
+would mix two questions (readiness and hostility) on one scale. Blocks are reported beside the score.</li>
+</ul>
+<h4 id="1a-two-coding-rules-added-30-november-2026-before-release-after-internal-review">1a. Two coding rules (added 30 November 2026, before release, after internal review)<a class="anchor" href="#1a-two-coding-rules-added-30-november-2026-before-release-after-internal-review" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>Unreadable is <code>unknown</code>, not <code>not-found</code>.</strong> If a capability could not be examined because our
+requests were refused, challenged or stopped at a login, its status is <code>unknown</code>, even when the
+failed attempt is kept in its sources as a record. It stays <code>not-found</code> only when a source that was
+actually read bears on it (an archived copy, a press release, terms read elsewhere). This applies the
+rule above (<code>not-found</code> means looked for and not found); before it was written down, 26 statuses at
+Argos, Asda, Sainsbury&#39;s, Tesco and Rakuten had been coded <code>not-found</code> on refused fetches alone.</li>
+<li><strong>A business&#39;s own assistants earn no credit.</strong> The capabilities describe what agents operated by
+others (a customer&#39;s agent, an AI platform, a partner) can do. An assistant run by the business or its
+corporate group (for example Rakuten AI, Qwen at Taobao and Alibaba, JD&#39;s Dongdong, Tesco&#39;s in-app
+assistant, Amazon&#39;s Alexa for Shopping) is recorded in the summary but earns nothing; a capability that
+outside agents can use only as named partners is <code>restricted-partnership</code>. Before this rule, first-party
+assistants earned credit at some companies and not at others (Amazon and Carrefour). A sensitivity run
+that credits first-party assistants at every company is reported in <a href="../ari/#doc-methodology"><code>methodology.md</code></a>.</li>
+</ul>
+<h3 id="2-evidence-gate">2. Evidence gate<a class="anchor" href="#2-evidence-gate" aria-label="Link to this section">#</a></h3>
+<p>Before credit is given, the scorer checks the cited sources against the evidence registry:</p>
+<ul>
+<li>A status other than <code>unknown</code> or <code>not-applicable</code> must cite at least one source that exists in the
+registry. A <code>not-found</code> with no cited source is treated as <code>unknown</code>: there is no record of where the
+researcher looked.</li>
+<li>A positive status (<code>public-production</code>, <code>restricted-partnership</code>, <code>pilot-beta</code>) must cite at least one
+source marked <code>&quot;verified&quot;: true</code>. Otherwise it is treated as <code>unknown</code>.</li>
+<li>Every source that contributed to a known status is listed in the output under <code>sources</code>.</li>
+</ul>
+<h3 id="3-weights-and-renormalisation">3. Weights and renormalisation<a class="anchor" href="#3-weights-and-renormalisation" aria-label="Link to this section">#</a></h3>
+<p>For a company with profile <em>P</em>:</p>
+<ol>
+<li>Each category <em>c</em> has a weight <em>W(c)</em> for profile <em>P</em> (summing to 100; see <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-readiness-index/weights.json"><code>weights.json</code></a>).</li>
+<li>Inside a category, <em>W(c)</em> is spread over its <strong>applicable</strong> criteria in proportion to their points.
+A criterion is not applicable if its capability is <code>not-applicable</code>. If no criterion in a category is
+applicable, the whole category drops out.</li>
+<li>Applicable weight <em>A</em> = sum of <em>W(c)</em> over categories that did not drop out.</li>
+<li>Known weight <em>K</em> = sum of criterion weights whose status is known (not <code>unknown</code>).</li>
+<li>Earned <em>E</em> = sum over known criteria of criterion weight × credit.</li>
+</ol>
+<p>Then:</p>
+<ul>
+<li><strong>Score</strong> = 100 × <em>E</em> / <em>K</em> (one decimal place). Unknowns do not count for or against.</li>
+<li><strong>Coverage</strong> = <em>K</em> / <em>A</em>. This is the share of the applicable weight backed by evidence.</li>
+<li><strong>Range</strong> = 100 × <em>E</em> / <em>A</em> (every unknown absent) to 100 × (<em>E</em> + <em>A</em> − <em>K</em>) / <em>A</em> (every unknown
+public-production). This shows how much the unknowns could move the score.</li>
+<li><strong>No score where coverage &lt; 50%.</strong> The result is <code>insufficient evidence</code> and <code>score</code> is <code>null</code>.</li>
+<li>Enabler profiles (<code>platform</code>, <code>payments</code>, <code>ai-platform</code>) are not scored; see <a href="../ari/#doc-profiles"><code>profiles.md</code></a>.</li>
+</ul>
+<h3 id="4-criteria-points-and-evidence-per-category">4. Criteria, points and evidence per category<a class="anchor" href="#4-criteria-points-and-evidence-per-category" aria-label="Link to this section">#</a></h3>
+<p>Points set the split inside a category. &quot;Evidence for full credit&quot; is what a cited source must show.
+Partial credit needs the same kind of source showing a restricted or pilot form.</p>
+<h4 id="discoverability">Discoverability<a class="anchor" href="#discoverability" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>d1 Agent discovery surface</td>
+<td><code>agent_product_discovery</code></td>
+<td align="right">1</td>
+<td>A fetched page or document showing products or services can be found by AI assistants or agents in general availability: a product feed accepted by an AI platform, an agent-readable catalogue, structured data or discovery files the business publishes, or presence in a live AI shopping surface.</td>
+</tr>
+</tbody></table>
+<h4 id="machine-readable-information">Machine-readable information<a class="anchor" href="#machine-readable-information" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>m1 Public interface</td>
+<td><code>public_api</code></td>
+<td align="right">1</td>
+<td>Public documentation of an API, feed or catalogue endpoint usable without a bespoke partnership (an API key from self-serve sign-up counts as public).</td>
+</tr>
+<tr>
+<td>m2 Listing data (not retailers)</td>
+<td><code>listing_management</code></td>
+<td align="right">1</td>
+<td>Documentation that listings (seller catalogue, or business-listing platforms for local and service businesses) are maintained through a managed, machine-readable channel.</td>
+</tr>
+</tbody></table>
+<h4 id="authorised-agent-access">Authorised agent access<a class="anchor" href="#authorised-agent-access" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>a1 Authorised automation</td>
+<td><code>authorised_browser_automation</code></td>
+<td align="right">2</td>
+<td>Published terms, a programme or an allowlist that authorises third-party browser agents acting for a customer, generally available. An allowlist of named agents is partial.</td>
+</tr>
+<tr>
+<td>a2 Partner API</td>
+<td><code>partner_api</code></td>
+<td align="right">1</td>
+<td>Documentation of an integration through which agents or AI platforms reach the business. Most are partner-only, so partial.</td>
+</tr>
+<tr>
+<td>a3 Published policy</td>
+<td><code>published_agent_policy</code></td>
+<td align="right">1</td>
+<td>A published policy (terms clause, robots.txt groups for AI agents, content signals) that permits agent or AI-crawler access on stated terms. A published policy that restricts agents is <code>blocked</code>.</td>
+</tr>
+</tbody></table>
+<h4 id="accurate-pricing-and-availability">Accurate pricing and availability<a class="anchor" href="#accurate-pricing-and-availability" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>p1 Price and stock</td>
+<td><code>realtime_price_stock</code></td>
+<td align="right">1</td>
+<td>An agent-readable source of current price and availability (stock, delivery or booking slots) documented as current, not merely a price in page markup marked as an estimate.</td>
+</tr>
+</tbody></table>
+<h4 id="transaction-capabilities">Transaction capabilities<a class="anchor" href="#transaction-capabilities" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>t1 Agent checkout or booking</td>
+<td><code>automated_checkout</code></td>
+<td align="right">1</td>
+<td>Documentation or a dated first-hand test showing an agent can complete a purchase or booking through a supported channel (own API, agent checkout protocol, or a platform acting for the business), in general availability.</td>
+</tr>
+</tbody></table>
+<h4 id="identity-and-delegated-permissions">Identity and delegated permissions<a class="anchor" href="#identity-and-delegated-permissions" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>i1 Agent identity</td>
+<td><code>agent_identity_verification</code></td>
+<td align="right">1</td>
+<td>Documentation that the business or its platform verifies agents (signed requests, registered agent identity, published verification method).</td>
+</tr>
+<tr>
+<td>i2 Delegated authorisation</td>
+<td><code>delegated_authentication</code></td>
+<td align="right">1</td>
+<td>Documentation of scoped, revocable delegation (for example OAuth for agent clients) so a customer need not share credentials.</td>
+</tr>
+</tbody></table>
+<h4 id="secure-payment-capabilities">Secure payment capabilities<a class="anchor" href="#secure-payment-capabilities" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>y1 Agent payment</td>
+<td><code>agent_payments</code></td>
+<td align="right">1</td>
+<td>Documentation that agent-initiated payment with the customer&#39;s authorisation is accepted (agent tokens, network agent programmes, wallet integration).</td>
+</tr>
+</tbody></table>
+<h4 id="post-purchase-support">Post-purchase support<a class="anchor" href="#post-purchase-support" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th>Capability</th>
+<th align="right">Points</th>
+<th>Evidence for full credit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>s1 Order tracking</td>
+<td><code>order_tracking</code></td>
+<td align="right">1</td>
+<td>An agent-usable channel (API, integration, assistant) for order or booking status.</td>
+</tr>
+<tr>
+<td>s2 Returns and refunds</td>
+<td><code>returns_refunds_support</code></td>
+<td align="right">1</td>
+<td>An agent-usable channel to start or track a return, refund or cancellation.</td>
+</tr>
+</tbody></table>
+<h3 id="5-worked-example">5. Worked example<a class="anchor" href="#5-worked-example" aria-label="Link to this section">#</a></h3>
+<p>A retailer with discovery <code>public-production</code>, a published policy that allows AI crawlers
+(<code>public-production</code>), browser automation <code>blocked</code>, and everything else <code>not-found</code> (this is the
+pattern of the Aldi UK file):</p>
+<ul>
+<li>Authorised agent access (15): a1 has 2 of 4 points (weight 7.5, credit 0), a2 1 point (3.75, 0), a3
+1 point (3.75, credit 1). Earned 3.75.</li>
+<li>Discoverability (20): earned 20. All other categories: earned 0.</li>
+<li>Score = 100 × 23.75 / 100 = 23.8. Coverage 100%. Negative signal: <code>authorised_browser_automation</code>.</li>
+</ul>
+</section><section id="doc-version-history"><h2 id="ari-version-history">ARI version history<a class="anchor" href="#ari-version-history" aria-label="Link to this section">#</a></h2>
+<p>Research outputs use vMAJOR.MINOR (see <code>GOVERNANCE.md</code>). A change to weights, criteria or scoring
+rules is a new version. Each version&#39;s weights stay recorded here.</p>
+<h3 id="v0-1-draft-30-november-2026">v0.1 (draft, 30 November 2026)<a class="anchor" href="#v0-1-draft-30-november-2026" aria-label="Link to this section">#</a></h3>
+<p>First published method: eight categories, four scored profiles, enablers not scored, scorer
+(<code>score.mjs</code>) and first assessments of 24 companies (13 enablers listed but not scored).</p>
+<p>Weights (category order: Discoverability, Machine-readable information, Authorised agent access,
+Accurate pricing and availability, Transaction capabilities, Identity and delegated permissions, Secure
+payment capabilities, Post-purchase support):</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Weights</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>retailer</td>
+<td>20, 15, 15, 15, 10, 10, 5, 10</td>
+</tr>
+<tr>
+<td>marketplace</td>
+<td>20, 15, 15, 15, 10, 10, 5, 10</td>
+</tr>
+<tr>
+<td>local-business</td>
+<td>25, 20, 10, 15, 10, 5, 5, 10</td>
+</tr>
+<tr>
+<td>service-provider</td>
+<td>20, 15, 15, 10, 15, 10, 5, 10</td>
+</tr>
+</tbody></table>
+<p>Rules: public-production 1, restricted-partnership and pilot-beta 0.5, announced, not-found and
+blocked 0 (blocked noted as a negative signal), unknown excluded and reported as coverage,
+not-applicable excluded and renormalised, no score below 50% coverage. Reasons in
+<a href="../ari/#doc-methodology"><code>methodology.md</code></a>.</p>
+<h4 id="revised-before-release-after-internal-review-30-november-2026">Revised before release after internal review (30 November 2026)<a class="anchor" href="#revised-before-release-after-internal-review-30-november-2026" aria-label="Link to this section">#</a></h4>
+<p>Internal AI-assisted reviewers (see <code>research/review-responses.md</code>) found coding errors. Weights are
+unchanged; the coding rules and data changed:</p>
+<ul>
+<li><strong>Rule written down:</strong> a capability that could not be examined because our requests were refused is
+<code>unknown</code>, not <code>not-found</code>. 26 statuses recoded (Argos 8, Asda 10, Tesco 6, Sainsbury&#39;s 1, Rakuten 1).</li>
+<li><strong>Rule added:</strong> a business&#39;s own or its group&#39;s assistants earn no credit. 14 statuses recoded
+(Rakuten, Taobao, Alibaba, JD.com, Tesco). Before this, first-party assistants were credited at some
+companies and not at Amazon or Carrefour.</li>
+<li><strong>Quarantine:</strong> product-page JSON-LD at Morrisons and Ocado read with a generic browser user agent
+after an honest client was refused is no longer used; Ocado&#39;s discovery rests on reads by WebFetch,
+which identifies itself as Claude-User.</li>
+<li><strong>Self-assessment correction:</strong> InstaWebsite <code>public_api</code> from public production to not found.</li>
+<li><strong>Effect:</strong> Rakuten 77.3 → 42.5, Alibaba 60.6 → 23.1, Taobao 60.3 → 9.5, JD.com 58.5 → 0, Tesco 11.9 →
+3.3 (57% coverage), Sainsbury&#39;s 28.8 → 33.8, InstaWebsite 43.1 → 32.8; Argos and Asda now
+insufficient evidence. All variants are in the sensitivity table in <a href="../ari/#doc-methodology"><code>methodology.md</code></a>.</li>
+<li>The v0.1 weights were not fixed before the affiliated scores were seen: scores under candidate weight
+sets, including the withdrawn one below, were computed during drafting. Affiliated scores are no longer
+reported in the working paper.</li>
+</ul>
+<h4 id="withdrawn-during-drafting">Withdrawn during drafting<a class="anchor" href="#withdrawn-during-drafting" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>service-provider 25, 20, 15, 10, 10, 10, 5, 5.</strong> Raised discoverability and machine-readable
+information further for service businesses. Withdrawn before publication because the evidence was
+generic and it favoured the affiliated, self-assessed companies (InstaWebsite 51.7 against 43.1;
+Codemind 47.9 against 45.2, on the self-assessments as they stood before the review corrections). See
+<a href="../ari/#doc-profiles"><code>profiles.md</code></a>.</li>
+</ul>
+<h3 id="v0-0-provisional-30-november-2026">v0.0 (provisional, 30 November 2026)<a class="anchor" href="#v0-0-provisional-30-november-2026" aria-label="Link to this section">#</a></h3>
+<p>Set before the evidence review, the same for every profile: 15, 15, 15, 10, 15, 10, 10, 10. Never used
+for published scores; kept in <code>weights.json</code> (<code>provisional_v0_0</code>) and in the sensitivity table in
+<a href="../ari/#doc-methodology"><code>methodology.md</code></a>.</p>
+<h3 id="planned">Planned<a class="anchor" href="#planned" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Independent review of weights and of the Codemind and InstaWebsite self-assessments.</li>
+<li>An enabler rubric (UK availability, eligibility and cost of each agent channel for a small business).</li>
+<li>Region-aware credit (UK availability versus US-only).</li>
+<li>First local-business assessments, chosen so that no Codemind or InstaWebsite customer is named.</li>
+</ul>
+</section></div><section aria-labelledby="calculator"><h2 id="calculator">Calculator</h2>
+<p>Weights loaded from agent-readiness-index/weights.json.</p>
+<noscript><p class="notice">The calculator needs JavaScript. The scoring rules above can be applied by hand.</p></noscript>
+<form id="ari-calc" class="calc" hidden>
+<p id="ari-help">Mark a capability <em>Yes</em> only if you can cite public evidence for it. Anything you have not checked stays <em>Unknown</em>: the score counts unknowns as absent and shows the range they could add.</p>
+<p><label>Profile <select name="profile"><option value="retailer">Retailer</option><option value="marketplace">Marketplace</option><option value="local-business">Local business</option><option value="service-provider">Service provider</option></select></label></p>
+<fieldset><legend>Discoverability</legend><div class="row"><label for="cap-agent_product_discovery">Agent product discovery</label><select id="cap-agent_product_discovery" name="cap-agent_product_discovery"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<fieldset><legend>Machine-readable information</legend><div class="row"><label for="cap-public_api">Public API</label><select id="cap-public_api" name="cap-public_api"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div><div class="row"><label for="cap-listing_management">Listing management</label><select id="cap-listing_management" name="cap-listing_management"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<fieldset><legend>Authorised agent access</legend><div class="row"><label for="cap-authorised_browser_automation">Authorised browser automation</label><select id="cap-authorised_browser_automation" name="cap-authorised_browser_automation"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div><div class="row"><label for="cap-partner_api">Partner API</label><select id="cap-partner_api" name="cap-partner_api"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div><div class="row"><label for="cap-published_agent_policy">Published agent policy</label><select id="cap-published_agent_policy" name="cap-published_agent_policy"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<fieldset><legend>Accurate pricing and availability</legend><div class="row"><label for="cap-realtime_price_stock">Real-time price and stock</label><select id="cap-realtime_price_stock" name="cap-realtime_price_stock"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<fieldset><legend>Transaction capabilities</legend><div class="row"><label for="cap-automated_checkout">Automated checkout</label><select id="cap-automated_checkout" name="cap-automated_checkout"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<fieldset><legend>Identity and delegated permissions</legend><div class="row"><label for="cap-agent_identity_verification">Agent identity verification</label><select id="cap-agent_identity_verification" name="cap-agent_identity_verification"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div><div class="row"><label for="cap-delegated_authentication">Delegated authentication</label><select id="cap-delegated_authentication" name="cap-delegated_authentication"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<fieldset><legend>Secure payment capabilities</legend><div class="row"><label for="cap-agent_payments">Agent payments</label><select id="cap-agent_payments" name="cap-agent_payments"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<fieldset><legend>Post-purchase support</legend><div class="row"><label for="cap-order_tracking">Order tracking</label><select id="cap-order_tracking" name="cap-order_tracking"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div><div class="row"><label for="cap-returns_refunds_support">Returns and refunds support</label><select id="cap-returns_refunds_support" name="cap-returns_refunds_support"><option value="unknown" selected>Unknown</option><option value="yes">Yes, evidence-backed</option><option value="no">No, or not found</option><option value="na">Not applicable</option></select></div></fieldset>
+<output id="ari-result" aria-live="polite"></output>
+<button type="reset">Reset</button>
+</form>
+<script type="application/json" id="ari-data">{"profiles":["retailer","marketplace","local-business","service-provider"],"categories":[{"id":"discoverability","label":"Discoverability","capabilities":["agent_product_discovery"],"weights":{"retailer":20,"marketplace":20,"local-business":25,"service-provider":20}},{"id":"machine_readable_information","label":"Machine-readable information","capabilities":["public_api","listing_management"],"weights":{"retailer":15,"marketplace":15,"local-business":20,"service-provider":15}},{"id":"authorised_agent_access","label":"Authorised agent access","capabilities":["authorised_browser_automation","partner_api","published_agent_policy"],"weights":{"retailer":15,"marketplace":15,"local-business":10,"service-provider":15}},{"id":"pricing_availability","label":"Accurate pricing and availability","capabilities":["realtime_price_stock"],"weights":{"retailer":15,"marketplace":15,"local-business":15,"service-provider":10}},{"id":"transaction_capabilities","label":"Transaction capabilities","capabilities":["automated_checkout"],"weights":{"retailer":10,"marketplace":10,"local-business":10,"service-provider":15}},{"id":"identity_delegated_permissions","label":"Identity and delegated permissions","capabilities":["agent_identity_verification","delegated_authentication"],"weights":{"retailer":10,"marketplace":10,"local-business":5,"service-provider":10}},{"id":"secure_payment","label":"Secure payment capabilities","capabilities":["agent_payments"],"weights":{"retailer":5,"marketplace":5,"local-business":5,"service-provider":5}},{"id":"post_purchase_support","label":"Post-purchase support","capabilities":["order_tracking","returns_refunds_support"],"weights":{"retailer":10,"marketplace":10,"local-business":10,"service-provider":10}}]}</script></section>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../data/index.json">Data (JSON)</a></li><li><a href="../llms.txt">llms.txt</a></li><li><a href="../cite/">Cite</a></li></ul>
+</div></footer>
+<script src="../assets/ari-calculator.js" defer></script>
+</body>
+</html>

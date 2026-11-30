@@ -1,0 +1,300 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://irajhetti.github.io/agentic-internet-research/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/index.json",
+          "type": "application/json",
+          "title": "Data index"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence-registry.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/ari-scores.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/aldi-uk.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/alibaba.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/aliexpress.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/amazon.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/anthropic.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/apple.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/argos.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/asda.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/carrefour.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/codemind.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/costco.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/ebay.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/etsy.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/flipkart.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/google.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/instawebsite.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/jd-com.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/lidl-gb.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/mastercard.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/meta.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/microsoft.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/morrisons.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/ocado.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/openai.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/paypal.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/perplexity.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/rakuten.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/sainsburys.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/shopify.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/stripe.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/taobao.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/target.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/temu.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/tesco.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/visa.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/walmart.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/companies/woocommerce.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/academic.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ai-platforms.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/bot-access.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/community.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/economics.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-blocking-census.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-meta-apple-muse.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-shopping-experiences.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-uk-agent-payments-law.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-uk-demand-economics.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-uk-smb-channels.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-weak-asia-companies.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-weak-west-companies.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/global-asia.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/global-west.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/paper-additions.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/payments.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/protocols.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/regulation.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/uk-retail.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/uk-smb.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/schema/benchmark-summary.schema.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/schema/benchmark-trial.schema.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/schema/company.schema.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/schema/evidence-registry.schema.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp1-passive-scan/summary.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp1-passive-scan/results.jsonl",
+          "type": "application/jsonl"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp2-reference-agents/summary.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp2-reference-agents/results.jsonl",
+          "type": "application/jsonl"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp3-llm-information-pilot/summary.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp3-llm-information-pilot/results.jsonl",
+          "type": "application/jsonl"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/llms.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

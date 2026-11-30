@@ -1,0 +1,1351 @@
+{
+  "topic": "regulation",
+  "title": "Regulation relevant to AI agents acting for consumers (UK, EU, US)",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-regulation-cma-agentic-research",
+      "title": "Agentic AI and consumers",
+      "url": "https://www.gov.uk/government/publications/agentic-ai-and-consumers/agentic-ai-and-consumers",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-03-09",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-agent-guidance",
+      "title": "Using AI agents: complying with consumer law",
+      "url": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents/complying-with-consumer-law-when-using-ai-agents",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-03-09",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-cardell-speech-2026-11",
+      "title": "Power, agency and good growth (speech, Chatham House)",
+      "url": "https://www.gov.uk/government/speeches/power-agency-and-good-growth",
+      "publisher": "Competition and Markets Authority",
+      "author": "Sarah Cardell",
+      "published": "2026-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-fm-update",
+      "title": "AI Foundation Models: Update paper",
+      "url": "https://www.gov.uk/government/publications/ai-foundation-models-update-paper",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2024-04-11",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-pricing-drive",
+      "title": "CMA launches major consumer protection drive focused on online pricing practices",
+      "url": "https://www.gov.uk/government/news/cma-launches-major-consumer-protection-drive-focused-on-online-pricing-practices",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2025-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-aa-case",
+      "title": "Automobile Association Developments Limited: consumer protection enforcement case",
+      "url": "https://www.gov.uk/cma-cases/automobile-association-developments-limited-consumer-protection-enforcement-case",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2025-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-fines-2026-10",
+      "title": "CMA fines firms £6 million for misleading sales tactics",
+      "url": "https://www.gov.uk/government/news/cma-fines-firms-6-million-for-misleading-sales-tactics",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-10-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-viagogo-provisional",
+      "title": "CMA provisionally finds that viagogo may have broken the law on hidden fees",
+      "url": "https://www.gov.uk/government/news/cma-provisionally-finds-that-viagogo-may-have-broken-the-law-on-hidden-fees",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-11-19",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-delivery-fees-letter",
+      "title": "Online retailers: including mandatory delivery fees in the total price (open letter)",
+      "url": "https://www.gov.uk/government/publications/online-retailers-including-mandatory-delivery-fees-in-the-total-price",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2026-11-02",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-fake-reviews-guidance",
+      "title": "Fake reviews guidance (CMA208)",
+      "url": "https://www.gov.uk/government/publications/fake-reviews",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2025-04-04",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cma-ucp-guidance",
+      "title": "Unfair commercial practices guidance (CMA207)",
+      "url": "https://www.gov.uk/government/publications/unfair-commercial-practices-cma207",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2025-04-04",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-dmcc-sch20",
+      "title": "Digital Markets, Competition and Consumers Act 2024, Schedule 20 (banned practices)",
+      "url": "https://www.legislation.gov.uk/ukpga/2024/13/schedule/20",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "2024-05-24",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-drcf-joint-statement",
+      "title": "Protecting people and businesses in an agentic economy: a joint statement by DRCF members",
+      "url": "https://www.drcf.org.uk/siteassets/drcf/pdf-files/drcf-joint-statement-protecting-people-and-businesses-in-and-agentic-economy2.pdf?v=427414",
+      "publisher": "Digital Regulation Cooperation Forum (CMA, FCA, ICO, Ofcom)",
+      "author": null,
+      "published": "2026-10-30",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-drcf-letter-ministers",
+      "title": "DRCF joint letter on personal AI agents sent to the Chancellor, DCMS and DSIT Secretaries of State and the Minister for AI",
+      "url": "https://www.drcf.org.uk/publications/joint-statements/drcf-joint-letter-personal-ai-agents",
+      "publisher": "Digital Regulation Cooperation Forum (CMA, FCA, ICO, Ofcom)",
+      "author": null,
+      "published": "2026-11-16",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-regulation-drcf-letter-ministers-pdf",
+      "title": "DRCF Joint Letter on Personal AI Agents (letter to the Chancellor, DCMS and DSIT Secretaries of State and the Minister for AI)",
+      "url": "https://www.drcf.org.uk/siteassets/drcf/pdf-files/agentic-ai/drcf-joint-letter-on-personal-ai-agents-sent-to-the-chancellor-secretary-of-state-for-digital-culture-media-and-sport-secretary-of-state-for-business-innovation-science-and-trade-and-the-minister-for-ai.pdf?v=428032",
+      "publisher": "Digital Regulation Cooperation Forum (CMA, FCA, ICO, Ofcom)",
+      "published": "2026-11-16",
+      "source_type": "regulatory"
+    },
+    {
+      "id": "src-regulation-drcf-foresight",
+      "title": "The Future of Agentic AI: foresight paper",
+      "url": "https://www.drcf.org.uk/siteassets/drcf/pdf-files/drcf-the-future-of-agentic-ai-foresight-paper.pdf?v=415479",
+      "publisher": "Digital Regulation Cooperation Forum",
+      "author": null,
+      "published": "2026-03-31",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-fca-agentic-approach",
+      "title": "Our approach to Agentic AI",
+      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-fca-ailt-cohort2",
+      "title": "FCA announces second cohort for AI Live Testing",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-announces-second-cohort-ai-live-testing",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2026-04-21",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-gocardless-ailt",
+      "title": "GoCardless completes FCA AI Live Testing",
+      "url": "https://gocardless.com/blog/gocardless-completes-fca-ai-live-testing",
+      "publisher": "GoCardless",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-gocardless-lessons",
+      "title": "Five lessons from testing agentic payments with the FCA",
+      "url": "https://gocardless.com/blog/ailt-learnings",
+      "publisher": "GoCardless",
+      "author": null,
+      "published": "2026-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-hmt-payments-consultation",
+      "title": "Modernising Payment Services Regulation (consultation)",
+      "url": "https://www.gov.uk/government/consultations/modernising-payment-services-regulation",
+      "publisher": "HM Treasury",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-regulation-hmt-payments-consultation-doc",
+      "title": "Modernising Payment Services Regulation: consultation document",
+      "url": "https://www.gov.uk/government/consultations/modernising-payment-services-regulation/modernising-payment-services-regulation-consultation",
+      "publisher": "HM Treasury",
+      "published": "2026-07-14",
+      "source_type": "regulatory"
+    },
+    {
+      "id": "src-regulation-hmt-fs-ai-adoption-plan",
+      "title": "AI Adoption Plan: Financial Services (independent report by the government's AI Champions for financial services)",
+      "url": "https://www.gov.uk/government/publications/ai-adoption-plan-financial-services/financial-services-ai-adoption-plan",
+      "publisher": "HM Treasury (independent report)",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-regulation-hmt-fs-ai-adoption-parent",
+      "title": "AI Adoption Plan: Financial Services (publication page)",
+      "url": "https://www.gov.uk/government/publications/ai-adoption-plan-financial-services",
+      "publisher": "HM Treasury",
+      "published": "2026-07-14",
+      "source_type": "primary-official"
+    },
+    {
+      "id": "src-regulation-pinsent-sca-agentic",
+      "title": "Agentic AI poses new challenges around online payments",
+      "url": "https://www.pinsentmasons.com/out-law/news/agentic-ai-challenges-online-payments",
+      "publisher": "Pinsent Masons (Out-Law)",
+      "author": null,
+      "published": "2026-02-18",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ico-tech-futures-agentic",
+      "title": "ICO tech futures: Agentic AI",
+      "url": "https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-agentic-ai/",
+      "publisher": "Information Commissioner's Office",
+      "author": null,
+      "published": "2026-01-08",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ico-agentic-commerce-news",
+      "title": "AI'll get that! Agentic commerce could signal the dawn of personal shopping 'AI-gents'",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/01/ai-ll-get-that/",
+      "publisher": "Information Commissioner's Office",
+      "author": null,
+      "published": "2026-01-08",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-duaa-commencement",
+      "title": "Data (Use and Access) Act 2025: plans for commencement",
+      "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "publisher": "Department for Science, Innovation and Technology",
+      "author": null,
+      "published": "2025-07-25",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ukgdpr-art22c",
+      "title": "UK GDPR Article 22C (safeguards for automated decision-making), as inserted by the Data (Use and Access) Act 2025",
+      "url": "https://www.legislation.gov.uk/eur/2016/679/article/22C",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "2026-02-05",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cmisuse-s1",
+      "title": "Computer Misuse Act 1990, section 1 (unauthorised access to computer material)",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/18/section/1",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "1990-06-29",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cmisuse-s17",
+      "title": "Computer Misuse Act 1990, section 17 (interpretation)",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/18/section/17",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "1990-06-29",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ccr2013-reg14",
+      "title": "Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulation 14",
+      "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/14",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "2013-12-13",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ccr2013-reg29",
+      "title": "Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulation 29 (right to cancel)",
+      "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "2013-12-13",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cra2015-s49",
+      "title": "Consumer Rights Act 2015, section 49 (service to be performed with reasonable care and skill)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/49",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "2015-03-26",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cra2015-s62",
+      "title": "Consumer Rights Act 2015, section 62 (requirement for contract terms and notices to be fair)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/62",
+      "publisher": "legislation.gov.uk (The National Archives)",
+      "author": null,
+      "published": "2015-03-26",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-lawcom-ai-paper",
+      "title": "Artificial Intelligence and the Law: a discussion paper",
+      "url": "https://lawcom.gov.uk/news/artificial-intelligence-and-the-law-a-discussion-paper/",
+      "publisher": "Law Commission of England and Wales",
+      "author": null,
+      "published": "2025-07-31",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-regulation-lawcom-ai-paper-pdf",
+      "title": "AI and the Law: a discussion paper (PDF)",
+      "url": "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/07/AI-paper-PDF.pdf",
+      "publisher": "Law Commission of England and Wales",
+      "published": "2025-07-31",
+      "source_type": "regulatory"
+    },
+    {
+      "id": "src-regulation-lawcom-product-liability",
+      "title": "Law Commission proposes major overhaul of product liability law for the digital age",
+      "url": "https://lawcom.gov.uk/news/law-commission-proposes-major-overhaul-of-product-liability-law-for-the-digital-age/",
+      "publisher": "Law Commission of England and Wales",
+      "author": null,
+      "published": "2026-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-lawcom-smart-contracts",
+      "title": "Smart contracts (project page and advice to Government)",
+      "url": "https://lawcom.gov.uk/project/smart-contracts/",
+      "publisher": "Law Commission of England and Wales",
+      "author": null,
+      "published": "2021-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-boe-fsif-ai",
+      "title": "Financial Stability in Focus: Artificial intelligence in the financial system",
+      "url": "https://www.bankofengland.co.uk/financial-stability-in-focus/2025/april-2025",
+      "publisher": "Bank of England (Financial Policy Committee)",
+      "author": null,
+      "published": "2025-04-09",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-boe-hall-speech",
+      "title": "Principals and Agents (speech)",
+      "url": "https://www.bankofengland.co.uk/speech/2026/november/jon-hall-speech-at-cf-imperial-workshop",
+      "publisher": "Bank of England",
+      "author": "Jonathan Hall",
+      "published": "2026-11-11",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ec-ai-act-page",
+      "title": "AI Act: regulatory framework for AI (policy page incl. application timeline)",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "publisher": "European Commission",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ep-psd3-deal",
+      "title": "Payment services deal: more protection from online fraud and hidden fees",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20251121IPR31540/payment-services-deal-more-protection-from-online-fraud-and-hidden-fees",
+      "publisher": "European Parliament",
+      "author": null,
+      "published": "2025-11-27",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ec-payment-services-page",
+      "title": "Payment services (policy page and policy-making timeline)",
+      "url": "https://finance.ec.europa.eu/consumer-finance-and-payments/payment-services/payment-services_en",
+      "publisher": "European Commission",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-eu-dfa-proposal",
+      "title": "Proposal for a Regulation on promoting fair business-to-consumer commercial practices (Digital Fairness Act), COM(2026) 1100 final",
+      "url": "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal%20for%20a%20Digital%20Fairness%20Act_0.pdf",
+      "publisher": "European Commission",
+      "author": null,
+      "published": "2026-11-11",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-eu-dfa-page",
+      "title": "Digital Fairness Act proposal (policy page)",
+      "url": "https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en",
+      "publisher": "European Commission",
+      "author": null,
+      "published": "2026-11-11",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-dma-google-ai-interop",
+      "title": "Commission provides guidance to Google for AI interoperability on Android and sharing of Google Search data under the DMA",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-provides-guidance-google-ai-interoperability-android-and-sharing-google-search-data-under-2026-07-16_en",
+      "publisher": "European Commission",
+      "author": null,
+      "published": "2026-07-16",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-dma-google-fine",
+      "title": "Commission fines Google €890 million for breaches of the Digital Markets Act",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en",
+      "publisher": "European Commission",
+      "author": null,
+      "published": "2026-07-23",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ec-dsa-page",
+      "title": "The Digital Services Act (policy page)",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/digital-services-act",
+      "publisher": "European Commission",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-eurlex-dsa",
+      "title": "Regulation (EU) 2022/2065 (Digital Services Act), official text",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng",
+      "publisher": "Publications Office of the EU (EUR-Lex)",
+      "author": null,
+      "published": "2022-10-19",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": false
+    },
+    {
+      "id": "src-regulation-ftc-ai-comply",
+      "title": "FTC Announces Crackdown on Deceptive AI Claims and Schemes (Operation AI Comply)",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes",
+      "publisher": "US Federal Trade Commission",
+      "author": null,
+      "published": "2024-09-25",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ftc-companion-6b",
+      "title": "FTC Launches Inquiry into AI Chatbots Acting as Companions",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+      "publisher": "US Federal Trade Commission",
+      "author": null,
+      "published": "2025-09-11",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ecfr-16cfr464",
+      "title": "16 CFR Part 464: Rule on Unfair or Deceptive Fees (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-464",
+      "publisher": "US Office of the Federal Register (eCFR)",
+      "author": null,
+      "published": "2025-05-12",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-ecfr-16cfr465",
+      "title": "16 CFR Part 465: Use of Consumer Reviews and Testimonials (eCFR)",
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465",
+      "publisher": "US Office of the Federal Register (eCFR)",
+      "author": null,
+      "published": "2024-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cfpb-1033-final",
+      "title": "Required Rulemaking on Personal Financial Data Rights (final rule)",
+      "url": "https://www.federalregister.gov/documents/2024/11/18/2024-25079/required-rulemaking-on-personal-financial-data-rights",
+      "publisher": "Consumer Financial Protection Bureau (Federal Register)",
+      "author": null,
+      "published": "2024-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cfpb-1033-reconsideration",
+      "title": "Personal Financial Data Rights Reconsideration (advance notice of proposed rulemaking)",
+      "url": "https://www.federalregister.gov/documents/2025/08/22/2025-16139/personal-financial-data-rights-reconsideration",
+      "publisher": "Consumer Financial Protection Bureau (Federal Register)",
+      "author": null,
+      "published": "2025-08-22",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-cfpb-agenda-2026",
+      "title": "CFPB Regulatory Agenda (2026 Unified Agenda)",
+      "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16613/regulatory-agenda",
+      "publisher": "Consumer Financial Protection Bureau (Federal Register)",
+      "author": null,
+      "published": "2026-08-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-perplexity-amazon",
+      "title": "Bullying is not innovation",
+      "url": "https://www.perplexity.ai/hub/blog/bullying-is-not-innovation",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "2025-11-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-regulation-techtimes-muse",
+      "title": "FCA AI agent warning: payments, credit broking or advice may need authorization as Meta Muse hits UK",
+      "url": "https://www.techtimes.com/articles/331473/20261125/fca-ai-agent-warning-payments-credit-broking-advice-may-need-authorization-meta-muse-hits-uk.htm",
+      "publisher": "Tech Times",
+      "author": null,
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-regulation-001",
+      "statement": "The CMA published a research paper, 'Agentic AI and consumers', and business guidance, 'Using AI agents: complying with consumer law', on 9 March 2026, and updated both on 30 October 2026 to link the DRCF joint statement.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-agentic-research",
+        "src-regulation-cma-agent-guidance"
+      ],
+      "notes": "Dates from the GOV.UK content records (first published 2026-03-09T13:12, change note 2026-10-30). Status: non-statutory guidance and research, not law.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-002",
+      "statement": "The CMA guidance says a business is responsible for what an AI agent does in the same way it is responsible for an employee, even where a third party designed or supplied the agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-agent-guidance"
+      ],
+      "notes": "The guidance is written for businesses that deploy agents to deal with their own customers (customer service, refunds, marketing); it does not address consumers' own agents buying from businesses.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-003",
+      "statement": "The CMA guidance tells businesses to label AI agents where customers might think they are dealing with a person, to test and monitor agents, and warns that breaches can lead to fines of up to 10% of worldwide turnover.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-agent-guidance"
+      ],
+      "notes": "Guidance, not statute; the 10% cap derives from the DMCC Act 2024 direct enforcement regime.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-004",
+      "statement": "The CMA research paper identifies a risk that a consumer's agent is not a 'faithful servant', for example steering users towards more profitable but less suitable products through hyper-personalised dark patterns.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-agentic-research"
+      ],
+      "notes": "Risk analysis, not a finding of actual harm.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-005",
+      "statement": "The CMA research paper warns that agents operating within closed ecosystems may lock in consumers' data, preferences and agent 'memory', and says open technical standards and shared protocols can keep markets contestable.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-agentic-research"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-006",
+      "statement": "The CMA research paper describes most current agentic implementations as relatively bounded and cautious, particularly in consumer-facing contexts.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-agentic-research"
+      ],
+      "notes": "Evidence that consumer-agent adoption was still early in March 2026; weighs against urgency claims in the working-paper title.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-007",
+      "statement": "The CMA states that it does not believe heavy-handed, sweeping regulation of AI is right for the UK and relies on existing consumer and competition law applying to agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-agentic-research",
+        "src-regulation-cma-agent-guidance",
+        "src-regulation-cma-fm-update"
+      ],
+      "notes": "Policy stance of the regulator as at March 2026. The CMA builds on its AI foundation models principles (2023-24) and names smart data, digital identity and interoperability as enablers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-008",
+      "statement": "In a speech on 17 November 2026 the CMA chief executive said the CMA anticipates the first wave of agentic services rolling out to UK consumers and is closely scrutinising that rollout.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-cardell-speech-2026-11"
+      ],
+      "notes": "Speech (speaker's notes may differ from delivery); not guidance or law.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-009",
+      "statement": "The CMA opened its first consumer enforcement cases under its DMCC Act 2024 direct powers on 18 November 2025, targeting drip pricing, misleading time-limited offers and default opt-ins, after reviewing more than 400 businesses, and sent advisory letters to 100 businesses.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-pricing-drive"
+      ],
+      "notes": "The CMA case pages give 17 November 2025 as the opening date; the press release announcing the eight investigations is dated 18 November 2025.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-010",
+      "statement": "The CMA fined Automobile Association Developments Ltd (trading as AA Driving School and BSM) £4.2 million on 15 April 2026 in a case, opened on 17 November 2025, about how mandatory booking fees were presented, with refunds of booking fees as part of a settlement.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-aa-case",
+        "src-regulation-cma-pricing-drive"
+      ],
+      "notes": "Settlement with a 40% penalty reduction reflecting the company’s admissions. The fine concerns the driving-school business, not the AA’s breakdown services.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-011",
+      "statement": "On 14 October 2026 the CMA announced fines of £4.8 million (Wayfair), £1.2 million (Appliances Direct) and £45,000 (Gold's Gym), and said it had imposed more than £12 million in fines and secured nearly £2.4 million in refunds in 18 months under its new powers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-fines-2026-10"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-012",
+      "statement": "The CMA provisionally found on 19 November 2026 that viagogo added mandatory fees later in checkout (drip pricing), and on 2 November 2026 wrote an open letter telling online retailers to include mandatory delivery fees in the total price.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cma-viagogo-provisional",
+        "src-regulation-cma-delivery-fees-letter"
+      ],
+      "notes": "The viagogo finding is provisional; no infringement has been decided. Verifier (2026-11-30): downgraded from verified-multiple; each half rests on one CMA source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-013",
+      "statement": "Schedule 20 to the DMCC Act 2024 makes it a banned practice to submit or commission fake consumer reviews, or to publish consumer reviews in a misleading way, and the CMA says these rules took effect in April 2025.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-regulation-dmcc-sch20",
+        "src-regulation-cma-fake-reviews-guidance",
+        "src-regulation-cma-ucp-guidance"
+      ],
+      "notes": "Law (statute) plus CMA guidance.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-014",
+      "statement": "Rules requiring the total price to be shown up front, as now enforced by the CMA, would in principle make prices more comparable by software agents, but no UK regulator has framed drip-pricing enforcement as an agent-readiness measure.",
+      "classification": "hypothesis",
+      "status": "unverified",
+      "sources": [
+        "src-regulation-cma-pricing-drive",
+        "src-regulation-cma-delivery-fees-letter"
+      ],
+      "notes": "Researcher inference linking two bodies of evidence; not stated by any source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-015",
+      "statement": "On 30 October 2026 the CMA, FCA, ICO and Ofcom stated jointly that existing competition, consumer, data protection, online safety, financial services, payments and cyber security requirements apply to personal AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-joint-statement"
+      ],
+      "notes": "Joint statement: not new law or guidance. It also says an agent's autonomy does not diminish the deploying organisation's responsibility.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-016",
+      "statement": "The DRCF joint statement asks firms developing or deploying personal agents to consider how authority to act is given, how personal data is used, how commercial interests behind recommendations are disclosed, who is accountable and how redress works.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-joint-statement"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-017",
+      "statement": "In a letter to the Chancellor and ministers dated 16 November 2026, the four DRCF chief executives said they were aware of forthcoming UK launches of personal agentic products and that firms' engagement had not been consistently early or open.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-letter-ministers-pdf",
+        "src-regulation-drcf-letter-ministers"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-018",
+      "statement": "The DRCF letter says businesses considering commercial relationships with AI agent providers, including financial services and telecoms firms, should engage regulators early because their own obligations continue to apply when customers use personal AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-letter-ministers-pdf",
+        "src-regulation-drcf-letter-ministers"
+      ],
+      "notes": "Relevant to businesses that would 'open up' to agents: opening does not shift their own regulatory duties onto the agent provider.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-019",
+      "statement": "The DRCF letter says personal AI agents must operate in ways that do not compromise the operational resilience of the wider systems with which they interact.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-letter-ministers-pdf",
+        "src-regulation-drcf-letter-ministers"
+      ],
+      "notes": "Gives regulatory weight to the interests of the businesses and systems agents connect to, not only the agent's user.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-020",
+      "statement": "The DRCF foresight paper of 31 March 2026 says it is not an indication of current or future policy and describes current agent deployments as mostly requiring close supervision and handling a limited number of steps.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-foresight"
+      ],
+      "notes": "Informed by the DRCF Thematic Innovation Hub's autumn 2025 public call for views.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-021",
+      "statement": "Respondents to the DRCF call for views supported 'Know Your Agent' systems and protocols to verify an agent's identity, intent and permissions in commercial settings.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-foresight"
+      ],
+      "notes": "Respondents' views as summarised by the DRCF, not a DRCF position.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-022",
+      "statement": "The DRCF foresight paper suggests that an agent which searches multiple retail websites to compare prices could, depending on the facts, be treated as including a search engine regulated under the Online Safety Act 2023.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-drcf-foresight"
+      ],
+      "notes": "Tentative cross-regulatory analysis in a discussion paper; no Ofcom decision found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-023",
+      "statement": "The FCA's 'Our approach to Agentic AI' page (first published 24 November 2026) says regulated firms that develop, deploy or rely on third-party agentic AI remain responsible for compliance, and senior managers are responsible for AI models in their areas.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-fca-agentic-approach"
+      ],
+      "notes": "Regulator statement of expectations under existing rules (Consumer Duty, SM&CR); not new rules.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-024",
+      "statement": "The FCA tells regulated firms to consider how they will respond when customers use AI agents to interact with them, including how they establish they are dealing with an agent, what consents exist and what the agent may do.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-fca-agentic-approach"
+      ],
+      "notes": "Most direct UK regulatory acknowledgement that businesses will receive customer-side agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-025",
+      "statement": "The FCA says firms should consider any liabilities from accepting agent instructions and whether it is appropriate to accept payments instructed by an AI agent or from a wallet an agent controls.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-fca-agentic-approach"
+      ],
+      "notes": "Frames acceptance of agent-initiated payments as a risk decision for the firm, which may legitimately decline; evidence against any expectation that firms must open up.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-026",
+      "statement": "The FCA warns technology providers and social media platforms launching agentic products in the UK that agent activity such as payment services, financial promotions, credit broking or advice may require FCA authorisation regardless of how the business describes itself.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-fca-agentic-approach",
+        "src-regulation-techtimes-muse"
+      ],
+      "notes": "The FCA also announced a dedicated Agentic Policy Sprint (announced, not yet run). News coverage linked the warning to the UK launch of a large platform's personal agent; the FCA page names no firm. Verifier (2026-11-30): downgraded from verified-multiple; the news article restates the FCA page and is not independent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-027",
+      "statement": "The FCA's second AI Live Testing cohort, announced 21 April 2026, includes eight firms testing use cases including agentic payments, with testing ending in 2026 and an evaluation report due in Q1 2027.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-fca-ailt-cohort2"
+      ],
+      "notes": "Live testing with regulator support is a pilot, not public-production approval.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-028",
+      "statement": "GoCardless says it took the UK's first live agentic account-to-account payment in September 2026, a conversational Direct Debit checkout for a charity run within the FCA's AI Live Testing programme, and extended it to one-off payments in October 2026.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-regulation-gocardless-ailt",
+        "src-regulation-gocardless-lessons",
+        "src-regulation-fca-ailt-cohort2"
+      ],
+      "notes": "FCA confirmed GoCardless in the cohort; the FCA also says it relies on existing frameworks rather than AI-specific rules. Pilot within a regulator programme; 'first' is the company's own claim.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-029",
+      "statement": "GoCardless says existing payment rules assume a person gives the payment instruction and that liability is unclear when an agent acts, and proposes a shared trust framework across regulators, banks, businesses and AI providers.",
+      "classification": "opinion",
+      "status": "company-claim",
+      "sources": [
+        "src-regulation-gocardless-lessons"
+      ],
+      "notes": "Also cites a YouGov survey it commissioned (44% said the AI provider should put payment mistakes right); survey not independently checked.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-030",
+      "statement": "HM Treasury's 'Modernising Payment Services Regulation' consultation (14 July to 6 October 2026) says the Payment Services Regulations 2017 were designed before AI and may not fully facilitate agentic payments, and asks whether authentication, consent and unauthorised-transaction liability provisions need updating.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-hmt-payments-consultation-doc",
+        "src-regulation-hmt-payments-consultation"
+      ],
+      "notes": "Consultation, not law. Question 15. No government response found as at 30 November 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-031",
+      "statement": "HM Treasury states the government has committed to begin revoking the Strong Customer Authentication regulations in the PSRs so that the FCA can make more outcomes-based authentication rules, and that the Payment Systems Regulator is being consolidated into the FCA through the Financial Services and Markets Bill 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-hmt-payments-consultation-doc",
+        "src-regulation-hmt-payments-consultation"
+      ],
+      "notes": "Announced policy direction as at July 2026; commencement status of the revocation not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-032",
+      "statement": "The independent Financial Services AI Adoption Plan (14 July 2026) reports firms' uncertainty about liability and consent in agentic payments and recommends a trust framework including 'Know Your Agent' identity and verification protocols; the government accepted the recommendations addressed to it.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-hmt-fs-ai-adoption-plan",
+        "src-regulation-hmt-fs-ai-adoption-parent"
+      ],
+      "notes": "Independent report by the government-appointed FS AI Champions; the acceptance of recommendations for government is stated on the publication page, not in the report. Recommendations, not law.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-033",
+      "statement": "Legal commentary notes that SCA requires the payer to see the amount and payee and often a human to be present, and suggests interim routes such as reusing tokenised credentials, authenticating at onboarding or the trusted-beneficiary exemption.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-pinsent-sca-agentic"
+      ],
+      "notes": "Secondary legal commentary; the article does not cite specific PSRs or SCA-RTS provisions.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-034",
+      "statement": "The ICO's Tech Futures report on agentic AI (8 January 2026) says organisations remain responsible for data protection compliance of agentic AI they develop, deploy or integrate, and lists novel risks including unclear controller/processor roles along the agent supply chain.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ico-tech-futures-agentic",
+        "src-regulation-ico-agentic-commerce-news"
+      ],
+      "notes": "Horizon-scanning report, not guidance. The ICO also predicted personal shopping agents could arrive within five years (scenario-based). Verifier (2026-11-30): downgraded from verified-multiple; both sources are ICO publications on the same report.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-035",
+      "statement": "The Data (Use and Access) Act 2025 received Royal Assent on 19 June 2025; the UK digital identity trust framework provisions commenced on 1 December 2025 and most Part 5 data protection changes on 5 February 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-duaa-commencement"
+      ],
+      "notes": "Law. The Act also contains powers for future smart data schemes.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-036",
+      "statement": "UK GDPR Article 22C, inserted by the Data (Use and Access) Act 2025 and fully in force from 5 February 2026, requires safeguards including information, representations, human intervention and the ability to contest significant decisions based solely on automated processing.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ukgdpr-art22c"
+      ],
+      "notes": "Law. Applies to controllers whose agents take significant decisions about people.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-037",
+      "statement": "Under the Computer Misuse Act 1990 it is an offence to cause a computer to perform any function with intent to secure access to a program or data knowing that access is unauthorised, and access is unauthorised if the person is neither entitled to control it nor has consent from someone who is.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cmisuse-s1",
+        "src-regulation-cmisuse-s17"
+      ],
+      "notes": "Law. No source found that settles whether an agent breaching a site's terms of use or robots.txt is 'unauthorised' access; this remains an open legal question. Verifier (2026-11-30): downgraded from verified-multiple; two sections of the same Act support different parts of the statement.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-038",
+      "statement": "The Consumer Contracts Regulations 2013 require that, for electronic orders, the consumer explicitly acknowledges an obligation to pay (for example via an 'order with obligation to pay' button), failing which the consumer is not bound.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ccr2013-reg14",
+        "src-regulation-ccr2013-reg29"
+      ],
+      "notes": "Regulation 29 separately gives a cancellation right for distance contracts. Law drafted for human-facing interfaces; how it applies to orders placed by a consumer's agent is untested in any source found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-039",
+      "statement": "The Consumer Rights Act 2015 implies a term that traders perform services with reasonable care and skill and makes unfair consumer contract terms not binding on the consumer.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cra2015-s49",
+        "src-regulation-cra2015-s62"
+      ],
+      "notes": "Law; relevant to agent services offered to consumers and to terms restricting agent use. Verifier (2026-11-30): downgraded from verified-multiple; two sections of the same Act support different parts of the statement.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-040",
+      "statement": "The Law Commission’s July 2025 discussion paper notes that AI systems have no separate legal personality and that highly autonomous agents (for example, ones that negotiate and book with minimal human input, or competing agents that collude on price) could create ‘liability gaps’; it makes no reform proposals.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-lawcom-ai-paper-pdf",
+        "src-regulation-lawcom-ai-paper"
+      ],
+      "notes": "Discussion paper, not a consultation or proposal.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-041",
+      "statement": "The Law Commission launched a consultation on 8 October 2026 proposing to bring software, AI systems and online marketplaces within product liability law.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-lawcom-product-liability"
+      ],
+      "notes": "Consultation proposals for reform of Part 1 of the Consumer Protection Act 1987; not law.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-042",
+      "statement": "The Law Commission advised in November 2021 that the law of England and Wales can accommodate smart legal contracts without statutory reform.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-lawcom-smart-contracts"
+      ],
+      "notes": "Suggests general contract law may also accommodate agent-formed contracts, though agents were not the subject of that advice.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-043",
+      "statement": "A Bank of England FPC member said in November 2026 that a Bank/FCA survey found 80% of respondent firms used some form of agentic AI but only 2% of those agents had broad autonomy.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-boe-hall-speech",
+        "src-regulation-boe-fsif-ai"
+      ],
+      "notes": "Speech citing survey results; the FPC had said in April 2025 that agentic systems were not widespread. The underlying Bank/FCA survey was not separately retrieved. Respondents are financial firms, not consumers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-044",
+      "statement": "The EU AI Act entered into force on 1 August 2024 and became generally applicable on 2 August 2026, with prohibitions from February 2025, general-purpose AI model obligations from August 2025, and high-risk rules delayed by the AI Omnibus to 2 December 2027 (Annex III) and 2 August 2028 (Annex I).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ec-ai-act-page"
+      ],
+      "notes": "Law. Transparency rules (e.g. disclosing chatbots) apply from August 2026. The AI Omnibus entered into force on 27 July 2026 per the Commission page. Consumer shopping agents are not, as such, a listed high-risk use case.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-045",
+      "statement": "The European Parliament and Council reached political agreement on the PSD3 directive and Payment Services Regulation on 27 November 2025; the Parliament's press release does not mention AI agents and formal adoption was still required.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-regulation-ep-psd3-deal",
+        "src-regulation-ec-payment-services-page"
+      ],
+      "notes": "The Commission's timeline lists no later adoption step as at 30 November 2026; formal adoption status not otherwise verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-046",
+      "statement": "The PSD3/PSR deal makes payment providers liable for losses where they fail to implement fraud prevention, requires platforms to reimburse providers where they failed to remove notified fraudulent content, and requires spending limits and blocking tools.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ep-psd3-deal"
+      ],
+      "notes": "Provisional agreement, not yet in force.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-047",
+      "statement": "The European Commission's Digital Fairness Act proposal of 11 November 2026 would require traders that supply consumers with automated contracting systems to let consumers set parameters and choose, on first use, whether to confirm all, some or no contracts before being bound.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-eu-dfa-proposal",
+        "src-regulation-eu-dfa-page"
+      ],
+      "notes": "Proposal (Article 26), not law; would apply 12 months after entry into force if adopted. Excludes financial services.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-048",
+      "statement": "The Digital Fairness Act proposal would require consumer-side automated systems to disclose payments received for proposing a contract and conflicts of interest, and then require the consumer to confirm that contract.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-eu-dfa-proposal"
+      ],
+      "notes": "Proposal, Article 26(4)(b).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-049",
+      "statement": "The Digital Fairness Act proposal would prohibit traders from designing their online interfaces so that consumers must use automated systems to access or conclude transactions.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-eu-dfa-proposal"
+      ],
+      "notes": "Proposal, Article 26(9). Protects consumers who do not use agents; it does not oblige traders to accept agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-050",
+      "statement": "The Digital Fairness Act proposal would let a trader give pre-contractual information only in a commonly used machine-readable format where a contract is concluded solely through automated systems on both sides.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-eu-dfa-proposal"
+      ],
+      "notes": "Proposal, Article 27. Would create a legal basis for agent-to-agent commerce with machine-readable disclosures.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-051",
+      "statement": "The Digital Fairness Act proposal provides that traders and providers of automated systems may identify and authenticate themselves, and establish on whose behalf a system acts, using European Business Wallets or EU Digital Identity Wallets.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-eu-dfa-proposal"
+      ],
+      "notes": "Proposal, Article 26(5)-(6); permissive ('may'), not mandatory.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-052",
+      "statement": "On 16 July 2026 the Commission adopted DMA specification measures requiring Google to give competing AI assistants equal access to Android features so users can delegate in-app tasks such as booking a taxi.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-dma-google-ai-interop"
+      ],
+      "notes": "Binding decision under the DMA (law) applying to a designated gatekeeper; also requires search data sharing with eligible AI chatbots offering search.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-053",
+      "statement": "On 23 July 2026 the Commission fined Google €890 million under the DMA, including €460 million for self-preferencing its own shopping, hotel and other services in Google Search.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-dma-google-fine"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-054",
+      "statement": "The Digital Services Act bans dark patterns on online platforms and requires marketplaces to verify and display sellers' contact details.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ec-dsa-page",
+        "src-regulation-eurlex-dsa"
+      ],
+      "notes": "Summarised from the Commission policy page; the official EUR-Lex text could not be retrieved (bot challenge) so article numbers were not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-055",
+      "statement": "The FTC's Operation AI Comply (25 September 2024) brought five actions over deceptive AI claims or tools, including one against an AI tool that generated consumer reviews, and the then FTC chair said there is no AI exemption from existing law.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ftc-ai-comply",
+        "src-regulation-ftc-companion-6b"
+      ],
+      "notes": "Enforcement under existing FTC Act powers. The FTC's September 2025 AI 6(b) study concerned companion chatbots, not shopping agents; no FTC publication specifically on consumer shopping agents was found, and ftc.gov blocks automated fetching, so coverage may be incomplete.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-056",
+      "statement": "The FTC's rule banning fake consumer reviews and testimonials (16 CFR Part 465) took effect on 21 October 2024.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ecfr-16cfr465"
+      ],
+      "notes": "Law (trade regulation rule).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-057",
+      "statement": "The FTC's rule on unfair or deceptive fees (16 CFR Part 464), effective 12 May 2025, requires the total price to be disclosed but covers only live-event tickets and short-term lodging.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-ecfr-16cfr464"
+      ],
+      "notes": "Law; narrower than the UK's economy-wide drip-pricing rules.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-058",
+      "statement": "The CFPB's November 2024 personal financial data rights rule requires providers to make consumer data available to consumers and authorised third parties, but in August 2025 the CFPB opened a reconsideration that includes who can act as a consumer's 'representative', and its 2026 agenda still lists that reconsideration.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-regulation-cfpb-1033-final",
+        "src-regulation-cfpb-1033-reconsideration",
+        "src-regulation-cfpb-agenda-2026"
+      ],
+      "notes": "US open-banking access rights for third parties acting for consumers remain unsettled. Verifier (2026-11-30): downgraded from verified-multiple; each of the three Federal Register documents supports a different part.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-059",
+      "statement": "Perplexity says Amazon issued a legal threat in November 2025 demanding that Perplexity stop users of its Comet browser assistant from shopping on Amazon.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-regulation-perplexity-amazon"
+      ],
+      "notes": "One party's account; Amazon's filings and the later status of any litigation were not retrieved. Evidence that a major retailer sought to restrict third-party shopping agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-regulation-060",
+      "statement": "In the UK, EU and US documents reviewed, no law, proposal or regulator statement obliges businesses to make their websites or services accessible to consumers' AI agents; the closest provisions concern gatekeeper interoperability (DMA) and optional machine-readable disclosure (EU DFA proposal).",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-regulation-eu-dfa-proposal",
+        "src-regulation-dma-google-ai-interop",
+        "src-regulation-fca-agentic-approach",
+        "src-regulation-cma-agent-guidance",
+        "src-regulation-drcf-joint-statement"
+      ],
+      "notes": "Researcher synthesis: an absence finding across the reviewed corpus, which no cited source states directly; ‘not found’ is not proof that no such duty exists. Verifier (2026-11-30): changed from verified-multiple to unverified for that reason. Directly relevant to testing the working-paper title.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

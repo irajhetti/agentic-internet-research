@@ -1,0 +1,1655 @@
+{
+  "topic": "community",
+  "title": "Community discussions and real experiences of personal AI agents on the web",
+  "as_of": "2026-11-30",
+  "description": "Hacker News threads, GitHub issues, hands-on journalist tests, merchant reports and the Cloudflare-Perplexity and Amazon-Perplexity disputes. Community items are anecdotes unless a primary record confirms them. Reddit was not directly readable (HTTP 403).",
+  "sources": [
+    {
+      "id": "src-community-cf-perplexity-stealth",
+      "title": "Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives",
+      "url": "https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/",
+      "publisher": "Cloudflare",
+      "author": "Reid Tatoris (listed author)",
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Cloudflare is an interested party (sells bot management and pay-per-crawl)."
+    },
+    {
+      "id": "src-community-pplx-agents-or-bots",
+      "title": "Agents or bots? Making sense of AI on the open web",
+      "url": "https://www.perplexity.ai/hub/blog/agents-or-bots-making-sense-of-ai-on-the-open-web",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-pplx-bullying",
+      "title": "Bullying is not innovation",
+      "url": "https://www.perplexity.ai/hub/blog/bullying-is-not-innovation",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "2025-11-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-amazon-comet-statement",
+      "title": "Amazon statement on Perplexity Comet",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-perplexity-comet-statement",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2025-11-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Links a cease-and-desist letter dated 31 October 2025."
+    },
+    {
+      "id": "src-community-ca9-amazon-v-perplexity",
+      "title": "Amazon.com Services, LLC v. Perplexity AI, Inc., No. 26-1444 (9th Cir. opinion)",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/04/26-1444.pdf",
+      "publisher": "US Court of Appeals for the Ninth Circuit",
+      "author": "Judge Milan D. Smith, Jr. (opinion)",
+      "published": "2026-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true,
+      "notes": "PDF fetched from the court CDN; the Justia mirror returned HTTP 403 to WebFetch."
+    },
+    {
+      "id": "src-community-cnbc-injunction",
+      "title": "Amazon wins court order to block Perplexity's AI shopping agent",
+      "url": "https://www.cnbc.com/2026/03/10/amazon-wins-court-order-to-block-perplexitys-ai-shopping-agent.html",
+      "publisher": "CNBC",
+      "author": null,
+      "published": "2026-03-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-guardian-amazon-suit",
+      "title": "Amazon sues AI startup over browser's automated shopping and buying feature",
+      "url": "https://www.theguardian.com/technology/2025/nov/05/amazon-perplexity-ai-lawsuit",
+      "publisher": "The Guardian",
+      "author": null,
+      "published": "2025-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "WebFetch refused the domain; retrieved with curl."
+    },
+    {
+      "id": "src-community-techrepublic-muse",
+      "title": "Amazon Blocks Meta's Muse AI Agent From Shopping on Amazon.com Over Bot Access",
+      "url": "https://www.techrepublic.com/article/news-amazon-blocks-meta-muse/",
+      "publisher": "TechRepublic",
+      "author": null,
+      "published": "2026-09-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-sej-muse-robots",
+      "title": "Amazon blocked Meta's Muse and robots.txt had nothing to say",
+      "url": "https://www.searchenginejournal.com/amazon-blocked-metas-muse-and-robots-txt-had-nothing-to-say/590494/",
+      "publisher": "Search Engine Journal",
+      "author": "Slobodan Manic",
+      "published": "2026-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Opinion/analysis by a consultant; republished from No Hacks."
+    },
+    {
+      "id": "src-community-techtimes-muse-buyforme",
+      "title": "Amazon Blocks Meta Muse Using Standards It Ignores for Its Own Shopping Agent",
+      "url": "https://www.techtimes.com/articles/327940/20260923/amazon-blocks-meta-muse-using-standards-it-ignores-its-own-shopping-agent.htm",
+      "publisher": "Tech Times",
+      "author": null,
+      "published": "2026-09-23",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-forbes-muse",
+      "title": "Amazon blocks Meta's new Muse AI agent from shopping on amazon.com",
+      "url": "https://www.forbes.com/sites/jonmarkman/2026/09/21/amazon-blocks-metas-new-muse-ai-agent-from-shopping-on-amazoncom/",
+      "publisher": "Forbes",
+      "author": "Jon Markman",
+      "published": "2026-09-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": false,
+      "notes": "HTTP 403 to WebFetch; not read. Listed because it was the Hacker News link (item 49789982)."
+    },
+    {
+      "id": "src-community-shattered-limit-open",
+      "title": "AI Shopping Agents: 4 Sites Limit Them, 2 Open the Door",
+      "url": "https://shattered.io/ai-shopping-agents-amazon-ebay-united-kohls-limit-walmart-sephora-open-nov-28/",
+      "publisher": "shattered.io",
+      "author": null,
+      "published": "2026-11-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Low-reliability aggregator; summarises CNBC reporting that was not itself fetched."
+    },
+    {
+      "id": "src-community-journalarta-muse-walmart",
+      "title": "Meta Muse Adds Walmart Shopping as Amazon Blocks Purchases",
+      "url": "https://journalarta.com/en/2026/11/30/meta-muse-walmart-shopping-amazon-block/",
+      "publisher": "JournalArta",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Low-reliability outlet; claims not confirmed against Meta or Walmart primary sources."
+    },
+    {
+      "id": "src-community-modernretail-buyforme",
+      "title": "Brands are upset that Buy for Me is featuring their products on Amazon without permission",
+      "url": "https://www.modernretail.co/technology/brands-are-upset-that-buy-for-me-is-featuring-their-products-on-amazon-without-permission/",
+      "publisher": "Modern Retail",
+      "author": null,
+      "published": "2026-01-06",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-modernretail-amazon-bots",
+      "title": "Amazon expands its fight to keep AI bots off its e-commerce site",
+      "url": "https://www.modernretail.co/technology/amazon-expands-its-fight-to-keep-ai-bots-off-its-e-commerce-site/",
+      "publisher": "Modern Retail",
+      "author": null,
+      "published": "2025-08-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-digiday-amazon-openai",
+      "title": "Amazon quietly blocks more of OpenAI's ChatGPT web crawlers from accessing its site",
+      "url": "https://digiday.com/media-buying/amazon-quietly-blocks-more-of-openais-chatgpt-web-crawlers-from-accessing-its-site/",
+      "publisher": "Digiday",
+      "author": null,
+      "published": "2025-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-var-ebay-agreement",
+      "title": "eBay bans AI agents, updates arbitration in user agreement (Feb 2026)",
+      "url": "https://www.valueaddedresource.net/ebay-bans-ai-agents-updates-arbitration-user-agreement-feb-2026/",
+      "publisher": "Value Added Resource",
+      "author": null,
+      "published": "2026-01-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-ebay-user-agreement",
+      "title": "eBay User Agreement",
+      "url": "https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259",
+      "publisher": "eBay",
+      "author": null,
+      "published": "2026-06-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "'published' is the stated effective date for existing users of the current version; first 100,000 characters read."
+    },
+    {
+      "id": "src-community-ebay-robots",
+      "title": "eBay robots.txt (ebay.com)",
+      "url": "https://www.ebay.com/robots.txt",
+      "publisher": "eBay",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Fetched 2026-11-30 with an honest research User-Agent; only AI-agent rules summarised."
+    },
+    {
+      "id": "src-community-ebay-uk-robots",
+      "title": "eBay robots.txt (ebay.co.uk)",
+      "url": "https://www.ebay.co.uk/robots.txt",
+      "publisher": "eBay",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-amazon-robots",
+      "title": "Amazon robots.txt (amazon.com)",
+      "url": "https://www.amazon.com/robots.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Fetched 2026-11-30; 101 user-agent groups, 100 with Disallow: / (own parse)."
+    },
+    {
+      "id": "src-community-amazon-uk-robots",
+      "title": "Amazon robots.txt (amazon.co.uk)",
+      "url": "https://www.amazon.co.uk/robots.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-walmart-robots",
+      "title": "Walmart robots.txt",
+      "url": "https://www.walmart.com/robots.txt",
+      "publisher": "Walmart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-etsy-robots",
+      "title": "Etsy robots.txt",
+      "url": "https://www.etsy.com/robots.txt",
+      "publisher": "Etsy",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-vinted-robots",
+      "title": "Vinted UK robots.txt",
+      "url": "https://www.vinted.co.uk/robots.txt",
+      "publisher": "Vinted",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-amazon-cou",
+      "title": "Amazon Conditions of Use",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=508088",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false,
+      "notes": "Returned HTTP 503 to WebFetch and HTTP 403 to curl with a declared research User-Agent on 2026-11-30; not read, not bypassed."
+    },
+    {
+      "id": "src-community-reddit-blocked",
+      "title": "Reddit search endpoint (access test)",
+      "url": "https://www.reddit.com/search.json?q=chatgpt%20agent%20groceries",
+      "publisher": "Reddit",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": false,
+      "notes": "Returned HTTP 403 to a declared research User-Agent on 2026-11-30. No Reddit thread could be read first-hand in this session; Reddit content appears only via secondary reports."
+    },
+    {
+      "id": "src-community-ars-chatgpt-turnstile",
+      "title": "OpenAI's ChatGPT Agent casually clicks through \"I am not a robot\" verification test",
+      "url": "https://arstechnica.com/information-technology/2025/07/openais-chatgpt-agent-casually-clicks-through-i-am-not-a-robot-verification-test/",
+      "publisher": "Ars Technica",
+      "author": null,
+      "published": "2025-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "WebFetch refused the domain; retrieved with curl."
+    },
+    {
+      "id": "src-community-register-splx-captcha",
+      "title": "ChatGPT joins human league, now solves CAPTCHAs for the right prompt",
+      "url": "https://www.theregister.com/2025/09/19/how_to_trick_chatgpt_agents/",
+      "publisher": "The Register",
+      "author": null,
+      "published": "2025-09-19",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-poh-recaptcha-bench",
+      "title": "Benchmarking leading AI agents against Google reCAPTCHA v2",
+      "url": "https://research.poh.org/captcha-benchmarking/",
+      "publisher": "Proof of Human (formerly Roundtable)",
+      "author": "Hardy, Agrawal, Rmus",
+      "published": "2025-10-30",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Page undated; month taken from its Hacker News submission (item 45877698, 2025-11-10). Publisher sells human verification."
+    },
+    {
+      "id": "src-community-poh-captchas-detect",
+      "title": "CAPTCHAs can still detect AI agents",
+      "url": "https://research.poh.org/captchas-detect-ai/",
+      "publisher": "Proof of Human",
+      "author": null,
+      "published": "2026-05-28",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Page undated; month from Hacker News submission 48324910 (2026-05-29). Linked preprint arXiv 2605.06524 not fetched. Commercial interest."
+    },
+    {
+      "id": "src-community-bu-blocked-82",
+      "title": "Browser Agent Blocked? How to Tell Which Wall You Hit and Get Past It",
+      "url": "https://browser-use.com/posts/browser-agent-blocked",
+      "publisher": "Browser Use",
+      "author": null,
+      "published": "2026-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Vendor of stealth browsers and CAPTCHA solving; self-interested."
+    },
+    {
+      "id": "src-community-bu-bot-detection",
+      "title": "Browser agent bot detection is about to change",
+      "url": "https://browser-use.com/posts/bot-detection",
+      "publisher": "Browser Use",
+      "author": null,
+      "published": "2026-02-02",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Vendor marketing content."
+    },
+    {
+      "id": "src-community-bu-gh-1582",
+      "title": "Some websites not able to get past Cloudflare after Patchright update (browser-use issue #1582)",
+      "url": "https://github.com/browser-use/browser-use/issues/1582",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-05-05",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "id": "src-community-bu-gh-2511",
+      "title": "Bug: set stealth=True but still blocked by Cloudflare's security (browser-use issue #2511)",
+      "url": "https://github.com/browser-use/browser-use/issues/2511",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-07-21",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "id": "src-community-bu-gh-1602",
+      "title": "Captcha&Bot detection issue (browser-use issue #1602)",
+      "url": "https://github.com/browser-use/browser-use/issues/1602",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-05-07",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "id": "src-community-bu-gh-6508",
+      "title": "Browser(web_bot_auth=...): sign navigations with Web Bot Auth (RFC 9421) (browser-use PR #6508)",
+      "url": "https://github.com/browser-use/browser-use/pull/6508",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2026-11-22",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Open, unmerged pull request from a fork at access date."
+    },
+    {
+      "id": "src-community-cf-web-bot-auth-docs",
+      "title": "Web Bot Auth (Cloudflare bot verification docs)",
+      "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2026-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "'published' is the page's dateModified."
+    },
+    {
+      "id": "src-community-positiveblue-gatekeepers",
+      "title": "The web does not need gatekeepers: Cloudflare's new \"signed agents\" pitch",
+      "url": "https://positiveblue.substack.com/p/the-web-does-not-need-gatekeepers",
+      "publisher": "Substack (Positiveblue)",
+      "author": null,
+      "published": "2025-08-29",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Opinion; author affiliation not stated. HN item 45066258 (454 points)."
+    },
+    {
+      "id": "src-community-brave-comet-injection",
+      "title": "Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet",
+      "url": "https://brave.com/blog/comet-prompt-injection/",
+      "publisher": "Brave",
+      "author": null,
+      "published": "2025-08-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Brave competes with Comet in browsers."
+    },
+    {
+      "id": "src-community-androidauthority-agent",
+      "title": "Welcome to dystopia: I helped ChatGPT pass a CAPTCHA and doomscroll my Facebook",
+      "url": "https://www.androidauthority.com/chatgpt-agent-review-3583538/",
+      "publisher": "Android Authority",
+      "author": "Calvin Wankhede",
+      "published": "2025-08-07",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-understandingai-agent",
+      "title": "ChatGPT Agent: a big improvement but still not very useful",
+      "url": "https://www.understandingai.org/p/chatgpt-agent-a-big-improvement-but",
+      "publisher": "Understanding AI",
+      "author": "Timothy Lee",
+      "published": "2025-07-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-techradar-amazon-agent",
+      "title": "I tried to get ChatGPT Agent (and Gemini) to shop on Amazon for me, but it failed - here's why",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-tried-to-get-chatgpt-agent-and-gemini-to-shop-on-amazon-for-me-but-it-failed-heres-why",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2025-08-01",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "WebFetch returned only navigation; body retrieved with curl."
+    },
+    {
+      "id": "src-community-grocer-agent",
+      "title": "OpenAI launches ChatGPT Agent that can complete online grocery shops",
+      "url": "https://www.thegrocer.co.uk/news/openai-launches-chatgpt-agent-that-can-complete-online-grocery-shops/707355.article",
+      "publisher": "The Grocer",
+      "author": "George Nott",
+      "published": "2025-07-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-community-anildash-atlas",
+      "title": "ChatGPT's Atlas: The Browser That's Anti-Web",
+      "url": "https://www.anildash.com/2025/10/22/atlas-anti-web-browser/",
+      "publisher": "anildash.com",
+      "author": "Anil Dash",
+      "published": "2025-10-22",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Opinion with first-hand test; HN item 45702397 (803 points)."
+    },
+    {
+      "id": "src-community-openai-instant-checkout",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-openai-instacart",
+      "title": "Instacart and OpenAI partner on AI shopping experiences",
+      "url": "https://openai.com/index/instacart-partnership/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-12-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-openai-dots",
+      "title": "Introducing dots",
+      "url": "https://openai.com/index/introducing-dots/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2026-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-community-verge-amazon-emails",
+      "title": "Why your Amazon order confirmation emails have become so unhelpful",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/977733/amazon-order-emails-google-gmail-ai-agents-data",
+      "publisher": "The Verge",
+      "author": "Mia Sato",
+      "published": "2026-08-11",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "WebFetch refused the domain; retrieved with curl."
+    },
+    {
+      "id": "src-community-hn-cf-thread",
+      "title": "HN discussion: Perplexity is using stealth, undeclared crawlers (1,315 points, 748 comments)",
+      "url": "https://news.ycombinator.com/item?id=44785636",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-44787286",
+      "title": "HN comment: lyric site server kept going down from LLM agent requests",
+      "url": "https://news.ycombinator.com/item?id=44787286",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-44786080",
+      "title": "HN comment: site owner wants control over all automated retrieval",
+      "url": "https://news.ycombinator.com/item?id=44786080",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-44787668",
+      "title": "HN comment: agents welcome if they behave and identify themselves",
+      "url": "https://news.ycombinator.com/item?id=44787668",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-44797124",
+      "title": "HN comment: site owner wants AI agents to learn and surface their site",
+      "url": "https://news.ycombinator.com/item?id=44797124",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-08-05",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-44596440",
+      "title": "HN comment: bought via Operator until Amazon blocked it",
+      "url": "https://news.ycombinator.com/item?id=44596440",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-07-17",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-44596363",
+      "title": "HN comment: Operator v1 could not reach sites blocking data-centre IPs",
+      "url": "https://news.ycombinator.com/item?id=44596363",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-07-17",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-42808994",
+      "title": "HN comment: Operator got confused and scrolled slowly on a simple task",
+      "url": "https://news.ycombinator.com/item?id=42808994",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-01-23",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-45420651",
+      "title": "HN comment: bought an Etsy item through ChatGPT; stored-card error, Google Pay worked",
+      "url": "https://news.ycombinator.com/item?id=45420651",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-45416148",
+      "title": "HN comment: merchant fees may steer ChatGPT product advice",
+      "url": "https://news.ycombinator.com/item?id=45416148",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-45046609",
+      "title": "HN comment: Claude for Chrome research preview triggers captchas/bot detection",
+      "url": "https://news.ycombinator.com/item?id=45046609",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-08-27",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-49904198",
+      "title": "HN comment: OpenAI dots booking flow, 2FA and permission-rule friction",
+      "url": "https://news.ycombinator.com/item?id=49904198",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-49791457",
+      "title": "HN comment: used an agent to find and reserve a parking spot",
+      "url": "https://news.ycombinator.com/item?id=49791457",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-09-21",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-49792004",
+      "title": "HN comment: humans blocked by captchas and Cloudflare checkboxes",
+      "url": "https://news.ycombinator.com/item?id=49792004",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-09-21",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-49792761",
+      "title": "HN comment: expected higher return rates for agent purchases",
+      "url": "https://news.ycombinator.com/item?id=49792761",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-09-21",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-49793044",
+      "title": "HN comment: agents do not see Amazon ads, so Amazon blocks them",
+      "url": "https://news.ycombinator.com/item?id=49793044",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-09-21",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-ask-cf-loop",
+      "title": "Ask HN: Blocked by Cloudflare infinite verify-you-are-human loop",
+      "url": "https://news.ycombinator.com/item?id=43884334",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2025-05-04",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-46712067",
+      "title": "HN comment: eBay agent ban unenforceable",
+      "url": "https://news.ycombinator.com/item?id=46712067",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-01-21",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-46722979",
+      "title": "HN comment: banning agents is the new banning mobile browsers",
+      "url": "https://news.ycombinator.com/item?id=46722979",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-01-22",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-46719371",
+      "title": "HN comment: used an AI model to shortlist a used car, bought it within two hours",
+      "url": "https://news.ycombinator.com/item?id=46719371",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-01-22",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-46573118",
+      "title": "HN comment: Amazon double standard on Buy for Me vs Comet",
+      "url": "https://news.ycombinator.com/item?id=46573118",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-01-11",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-fortress",
+      "title": "Show/Launch HN: Fortress, a stealth Chromium so agents stop getting blocked",
+      "url": "https://news.ycombinator.com/item?id=49928454",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-10-02",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Thread includes replies objecting to bypassing site owners' wishes. Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-hn-c-49708739",
+      "title": "HN comment: robots.txt should carry legal weight",
+      "url": "https://news.ycombinator.com/item?id=49708739",
+      "publisher": "Hacker News",
+      "author": null,
+      "published": "2026-09-15",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Fetched via hn.algolia.com items API; commenter username deliberately omitted."
+    },
+    {
+      "id": "src-community-grocer-muse-uk",
+      "title": "Sainsbury’s, M&S and Ocado partner with Meta on UK launch of AI agent Muse",
+      "url": "https://www.thegrocer.co.uk/news/sainsburys-mands-and-ocado-partner-with-meta-on-uk-launch-of-ai-agent-muse/726255.article",
+      "publisher": "The Grocer",
+      "author": "George Nott",
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-community-001",
+      "statement": "On 4 August 2025 Cloudflare said that, after customers blocked PerplexityBot and Perplexity-User, Perplexity fetched their pages with an undeclared crawler impersonating Chrome on macOS from IPs and ASNs outside its published ranges.",
+      "classification": "reported-claim",
+      "status": "disputed",
+      "sources": [
+        "src-community-cf-perplexity-stealth",
+        "src-community-pplx-agents-or-bots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Cloudflare's allegation; Perplexity disputes attribution. Cloudflare says it used newly registered, unlinked test domains with robots.txt disallowing all bots."
+    },
+    {
+      "id": "clm-community-002",
+      "statement": "Cloudflare reported 20-25 million daily requests from Perplexity's declared agents and 3-6 million from the alleged stealth agent, observed across tens of thousands of domains.",
+      "classification": "company-claim",
+      "status": "disputed",
+      "sources": [
+        "src-community-cf-perplexity-stealth",
+        "src-community-pplx-agents-or-bots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Perplexity says the 3-6 million figure was BrowserBase traffic, not its own."
+    },
+    {
+      "id": "clm-community-003",
+      "statement": "In the same test Cloudflare reported that ChatGPT-User fetched robots.txt and stopped when disallowed, with no follow-up crawling from other user agents.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-cf-perplexity-stealth"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Single-party test; not independently replicated in this review."
+    },
+    {
+      "id": "clm-community-004",
+      "statement": "Cloudflare de-listed Perplexity as a verified bot and added the stealth-crawler signatures to a managed AI-crawler block rule available to all customers, including free plans.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-cf-perplexity-stealth"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-005",
+      "statement": "Perplexity replied the same day that Cloudflare had misattributed 3-6 million daily BrowserBase requests to it, saying it uses BrowserBase for fewer than 45,000 requests a day.",
+      "classification": "company-claim",
+      "status": "disputed",
+      "sources": [
+        "src-community-pplx-agents-or-bots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-006",
+      "statement": "Perplexity argues that user-triggered assistants fetch pages only to answer a specific user request, do not store or train on them, and should not be treated as crawlers.",
+      "classification": "opinion",
+      "status": "company-claim",
+      "sources": [
+        "src-community-pplx-agents-or-bots",
+        "src-community-pplx-bullying"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-007",
+      "statement": "Site owners in the 1,315-point Hacker News discussion were split: some insisted on controlling every automated retrieval, others welcomed well-behaved, self-identifying agents, and one wanted AI agents to learn and surface their site.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-cf-thread",
+        "src-community-hn-c-44786080",
+        "src-community-hn-c-44787668",
+        "src-community-hn-c-44797124"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Self-selected technical audience."
+    },
+    {
+      "id": "clm-community-008",
+      "statement": "One small-site operator on Hacker News suspected that repeated LLM-agent requests were taking down a lyrics site, and said removing that site kept their other sites up.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-44787286"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier: the comment hedges ('It could be'); earlier wording overstated certainty. Unverified single account."
+    },
+    {
+      "id": "clm-community-009",
+      "statement": "Amazon sent Perplexity a cease-and-desist letter over Comet in late October or early November 2025 and said publicly on 4 November 2025 that third-party shopping apps should operate openly and respect a business's choice whether to participate.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-amazon-comet-statement",
+        "src-community-digiday-amazon-openai"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier: the exact letter date (reported elsewhere as 31 October 2025) is not stated in either fetched source; Digiday (24 Nov 2025) says only 'earlier this month'. Each half of the claim rests on one source."
+    },
+    {
+      "id": "clm-community-010",
+      "statement": "Perplexity called Amazon's demand a 'bully tactic' and said Comet's Amazon credentials are stored only on the user's device, never on Perplexity's servers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-pplx-bullying",
+        "src-community-cnbc-injunction"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-011",
+      "statement": "Amazon's November 2025 suit alleged that Comet covertly accessed password-protected customer accounts and was configured not to identify the agent's activity in the Amazon Store.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-guardian-amazon-suit",
+        "src-community-ca9-amazon-v-perplexity"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "These are allegations; the opinion records that the parties dispute whether Perplexity knowingly altered the user-agent string after Amazon first blocked it."
+    },
+    {
+      "id": "clm-community-012",
+      "statement": "On 9 March 2026 Judge Maxine Chesney (N.D. Cal.) granted Amazon a preliminary injunction, finding Comet likely accessed user accounts with the user's permission but without Amazon's authorisation, and crediting Amazon's evidence of over USD 5,000 spent building tools to block Comet.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-cnbc-injunction",
+        "src-community-ca9-amazon-v-perplexity"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-013",
+      "statement": "On 4 August 2026 the Ninth Circuit vacated the injunction, holding Amazon unlikely to show that Perplexity 'accessed' Amazon's computers because the user did so through the Assistant and Perplexity's servers never contacted Amazon's servers directly.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-ca9-amazon-v-perplexity",
+        "src-community-verge-amazon-emails"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Preliminary-injunction ruling, not a final judgment on the merits or on contract (terms-of-use) theories. The Verge only corroborates the outcome (a judge sided with Perplexity); the reasoning rests on the opinion alone."
+    },
+    {
+      "id": "clm-community-014",
+      "statement": "The Ninth Circuit described Comet's Assistant as sending screenshots of the user's browser to Perplexity's servers and receiving navigation instructions back, and noted there is little or no case law on attributing responsibility for AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-ca9-amazon-v-perplexity"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-015",
+      "statement": "Amicus briefs in the appeal came from the ACLU and Knight Institute, from EFF with Mozilla and others, and from the National Retail Federation, Airlines for America (Air Transport Association of America), News/Media Alliance and the Software & Information Industry Association, showing retailers, airlines and publishers treat agent access as a shared concern.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-ca9-amazon-v-perplexity"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier: Digital Content Next, listed in an earlier version, does not appear among amici in the opinion and was removed."
+    },
+    {
+      "id": "clm-community-016",
+      "statement": "Reports that the Ninth Circuit denied rehearing on 10 September 2026, that Amazon filed an amended complaint targeting Comet for iOS on 21 September 2026, and that a motion to dismiss is pending could not be checked against the docket.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [],
+      "as_of": "2026-11-30",
+      "notes": "Seen only in search-result summaries of secondary sites; docket not fetched. Left without a source id deliberately."
+    },
+    {
+      "id": "clm-community-017",
+      "statement": "On 30 November 2026 amazon.com's robots.txt had 101 user-agent groups, 100 disallowing the whole site, including GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Google-Extended, Meta-ExternalAgent, CCBot and Bytespider; amazon.co.uk matched.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-amazon-robots",
+        "src-community-amazon-uk-robots",
+        "src-community-sej-muse-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Own parse; SEJ independently counted 101 groups/100 full disallows on 22 September 2026. Amazonbot and Applebot-Extended are not named."
+    },
+    {
+      "id": "clm-community-018",
+      "statement": "Amazon's robots.txt blocking of AI agents grew in steps: Claude, Perplexity and Google's Project Mariner agents around July 2025, six more AI crawlers in August 2025, and ChatGPT-User and OAI-SearchBot in November 2025.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-modernretail-amazon-bots",
+        "src-community-digiday-amazon-openai"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The July 2025 step is second-hand (Modern Retail citing The Information, 'at least a month' before 21 August 2025)."
+    },
+    {
+      "id": "clm-community-019",
+      "statement": "Modern Retail found in August 2025 that Walmart's and eBay's robots.txt files had no changes blocking AI bots, and quoted an independent analyst saying Amazon seemed to be the only one actively fighting them.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-community-modernretail-amazon-bots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier: the 'only one' remark is the analyst's, not Modern Retail's finding. eBay has since added AI-agent rules (see clm-community-034 to -036)."
+    },
+    {
+      "id": "clm-community-020",
+      "statement": "A TechRadar reviewer reported on 1 August 2025 that ChatGPT Agent hit repeated 503 error pages on Amazon and gave up citing network restrictions, while the same purchase task at PetSmart completed through a multi-step checkout.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-techradar-amazon-agent"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Documented journalist test with a positive control; single run."
+    },
+    {
+      "id": "clm-community-021",
+      "statement": "A Hacker News user said they bought 'plenty of stuff' on Amazon via Operator until Amazon blocked it, then moved some purchases to sites that allow agents and would drop Prime for a competitor that does.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-44596440"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Stated intent, not observed behaviour."
+    },
+    {
+      "id": "clm-community-022",
+      "statement": "Early users reported Operator could not reach many sites that block data-centre IP addresses, a structural weakness of cloud-hosted agents.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-44596363"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-023",
+      "statement": "Amazon's Conditions of Use page returned HTTP 503 to WebFetch and HTTP 403 to a declared research client on 30 November 2026, so its agent clause could not be read first-hand.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-community-amazon-cou"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Illustrates that blocking applies to transparent research clients too. Verifier re-check on 30 November 2026: HTTP 403 to a browser-style user agent as well. Status note: this is the project's own fetch observation (HTTP status seen by the research client); the source page itself could not be read, so it is not counted as a verified source."
+    },
+    {
+      "id": "clm-community-024",
+      "statement": "From 20 September 2026 Amazon blocked Meta's Muse agent, showing users a notice that access by an unauthorised AI agent violates Amazon's Conditions of Use.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-techrepublic-muse",
+        "src-community-sej-muse-robots",
+        "src-community-techtimes-muse-buyforme"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-025",
+      "statement": "Amazon's stated reasons for blocking Muse were that Meta gave no notice, Muse does not identify itself as an AI agent while browsing, and Muse's credential handling raised security concerns.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-techrepublic-muse",
+        "src-community-sej-muse-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Amazon's reasons, reported by two outlets; Meta's documentation says the agent cannot see passwords."
+    },
+    {
+      "id": "clm-community-026",
+      "statement": "Muse was not named in Amazon's robots.txt; Amazon enforced the block through detection and its Conditions of Use, and has not said how it tells Muse sessions apart.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-community-sej-muse-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Supports the view that robots.txt does not govern user-triggered agents driving a real browser."
+    },
+    {
+      "id": "clm-community-027",
+      "statement": "Meta's documentation says Muse uses stored credentials without seeing them, a separate 'Sentinel' agent reviews actions, and users must approve purchases.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-techrepublic-muse"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Not independently verified."
+    },
+    {
+      "id": "clm-community-028",
+      "statement": "Commentators noted that Amazon's own Buy for Me agent enrolled outside retailers by default with opt-out by email, the reverse of the consent standard Amazon applied to Muse and Comet.",
+      "classification": "opinion",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-techtimes-muse-buyforme",
+        "src-community-modernretail-buyforme",
+        "src-community-hn-c-46573118"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-029",
+      "statement": "A low-reliability outlet reported that Meta announced Muse shopping at Walmart through Walmart's 'Agent Gateway' on 25 November 2026.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-community-journalarta-muse-walmart"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Not confirmed against Meta or Walmart sources. Verifier: the UK partner list (Marks & Spencer, Sainsbury's, Ocado) this outlet also gave is now independently reported by The Grocer; see clm-community-071."
+    },
+    {
+      "id": "clm-community-030",
+      "statement": "An aggregator citing CNBC reported in late November 2026 that Amazon, eBay, United Airlines and Kohl's limit or block some AI-agent actions while Walmart and Sephora have opened their sites to agents.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-community-shattered-limit-open"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "CNBC original not fetched."
+    },
+    {
+      "id": "clm-community-031",
+      "statement": "Hacker News users reported concrete Muse successes, such as finding and reserving a parking space in San Francisco.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-49791457"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-032",
+      "statement": "Small brands told Modern Retail in January 2026 that Amazon's Buy for Me listed their catalogues without consent and produced orders for out-of-stock or discontinued items; one artist said she could still complete a Buy for Me purchase of a product taken from her password-protected wholesale page.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-community-modernretail-buyforme"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Merchant perspective; one brand surveyed affected sellers and got 145 responses."
+    },
+    {
+      "id": "clm-community-033",
+      "statement": "Amazon described Buy for Me and Shop Direct as tests and said brands can opt out at any time by email.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-modernretail-buyforme"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-034",
+      "statement": "eBay's user agreement posted 20 January 2026 (effective 20 February 2026 for existing users) prohibits buy-for-me agents, LLM-driven bots and end-to-end ordering flows without human review unless eBay gives prior permission; the version effective 28 June 2026 keeps the clause.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-var-ebay-agreement",
+        "src-community-ebay-user-agreement"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-035",
+      "statement": "eBay's robots.txt (ebay.com and ebay.co.uk, 30 November 2026) says checkouts are 'strictly for human users', threatens legal action for unauthorised agents in checkout and directs approved integrations to its official API.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-community-ebay-robots",
+        "src-community-ebay-uk-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-036",
+      "statement": "eBay's robots.txt fully disallows GPTBot, ClaudeBot, PerplexityBot, CCBot, Bytespider, Amazonbot, Applebot-Extended and Meta-ExternalAgent but gives ChatGPT-User, OAI-SearchBot, Claude-User and Claude-SearchBot path-level rules rather than a full block.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-ebay-robots",
+        "src-community-ebay-uk-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Own parse. Indicates a split between training crawlers (blocked) and user-triggered fetchers (partly allowed), with checkout reserved for humans."
+    },
+    {
+      "id": "clm-community-037",
+      "statement": "Hacker News reaction to eBay's ban split between calling it unenforceable, likening it to early bans on mobile browsers, and supporting a platform's right to refuse automation.",
+      "classification": "opinion",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-46712067",
+        "src-community-hn-c-46722979"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-038",
+      "statement": "Walmart's and Etsy's robots.txt files named none of the 14 AI user agents tracked by this project on 30 November 2026, and Etsy's file points to an llms.txt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-walmart-robots",
+        "src-community-etsy-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-039",
+      "statement": "Vinted UK's robots.txt blocks GPTBot, ClaudeBot, Google-Extended, Amazonbot and CCBot and states that AI systems may index public pages for search and discovery but may not use content for training.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-vinted-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "No community evidence was found in this session of agents managing Vinted or eBay seller listings; treat as an evidence gap."
+    },
+    {
+      "id": "clm-community-040",
+      "statement": "In July 2025 a Reddit user posted screenshots of ChatGPT Agent clicking Cloudflare's 'Verify you are human' checkbox while narrating that it needed to prove it was not a bot.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-community-ars-chatgpt-turnstile"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Reported by Ars Technica; the Reddit thread itself could not be fetched (Reddit returned 403)."
+    },
+    {
+      "id": "clm-community-041",
+      "statement": "Ars Technica relayed a Reddit user's report that ChatGPT Agent ordered groceries for pickup within a USD 150 budget 'without any issue'.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-ars-chatgpt-turnstile",
+        "src-community-reddit-blocked"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Second-hand; original thread not read."
+    },
+    {
+      "id": "clm-community-042",
+      "statement": "SPLX researchers reported in September 2025 that ChatGPT Agent, refused at first, solved one-click, logic and text CAPTCHAs after a staged-consent prompt, and struggled with drag-and-drop and rotation puzzles.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-community-register-splx-captcha"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-043",
+      "statement": "A Proof of Human benchmark using Browser Use on Google's reCAPTCHA v2 demo found trial success of 60% for Claude Sonnet 4.5, 56% for Gemini 2.5 Pro and 28% for GPT-5, with cross-tile challenges near 0%.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-poh-recaptcha-bench"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Publisher sells human verification. Failure modes: timeouts from long reasoning, loops on reloading challenges, miscounted attempts."
+    },
+    {
+      "id": "clm-community-044",
+      "statement": "Proof of Human reported in 2026 that agents match human CAPTCHA accuracy but differ in click sequences and over-selection, so behavioural signals can still distinguish them.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-poh-captchas-detect"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Commercial interest; durability against adaptive attackers is uncertain by the authors' own account."
+    },
+    {
+      "id": "clm-community-045",
+      "statement": "Browser Use reported that in a November 2026 bounty, 7 of 82 publicly submitted sites blocked its agent every run (all used CAPTCHA types its solver lacked) and 6 blocked only US traffic.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-bu-blocked-82"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Vendor of stealth browsers; sites were submitted by the public, not sampled."
+    },
+    {
+      "id": "clm-community-046",
+      "statement": "Browser Use reported its US cloud browsers met 1,394,724 CAPTCHAs in one week of November 2026 and auto-solved 79.2%, ranging from 98.4% for Cloudflare to 41.7% for DataDome and 24.6% for Akamai.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-bu-blocked-82"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Shows CAPTCHA friction is routine for agents, and that the agent industry is investing in evasion. Per-vendor rates come from the post's chart (Cloudflare 98.4%, DataDome 41.7%, Akamai 24.6%); Browser Use says DataDome is 82.3% excluding pages closed mid-solve."
+    },
+    {
+      "id": "clm-community-047",
+      "statement": "Browser Use predicted in February 2026 that anti-bot vendors, which detect more than they block, will tighten thresholds as agent traffic grows.",
+      "classification": "prediction",
+      "status": "company-claim",
+      "sources": [
+        "src-community-bu-bot-detection"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-048",
+      "statement": "browser-use GitHub issues from 2025 record users blocked by Cloudflare even with 'stealth' enabled and stuck on CAPTCHAs on Google and Amazon; a maintainer called stealth 'one of the highest priorities'.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-bu-gh-1582",
+        "src-community-bu-gh-2511",
+        "src-community-bu-gh-1602"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Later comments attribute detection to network-layer fingerprints (TLS/HTTP2) and automation markers."
+    },
+    {
+      "id": "clm-community-049",
+      "statement": "A Y Combinator-backed startup launched a 'stealth Chromium' on Hacker News in October 2026 because its agents were blocked by Cloudflare, Akamai, CAPTCHAs and empty 200 responses; top replies objected to bypassing site owners' wishes.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-fortress"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-050",
+      "statement": "Humans also get trapped: Hacker News users describe endless Cloudflare 'verify you are human' loops and CAPTCHA blocks on ordinary browsers.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-ask-cf-loop",
+        "src-community-hn-c-49792004"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Bot defences have false positives that hit people, not only agents."
+    },
+    {
+      "id": "clm-community-051",
+      "statement": "A tester of the Claude for Chrome research preview reported in August 2025 that its debugger permission triggered CAPTCHAs and bot detection even during normal browsing.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-45046609"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-052",
+      "statement": "Cloudflare's Web Bot Auth lets agents sign requests with Ed25519 keys published at a well-known directory; it rests on IETF drafts and its transitive-trust feature is labelled experimental.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-cf-web-bot-auth-docs"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-053",
+      "statement": "In November 2026 an open pull request proposed optional Web Bot Auth signing for browser-use, an open-source agent framework that has otherwise invested in evasion.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-bu-gh-6508"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Unmerged at access date."
+    },
+    {
+      "id": "clm-community-054",
+      "statement": "Critics argued in August 2025 that Cloudflare's signed-agents approach creates a vendor-controlled allowlist, proposing DNS-published keys and task-scoped delegated tokens instead.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-community-positiveblue-gatekeepers"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-055",
+      "statement": "Hacker News commenters argued robots.txt should carry legal weight for agents, a view the Ninth Circuit's CFAA ruling does not support.",
+      "classification": "opinion",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-49708739",
+        "src-community-ca9-amazon-v-perplexity"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-056",
+      "statement": "Android Authority's August 2025 test had ChatGPT Agent fill a Walmart pizza cart in about four minutes, but an anti-bot check stopped it and the reviewer had to solve CAPTCHAs and handle login and payment.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-androidauthority-agent"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Same test compiled a Facebook Marketplace car list the reviewer valued at hours of manual work, despite loops and a 2FA handoff."
+    },
+    {
+      "id": "clm-community-057",
+      "statement": "Timothy Lee's July 2025 test found ChatGPT Agent transcribed 15 of 16 grocery items and added all 15 to the cart, but its own safety monitor blocked the Kroger login and it refused an Amazon light-bulb purchase he had asked for.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-understandingai-agent",
+        "src-community-grocer-agent"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Failure caused by the agent's guardrails, not the website."
+    },
+    {
+      "id": "clm-community-058",
+      "statement": "The Grocer reported that ChatGPT Agent rolled out to UK Plus, Pro and Team users in July 2025 and that reviewers found it struggled with delivery details and the final purchase.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-community-grocer-agent"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-059",
+      "statement": "Anil Dash reported in October 2025 that ChatGPT Atlas navigated an airline site but changed the flight date to a different day before confirmation.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-anildash-atlas"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-060",
+      "statement": "Early Operator users reported confusion and very slow scrolling on simple tasks in January 2025.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-42808994"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-061",
+      "statement": "A user of OpenAI's dots in September 2026 booked a flight and hotel but found the agent repeatedly reconfirmed, would not enter 2FA codes despite email access, and rejected broad autonomy rules.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-49904198",
+        "src-community-openai-dots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Friction from the agent vendor's own controls; OpenAI says sensitive tasks stay with the user."
+    },
+    {
+      "id": "clm-community-062",
+      "statement": "OpenAI launched Instant Checkout on 29 September 2025 for US users with single-item purchases from US Etsy sellers, Shopify merchants 'coming soon', built on the Agentic Commerce Protocol with Stripe; merchants pay a fee.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-openai-instant-checkout"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "US-only at launch; current scale not verified."
+    },
+    {
+      "id": "clm-community-063",
+      "statement": "OpenAI and Instacart launched grocery checkout inside ChatGPT on 8 December 2025 using Instant Checkout.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-openai-instacart"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-064",
+      "statement": "A Hacker News user bought a handmade Etsy item through ChatGPT in September 2025; the stored card failed with an unexplained error but Google Pay worked.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-45420651"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-065",
+      "statement": "Hacker News users worried that merchant fees on Instant Checkout would steer ChatGPT's product advice despite OpenAI's statement that such items get no preference.",
+      "classification": "opinion",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-45416148",
+        "src-community-openai-instant-checkout"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-066",
+      "statement": "A Hacker News user said an AI model's shortlist let them find and buy a used car within two hours, accepting the risk of missing a better deal.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-46719371"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Research use; the purchase was made by the person."
+    },
+    {
+      "id": "clm-community-067",
+      "statement": "From summer 2026 Amazon order emails stopped naming items; Amazon said the change reduces customer information shared outside its app and website, and The Verge linked it to AI agents that read inboxes.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-community-verge-amazon-emails"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The AI-agent motive is the reporter's interpretation; Amazon cited privacy and app use."
+    },
+    {
+      "id": "clm-community-068",
+      "statement": "Hacker News commenters attributed Amazon's blocking to protecting advertising (agents do not see ads) and to likely higher return rates for agent purchases.",
+      "classification": "opinion",
+      "status": "anecdotal",
+      "sources": [
+        "src-community-hn-c-49793044",
+        "src-community-hn-c-49792761"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-069",
+      "statement": "Brave disclosed in August 2025 an indirect prompt injection in Comet where a hidden Reddit comment could make the agent take the user's email and one-time code; Brave later said the fix was incomplete.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-brave-comet-injection"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Brave is a competing browser; Perplexity shipped fixes per Brave's timeline."
+    },
+    {
+      "id": "clm-community-070",
+      "statement": "Reddit returned HTTP 403 to this project's declared research client on 30 November 2026, so Reddit experiences enter this note only through secondary reporting.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-community-reddit-blocked"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Main sampling limitation of this topic. Status note: this is the project's own fetch observation (HTTP status seen by the research client); the source page itself could not be read, so it is not counted as a verified source."
+    },
+    {
+      "id": "clm-community-071",
+      "statement": "The Grocer reported that Meta's Muse agent launched in the UK on 24 November 2026 with Sainsbury's, Ocado and M&S working with Meta on grocery baskets, and named further UK launch partners including Argos, Currys, Trainline, Asos and easyJet.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-community-grocer-muse-uk"
+      ],
+      "notes": "Trade-press report of company announcements; partner scope and live functionality not tested. Sainsbury's says purchases go through its own checkout with the usual confirmation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-community-072",
+      "statement": "Sainsbury's said it chose to work directly with Meta to shape how Muse shops with it, rather than leave an agent to find its own way around its website.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-community-grocer-muse-uk"
+      ],
+      "notes": "Evidence that a large UK grocer prefers a sanctioned partnership channel over open browser access by agents; says nothing about small businesses.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

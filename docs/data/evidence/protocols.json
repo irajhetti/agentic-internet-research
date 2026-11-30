@@ -1,0 +1,1813 @@
+{
+  "topic": "protocols",
+  "title": "Agent protocols and standards",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-protocols-mcp-blog-20260728",
+      "title": "The 2026-07-28 Specification (MCP blog)",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "2026-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-mcp-versioning",
+      "title": "Versioning - Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/learn/versioning",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "2026-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-mcp-authz-20260728",
+      "title": "MCP Specification 2026-07-28: Authorization",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "2026-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-mcp-security-bp",
+      "title": "MCP Security Best Practices (2026-07-28)",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "2026-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-mcp-github",
+      "title": "modelcontextprotocol/modelcontextprotocol repository metadata (GitHub API)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2024-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-aaif-formation",
+      "title": "Linux Foundation Announces the Formation of the Agentic AI Foundation",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+      "publisher": "Linux Foundation",
+      "author": null,
+      "published": "2025-12-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-aaif-57-members",
+      "title": "Agentic AI Foundation Welcomes 57 New Members",
+      "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-welcomes-57-new-members-gaining-major-financial-services-players-and-apac-leaders",
+      "publisher": "Linux Foundation",
+      "author": null,
+      "published": "2026-08-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-aaif-300-members",
+      "title": "Agentic AI Foundation Surpasses 300 Members in Less Than One Year",
+      "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-surpasses-300-members-in-less-than-one-year",
+      "publisher": "Linux Foundation",
+      "author": null,
+      "published": "2026-10-22",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-aaif-projects",
+      "title": "AAIF hosted projects",
+      "url": "https://aaif.io/projects/",
+      "publisher": "Agentic AI Foundation",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-a2a-spec",
+      "title": "Agent2Agent (A2A) Protocol Specification, latest released version 1.0.0",
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "publisher": "A2A Project (Linux Foundation)",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-lf-a2a-150",
+      "title": "A2A Protocol Surpasses 150 Organizations, Lands in Major Cloud Platforms, and Sees Enterprise Production Use in First Year",
+      "url": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year",
+      "publisher": "Linux Foundation",
+      "author": null,
+      "published": "2026-04-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-a2a-github",
+      "title": "a2aproject/A2A repository metadata (GitHub API)",
+      "url": "https://github.com/a2aproject/A2A",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-03-25",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-openai-buy-in-chatgpt",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-cnbc-instant-checkout",
+      "title": "OpenAI's first crack at online shopping stumbled. It's preparing for the next wave",
+      "url": "https://www.cnbc.com/2026/03/20/open-ai-agentic-shopping-etsy-shopify-walmart-amazon.html",
+      "publisher": "CNBC",
+      "author": null,
+      "published": "2026-03-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-acp-site",
+      "title": "Agentic Commerce Protocol",
+      "url": "https://www.agenticcommerce.dev/",
+      "publisher": "OpenAI and Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-acp-github",
+      "title": "agentic-commerce-protocol/agentic-commerce-protocol repository (GitHub API, spec directory)",
+      "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-openai-commerce-docs",
+      "title": "OpenAI commerce documentation index",
+      "url": "https://developers.openai.com/commerce",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-openai-product-feed",
+      "title": "OpenAI product feed specification",
+      "url": "https://developers.openai.com/commerce/specs/feed",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ucp-site",
+      "title": "Universal Commerce Protocol (ucp.dev)",
+      "url": "https://ucp.dev/",
+      "publisher": "UCP project",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ucp-spec-overview",
+      "title": "UCP Specification overview (version 2026-08-25)",
+      "url": "https://ucp.dev/latest/specification/overview/",
+      "publisher": "UCP project",
+      "author": null,
+      "published": "2026-08-25",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ucp-github",
+      "title": "Universal-Commerce-Protocol/ucp repository metadata (GitHub API)",
+      "url": "https://github.com/Universal-Commerce-Protocol/ucp",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-12-31",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-google-ucp-blog",
+      "title": "New tech and tools for retailers to succeed in an agentic shopping era",
+      "url": "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-01-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-google-merchant-ucp",
+      "title": "UCP integration for merchants (Google Merchant developer docs)",
+      "url": "https://developers.google.com/merchant/ucp",
+      "publisher": "Google",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-shopify-agents",
+      "title": "Shopify developer docs: agents",
+      "url": "https://shopify.dev/docs/agents",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-fido-agentic-wg",
+      "title": "FIDO Alliance to develop standards for trusted AI agent interactions",
+      "url": "https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/",
+      "publisher": "FIDO Alliance",
+      "author": null,
+      "published": "2026-04-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ap2-github",
+      "title": "google-agentic-commerce/AP2 repository",
+      "url": "https://github.com/google-agentic-commerce/AP2",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-05-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-thepaypers-ap2-fido",
+      "title": "Google donates the Agent Payments Protocol to FIDO Alliance",
+      "url": "https://thepaypers.com/payments/news/google-donates-agent-payments-protocol-to-fido-alliance",
+      "publisher": "The Paypers",
+      "author": null,
+      "published": "2026-04-29",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-visa-tap-press",
+      "title": "Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce",
+      "url": "https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2025-10-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-visa-tap-dev",
+      "title": "Trusted Agent Protocol: getting started",
+      "url": "https://developer.visa.com/capabilities/trusted-agent-protocol",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-visa-tap-github",
+      "title": "visa/trusted-agent-protocol repository metadata (GitHub API)",
+      "url": "https://github.com/visa/trusted-agent-protocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-10-10",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-visa-vic-dev",
+      "title": "Visa Intelligent Commerce (developer documentation)",
+      "url": "https://developer.visa.com/capabilities/visa-intelligent-commerce",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-visa-bill-pilot",
+      "title": "Visa, BILL and Billtrust Launch First Live Pilot for Trusted AI Agent Payments Between Buyer and Supplier Platforms",
+      "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22856.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-10-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-intelligentfin-visa-europe",
+      "title": "Visa and European banks reach the next phase of agentic commerce",
+      "url": "https://www.intelligentfin.tech/2026/07/08/visa-and-european-banks-reach-the-next-phase-of-agentic-commerce/",
+      "publisher": "Intelligent Fintech",
+      "author": null,
+      "published": "2026-07-08",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-cloudflare-secure-agentic-commerce",
+      "title": "Securing agentic commerce: helping AI Agents transact with Visa and Mastercard",
+      "url": "https://blog.cloudflare.com/secure-agentic-commerce/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-10-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-mastercard-europe-foundations",
+      "title": "Europe is building the foundations for trusted agentic commerce",
+      "url": "https://newsroom.mastercard.com/news/europe/en/perspectives/en/2026/europe-is-building-the-foundations-for-trusted-agentic-commerce",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-06-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-mastercard-santander",
+      "title": "Santander and Mastercard complete Europe's first live end-to-end payment executed by an AI agent",
+      "url": "https://www.mastercard.com/news/europe/en/newsroom/press-releases/en/2026/santander-and-mastercard-complete-europe-s-first-live-end-to-end-payment-executed-by-an-ai-agent",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-03",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-protocols-mastercard-us-momentum",
+      "title": "Mastercard agentic commerce momentum (story)",
+      "url": "https://www.mastercard.com/us/en/news-and-trends/stories/2025/agentic-commerce-momentum.html",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2025-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-protocols-bankingnewsai-mastercard",
+      "title": "Mastercard Agentic Commerce: Agent Pay Rollout, Partners, Disputes",
+      "url": "https://www.bankingnewsai.com/fintech/mastercard/agentic-commerce",
+      "publisher": "Banking News AI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-webbotauth-wg",
+      "title": "Web Bot Auth (webbotauth) working group charter",
+      "url": "https://datatracker.ietf.org/wg/webbotauth/about/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2025-10-23",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-webbotauth-protocol-01",
+      "title": "HTTP Message Signatures for automated traffic (draft-ietf-webbotauth-httpsig-protocol-01)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-10-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-webbotauth-directory",
+      "title": "HTTP Message Signatures Directory (draft-meunier-webbotauth-httpsig-directory), datatracker status",
+      "url": "https://datatracker.ietf.org/doc/draft-meunier-webbotauth-httpsig-directory/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-07-01",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-rfc9421",
+      "title": "RFC 9421: HTTP Message Signatures",
+      "url": "https://www.rfc-editor.org/rfc/rfc9421.html",
+      "publisher": "RFC Editor / IETF",
+      "author": null,
+      "published": "2024-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-oauth-v21",
+      "title": "The OAuth 2.1 Authorization Framework (draft-ietf-oauth-v2-1-17), datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-10-31",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-oauth-wg-docs",
+      "title": "IETF OAuth working group active documents (datatracker API)",
+      "url": "https://datatracker.ietf.org/wg/oauth/documents/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-11",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-identity-chaining",
+      "title": "OAuth Identity and Authorization Chaining Across Domains (draft-ietf-oauth-identity-chaining-17)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-chaining/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-11-12",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-cimd",
+      "title": "OAuth Client ID Metadata Document (draft-ietf-oauth-client-id-metadata-document-03)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-client-id-metadata-document/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-11-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-obo-agents",
+      "title": "OAuth for AI agents on behalf of users (draft-oauth-ai-agents-on-behalf-of-user-02)",
+      "url": "https://datatracker.ietf.org/doc/draft-oauth-ai-agents-on-behalf-of-user/",
+      "publisher": "IETF (individual submission)",
+      "author": null,
+      "published": "2026-02-27",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-wimse-aims",
+      "title": "AI Identity Management System (draft-ietf-wimse-aims-01)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-11-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-rfc9728",
+      "title": "RFC 9728: OAuth 2.0 Protected Resource Metadata",
+      "url": "https://www.rfc-editor.org/rfc/rfc9728.html",
+      "publisher": "RFC Editor / IETF",
+      "author": null,
+      "published": "2025-04",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-rfc9309",
+      "title": "RFC 9309: Robots Exclusion Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9309.html",
+      "publisher": "RFC Editor / IETF",
+      "author": null,
+      "published": "2022-09",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-aipref-vocab",
+      "title": "A Vocabulary For Expressing AI Usage Preferences (draft-ietf-aipref-vocab-08)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-aipref-vocab/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-09-14",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ietf-aipref-attach",
+      "title": "Associating AI Usage Preferences with Content in HTTP (draft-ietf-aipref-attach-05)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-aipref-attach/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-08-19",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-cloudflare-content-signals",
+      "title": "Giving users choice with Cloudflare's new Content Signals Policy",
+      "url": "https://blog.cloudflare.com/content-signals-policy/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-openai-bots",
+      "title": "Overview of OpenAI Crawlers",
+      "url": "https://developers.openai.com/api/docs/bots",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-perplexity-bots",
+      "title": "Perplexity Crawlers",
+      "url": "https://docs.perplexity.ai/guides/bots",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-google-crawlers",
+      "title": "Google's common crawlers (incl. Google-Extended)",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-cloudflare-perplexity",
+      "title": "Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives",
+      "url": "https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-llmstxt-org",
+      "title": "The /llms.txt file (proposal)",
+      "url": "https://llmstxt.org/",
+      "publisher": "llmstxt.org",
+      "author": "Jeremy Howard",
+      "published": "2024-09-03",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-llmstxt-github",
+      "title": "AnswerDotAI/llms-txt repository metadata (GitHub API)",
+      "url": "https://github.com/AnswerDotAI/llms-txt",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2024-09-01",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-ahrefs-llmstxt",
+      "title": "We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read",
+      "url": "https://ahrefs.com/blog/llmstxt-study/",
+      "publisher": "Ahrefs",
+      "author": null,
+      "published": "2026-06-15",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-seroundtable-mueller",
+      "title": "Google: No AI System Currently Uses LLMs.txt",
+      "url": "https://www.seroundtable.com/google-ai-llms-txt-39607.html",
+      "publisher": "Search Engine Roundtable",
+      "author": null,
+      "published": "2025-06-18",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-sel-illyes-llmstxt",
+      "title": "Google says normal SEO works for ranking in AI Overviews and LLMS.txt won't be used",
+      "url": "https://searchengineland.com/google-says-normal-seo-works-for-ranking-in-ai-overviews-and-llms-txt-wont-be-used-459422",
+      "publisher": "Search Engine Land",
+      "author": null,
+      "published": "2025",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": false
+    },
+    {
+      "id": "src-protocols-rfc9727",
+      "title": "RFC 9727: api-catalog: A Well-Known URI and Link Relation to Help Discovery of APIs",
+      "url": "https://www.rfc-editor.org/rfc/rfc9727.html",
+      "publisher": "RFC Editor / IETF",
+      "author": null,
+      "published": "2025-06",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-openapi-321",
+      "title": "OpenAPI Specification v3.2.1",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "publisher": "OpenAPI Initiative (Linux Foundation)",
+      "author": null,
+      "published": "2026-09-10",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-jsonld11",
+      "title": "JSON-LD 1.1 (W3C Recommendation)",
+      "url": "https://www.w3.org/TR/json-ld11/",
+      "publisher": "W3C",
+      "author": null,
+      "published": "2020-07-16",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-schemaorg-releases",
+      "title": "Schema.org releases",
+      "url": "https://schema.org/docs/releases.html",
+      "publisher": "Schema.org",
+      "author": null,
+      "published": "2026-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-webmcp-cg",
+      "title": "WebMCP, Draft Community Group Report",
+      "url": "https://webmachinelearning.github.io/webmcp/",
+      "publisher": "W3C Web Machine Learning Community Group",
+      "author": null,
+      "published": "2026-11-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-chrome-webmcp-epp",
+      "title": "WebMCP is available for early preview",
+      "url": "https://developer.chrome.com/blog/webmcp-epp",
+      "publisher": "Google Chrome",
+      "author": null,
+      "published": "2026-02-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-nlweb-github",
+      "title": "microsoft/NLWeb repository",
+      "url": "https://github.com/nlweb-ai/NLWeb",
+      "publisher": "NLWeb project (repository formerly microsoft/NLWeb)",
+      "author": null,
+      "published": "2025-04-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-google-mc-product-spec",
+      "title": "Product data specification (Google Merchant Center Help)",
+      "url": "https://support.google.com/merchants/answer/7052112",
+      "publisher": "Google",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-x402-site",
+      "title": "x402: an open, neutral standard for internet-native payments",
+      "url": "https://www.x402.org/",
+      "publisher": "x402 Foundation",
+      "author": null,
+      "published": "2026-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-x402-foundation",
+      "title": "Linux Foundation announces operational launch of x402 Foundation",
+      "url": "https://x402.org/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications/",
+      "publisher": "Linux Foundation / x402 Foundation",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-x402-github",
+      "title": "x402-foundation/x402 repository metadata (GitHub API)",
+      "url": "https://github.com/x402-foundation/x402",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-02-21",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-protocols-brandefyn-shopify-chatgpt",
+      "title": "ChatGPT Instant Checkout Retired: What Sellers Should Do Now",
+      "url": "https://www.brandefyn.com/blog/chatgpt-instant-checkout-retired",
+      "publisher": "Brandefyn",
+      "author": null,
+      "published": "2026-11-26",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-protocols-mcp-license",
+      "title": "LICENSE (modelcontextprotocol/modelcontextprotocol repository)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE",
+      "publisher": "Model Context Protocol project",
+      "published": "unknown",
+      "source_type": "primary-official"
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-protocols-visa-tap-license",
+      "title": "LICENSE.md (visa/trusted-agent-protocol repository)",
+      "url": "https://github.com/visa/trusted-agent-protocol/blob/main/LICENSE.md",
+      "publisher": "Visa",
+      "published": "2025-10",
+      "source_type": "primary-official"
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-protocols-shopify-changelog-chatgpt",
+      "title": "Manage agentic checkout for ChatGPT (Shopify Changelog)",
+      "url": "https://changelog.shopify.com/posts/manage-whether-ai-agents-can-buy-your-products-for-shoppers-through-chatgpt",
+      "publisher": "Shopify",
+      "published": "2026-11-23",
+      "source_type": "primary-official"
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-protocols-openai-agent-access",
+      "title": "Agent Access: allow verified ChatGPT browser visits to your website",
+      "url": "https://developers.openai.com/commerce/agent-access",
+      "publisher": "OpenAI",
+      "published": "unknown",
+      "source_type": "primary-docs"
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-protocols-google-extended",
+      "title": "Google-Extended (Google Crawling Infrastructure documentation)",
+      "url": "https://developers.google.com/crawling/docs/google-extended",
+      "publisher": "Google",
+      "published": "2026-11-24",
+      "source_type": "primary-docs"
+    },
+    {
+      "author": null,
+      "accessed": "2026-11-30",
+      "verified": true,
+      "id": "src-protocols-chromestatus-webmcp",
+      "title": "Chrome Platform Status: WebMCP (feature 5117755740913664; read via the chromestatus.com API)",
+      "url": "https://chromestatus.com/feature/5117755740913664",
+      "publisher": "Google (Chromium project)",
+      "published": "2026-11-25",
+      "source_type": "primary-official"
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-protocols-001",
+      "statement": "The current Model Context Protocol revision is 2026-07-28; earlier handshake-based revisions such as 2025-11-25 are labelled Final.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-versioning",
+        "src-protocols-mcp-blog-20260728"
+      ],
+      "notes": "Both sources are published by the MCP project itself.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-002",
+      "statement": "The 2026-07-28 MCP revision makes the protocol stateless: it retires the initialize handshake and the Mcp-Session-Id header and carries version and capabilities in each request's _meta.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-blog-20260728",
+        "src-protocols-mcp-versioning"
+      ],
+      "notes": "Servers that need multi-request state now mint explicit handles (e.g. a cart ID); the security guidance warns these must not be treated as authentication.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-003",
+      "statement": "MCP authorization is optional; HTTP-based implementations that support it SHOULD follow a subset of OAuth 2.1 (draft-ietf-oauth-v2-1-13), and stdio implementations SHOULD take credentials from the environment instead.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-authz-20260728"
+      ],
+      "notes": "Optional authorization means 'MCP support' says nothing on its own about whether a server can act on a specific customer's behalf.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-004",
+      "statement": "Under MCP 2026-07-28, servers MUST publish OAuth 2.0 Protected Resource Metadata (RFC 9728) and clients MUST send RFC 8707 resource indicators so tokens are audience-bound to one MCP server.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-authz-20260728",
+        "src-protocols-rfc9728"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-005",
+      "statement": "MCP 2026-07-28 deprecates OAuth Dynamic Client Registration in favour of OAuth Client ID Metadata Documents, which clients and authorization servers SHOULD support.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-authz-20260728",
+        "src-protocols-mcp-blog-20260728"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-006",
+      "statement": "MCP's normative authorization profile depends on IETF documents that are still Internet-Drafts in November 2026, including OAuth 2.1 and the Client ID Metadata Document draft.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-mcp-authz-20260728",
+        "src-protocols-ietf-oauth-v21",
+        "src-protocols-ietf-cimd"
+      ],
+      "notes": "OAuth 2.1 is at -17 with IESG state 'I-D Exists'; CIMD is at -03. Building on drafts means further breaking changes are possible.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-007",
+      "statement": "The MCP project reports its Tier 1 SDKs at close to half a billion downloads a month.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-mcp-blog-20260728"
+      ],
+      "notes": "Package downloads include CI and dependency installs; they are not a count of deployed servers or of businesses exposing MCP endpoints.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-008",
+      "statement": "MCP's security guidance names confused-deputy attacks via proxy servers, token passthrough (explicitly forbidden), SSRF during OAuth discovery, state-handle hijacking and local server compromise as attack classes.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-security-bp"
+      ],
+      "notes": "The best-practice page is focused on authorization and transport; prompt injection is handled elsewhere (e.g. WebMCP's security section).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-009",
+      "statement": "The 2026-07-28 MCP release formalises an extensions framework, moving Tasks into an extension and naming MCP Apps and Enterprise Managed Authorization as extensions.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-blog-20260728"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-010",
+      "statement": "The Linux Foundation announced the Agentic AI Foundation (AAIF) on 9 December 2025 with MCP (from Anthropic), goose (from Block) and AGENTS.md (from OpenAI) as founding projects.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-aaif-formation"
+      ],
+      "notes": "Platinum members listed: AWS, Anthropic, Block, Bloomberg, Cloudflare, Google, Microsoft, OpenAI.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-011",
+      "statement": "AAIF reported 305 member organisations on 22 October 2026, up from 247 on 13 August 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-aaif-300-members",
+        "src-protocols-aaif-57-members"
+      ],
+      "notes": "Membership is a governance signal, not evidence of deployment at the edge (e.g. by small businesses).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-012",
+      "statement": "The AAIF projects page lists ten hosted projects including Model Context Protocol and Agent2Agent (A2A).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-aaif-projects"
+      ],
+      "notes": "The date A2A moved under AAIF (secondary sources say August 2026) was not verified from a primary source; the 13 August and 22 October 2026 LF releases fetched do not mention A2A.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-013",
+      "statement": "GitHub reports the MCP specification repository's licence as NOASSERTION; its LICENSE file says the project is moving from MIT to Apache 2.0, with new specification contributions under Apache 2.0 and documentation under CC-BY-4.0.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-mcp-github",
+        "src-protocols-mcp-license"
+      ],
+      "notes": "Contributions whose authors have not consented to relicensing remain MIT, so the specification text is under mixed MIT/Apache 2.0 terms during the transition. (Verifier 2026-11-30: LICENSE file read; earlier note said licence terms were unverified.)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-014",
+      "statement": "The latest released A2A specification is version 1.0.0, with earlier versions 0.3.0, 0.2.6 and 0.1.0.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-a2a-spec",
+        "src-protocols-lf-a2a-150"
+      ],
+      "notes": "Secondary sources disagree on the exact v1.0 release date (March or April 2026); the LF release of 9 April 2026 calls it the first stable specification.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-015",
+      "statement": "A2A agents advertise themselves with an Agent Card, fetched from /.well-known/agent-card.json in the spec's discovery example, which MAY be signed using JWS (RFC 7515).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-a2a-spec"
+      ],
+      "notes": "Signing is optional, so an unsigned card gives no cryptographic assurance of who operates an agent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-016",
+      "statement": "A2A 1.0 defines JSON-RPC, gRPC and HTTP+JSON bindings and declares security schemes for API keys, HTTP auth, OAuth 2.0, OpenID Connect and mutual TLS.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-a2a-spec"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-017",
+      "statement": "The Linux Foundation says more than 150 organisations support A2A, that it is integrated in Azure AI Foundry, Copilot Studio and Amazon Bedrock AgentCore, and that it has production deployments.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-lf-a2a-150"
+      ],
+      "notes": "No production customer is named; 'support' is not defined.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-018",
+      "statement": "The A2A specification and reference repository are licensed under Apache 2.0.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-a2a-github",
+        "src-protocols-a2a-spec"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-019",
+      "statement": "OpenAI and Stripe released the Agentic Commerce Protocol on 29 September 2025, launching ChatGPT Instant Checkout first for US Etsy sellers with 'over a million' Shopify merchants said to be 'coming soon'.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-openai-buy-in-chatgpt",
+        "src-protocols-cnbc-instant-checkout"
+      ],
+      "notes": "Instant Checkout was single-item only at launch; merchant remained merchant of record.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-020",
+      "statement": "ACP is Apache 2.0 licensed, maintained by OpenAI and Stripe, and its repository holds dated spec versions 2025-09-29, 2025-12-12, 2026-01-16, 2026-01-30 and 2026-04-17.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-acp-github",
+        "src-protocols-acp-site"
+      ],
+      "notes": "No neutral foundation governs ACP as of this date. The repository README says the specification is maintained by OpenAI and Stripe and is \"currently in beta\".",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-021",
+      "statement": "CNBC reported on 20 March 2026 that OpenAI was ending Instant Checkout and moving purchases into retailer apps that route buyers to the retailer's own website.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-cnbc-instant-checkout"
+      ],
+      "notes": "OpenAI spokesperson quoted: 'Instant Checkout is moving to Apps'. This is strong evidence that a published checkout protocol did not by itself deliver usable agentic checkout. Checkout in ChatGPT later returned for eligible Shopify stores on 23 November 2026 (clm-protocols-026).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-022",
+      "statement": "CNBC reported that Walmart found conversion three times lower for products bought directly in ChatGPT than for those that sent users to a retailer's website, and a Forrester analyst said roughly 30 Shopify merchants were available through Instant Checkout.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-cnbc-instant-checkout"
+      ],
+      "notes": "Single news source. The Walmart figure was first reported by Wired, per CNBC; the ~30 merchants figure is a Forrester analyst's estimate as of February 2026, not OpenAI's merchant list (corrected by verifier).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-023",
+      "statement": "OpenAI's commerce developer documentation in November 2026 centres on product feeds, accepting payments, Sign in with ChatGPT, plugins and cloud-browser access, and does not mention Instant Checkout.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-openai-commerce-docs"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-024",
+      "statement": "OpenAI's product feed specification requires fields including item_id, title, description, url, brand, seller_name, image_url, availability and price, and states that checkout needs a separately enabled integration.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-openai-product-feed"
+      ],
+      "notes": "Feed accepts JSONL, CSV or TSV; standard upload targets the US; 'Eligibility does not guarantee display.'",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-025",
+      "statement": "The ACP website names OpenAI (ChatGPT) as the first AI platform to implement ACP, lists no other implementing platform, and names Stripe (Shared Payment Token) as the first compatible payment service provider.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-acp-site"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-026",
+      "statement": "Shopify's changelog says that from 23 November 2026 agentic checkout is available for ChatGPT, letting AI agents buy products using the merchant's Shopify checkout, enabled by default for eligible stores with certain automatic settings on.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-shopify-changelog-chatgpt",
+        "src-protocols-brandefyn-shopify-chatgpt"
+      ],
+      "notes": "Verified from Shopify's own changelog (previously unverified). The entry does not name ACP or UCP and gives no eligibility criteria, merchant counts or countries; it is opt-out for eligible stores. This partly reverses the March 2026 Instant Checkout wind-down (clm-protocols-021): checkout inside ChatGPT returned via Shopify rather than via merchants adopting a protocol themselves.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-027",
+      "statement": "Google announced the Universal Commerce Protocol on 11 January 2026, co-developed with Shopify, Etsy, Wayfair, Target and Walmart and endorsed by more than 20 others, saying it would 'soon' power checkout in AI Mode and the Gemini app for eligible US retailers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-google-ucp-blog"
+      ],
+      "notes": "Retailers remain the seller of record; payment via Google Pay.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-028",
+      "statement": "ucp.dev lists Amazon, Microsoft, Meta, Salesforce and Stripe among shopping co-developers, adds lodging and food partners, and publishes UCP under Apache 2.0.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ucp-site",
+        "src-protocols-ucp-github"
+      ],
+      "notes": "Being listed as co-developer or endorser is not evidence of production deployment; no formal governance body is described.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-029",
+      "statement": "UCP specification version 2026-08-25 has businesses publish a profile at /.well-known/ucp and binds to REST, MCP, A2A and an embedded transport.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ucp-spec-overview"
+      ],
+      "notes": "Secondary sources report Google's merchant surfaces still implement 2026-04-08 (not verified).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-030",
+      "statement": "UCP recommends that businesses authenticate platforms with API keys, OAuth 2.0, mutual TLS or HTTP Message Signatures (RFC 9421) and requires signed webhooks.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ucp-spec-overview",
+        "src-protocols-rfc9421"
+      ],
+      "notes": "The spec notes namespace binding establishes provenance, not trust.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-031",
+      "statement": "Google's UCP merchant page directs merchants to a waitlist, limits embedded checkout to specific approved merchants, and lists the Gemini app as 'coming soon' (Gemini web and AI Mode are named as live surfaces).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-google-merchant-ucp"
+      ],
+      "notes": "Status for an ordinary UK small business: restricted, not open self-service.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-032",
+      "statement": "Shopify's agent documentation offers a Global Catalog MCP server, a Catalog API and a hosted Shop MCP, but states that completing checkout within a third-party agent requires Shopify's permission.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-shopify-agents"
+      ],
+      "notes": "Without permission, buyers are handed to the merchant's own checkout page.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-033",
+      "statement": "Both ACP (Instant Checkout) and UCP keep the retailer as merchant or seller of record rather than the AI platform.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-openai-buy-in-chatgpt",
+        "src-protocols-google-ucp-blog"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-034",
+      "statement": "As of November 2026 at least two overlapping open agentic-checkout protocols (ACP and UCP) exist with different stewards, neither under a neutral standards body.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-acp-site",
+        "src-protocols-ucp-site"
+      ],
+      "notes": "Interoperation between them is left to merchants and platforms.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-035",
+      "statement": "On 28 April 2026 the FIDO Alliance announced a new Agentic Authentication Technical Working Group and agent-commerce specification work in its Payments Technical Working Group, drawing on Google's AP2 and Mastercard's Verifiable Intent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-fido-agentic-wg"
+      ],
+      "notes": "The release calls only the Agentic Authentication TWG newly formed; the Payments TWG is chaired by Mastercard and Visa members; the Agentic Authentication TWG is chaired by CVS Health, Google and OpenAI members. (Corrected by verifier: earlier wording said both groups were formed that day.)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-036",
+      "statement": "The public AP2 repository describes itself as code samples and demos, is Apache 2.0 licensed, and says a PyPI package will be published later.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ap2-github"
+      ],
+      "notes": "Indicates pre-production maturity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-037",
+      "statement": "Trade press reports that Google released AP2 v0.2, adding 'human not present' payments, when it donated AP2 to FIDO in April 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-thepaypers-ap2-fido"
+      ],
+      "notes": "Fetched 2026-11-30 (The Paypers, 29 April 2026). Trade-press report; not confirmed against an AP2 release tag in this session. Secondary analyses disagree on whether v0.2 kept intent and cart mandates.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-038",
+      "statement": "Visa announced the Trusted Agent Protocol on 14 October 2025, co-developed with Cloudflare, built on HTTP Message Signatures and aligned with Web Bot Auth, and available via the Visa Developer Center and GitHub.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-visa-tap-press",
+        "src-protocols-cloudflare-secure-agentic-commerce"
+      ],
+      "notes": "Visa also said it is working with Coinbase on interoperability with x402.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-039",
+      "statement": "Visa's TAP developer page names RFC 9421 as its signature basis; its GitHub repository was last pushed in October 2025 and its code is offered under Visa Developer Center terms of use rather than an open-source licence.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-visa-tap-dev",
+        "src-protocols-visa-tap-github",
+        "src-protocols-visa-tap-license"
+      ],
+      "notes": "GitHub reports NOASSERTION; LICENSE.md binds users to the Visa Developer Center Terms of Use and TAP Product Terms. (Corrected by verifier: earlier wording said no licence was detectable.)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-040",
+      "statement": "Cloudflare states that Visa TAP and Mastercard Agent Pay both use Web Bot Auth, add a Signature-Input tag of agent-browser-auth or agent-payer-auth plus a nonce, and that each network hosts its own key directory of registered agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-cloudflare-secure-agentic-commerce"
+      ],
+      "notes": "American Express was also said to be building on Web Bot Auth.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-041",
+      "statement": "The IETF working-group draft of Web Bot Auth requires the signature tag value 'web-bot-auth', which differs from the agent-browser-auth and agent-payer-auth tags used by the card-network profiles.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-ietf-webbotauth-protocol-01",
+        "src-protocols-cloudflare-secure-agentic-commerce"
+      ],
+      "notes": "Merchants may need to verify more than one signature profile and more than one key directory.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-042",
+      "statement": "Production access to Visa Intelligent Commerce requires Visa approval, Visa Agent Registry registration, onboarded public keys and mutual TLS, progressing through sandbox, certification and production stages.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-visa-vic-dev"
+      ],
+      "notes": "Restricted partnership model; not open to arbitrary agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-043",
+      "statement": "Visa said in July 2026 that live agentic transactions were running at European merchants including lastminute.com, Frasers, Cleverbridge and BrickDepot, working with over 30 European issuers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-intelligentfin-visa-europe"
+      ],
+      "notes": "Reported by a trade outlet quoting Visa; Visa said 'The next step is to scale this'. No volumes published. (Verifier removed 'secured with Visa Payment Passkeys', which the cited article does not say.)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-044",
+      "statement": "Visa, BILL and Billtrust announced on 20 October 2026 a live B2B pilot in which a BILL payment agent registered with Visa's Trusted Agent Protocol is authenticated to Billtrust's credentialed supplier portal to pay invoices.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-visa-bill-pilot"
+      ],
+      "notes": "Explicitly a pilot. (Verifier removed 'in place of CAPTCHA-style protection', which the release does not say.)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-045",
+      "statement": "Mastercard stated on 2 June 2026 that all its European issuers are enabled at network level for Agent Pay and that banks have completed controlled, live agentic transactions using passkeys.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-mastercard-europe-foundations"
+      ],
+      "notes": "No UK-specific launch or volumes stated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-046",
+      "statement": "Santander and Mastercard described a March 2026 AI-agent payment in Europe as executed in a controlled environment and not a commercial rollout.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-bankingnewsai-mastercard",
+        "src-protocols-mastercard-santander"
+      ],
+      "notes": "The Mastercard press release returned HTTP 403 to our fetch; the claim is verified only via a secondary aggregator that links to it.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-047",
+      "statement": "Mastercard said in September 2025 that all US Mastercard cardholders would be enabled for Agent Pay by mid-November 2025; completion was not confirmed.",
+      "classification": "company-claim",
+      "status": "unverified",
+      "sources": [
+        "src-protocols-mastercard-us-momentum",
+        "src-protocols-bankingnewsai-mastercard"
+      ],
+      "notes": "Mastercard page returned 403; only the secondary summary was read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-048",
+      "statement": "The IETF Web Bot Auth working group is chartered to standardise cryptographic authentication of automated clients, including AI agents acting for users, but excludes HTTP APIs and agent-to-agent interfaces, end-user authentication, bot reputation and intent vocabularies.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-webbotauth-wg"
+      ],
+      "notes": "Charter milestones of April 2026 for IESG submission have passed with the main draft still at 'I-D Exists'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-049",
+      "statement": "draft-ietf-webbotauth-httpsig-protocol-01 (29 October 2026) defines a Signature-Agent header and a JWKS key directory at /.well-known/http-message-signatures-directory, built on RFC 9421.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-webbotauth-protocol-01",
+        "src-protocols-rfc9421"
+      ],
+      "notes": "Authors from Cloudflare and Google; Standards Track Internet-Draft expiring May 2027.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-050",
+      "statement": "The individual key-directory draft (draft-meunier-webbotauth-httpsig-directory) is marked replaced by draft-meunier-webbotauth-httpsig-protocol, which the working-group protocol draft in turn replaces; directory format and discovery now sit in the working-group draft.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-webbotauth-directory",
+        "src-protocols-ietf-webbotauth-protocol-01"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-051",
+      "statement": "OpenAI documents that ChatGPT signs certain cloud-browser requests with Web Bot Auth (RFC 9421), using Signature-Agent \"https://chatgpt.com\" and a key directory at chatgpt.com, while its crawler page verifies GPTBot and ChatGPT-User by published IP ranges.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-openai-agent-access",
+        "src-protocols-openai-bots",
+        "src-protocols-cloudflare-perplexity"
+      ],
+      "notes": "Cloudflare also reported in August 2025 that ChatGPT Agent signs requests with Web Bot Auth. OpenAI says the signing applies to cloud browser requests, not web crawlers. The key directory URL returned HTTP 200 with the http-message-signatures-directory media type on 2026-11-30. (Corrected by verifier: the earlier claim that OpenAI's documentation does not mention signatures was wrong.)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-052",
+      "statement": "OAuth 2.1 remains an Internet-Draft (draft-ietf-oauth-v2-1-17, 31 October 2026) with IESG state 'I-D Exists'.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-oauth-v21"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-053",
+      "statement": "OAuth Identity and Authorization Chaining Across Domains was in the RFC Editor queue as a Proposed Standard in November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-identity-chaining"
+      ],
+      "notes": "Relevant to agents that hop between trust domains; it preserves identity but does not by itself limit what each hop may do.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-054",
+      "statement": "The only agent-specific OAuth on-behalf-of draft found (draft-oauth-ai-agents-on-behalf-of-user) is an individual submission that expired in February 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-obo-agents"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-055",
+      "statement": "The IETF WIMSE working group's AI Identity Management System draft (draft-ietf-wimse-aims-01) proposes best practices that apply existing WIMSE and OAuth standards to AI agents rather than defining new protocols.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-wimse-aims"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-056",
+      "statement": "Active IETF OAuth working-group drafts relevant to delegated agent access in November 2026 include Transaction Tokens, the Identity Assertion JWT Authorization Grant and Client ID Metadata Documents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-oauth-wg-docs"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-057",
+      "statement": "RFC 9309 (Robots Exclusion Protocol) states that its rules are not a form of access authorization.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-rfc9309"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-058",
+      "statement": "The IETF aipref vocabulary draft (-08, September 2026) defines train-ai, ai-use and search categories but states that its contents do not reflect working-group consensus in whole or in part.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ietf-aipref-vocab",
+        "src-protocols-ietf-aipref-attach"
+      ],
+      "notes": "Companion draft-ietf-aipref-attach-05 would update RFC 9309 to carry these preferences in robots.txt and HTTP headers; both remain 'I-D Exists' after an August 2026 IESG milestone.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-059",
+      "statement": "Cloudflare's Content Signals Policy (24 September 2025) adds search, ai-input and ai-train signals to robots.txt under CC0, and Cloudflare says over 3.8 million domains use its managed robots.txt.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-cloudflare-content-signals"
+      ],
+      "notes": "Cloudflare concedes 'Some companies might simply ignore them' and recommends pairing with WAF rules.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-060",
+      "statement": "OpenAI's documentation says ChatGPT-User acts on user requests and that 'robots.txt rules may not apply'.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-openai-bots"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-061",
+      "statement": "Perplexity's documentation says Perplexity-User 'generally ignores robots.txt rules' because a user requested the fetch.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-perplexity-bots"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-062",
+      "statement": "Google documents that Google-Extended controls whether crawled content is used to train and ground Google generative AI products outside Search, does not affect inclusion or ranking in Google Search, and that grounding in AI Overviews and AI Mode is managed by a separate Search Console control.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-google-extended",
+        "src-protocols-google-crawlers"
+      ],
+      "notes": "Page last updated 2026-11-24. A publisher cannot use Google-Extended to keep content out of AI Overviews or AI Mode. (Verifier: the crawler overview page cited earlier does not itself describe Google-Extended's effect; the dedicated page was added.)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-063",
+      "statement": "Cloudflare alleged in August 2025 that Perplexity used undeclared crawlers to evade robots.txt and delisted it as a verified bot, while reporting that ChatGPT-User honoured robots.txt in its tests.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-cloudflare-perplexity"
+      ],
+      "notes": "Allegation by one party; Perplexity's response was not reviewed in this session.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-064",
+      "statement": "llms.txt was proposed by Jeremy Howard on 3 September 2024 as an informal, community proposal rather than a ratified standard.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-llmstxt-org",
+        "src-protocols-llmstxt-github"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-065",
+      "statement": "Ahrefs found that 28% of 137,210 domains in its analytics published llms.txt but 97% of those files received no requests in May 2026, with named AI bots making up 19.5% of requests to the rest.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-ahrefs-llmstxt"
+      ],
+      "notes": "Ahrefs calls the 28% an upper bound because its customers skew SEO-aware; a fetch does not prove use. Ahrefs sells the analytics product used.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-066",
+      "statement": "Google's John Mueller wrote in June 2025 that no AI system currently uses llms.txt.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-seroundtable-mueller"
+      ],
+      "notes": "A 2025 statement; may be outdated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-067",
+      "statement": "Search Engine Land reported Gary Illyes saying Google would not use llms.txt files.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-protocols-sel-illyes-llmstxt"
+      ],
+      "notes": "Page returned HTTP 403 to our fetch.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-068",
+      "statement": "Protocol documentation sites themselves publish llms.txt: MCP documentation pages point agents to a complete index at /llms.txt and the A2A specification footer directs AI agents to its llms.txt.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-mcp-versioning",
+        "src-protocols-a2a-spec"
+      ],
+      "notes": "Adoption is strongest among developer-documentation sites, where coding agents are the readers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-069",
+      "statement": "RFC 9727 (June 2025) defines /.well-known/api-catalog and an api-catalog link relation returning a Linkset document listing a publisher's APIs.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-rfc9727"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-070",
+      "statement": "The current OpenAPI Specification is 3.2.1, published 10 September 2026 under Apache 2.0 by the OpenAPI Initiative (Linux Foundation).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-openapi-321"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-071",
+      "statement": "JSON-LD 1.1 is a W3C Recommendation dated 16 July 2020, and its 'latest published version' link still resolves to 1.1.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-jsonld11"
+      ],
+      "notes": "Whether a later JSON-LD version is in progress was not checked in this session.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-072",
+      "statement": "Schema.org 30.1 (16 September 2026) added retail feed vocabulary to Product and Offer, while no recent release adds agent-specific vocabulary.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-schemaorg-releases"
+      ],
+      "notes": "29.4 (December 2025) added AuthenticateAction, LoginAction and ResetPasswordAction.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-073",
+      "statement": "WebMCP is a W3C Web Machine Learning Community Group Draft Report (29 November 2026), not a W3C Standard, edited by Microsoft and Google staff, defining document.modelContext with registerTool.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-webmcp-cg"
+      ],
+      "notes": "Security section covers prompt injection, tool metadata poisoning and misrepresentation of intent. The API extends Document with a ModelContext interface.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-074",
+      "statement": "Chrome made WebMCP available for prototyping only to early preview programme participants from 10 February 2026, with declarative (HTML form) and imperative (JavaScript) APIs.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-chrome-webmcp-epp"
+      ],
+      "notes": "Superseded in part by clm-protocols-081: Chrome Platform Status now lists a dev trial and an origin trial.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-075",
+      "statement": "NLWeb, a reference implementation that originated at Microsoft and now sits in the nlweb-ai GitHub organisation, is MIT-licensed, exposes an 'ask' method returning Schema.org JSON with every instance also acting as an MCP server, and has no published releases.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-nlweb-github"
+      ],
+      "notes": "Last push 11 August 2026 (GitHub API); microsoft/NLWeb redirects to nlweb-ai/NLWeb.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-076",
+      "statement": "Google Merchant Center's product data specification requires id, title, description, link, image_link, availability and price, overlapping heavily with the fields OpenAI's feed requires.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-protocols-google-mc-product-spec",
+        "src-protocols-openai-product-feed"
+      ],
+      "notes": "The Google page does not define agentic-checkout attributes; UCP appears only in its navigation. One well-maintained product feed can therefore serve several AI surfaces.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-077",
+      "statement": "The Linux Foundation launched the x402 Foundation on 14 July 2026 to steward Coinbase's HTTP 402 payment protocol, with premier members including Visa, Mastercard, Stripe, Google, AWS and Cloudflare.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-x402-foundation"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-078",
+      "statement": "The x402 project claims to have 'processed millions of transactions' without publishing counts or volumes; its repository is Apache 2.0 licensed.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-x402-site",
+        "src-protocols-x402-github"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-079",
+      "statement": "x402 is described as blockchain-agnostic with stablecoins as the primary use case, so it does not on its own let a typical card-accepting small business take agent payments.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-x402-site"
+      ],
+      "notes": "Inference from stated scope; the site says traditional payment methods could be added later.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "as_of": "2026-11-30",
+      "id": "clm-protocols-080",
+      "statement": "Google says it intends to support the shared machine-readable AI-training preference signal (robots.txt group 'user-agent: __usage_ai-training') in early 2027.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-protocols-google-crawlers"
+      ],
+      "notes": "A stated intention on Google's crawler documentation (last updated 2026-11-24); it would move an aipref-style signal (clm-protocols-058) into practice. Not yet implemented."
+    },
+    {
+      "as_of": "2026-11-30",
+      "id": "clm-protocols-081",
+      "statement": "Chrome Platform Status lists WebMCP with a developer trial from Chrome 146 and an origin trial for Chrome 149 to 156, with its Chrome status still \"Proposed\" rather than shipped.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-protocols-chromestatus-webmcp"
+      ],
+      "notes": "Read from the chromestatus.com feature API (stage types 130 = dev trial, 150 = origin trial), last updated 2026-11-25. An origin trial lets registered sites test it; it is not on by default for users."
+    }
+  ]
+}

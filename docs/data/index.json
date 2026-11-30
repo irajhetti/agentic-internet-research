@@ -1,0 +1,499 @@
+{
+  "title": "Agentic Internet Research: data index",
+  "description": "Every dataset published by the project. Licence CC BY 4.0. Schemas are under schema/.",
+  "licence": "CC-BY-4.0",
+  "site": "https://irajhetti.github.io/agentic-internet-research/",
+  "repository": "https://github.com/irajhetti/agentic-internet-research",
+  "files": [
+    {
+      "path": "evidence-registry.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence-registry.json",
+      "media_type": "application/json",
+      "bytes": 1320907,
+      "sha256": "778a34837cb3fa4dca75d85bc52f3f773aab1e0068319d3ae8113d6b0207f5d5"
+    },
+    {
+      "path": "ari-scores.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/ari-scores.json",
+      "media_type": "application/json",
+      "bytes": 165537,
+      "sha256": "bc7bdf353b9cd6b4d6df4a21e59cbf0a80c701d32e9c3a6086282ac9c89ae1d8"
+    },
+    {
+      "path": "companies/aldi-uk.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/aldi-uk.json",
+      "media_type": "application/json",
+      "bytes": 3472,
+      "sha256": "31299a24c8965247375d85b8cd1ebf4b40070b3d7d96075fd83f8a33ef5aed50"
+    },
+    {
+      "path": "companies/alibaba.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/alibaba.json",
+      "media_type": "application/json",
+      "bytes": 6645,
+      "sha256": "95ded197ff176cd5828debe90581786678fbd69e1c2618781d82f8a92cd8472a"
+    },
+    {
+      "path": "companies/aliexpress.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/aliexpress.json",
+      "media_type": "application/json",
+      "bytes": 4713,
+      "sha256": "002b5ab7386b537783f6e6f5156702f067451c34dc34cdd815cb36bd907d7062"
+    },
+    {
+      "path": "companies/amazon.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/amazon.json",
+      "media_type": "application/json",
+      "bytes": 5461,
+      "sha256": "5ae69115f778f62f431e2e2695fc7f4595093334c70c1daf95a173ca2d6f6504"
+    },
+    {
+      "path": "companies/anthropic.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/anthropic.json",
+      "media_type": "application/json",
+      "bytes": 4777,
+      "sha256": "a975716ceec3c75bce2cac58701179eb1415bbb1532ac4cc232e469d582a2879"
+    },
+    {
+      "path": "companies/apple.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/apple.json",
+      "media_type": "application/json",
+      "bytes": 5048,
+      "sha256": "a40b27a4c1c4fca067ba8439878b58574fb0d53b468c331ddc7d89c3517c5f5a"
+    },
+    {
+      "path": "companies/argos.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/argos.json",
+      "media_type": "application/json",
+      "bytes": 3802,
+      "sha256": "4a4c42a9d6b2613131751e4c69480ea1f5cc00ca96f2584fad0a68303570d62e"
+    },
+    {
+      "path": "companies/asda.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/asda.json",
+      "media_type": "application/json",
+      "bytes": 3903,
+      "sha256": "74fbfa615470f7dae006b2b7d3da56ad472f351228b4f106dc9a44c597d95989"
+    },
+    {
+      "path": "companies/carrefour.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/carrefour.json",
+      "media_type": "application/json",
+      "bytes": 5043,
+      "sha256": "26bfaeddfcfb2abda0f95674378899d1c98c3183ad2f807fe52d234e3b0290bb"
+    },
+    {
+      "path": "companies/codemind.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/codemind.json",
+      "media_type": "application/json",
+      "bytes": 4254,
+      "sha256": "1204de60e94a7612a0b843a86da15dc96e32b995777071dfd1a96846e49a9bb3"
+    },
+    {
+      "path": "companies/costco.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/costco.json",
+      "media_type": "application/json",
+      "bytes": 4413,
+      "sha256": "cbfed7fb5cab24b99b7ad51cddbdef3fbfb6df24eab9c642a724dea089376097"
+    },
+    {
+      "path": "companies/ebay.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/ebay.json",
+      "media_type": "application/json",
+      "bytes": 4508,
+      "sha256": "634d8c8eb5db68f459f83a5b569a4f32c79929e7a5d9dc1e5bc712eeac1a7a64"
+    },
+    {
+      "path": "companies/etsy.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/etsy.json",
+      "media_type": "application/json",
+      "bytes": 5217,
+      "sha256": "3fe819c35d5dd29eda0a38e0931b561171acd138e1bb1fffe063fcc2dc73ebe9"
+    },
+    {
+      "path": "companies/flipkart.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/flipkart.json",
+      "media_type": "application/json",
+      "bytes": 3963,
+      "sha256": "f46464fd7ec3eb8dd9afd454864906f6b4e65dd99f9b0bcdcdfaace4450ff144"
+    },
+    {
+      "path": "companies/google.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/google.json",
+      "media_type": "application/json",
+      "bytes": 5015,
+      "sha256": "998b1ab5186eec134c608335ec3a2d99d3c96a3ee3a83530c7c47b9f463e1e6e"
+    },
+    {
+      "path": "companies/instawebsite.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/instawebsite.json",
+      "media_type": "application/json",
+      "bytes": 4593,
+      "sha256": "99113440e4f09ea22045d148646282a2e4cec0bb24df13e833e0e7ef0d66d24c"
+    },
+    {
+      "path": "companies/jd-com.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/jd-com.json",
+      "media_type": "application/json",
+      "bytes": 3648,
+      "sha256": "396a425839e758efd5a471d358592c5581c7ae6f902235d565c0874cb851fc16"
+    },
+    {
+      "path": "companies/lidl-gb.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/lidl-gb.json",
+      "media_type": "application/json",
+      "bytes": 3020,
+      "sha256": "1aec7547ded25038e6e16d3da25d91930791896e4322e88081fe4e4ca2b2e68a"
+    },
+    {
+      "path": "companies/mastercard.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/mastercard.json",
+      "media_type": "application/json",
+      "bytes": 5886,
+      "sha256": "0ae2086986deb2c614b090f2cf6f3fb1689df23c65a578935c9fc99915fffb8d"
+    },
+    {
+      "path": "companies/meta.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/meta.json",
+      "media_type": "application/json",
+      "bytes": 6817,
+      "sha256": "17da0ddff772c5a6679ef0e245351046f4a8f2250a8a79f6682f9bdadeadf790"
+    },
+    {
+      "path": "companies/microsoft.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/microsoft.json",
+      "media_type": "application/json",
+      "bytes": 4469,
+      "sha256": "70774359d70786501b8ab645db2695a37fe4cb6b2f13173a6b145e199f28c4b9"
+    },
+    {
+      "path": "companies/morrisons.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/morrisons.json",
+      "media_type": "application/json",
+      "bytes": 3800,
+      "sha256": "3716d04f619cebc1d30c51edfc7918c86051b330c4dafbbe9480d895c0d4888b"
+    },
+    {
+      "path": "companies/ocado.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/ocado.json",
+      "media_type": "application/json",
+      "bytes": 4370,
+      "sha256": "bd4214469d3eae7f8ae851e4afb73d7089df12833d0c4003fac045487899ed21"
+    },
+    {
+      "path": "companies/openai.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/openai.json",
+      "media_type": "application/json",
+      "bytes": 5506,
+      "sha256": "9ad7950d2e77b02056c228aa57d85f83fcc9f99613f3cf8f28a077803af679d9"
+    },
+    {
+      "path": "companies/paypal.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/paypal.json",
+      "media_type": "application/json",
+      "bytes": 5429,
+      "sha256": "7ae3f3119e053b15c72c44c139460bd94bee9fa55e7c170fb076d78de0be6d14"
+    },
+    {
+      "path": "companies/perplexity.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/perplexity.json",
+      "media_type": "application/json",
+      "bytes": 4917,
+      "sha256": "709287bab09be95c3ee5e69731e527815d61ab542a314e7de5c7d3428b1a6fdb"
+    },
+    {
+      "path": "companies/rakuten.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/rakuten.json",
+      "media_type": "application/json",
+      "bytes": 5155,
+      "sha256": "40e1290c1ec08411e1ab0dc0602e5440e4d7d828c0db60a5fd17de22e6e275e7"
+    },
+    {
+      "path": "companies/sainsburys.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/sainsburys.json",
+      "media_type": "application/json",
+      "bytes": 4694,
+      "sha256": "475b24e463943fd731f862e856c870453617af216820ecf59ac27b03515dba62"
+    },
+    {
+      "path": "companies/shopify.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/shopify.json",
+      "media_type": "application/json",
+      "bytes": 4933,
+      "sha256": "88159374c221edeacc3fb77e5e2bcfbd731754849707ccfd0ebd417f18d647cb"
+    },
+    {
+      "path": "companies/stripe.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/stripe.json",
+      "media_type": "application/json",
+      "bytes": 5575,
+      "sha256": "7296eedb2678ce5542c1b20083915c061398fbeb1cdc1dc67dc17a8a06825d1b"
+    },
+    {
+      "path": "companies/taobao.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/taobao.json",
+      "media_type": "application/json",
+      "bytes": 4665,
+      "sha256": "4cceb7ab4b92d3c7bdb0f93f6183fd20d44efdd88a74f770923d9418086487e8"
+    },
+    {
+      "path": "companies/target.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/target.json",
+      "media_type": "application/json",
+      "bytes": 4288,
+      "sha256": "bf0ef32e73c562ef87eedede76c311e430e83ab384968009a037a2ad2d395e5e"
+    },
+    {
+      "path": "companies/temu.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/temu.json",
+      "media_type": "application/json",
+      "bytes": 5368,
+      "sha256": "eda91160c7018de787be3d223168e87c122c63a86eb6a634fc41eca7d7724367"
+    },
+    {
+      "path": "companies/tesco.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/tesco.json",
+      "media_type": "application/json",
+      "bytes": 4406,
+      "sha256": "0f653783b1e924c233d302be1581fc397d0a43e9ff54870281766106f41300f7"
+    },
+    {
+      "path": "companies/visa.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/visa.json",
+      "media_type": "application/json",
+      "bytes": 5265,
+      "sha256": "29dc79f414008cf2d9a707cbd33d370c132e974a68e30012387143b48937e60d"
+    },
+    {
+      "path": "companies/walmart.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/walmart.json",
+      "media_type": "application/json",
+      "bytes": 6195,
+      "sha256": "13711396f6706d5405f361d4db0496934bf84c75a16c260091080e6734129c26"
+    },
+    {
+      "path": "companies/woocommerce.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/companies/woocommerce.json",
+      "media_type": "application/json",
+      "bytes": 4082,
+      "sha256": "a98a1af8bb1445a44da3866322b7fd55d5fddc1bc56efa71df739ce0898e9d76"
+    },
+    {
+      "path": "evidence/academic.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/academic.json",
+      "media_type": "application/json",
+      "bytes": 58835,
+      "sha256": "bb9e07dfbb801e77b36bdcfc0f3531bf23a45a2c66352d778c0c3752158f7b0b"
+    },
+    {
+      "path": "evidence/ai-platforms.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ai-platforms.json",
+      "media_type": "application/json",
+      "bytes": 70957,
+      "sha256": "bf63b920bb182384d7d9d268d9da098868f138f9d1da30d479f503d2da159852"
+    },
+    {
+      "path": "evidence/bot-access.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/bot-access.json",
+      "media_type": "application/json",
+      "bytes": 64717,
+      "sha256": "7731e016ae89bc24dddc4a8e5c2f1a373d64c95c8dddb5073134af79ece9ce0c"
+    },
+    {
+      "path": "evidence/community.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/community.json",
+      "media_type": "application/json",
+      "bytes": 72042,
+      "sha256": "42e72364a80f100d9c9f69722c81690fe99204dc26ea16368ce3af3582e429b6"
+    },
+    {
+      "path": "evidence/economics.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/economics.json",
+      "media_type": "application/json",
+      "bytes": 56237,
+      "sha256": "3b284565c21f220116c52777b97d7d23458ab6b547619d201582aa2e04a5d322"
+    },
+    {
+      "path": "evidence/gap-blocking-census.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-blocking-census.json",
+      "media_type": "application/json",
+      "bytes": 96050,
+      "sha256": "35d132cbf90209ec05fdf4747fafeacedd8735769d27c95a2132b888db44d87c"
+    },
+    {
+      "path": "evidence/gap-meta-apple-muse.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-meta-apple-muse.json",
+      "media_type": "application/json",
+      "bytes": 51615,
+      "sha256": "e7fd095c1c1ee90ca898299e95a3acad2a73cc85af8edcfaabbce6c46e4dd596"
+    },
+    {
+      "path": "evidence/gap-shopping-experiences.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-shopping-experiences.json",
+      "media_type": "application/json",
+      "bytes": 81328,
+      "sha256": "7abddbc3aad5c19f204b975bf20134538bfcd5f42f09f6cdbd89201724143d4f"
+    },
+    {
+      "path": "evidence/gap-uk-agent-payments-law.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-uk-agent-payments-law.json",
+      "media_type": "application/json",
+      "bytes": 57703,
+      "sha256": "ee091fc5dd13b0b691da065c0e6e063c78ac02fc4444c6358fa683c87e76eaed"
+    },
+    {
+      "path": "evidence/gap-uk-demand-economics.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-uk-demand-economics.json",
+      "media_type": "application/json",
+      "bytes": 45986,
+      "sha256": "3468228175e0ee0dd6f64a052a2ed679c937819ba17386dd9c49a0def5dc770e"
+    },
+    {
+      "path": "evidence/gap-uk-smb-channels.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-uk-smb-channels.json",
+      "media_type": "application/json",
+      "bytes": 54257,
+      "sha256": "71c6ba8cf6026da6d138599d0f1e7b65e8213a772e415dbdc9a516986cf10df0"
+    },
+    {
+      "path": "evidence/gap-weak-asia-companies.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-weak-asia-companies.json",
+      "media_type": "application/json",
+      "bytes": 42871,
+      "sha256": "d75194d8fb79f16845b0e5064e4b015e6ce4fbc71d09b0ecdb70015f792a87f2"
+    },
+    {
+      "path": "evidence/gap-weak-west-companies.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/gap-weak-west-companies.json",
+      "media_type": "application/json",
+      "bytes": 55578,
+      "sha256": "38297d43344401cab04520e39076d1d36deb2c401a9079b24dda1134e5f0a3ae"
+    },
+    {
+      "path": "evidence/global-asia.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/global-asia.json",
+      "media_type": "application/json",
+      "bytes": 56938,
+      "sha256": "05a745ae73938e5bd7adf9c820505c4920a4dc53321cab326153570275c74a51"
+    },
+    {
+      "path": "evidence/global-west.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/global-west.json",
+      "media_type": "application/json",
+      "bytes": 65545,
+      "sha256": "a060bf35526b76b65d4f510aab1cd5b2258214b724a7a738df30494afe71fd68"
+    },
+    {
+      "path": "evidence/paper-additions.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/paper-additions.json",
+      "media_type": "application/json",
+      "bytes": 9585,
+      "sha256": "af156cf7ded8732d973f02f41e9bed224a6aee16ed5aac3f96def6d4b0fb0842"
+    },
+    {
+      "path": "evidence/payments.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/payments.json",
+      "media_type": "application/json",
+      "bytes": 62813,
+      "sha256": "5188d3d24ebb89d0d8d84ca6f242346e00a00d1878d837941cec4fbb313699ca"
+    },
+    {
+      "path": "evidence/protocols.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/protocols.json",
+      "media_type": "application/json",
+      "bytes": 76026,
+      "sha256": "ea3629067de8862035fde87bf33e466b71ca0393f9275a8fd013988c4ce9e219"
+    },
+    {
+      "path": "evidence/regulation.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/regulation.json",
+      "media_type": "application/json",
+      "bytes": 65044,
+      "sha256": "e96a237c580de284135075580067ad3c0b776c148898795896f12d674ba435ac"
+    },
+    {
+      "path": "evidence/uk-retail.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/uk-retail.json",
+      "media_type": "application/json",
+      "bytes": 68424,
+      "sha256": "d0f00540064a6b75a9899cc4507e834b6c4e4c6ef6cecdeddec69a027eed75b6"
+    },
+    {
+      "path": "evidence/uk-smb.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/uk-smb.json",
+      "media_type": "application/json",
+      "bytes": 50151,
+      "sha256": "ee35dce976c637041e4c47498b6219ddde80a973a51eadccf44fc486c3f5730b"
+    },
+    {
+      "path": "schema/benchmark-summary.schema.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/schema/benchmark-summary.schema.json",
+      "media_type": "application/json",
+      "bytes": 1129,
+      "sha256": "c29083dbba9ff7b24f1b16a598779775c8ee8ea96787cb67051b715f1e18ace4"
+    },
+    {
+      "path": "schema/benchmark-trial.schema.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/schema/benchmark-trial.schema.json",
+      "media_type": "application/json",
+      "bytes": 1393,
+      "sha256": "beadbb57faa79ea8fc1b8a613119643bea62eda6488df65571853e9060e15285"
+    },
+    {
+      "path": "schema/company.schema.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/schema/company.schema.json",
+      "media_type": "application/json",
+      "bytes": 2969,
+      "sha256": "d2ed9ed0c9e29a611986a08dd914cb6ba31fd776f4e479b98957884b097ffd56"
+    },
+    {
+      "path": "schema/evidence-registry.schema.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/schema/evidence-registry.schema.json",
+      "media_type": "application/json",
+      "bytes": 2898,
+      "sha256": "96ea32c09a5d924dfcc9afae46cf1ec1450b0eb53b3d343718d97713320887aa"
+    },
+    {
+      "path": "benchmarks/exp1-passive-scan/summary.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp1-passive-scan/summary.json",
+      "media_type": "application/json",
+      "bytes": 62384,
+      "sha256": "597371a95710c1a7bfed7950af029f4fe5ffffa3369114991679e7e718ca9f42"
+    },
+    {
+      "path": "benchmarks/exp1-passive-scan/results.jsonl",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp1-passive-scan/results.jsonl",
+      "media_type": "application/jsonl",
+      "bytes": 174246,
+      "sha256": "46f76f8393b84e78fe8d80276b942689fff9da52ac4cdfa8f0fdd3fc1a062bf7"
+    },
+    {
+      "path": "benchmarks/exp2-reference-agents/summary.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp2-reference-agents/summary.json",
+      "media_type": "application/json",
+      "bytes": 16655,
+      "sha256": "d95e5d479221604ae4c40c8191dd36f5d7bf88352da89bd6aeafd4f2f736d4a9"
+    },
+    {
+      "path": "benchmarks/exp2-reference-agents/results.jsonl",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp2-reference-agents/results.jsonl",
+      "media_type": "application/jsonl",
+      "bytes": 298773,
+      "sha256": "1211b0b6923ff7d11e1bacc36a91d57c81f696de58230abdfc8508bd1ec594d7"
+    },
+    {
+      "path": "benchmarks/exp3-llm-information-pilot/summary.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp3-llm-information-pilot/summary.json",
+      "media_type": "application/json",
+      "bytes": 3040,
+      "sha256": "deb1d99d6645c17860b83a437f4533c5ba0fdffa5c63a584caa95dde8564e50b"
+    },
+    {
+      "path": "benchmarks/exp3-llm-information-pilot/results.jsonl",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/benchmarks/exp3-llm-information-pilot/results.jsonl",
+      "media_type": "application/jsonl",
+      "bytes": 59112,
+      "sha256": "e864d9c6682abb2cdf5167b31b63d0c37b71b6b218f2dd7ccd2993848ec21695"
+    }
+  ]
+}

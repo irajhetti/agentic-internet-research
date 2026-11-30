@@ -1,0 +1,103 @@
+{
+  "company": "Perplexity AI",
+  "slug": "perplexity",
+  "domain": "perplexity.ai",
+  "region": "US",
+  "sector": "artificial-intelligence",
+  "profile": "ai-platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Perplexity answers shopping queries and its Comet assistant can compare sellers and buy items (company claim).",
+      "sources": [
+        "src-ai-platforms-perplexity-comet-launch",
+        "src-ai-platforms-perplexity-bullying"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "public-production",
+      "summary": "Comet, an agentic browser, launched July 2025 and became a free download on 2 Oct 2025. A US injunction barring it from Amazon accounts (Mar 2026) was vacated on appeal (Aug 2026).",
+      "sources": [
+        "src-ai-platforms-perplexity-comet-launch",
+        "src-ai-platforms-perplexity-comet-free",
+        "src-ai-platforms-ca9-opinion"
+      ]
+    },
+    "public_api": {
+      "status": "unknown",
+      "summary": "Perplexity's developer API was not researched for this topic.",
+      "sources": []
+    },
+    "partner_api": {
+      "status": "announced",
+      "summary": "PayPal and Perplexity announced in May 2025 that PayPal would power in-chat checkout with merchants, starting that summer in the US. A later launch was not verified from a fetched source.",
+      "sources": [
+        "src-ai-platforms-paypal-perplexity"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "unknown",
+      "summary": "Not established.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No signed agent identity found; Amazon alleges Comet presented as an ordinary Chrome session (disputed).",
+      "sources": [
+        "src-ai-platforms-geekwire-injunction"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "Comet reuses the user's logged-in sessions with credentials stored on the device, rather than a delegated-authorisation protocol.",
+      "sources": [
+        "src-ai-platforms-perplexity-bullying"
+      ]
+    },
+    "automated_checkout": {
+      "status": "public-production",
+      "summary": "Comet, a free public browser, can buy items on the user's behalf by driving merchants' own checkouts, as on Amazon (the subject of litigation). A native in-chat checkout via PayPal/Venmo was announced for the US but its launch was not verified.",
+      "sources": [
+        "src-ai-platforms-cnbc-amazon-injunction",
+        "src-ai-platforms-perplexity-comet-free",
+        "src-ai-platforms-paypal-perplexity"
+      ]
+    },
+    "agent_payments": {
+      "status": "announced",
+      "summary": "PayPal and Venmo payments inside Perplexity were announced for the US in May 2025; whether they went live was not verified.",
+      "sources": [
+        "src-ai-platforms-paypal-perplexity"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Not established.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "announced",
+      "summary": "PayPal said shipping, tracking and invoicing would be handled in the background.",
+      "sources": [
+        "src-ai-platforms-paypal-perplexity"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-applicable",
+      "summary": "Its terms (version effective 1 Jan 2027) say Shop purchases are from the merchant directly and users should contact the merchant first about refunds.",
+      "sources": [
+        "src-ai-platforms-perplexity-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Its terms define 'Agentic Actions', make the user responsible for instructions and permissions, and ban robots and scrapers on its own services. perplexity.ai robots.txt has no AI-specific rules.",
+      "sources": [
+        "src-ai-platforms-perplexity-terms",
+        "src-ai-platforms-robots-perplexity"
+      ]
+    }
+  },
+  "notes": "Profile ai-platform: capabilities describe what the platform offers as an agent operator to users and merchants (discovery, browser agents, checkout, identity), except published_agent_policy, which covers its documentation of its own crawlers/agents, its robots.txt and its terms on automated access to its own services. Researched 2026-11-30 for topic ai-platforms; statuses refer to the best-available region (usually the US) and the summary states UK availability where known. Central test case for the legal status of user agents (Amazon v. Perplexity, 9th Cir. No. 26-1444). The terms version fetched is marked effective 1 Jan 2027. Verifier 2026-11-30: partner_api and agent_payments downgraded from restricted-partnership to announced (only the May 2025 announcement was verified); automated_checkout re-based on Comet's browser-driven purchasing."
+}

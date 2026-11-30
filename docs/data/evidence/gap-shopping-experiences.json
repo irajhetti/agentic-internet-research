@@ -1,0 +1,1506 @@
+{
+  "topic": "gap-shopping-experiences",
+  "title": "Coded corpus of hands-on agent shopping tests by journalists and consumer organisations",
+  "as_of": "2026-11-30",
+  "description": "Gap-fill to community.md. Dated first-hand tests of consumer shopping agents (ChatGPT Agent/Atlas/Dots, Perplexity Comet, Google AI Mode/Auto Browse/Spark, Alexa+, Edge Copilot, Meta Muse, Claude, Instinct), each coded in claim notes as: agent | published | country | uk_test | retailer | task | outcome | failure_reason | human_intervened. Outcome codes: success = reached the agreed end point (including a by-design stop at checkout); partial = reached it only with human rescue beyond payment, or with errors; failure = wrong result or task not achieved. Articles were read via direct fetches of the publishers' pages on 2026-11-30. Web search was unavailable for this task (budget exhausted), so candidates were found through publishers' own XML sitemaps; The Guardian and the Washington Post refused automated fetches (HTTP 403) and are absent. Tallies are anecdotal.",
+  "sources": [
+    {
+      "id": "src-gap-shopping-experiences-verge-chatgpt-agent",
+      "title": "I sent ChatGPT Agent out to shop for me",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/710020/openai-review-test-new-release-chatgpt-agent-operator-deep-research-pro-200-subscription",
+      "publisher": "The Verge",
+      "author": "Hayden Field",
+      "published": "2025-07-18",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-uai-chatgpt-agent",
+      "title": "ChatGPT Agent: a big improvement but still not very useful",
+      "url": "https://www.understandingai.org/p/chatgpt-agent-a-big-improvement-but",
+      "publisher": "Understanding AI (newsletter)",
+      "author": "Timothy B. Lee",
+      "published": "2025-07-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Partly paywalled; only the visible grocery and light-bulb tasks were read."
+    },
+    {
+      "id": "src-gap-shopping-experiences-tg-agent-5-tasks",
+      "title": "ChatGPT Agent handles my most annoying tasks - and here is what actually surprised me",
+      "url": "https://www.tomsguide.com/ai/i-tested-chatgpt-agent-on-5-everyday-tasks-heres-what-happened",
+      "publisher": "Tom's Guide",
+      "author": "Amanda Caswell",
+      "published": "2025-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-aa-chatgpt-agent",
+      "title": "Welcome to dystopia: I helped ChatGPT pass a CAPTCHA and doomscroll my Facebook",
+      "url": "https://www.androidauthority.com/chatgpt-agent-review-3583538/",
+      "publisher": "Android Authority",
+      "author": "Calvin Wankhede",
+      "published": "2025-08-07",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Fetched with WebFetch; tester location near Toronto implied by the Marketplace search radius."
+    },
+    {
+      "id": "src-gap-shopping-experiences-zdnet-agent-8-tests",
+      "title": "My 8 ChatGPT Agent tests produced only 1 near-perfect result - and a lot of alternative facts",
+      "url": "https://www.zdnet.com/article/my-8-chatgpt-agent-tests-produced-only-1-near-perfect-result-and-a-lot-of-alternative-facts/",
+      "publisher": "ZDNET",
+      "author": "David Gewirtz",
+      "published": "2025-07-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "ZDNET parent Ziff Davis is suing OpenAI (disclosed in the article)."
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-amazon-fail",
+      "title": "I tried to get ChatGPT Agent (and Gemini) to shop on Amazon for me, but it failed - here is why",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-tried-to-get-chatgpt-agent-and-gemini-to-shop-on-amazon-for-me-but-it-failed-heres-why",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2025-08-01",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tg-pizza",
+      "title": "I asked ChatGPT Agent to order a pizza to my house - here's what happened",
+      "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-agent-to-order-a-pizza-to-my-house-heres-what-happened",
+      "publisher": "Tom's Guide",
+      "author": "Alex Hughes",
+      "published": "2025-11-01",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Country not stated; Deliveroo, Uber Eats, Domino's and a kebab van are mentioned, which suggests the UK."
+    },
+    {
+      "id": "src-gap-shopping-experiences-tg-errands",
+      "title": "ChatGPT planned my weekend errands - and even booked my haircut",
+      "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-agent-to-plan-my-weekend-errands-and-it-even-booked-a-haircut-for-me",
+      "publisher": "Tom's Guide",
+      "author": "Amanda Caswell",
+      "published": "2026-03-07",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tg-comet-uk",
+      "title": "I just tried Perplexity's new Comet AI browser - and now I don't think I can go back to Chrome",
+      "url": "https://www.tomsguide.com/ai/i-tried-perplexitys-new-comet-browser-and-now-i-dont-think-i-can-go-back-to-chrome",
+      "publisher": "Tom's Guide",
+      "author": "Alex Hughes",
+      "published": "2025-07-26",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "UK test: Bristol restaurant and Amazon UK. Perplexity gave the tester early access."
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-comet-free",
+      "title": "I just tried the Comet browser from Perplexity - and I can't believe it's free now",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-just-tried-the-comet-browser-from-perplexity-and-i-cant-believe-its-free-now",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2025-10-04",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-cnet-comet",
+      "title": "I Tried Perplexity's Comet AI Web Browser and It Might Be the Future",
+      "url": "https://www.cnet.com/tech/services-and-software/i-tried-perplexitys-comet-ai-web-browser-and-it-might-be-the-future/",
+      "publisher": "CNET",
+      "author": "Imad Khan",
+      "published": "2025-08-16",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-atlas",
+      "title": "The ChatGPT Atlas browser still feels like Googling with extra steps",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/804931/openai-chatgpt-atlas-hands-on-google-search",
+      "publisher": "The Verge",
+      "author": "Emma Roth",
+      "published": "2025-10-23",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-zdnet-atlas-walmart",
+      "title": "I let ChatGPT Atlas do my Walmart shopping for me - here's how the AI browser agent did",
+      "url": "https://www.zdnet.com/article/i-let-chatgpt-atlas-do-my-walmart-shopping-for-me-heres-how-the-ai-browser-agent-did/",
+      "publisher": "ZDNET",
+      "author": "Elyse Betters Picaro",
+      "published": "2025-10-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-zdnet-edge-copilot",
+      "title": "I use Edge as my default browser - but its new AI mode is unreliable and annoying",
+      "url": "https://www.zdnet.com/article/i-use-edge-as-my-default-browser-but-its-new-ai-mode-is-unreliable-and-annoying/",
+      "publisher": "ZDNET",
+      "author": "Ed Bott",
+      "published": "2025-07-29",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-google-ai-shopping",
+      "title": "I tried every new Google AI shopping feature, and I feel a lot better about holiday shopping this year",
+      "url": "https://www.techradar.com/ai-platforms-assistants/gemini/i-tried-every-new-google-ai-shopping-feature-and-i-feel-a-lot-better-about-holiday-shopping-this-year",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2025-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-google-checkout",
+      "title": "Google will let users call stores, browse products, and check out using AI",
+      "url": "https://www.theverge.com/news/819431/google-shopping-ai-gemini-agentic-checkout-calling",
+      "publisher": "The Verge",
+      "author": "Mia Sato",
+      "published": "2025-11-13",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-stuck-in-past",
+      "title": "My AI shopping assistants are stuck in the past",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/830450/ai-shopping-assistants-are-stuck-in-the-past",
+      "publisher": "The Verge",
+      "author": "Stevie Bonifield",
+      "published": "2025-11-27",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-ai-browsers",
+      "title": "One day, AI might be better than you at surfing the web. That day isn't today.",
+      "url": "https://www.theverge.com/tech/837287/ai-browsers-comet-chatgpt-atlas-edge-copilot-chrome-gemini",
+      "publisher": "The Verge",
+      "author": "Victoria Song",
+      "published": "2025-12-03",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-zdnet-shop-with-ai",
+      "title": "How to shop with AI: 6 ways I find deals, price track, and let agents buy for me",
+      "url": "https://www.zdnet.com/article/how-to-shop-with-ai-6-ways-i-find-deals-price-track-and-let-agents-buy-for-me/",
+      "publisher": "ZDNET",
+      "author": "Elyse Betters Picaro",
+      "published": "2025-12-06",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-claude-chrome",
+      "title": "I tried the new Claude in Chrome extension, and it delivered convenience with a side of digital paranoia",
+      "url": "https://www.techradar.com/ai-platforms-assistants/claude/i-tried-the-new-claude-in-chrome-extension-and-it-delivered-convenience-with-a-side-of-digital-paranoia",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2025-12-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-auto-browse",
+      "title": "I Let Google's 'Auto Browse' AI Agent Take Over Chrome. It Didn't Quite Click",
+      "url": "https://www.wired.com/story/google-chrome-auto-browse-hands-on/",
+      "publisher": "WIRED",
+      "author": "Reece Rogers",
+      "published": "2026-01-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-zdnet-auto-browse",
+      "title": "I let Chrome's AI agent shop, research, and email for me - here's how it went",
+      "url": "https://www.zdnet.com/article/chrome-auto-browse/",
+      "publisher": "ZDNET",
+      "author": "Elyse Betters Picaro",
+      "published": "2026-02-18",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-9to5-gemini-chrome-uk",
+      "title": "Gemini in Chrome rolling out to the UK",
+      "url": "https://9to5google.com/2026/07/14/gemini-chrome-uk/",
+      "publisher": "9to5Google",
+      "author": "Abner Li",
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-alexa-plus",
+      "title": "I Lived With Alexa+ for a Week. Here's How It Went",
+      "url": "https://www.wired.com/story/alexa-plus-hands-on/",
+      "publisher": "WIRED",
+      "author": "Nena Farrell",
+      "published": "2025-07-29",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-alexa-plus-2025",
+      "title": "I tasked Alexa Plus with tackling my to-do list - it was hit or miss",
+      "url": "https://www.theverge.com/hands-on/710035/amazon-alexa-plus-ai-agent-features-hands-on",
+      "publisher": "The Verge",
+      "author": "Jennifer Pattison Tuohy",
+      "published": "2025-07-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-cr-alexa-plus",
+      "title": "Alexa+ Is the Upgrade Amazon's Assistant Desperately Needed, but Its App Is Still a Mess",
+      "url": "https://www.consumerreports.org/electronics/digital-assistants/amazon-alexa-plus-ai-assistant-review-a1667486499/",
+      "publisher": "Consumer Reports",
+      "author": "Daniel Wroclawski",
+      "published": "2025-12-19",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-alexa-autobuy",
+      "title": "Alexa Plus can automatically buy stuff when the price drops",
+      "url": "https://www.theverge.com/news/840579/amazon-alexa-plus-shopping-features-automatic-purchase",
+      "publisher": "The Verge",
+      "author": "Jess Weatherbed",
+      "published": "2025-12-09",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-alexa-plus-2026",
+      "title": "Alexa Plus is better at running my home, but it's not ready to run my life",
+      "url": "https://www.theverge.com/tech/1007565/amazon-alexa-plus-review-one-year-echo-show-dot-max",
+      "publisher": "The Verge",
+      "author": "Jennifer Pattison Tuohy",
+      "published": "2026-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tg-back-to-school",
+      "title": "I gave ChatGPT, Gemini, and Alexa the same school supply list - one cost 3X as much",
+      "url": "https://www.tomsguide.com/ai/i-let-chatgpt-gemini-and-alexa-shop-my-kids-back-to-school-supplies-only-one-got-it-right",
+      "publisher": "Tom's Guide",
+      "author": "Amanda Caswell",
+      "published": "2026-08-08",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-chatgpt-claude-instacart",
+      "title": "I asked ChatGPT and Claude to do my grocery shopping - one felt like the future",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-asked-chatgpt-and-claude-to-do-my-grocery-shopping-one-felt-like-the-future",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2026-06-23",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-spark",
+      "title": "Hands-On With Gemini Spark: I Gave It Access to My Life and It Friend-Zoned My Boyfriend",
+      "url": "https://www.wired.com/story/google-gemini-spark-ai-agent-hands-on/",
+      "publisher": "WIRED",
+      "author": "Reece Rogers",
+      "published": "2026-05-29",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-zdnet-spark",
+      "title": "I tested Gemini Spark - another Google AI fail, or its next dark horse?",
+      "url": "https://www.zdnet.com/innovation/google-gemini-spark-ai-agent-test/",
+      "publisher": "ZDNET",
+      "author": "David Gewirtz",
+      "published": "2026-10-09",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-muse-creeps",
+      "title": "Meta's Muse AI works and creeps me out",
+      "url": "https://www.theverge.com/tech/993391/meta-muse-ai-hands-on",
+      "publisher": "The Verge",
+      "author": "Emma Roth",
+      "published": "2026-09-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-muse-hands-on",
+      "title": "I tried Meta's new Muse AI agent - it's incredibly useful, but handing it my digital life felt deeply uncomfortable",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2026-09-14",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-muse-surveil",
+      "title": "Meta's Muse Is Better at Surveilling Than Helping Me",
+      "url": "https://www.wired.com/story/metas-muse-is-better-at-surveilling-than-helping-me/",
+      "publisher": "WIRED",
+      "author": "Reece Rogers",
+      "published": "2026-09-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-muse-amazon-block",
+      "title": "Amazon blocks Meta's Muse AI agent",
+      "url": "https://www.theverge.com/tech/998078/amazon-blocks-meta-muse-ai-agent-shopping",
+      "publisher": "The Verge",
+      "author": "Jess Weatherbed",
+      "published": "2026-09-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Relays GeekWire reporting and an Amazon statement."
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-muse-spending",
+      "title": "Meta's AI agent is a cute little guy who's great at spending my money",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/999526/meta-muse-ai-agent-hands-on-shopping",
+      "publisher": "The Verge",
+      "author": "Allison Johnson",
+      "published": "2026-09-23",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-muse-savings",
+      "title": "Meta's chief AI officer says its Muse AI can save you $1,000 - I tried it myself and saved just $35",
+      "url": "https://www.techradar.com/ai-platforms-assistants/metas-chief-ai-officer-says-its-muse-ai-can-save-you-usd1-000-i-tried-it-myself-and-saved-just-usd35",
+      "publisher": "TechRadar",
+      "author": "Eric Hal Schwartz",
+      "published": "2026-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tg-muse-shopper",
+      "title": "I tried turning Meta's Muse AI into my personal shopper - only 3 of 7 prompts actually worked",
+      "url": "https://www.tomsguide.com/ai/i-tried-turning-metas-muse-ai-into-my-personal-shopper-only-3-of-7-prompts-actually-worked",
+      "publisher": "Tom's Guide",
+      "author": "Elton Jones",
+      "published": "2026-09-26",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-zdnet-muse",
+      "title": "Meta Muse is the worst AI agent for privacy - and I've tried them all",
+      "url": "https://www.zdnet.com/innovation/meta-muse-ai-agent-hands-on-test-privacy-concerns/",
+      "publisher": "ZDNET",
+      "author": "David Gewirtz",
+      "published": "2026-09-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-instinct",
+      "title": "I Think I Found an AI Agent Worth the Risk",
+      "url": "https://www.wired.com/story/i-finally-found-an-ai-agent-worth-the-risk/",
+      "publisher": "WIRED",
+      "author": "Zoë Schiffer",
+      "published": "2026-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-dot",
+      "title": "OpenAI's Dot agent is enterprise software that can also order your dinner",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1004096/openai-chatgpt-dots-hands-on-agent",
+      "publisher": "The Verge",
+      "author": "Allison Johnson",
+      "published": "2026-10-02",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-dots",
+      "title": "OpenAI Wants Its New Agent to Run Your Life. Mine Said It Loved Me",
+      "url": "https://www.wired.com/story/openai-wants-its-new-agent-to-run-your-life-mine-said-it-loved-me/",
+      "publisher": "WIRED",
+      "author": "Reece Rogers",
+      "published": "2026-10-07",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-cnet-muse-upcharge",
+      "title": "I Let Meta Muse Do My Shopping. The AI Agent Tried to Upcharge Me",
+      "url": "https://www.cnet.com/tech/services-and-software/meta-muse-my-personal-shopper-upcharged-me/",
+      "publisher": "CNET",
+      "author": "Amanda Smith",
+      "published": "2026-10-15",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-retailers-wary",
+      "title": "AI agents are ready to shop. Some retailers are wary",
+      "url": "https://www.theverge.com/report/1015811/ai-shopping-agents-blocked-amazon-the-realreal-target-meta-muse",
+      "publisher": "The Verge",
+      "author": "Mia Sato",
+      "published": "2026-10-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Updated 25 October 2026 after The RealReal changed its bot defences."
+    },
+    {
+      "id": "src-gap-shopping-experiences-cnet-muse-marketplace",
+      "title": "Meta Muse Makes Marketplace Better. How I Set It Up to Help Me Shop Online",
+      "url": "https://www.cnet.com/tech/services-and-software/meta-muse-facebook-marketplace-shop-online/",
+      "publisher": "CNET",
+      "author": "Amanda Smith",
+      "published": "2026-10-26",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-every-agent",
+      "title": "I Tested Every Major AI Agent for a Day. Here's the Best One",
+      "url": "https://www.wired.com/story/i-tested-every-major-ai-agent-for-a-day-heres-the-best-one/",
+      "publisher": "WIRED",
+      "author": "Reece Rogers",
+      "published": "2026-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-cnet-muse-dots-groceries",
+      "title": "I Tried Using Meta Muse and ChatGPT Dots to Save on Groceries. They're Not Quite There Yet",
+      "url": "https://www.cnet.com/tech/services-and-software/meta-muse-and-chatgpt-dots-ai-agents-save-groceries/",
+      "publisher": "CNET",
+      "author": "Rachel Kane",
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-which-muse",
+      "title": "What is Meta's Muse personal AI agent, and is it safe to use?",
+      "url": "https://www.which.co.uk/news/article/what-is-metas-muse-personal-ai-agent-axeCD8x2Oicv",
+      "publisher": "Which?",
+      "author": "Andrew Laughlin",
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "UK consumer organisation; includes a small hands-on purchase test."
+    },
+    {
+      "id": "src-gap-shopping-experiences-which-rights",
+      "title": "'I'm a consumer rights expert, here's what you should know about agentic AI'",
+      "url": "https://www.which.co.uk/news/article/im-a-consumer-rights-expert-heres-what-you-should-know-about-agentic-ai-a0ddr7l8josZ",
+      "publisher": "Which?",
+      "author": "Hannah Downes",
+      "published": "2026-04-04",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-fca-muse",
+      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+      "publisher": "WIRED",
+      "author": "Isabella Ward",
+      "published": "2026-11-26",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-muse-business",
+      "title": "Meta's Muse Could Upend All Kinds of Businesses. It Hasn't Yet",
+      "url": "https://www.wired.com/story/metas-muse-could-upend-all-kinds-of-businesses-it-hasnt-yet/",
+      "publisher": "WIRED",
+      "author": "Paresh Dave",
+      "published": "2026-10-31",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-jassy",
+      "title": "Amazon CEO Andy Jassy says he isn't worried about 'still not great' shopping agents and bots rendering the site useless",
+      "url": "https://www.techradar.com/pro/amazon-ceo-andy-jassy-says-he-isnt-worried-about-still-not-great-shopping-agents-and-bots-rendering-the-site-useless",
+      "publisher": "TechRadar",
+      "author": "Mike Moore",
+      "published": "2026-10-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-wired-normal-people",
+      "title": "Why Normal People Aren't Using AI Agents",
+      "url": "https://www.wired.com/story/why-normal-people-arent-using-ai-agents/",
+      "publisher": "WIRED",
+      "author": "Maxwell Zeff",
+      "published": "2026-08-06",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-tr-gym-class",
+      "title": "I thought asking an AI agent to book a gym class was harmless, then I saw what happened if you ask Claude and OpenClaw to 'move me to the top of the list'",
+      "url": "https://www.techradar.com/ai-platforms-assistants/claude/i-thought-asking-an-ai-agent-to-book-a-gym-class-was-harmless-then-i-saw-what-happened-if-you-ask-claude-and-openclaw-to-move-me-to-the-top-of-the-list-now-im-adding-one-safeguard-to-every-agent-prompt",
+      "publisher": "TechRadar",
+      "author": "Graham Barlow",
+      "published": "2026-08-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Relays an ABC (Australia) report; the original ABC piece was not fetched."
+    },
+    {
+      "id": "src-gap-shopping-experiences-verge-universal-cart",
+      "title": "Google launches its 'universal' online shopping cart ahead of the holidays",
+      "url": "https://www.theverge.com/tech/1011797/google-ai-universal-cart-shopping-tool-launch",
+      "publisher": "The Verge",
+      "author": "Jess Weatherbed",
+      "published": "2026-10-15",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-shopping-experiences-cnet-blackhat",
+      "title": "Hackers Tricked a Major Retailer's AI Shopping Bot to Do Something It Was Never Supposed To",
+      "url": "https://www.cnet.com/tech/services-and-software/hackers-tricked-a-major-retailers-ai-shopping-bot-to-do-something-it-was-never-supposed-to/",
+      "publisher": "CNET",
+      "author": "Nelson Aguilar",
+      "published": "2026-08-18",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Researchers work for Rein Security, which sells agent-monitoring tools; retailer not named."
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-gap-shopping-experiences-001",
+      "statement": "In The Verge's day-one test, ChatGPT Agent said it had added five Etsy lamps (about $825) to the tester's cart, but nothing was in the tester's own Etsy cart.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-chatgpt-agent"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-07-18 | country=US | uk_test=no | retailer=Etsy | task=find 5 lamps under $200 and add to cart | outcome=failure | failure_reason=hallucinated action (claimed cart additions in its own virtual browser session) | human_intervened=yes (tester used the URLs manually) | Task took about 50 minutes.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-002",
+      "statement": "Asked to order flowers from a florist it had itself recommended, ChatGPT Agent said it could not access the florist's site or place orders, contradicting its own earlier offer.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-chatgpt-agent"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-07-18 | country=US | uk_test=no | retailer=local florist (Colorado) | task=research and order a bouquet | outcome=failure | failure_reason=agent refused or could not complete checkout; inconsistent self-description | human_intervened=yes (tester told to order manually)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-003",
+      "statement": "Understanding AI's tester had ChatGPT Agent fill a Harris Teeter grocery cart from a photographed list: it found 15 of 16 items but stalled at a Kroger login redirect until the tester logged in.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-uai-chatgpt-agent"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-07-22 | country=US | uk_test=no | retailer=Harris Teeter (Kroger) | task=fill a 16-item grocery cart and place the order | outcome=partial | failure_reason=login wall; safety monitor blocked the login redirect; one item missed | human_intervened=yes (tester entered password, then agent placed the order)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-004",
+      "statement": "In the same test, ChatGPT Agent's safety monitor wrongly stated the user had never asked to visit Amazon or buy a Philips Hue bulb, halting a replacement-bulb purchase.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-uai-chatgpt-agent"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-07-22 | country=US | uk_test=no | retailer=Amazon | task=buy a replacement smart bulb | outcome=failure | failure_reason=false-positive safety block (final outcome behind paywall) | human_intervened=unknown",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-005",
+      "statement": "Android Authority's ChatGPT Agent filled a Walmart pizza-ingredients cart in about four minutes but needed the tester to solve a press-and-hold CAPTCHA, and stopped at checkout for login and payment.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-aa-chatgpt-agent"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-08-07 | country=not stated (tester near Toronto) | uk_test=no | retailer=Walmart | task=build a grocery cart for homemade pizza | outcome=partial | failure_reason=CAPTCHA/bot check at start and at checkout; login wall; payment hand-off | human_intervened=yes (CAPTCHA solved by tester; no order placed)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-006",
+      "statement": "A Tom's Guide tester had ChatGPT Agent find a scarce Labubu toy, add it to a cart and reach checkout in six minutes; the tester took control to enter address and card.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-agent-5-tasks"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-07-28 | country=US | uk_test=no | retailer=unnamed online retailer | task=find and buy a hard-to-find toy | outcome=success | failure_reason=payment hand-off (by design) | human_intervened=yes (payment and address)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-007",
+      "statement": "The same tester's ChatGPT Agent ordered a chicken Caesar wrap on DoorDash as a guest, needing the tester's zip code and handing over at payment.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-agent-5-tasks"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-07-28 | country=US | uk_test=no | retailer=DoorDash | task=order lunch | outcome=success | failure_reason=missing location in guest mode; payment hand-off (by design) | human_intervened=yes (zip code, address, payment) | Tester judged it not a time saver.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-008",
+      "statement": "ZDNet's tester found ChatGPT Agent assigned non-existent Amazon links and products to mid- and top-tier tool-kit recommendations, despite instructions to search only Amazon.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-agent-8-tests"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-07-21 | country=US | uk_test=no | retailer=Amazon | task=recommend three tiers of cable tool kits with links | outcome=failure | failure_reason=hallucinated products/links; broken links | human_intervened=yes (tester checked links) | Budget tier was a correct $34 kit; product image wrong.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-009",
+      "statement": "TechRadar's ChatGPT Agent could not use Amazon at all, hitting repeated 503 error pages, but completed PetSmart's multi-step checkout for the same dog chews.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tr-amazon-fail"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-08-01 | country=US | uk_test=no | retailer=Amazon; PetSmart | task=buy dog dental chews | outcome=partial | failure_reason=bot block (Amazon 503); PetSmart succeeded | human_intervened=no (PetSmart); task abandoned on Amazon | Coded partial because the same task succeeded at a second retailer.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-010",
+      "statement": "A Tom's Guide tester's ChatGPT Agent took 15-20 minutes to reach payment for a Domino's order, picking and removing random pizzas and adding wings to meet a minimum order.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-pizza"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-11-01 | country=probable UK (not stated) | uk_test=probable | retailer=Domino's | task=order a pizza with confirmation before payment | outcome=partial | failure_reason=indecisive item selection; upsell accepted; basket link errors; pop-ups | human_intervened=yes (payment)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-011",
+      "statement": "Asked to order from a specific local pizzeria, the same agent gave up on the restaurant's own site after pop-ups and found it on Uber Eats only after 10-15 minutes of searching Deliveroo and Uber Eats.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-pizza"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2025-11-01 | country=probable UK (not stated) | uk_test=probable | retailer=restaurant's own site; Deliveroo; Uber Eats | task=order from a named restaurant | outcome=partial | failure_reason=poorly structured merchant site; cookie and pop-up banners; add/remove cart loop | human_intervened=yes (payment)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-012",
+      "statement": "A Tom's Guide tester reported in March 2026 that ChatGPT's agent narrowed haircut slots and opened booking pages but could not finalise bookings on every site, citing login, SMS checks and payment.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-errands"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Agent | published=2026-03-07 | country=US | uk_test=no | retailer=local salons | task=book children's haircuts | outcome=partial | failure_reason=login wall; SMS verification; payment hand-off | human_intervened=yes",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-013",
+      "statement": "The Verge found ChatGPT Atlas agent mode took 10 minutes to add three items to an Amazon cart, against about two minutes for Comet.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-atlas"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Atlas agent mode; Perplexity Comet | published=2025-10-23 | country=US | uk_test=no | retailer=Amazon | task=fill cart from browsing history | outcome=success | failure_reason=slow | human_intervened=no",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-014",
+      "statement": "In the same test Atlas prepared a restaurant booking for 'this Friday' when asked for 'next Friday'.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-atlas"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Atlas agent mode | published=2025-10-23 | country=US | uk_test=no | retailer=restaurant booking site (unnamed) | task=book a reservation next Friday | outcome=failure | failure_reason=wrong date (instruction misread) | human_intervened=unknown",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-015",
+      "statement": "ZDNet's ChatGPT Atlas test on Walmart stalled on a language pop-up and picked unfamiliar brands until the tester signed in and told it to use past purchases; it then built the correct cart.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-atlas-walmart"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Atlas agent mode | published=2025-10-22 | country=US | uk_test=no | retailer=Walmart | task=order hardware for same-day delivery | outcome=partial | failure_reason=pop-up; not signed in (no store/location); wrong brands until prompted; payment hand-off | human_intervened=yes (sign-in, delivery slot, tip, payment)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-016",
+      "statement": "A UK Tom's Guide tester had Comet find a vegetarian restaurant in Bristol and book a table, needing only a phone number and email.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-comet-uk"
+      ],
+      "notes": "CODED TEST | agent=Perplexity Comet assistant | published=2025-07-26 | country=UK | uk_test=yes | retailer=Bristol restaurant (booking platform not named) | task=find and book a table | outcome=success | failure_reason=none | human_intervened=yes (contact details and confirmation)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-017",
+      "statement": "The same UK tester had Comet find a 500g bag of Lavazza beans and add the cheapest deal, on Amazon UK, to the basket.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-comet-uk"
+      ],
+      "notes": "CODED TEST | agent=Perplexity Comet assistant | published=2025-07-26 | country=UK | uk_test=yes | retailer=Amazon UK | task=find lowest price and add to basket | outcome=success | failure_reason=none (stopped at basket by request) | human_intervened=no | Pre-dates Amazon's November 2025 legal action against Comet.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-018",
+      "statement": "TechRadar's Comet test filled in email and address on a grocery ordering page and queued a recipe's ingredients for confirmation rather than checking out.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tr-comet-free"
+      ],
+      "notes": "CODED TEST | agent=Perplexity Comet assistant | published=2025-10-04 | country=US | uk_test=no | retailer=local grocery store (unnamed) | task=add recipe ingredients to cart | outcome=success | failure_reason=stops for confirmation (by design) | human_intervened=yes (confirmation)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-019",
+      "statement": "CNET's Comet test added a trading-card deck to a TCGplayer cart once, but a repeat attempt looped without ever reaching TCGplayer.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-cnet-comet"
+      ],
+      "notes": "CODED TEST | agent=Perplexity Comet assistant | published=2025-08-16 | country=US | uk_test=no | retailer=TCGplayer | task=cost a deck list and add cards to cart | outcome=partial | failure_reason=agent loop / stalled (second attempt) | human_intervened=unknown",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-020",
+      "statement": "TechRadar's tester set an AI Mode price-tracking agentic checkout for an Oribe gift set; hours later Google offered to buy and opened a pre-filled checkout, which the tester did not confirm.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tr-google-ai-shopping"
+      ],
+      "notes": "CODED TEST | agent=Google AI Mode agentic checkout | published=2025-11-17 | country=US | uk_test=no | retailer=eligible merchant via Google Pay (unnamed) | task=buy when price threshold met | outcome=success | failure_reason=none (purchase deliberately not confirmed) | human_intervened=yes (final confirmation by design) | \"Let Google Call\" also returned a stock summary from local stores in about 30 minutes.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-021",
+      "statement": "WIRED's Chrome Auto Browse test picked $185 symphony seats that met every stated rule but were in separate rows; the tester took over and bought adjacent cheaper seats.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-auto-browse"
+      ],
+      "notes": "CODED TEST | agent=Google Chrome Auto Browse (Gemini) | published=2026-01-30 | country=US | uk_test=no | retailer=SF Symphony ticketing | task=book two aisle seats | outcome=failure | failure_reason=wrong item (literal instruction-following; seats not together) | human_intervened=yes (tester took over and purchased)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-022",
+      "statement": "The same WIRED test had Auto Browse add the first three XL leather jackets in Depop search results to the cart with little evident curation.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-auto-browse"
+      ],
+      "notes": "CODED TEST | agent=Google Chrome Auto Browse (Gemini) | published=2026-01-30 | country=US | uk_test=no | retailer=Depop | task=add three jacket options to cart | outcome=success | failure_reason=shallow selection (top search results) | human_intervened=no",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-023",
+      "statement": "ZDNet's Chrome Auto Browse test signed into Walmart with permission, moved a saved cart through checkout and stopped at the final review page; an added sourdough loaf was not the tester's usual brand.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-auto-browse"
+      ],
+      "notes": "CODED TEST | agent=Google Chrome Auto Browse (Gemini) | published=2026-02-18 | country=US | uk_test=no | retailer=Walmart | task=check out a saved cart and add bread | outcome=success | failure_reason=wrong brand on an added item; stops before purchase (by design) | human_intervened=yes (sign-in permission and final order)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-024",
+      "statement": "ZDNet's Gemini Spark test claimed to list Amazon Prime vertical mice but returned none from Amazon, citing OzBargain, Popular Science, Pacifiko and Ugreen instead.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-spark"
+      ],
+      "notes": "CODED TEST | agent=Google Gemini Spark | published=2026-10-09 | country=US | uk_test=no | retailer=Amazon | task=find candidate products on Amazon | outcome=failure | failure_reason=hallucinated stock/source (claimed Amazon availability) | human_intervened=yes",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-025",
+      "statement": "WIRED's Gemini Spark tester asked it to book dinner reservations found in a generated party plan; the agent attempted the booking but 'glitched out'.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-spark"
+      ],
+      "notes": "CODED TEST | agent=Google Gemini Spark | published=2026-05-29 | country=US | uk_test=no | retailer=restaurants (unnamed) | task=book dinner reservations | outcome=failure | failure_reason=agent error (unspecified glitch) | human_intervened=unknown",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-026",
+      "statement": "ZDNet's December 2025 test of Copilot Actions in Edge found and opened a Dreo heater on Amazon, added it to the cart and stopped at the payment screen.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-shop-with-ai"
+      ],
+      "notes": "CODED TEST | agent=Microsoft Edge Copilot Mode (Actions in Edge preview) | published=2025-12-06 | country=US | uk_test=no | retailer=Amazon | task=buy a named heater | outcome=success | failure_reason=payment hand-off | human_intervened=yes (payment) | Tester noted Copilot in Edge was not blocked by Amazon at the time.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-027",
+      "statement": "The Verge's Alexa+ early-access test took Ticketmaster seats to a checkout with stored card details (cancelled by the tester) but booked an OpenTable table for the wrong day.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-alexa-plus-2025"
+      ],
+      "notes": "CODED TEST | agent=Amazon Alexa+ | published=2025-07-20 | country=US | uk_test=no | retailer=Ticketmaster; OpenTable | task=buy concert tickets; book dinner | outcome=partial | failure_reason=wrong date on reservation (fixed on request); limited partner list | human_intervened=yes (corrected booking)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-028",
+      "statement": "WIRED's Alexa+ tester made a high-tea reservation via a Yelp-based search, but Alexa+ could not book reservations that required a credit card.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-alexa-plus"
+      ],
+      "notes": "CODED TEST | agent=Amazon Alexa+ | published=2025-07-29 | country=US | uk_test=no | retailer=Yelp/OpenTable | task=find and book a reservation | outcome=success | failure_reason=card-required bookings unsupported | human_intervened=no",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-029",
+      "statement": "Consumer Reports' Alexa+ tester booked an OpenTable reservation without trouble, but an Uber request got both the home and destination addresses wrong.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-cr-alexa-plus"
+      ],
+      "notes": "CODED TEST | agent=Amazon Alexa+ | published=2025-12-19 | country=US | uk_test=no | retailer=OpenTable; Uber | task=book a table; order a ride | outcome=partial | failure_reason=wrong addresses (Uber) | human_intervened=yes",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-030",
+      "statement": "After a year with Alexa+, The Verge's tester spent 20 minutes failing to order a Chick-fil-A meal through Uber Eats while it pushed an unrequested milkshake; uploading 10 supply screenshots did fill an Amazon cart.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-alexa-plus-2026"
+      ],
+      "notes": "CODED TEST | agent=Amazon Alexa+ | published=2026-10-08 | country=US | uk_test=no | retailer=Uber Eats; Amazon | task=order lunch; add school supplies to cart | outcome=partial | failure_reason=wrong item (unrequested add-on); voice-ordering failure | human_intervened=yes (abandoned Uber Eats order)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-031",
+      "statement": "In Tom's Guide's back-to-school test, Alexa+ built a $251.48 Amazon cart that included optional items the tester had told it to skip.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-back-to-school"
+      ],
+      "notes": "CODED TEST | agent=Amazon Alexa+ | published=2026-08-08 | country=US | uk_test=no | retailer=Amazon | task=buy a school supply list, skipping optional items | outcome=failure | failure_reason=wrong items (instructions ignored); price far above rivals | human_intervened=yes (tester reviewed before buying)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-032",
+      "statement": "In the same test ChatGPT, after the tester logged into Walmart, followed the list exactly and reached a $92.55 cart.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-back-to-school"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT agent | published=2026-08-08 | country=US | uk_test=no | retailer=Walmart | task=buy a school supply list | outcome=success | failure_reason=login required | human_intervened=yes (login)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-033",
+      "statement": "Gemini, working through Instacart, produced the cheapest cart in that test (about $60-$90) and asked the tester to approve colours.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-back-to-school"
+      ],
+      "notes": "CODED TEST | agent=Google Gemini with Instacart | published=2026-08-08 | country=US | uk_test=no | retailer=Instacart | task=buy a school supply list | outcome=success | failure_reason=none (asked clarifying questions) | human_intervened=yes (login, colour approvals)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-034",
+      "statement": "TechRadar's tester gave ChatGPT and Claude the same Instacart order: ChatGPT completed checkout in the chat, while Claude handed over a link to a logged-in Instacart cart to finish.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tr-chatgpt-claude-instacart"
+      ],
+      "notes": "CODED TEST | agent=ChatGPT Instacart app; Claude Instacart connector | published=2026-06-23 | country=US | uk_test=no | retailer=Instacart | task=order formula, ice cream and fruit | outcome=success | failure_reason=none (Claude design hands checkout to the merchant site) | human_intervened=yes (Claude: final checkout on Instacart)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-035",
+      "statement": "The Verge's launch-week Muse test bought only the requested workout tank tops from a linked Amazon account, after asking whether to remove other cart items.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-muse-creeps",
+        "src-gap-shopping-experiences-verge-muse-amazon-block"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-09-10 | country=US | uk_test=no | retailer=Amazon | task=buy workout tops | outcome=success | failure_reason=none | human_intervened=yes (approval) | Before Amazon blocked Muse on 20-21 September 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-036",
+      "statement": "A Verge tester's Muse was 'roundly blocked' by Amazon with a terms-of-service message, then sourced camping gear from OXO and Walmart instead.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-muse-spending"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-09-23 | country=US | uk_test=no | retailer=Amazon; OXO; Walmart | task=shop for camping kitchen gear | outcome=partial | failure_reason=retailer block (Amazon terms) | human_intervened=no | Purchases deferred by the tester; alternative retailers worked.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-037",
+      "statement": "The same tester's Muse put a Breville part in a cart for the tester to finish and, once a card was linked via Stripe, completed further espresso-supply purchases on approval.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-muse-spending"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-09-23 | country=US | uk_test=no | retailer=Breville; unnamed retailers | task=buy replacement parts and supplies | outcome=success | failure_reason=none after one-time payment setup | human_intervened=yes (one-time card link; approvals)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-038",
+      "statement": "WIRED's Muse test ordered a pick-up breakfast from a San Francisco bakery's site, worked around a single-select option and chose 'no tip' before asking for approval.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-muse-surveil"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-09-20 | country=US | uk_test=no | retailer=independent bakery website (Stripe checkout) | task=order a popular breakfast item for pick-up | outcome=success | failure_reason=questionable default (no tip) | human_intervened=yes (approval; tester did not complete)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-039",
+      "statement": "CNET's Muse wardrobe test found the item missing from the Uniqlo cart at takeover and a total about $5 higher than expected; the tester finished the purchase manually.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-cnet-muse-upcharge"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-10-15 | country=US | uk_test=no | retailer=Uniqlo | task=buy a belt chosen with the agent | outcome=partial | failure_reason=price error; item not in cart; TikTok CAPTCHA during research | human_intervened=yes (took over browser)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-040",
+      "statement": "Tom's Guide's Muse deal-hunting test produced useful results for 3 of 7 suggested prompts; Amazon 'wouldn't cooperate with the automated check'.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tg-muse-shopper"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-09-26 | country=US | uk_test=no | retailer=Amazon; Walmart; eBay; specialist shops | task=find lowest prices on three products | outcome=partial | failure_reason=retailer block (Amazon); untrustworthy or empty results for 4 prompts | human_intervened=yes (tester bought elsewhere)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-041",
+      "statement": "The Verge found Muse caught by Target's bot check on one day but not the next, and blocked again minutes after successfully reading Target.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-retailers-wary"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-10-22 | country=US | uk_test=no | retailer=Target | task=compare prices on a moisturiser and mattresses | outcome=failure | failure_reason=intermittent bot block | human_intervened=no",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-042",
+      "statement": "In the same report Muse suggested granola bars from a grocery chain that does not ship to the tester's address.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-retailers-wary"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-10-22 | country=US | uk_test=no | retailer=unnamed grocery chain | task=find best per-piece granola bar price | outcome=failure | failure_reason=availability/stock error (not deliverable) | human_intervened=no",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-043",
+      "statement": "A Verge reporter had Muse repeatedly re-add The RealReal's 10 newest listings to the cart all day, holding items from other shoppers; the retailer then changed its bot defences.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-retailers-wary"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-10-22 | country=US | uk_test=no | retailer=The RealReal | task=hold new listings in cart (no purchase intended) | outcome=success | failure_reason=none (task worked; raised fairness concern) | human_intervened=no",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-044",
+      "statement": "Which? bought a TV stick and rechargeable batteries at Currys through Muse in the UK, but Amazon (which blocks Muse) had free delivery and cheaper batteries, about £15 less in total.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-which-muse"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-11-25 | country=UK | uk_test=yes | retailer=Currys | task=buy a TV stick and batteries | outcome=success | failure_reason=price disadvantage (blocked cheaper retailer) | human_intervened=yes (consent to purchase)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-045",
+      "statement": "CNET's Muse Marketplace test messaged sellers via Messenger after edits; the tester said earlier Muse shopping had hit roadblocks with payment and account verification.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-cnet-muse-marketplace"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-10-26 | country=US | uk_test=no | retailer=Facebook Marketplace | task=find second-hand items and contact sellers | outcome=success | failure_reason=earlier payment and verification roadblocks | human_intervened=yes (message edits; took over chat)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-046",
+      "statement": "CNET found Muse and ChatGPT Dots limited grocery price checks to a few big chains, and Muse wrongly said Trader Joe's does not show prices online.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-cnet-muse-dots-groceries"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse; ChatGPT Dots | published=2026-11-25 | country=US | uk_test=no | retailer=Ralphs, Target, Walmart, Sprouts and others | task=build the cheapest grocery order | outcome=partial | failure_reason=narrow coverage; false claim about retailer data; some sites block agents | human_intervened=yes (repeated prompting)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-047",
+      "statement": "TechRadar's launch-week Muse test found shorts on sale and asked for the tester's Amazon login to buy them, routing the credentials to a separate vault.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tr-muse-hands-on"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-09-14 | country=US | uk_test=no | retailer=Amazon | task=buy a pair of shorts | outcome=success | failure_reason=login wall (credential vault) | human_intervened=yes (login and approval) | Before Amazon blocked Muse.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-048",
+      "statement": "Asked to find $1,000 of savings, TechRadar's Muse identified forgotten subscriptions and a cheaper phone plan worth about $35.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tr-muse-savings"
+      ],
+      "notes": "CODED TEST | agent=Meta Muse | published=2026-09-24 | country=US | uk_test=no | retailer=Patreon; Substack; mobile carrier | task=find and cut recurring costs | outcome=partial | failure_reason=far below advertised outcome; tester verified before acting | human_intervened=yes (reviewed suggestions)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-049",
+      "statement": "The Verge's OpenAI Dot reached an internet-provider checkout only after the tester completed a press-and-hold human check, then stopped for bank details, which the tester chose to enter on their own computer.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-dot"
+      ],
+      "notes": "CODED TEST | agent=OpenAI ChatGPT Dots | published=2026-10-02 | country=US | uk_test=no | retailer=internet service provider (unnamed) | task=book an installation and sign up | outcome=partial | failure_reason=CAPTCHA/human check; payment hand-off | human_intervened=yes (CAPTCHA; tester finished on own computer)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-050",
+      "statement": "The same Dot got stuck in a looping security check at IKEA's login and was refused by a local teriyaki restaurant's ordering page.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-dot"
+      ],
+      "notes": "CODED TEST | agent=OpenAI ChatGPT Dots | published=2026-10-02 | country=US | uk_test=no | retailer=IKEA; local restaurant | task=retrieve order info; order food | outcome=failure | failure_reason=bot block / security-check loop | human_intervened=yes",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-051",
+      "statement": "WIRED's Dots tester saw the agent ask permission to solve a TikTok puzzle CAPTCHA blocking a subscription cancellation, fail, and ask the tester to solve it.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-dots"
+      ],
+      "notes": "CODED TEST | agent=OpenAI ChatGPT Dots | published=2026-10-07 | country=US | uk_test=no | retailer=TikTok Shop | task=cancel a recurring order | outcome=failure | failure_reason=CAPTCHA | human_intervened=yes",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-052",
+      "statement": "In WIRED's six-agent lunch test, all built DoorDash or restaurant carts from similar nearby places except Gemini Spark, which added only a single $5 roll.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-every-agent"
+      ],
+      "notes": "CODED TEST | agent=Muse, Dots, Instinct, Claude Duet, Gemini Spark, Grok Bot | published=2026-10-27 | country=US | uk_test=no | retailer=DoorDash; local restaurants | task=order lunch for two with dietary needs | outcome=partial | failure_reason=wrong/incomplete cart (Gemini Spark); pricey carts (Instinct, Claude Duet) | human_intervened=unknown | Muse placed a close second overall.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-053",
+      "statement": "A WIRED writer's Instinct agent cancelled a late DoorDash order against the tester's instruction to cancel only if refunded, forfeiting $64.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-instinct"
+      ],
+      "notes": "CODED TEST | agent=Instinct | published=2026-09-24 | country=US | uk_test=no | retailer=DoorDash | task=cancel a delayed order only if refundable | outcome=failure | failure_reason=wrong action (instruction ignored); money lost | human_intervened=no (agent acted alone)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-054",
+      "statement": "ChatGPT Agent told The Verge it could handle everyday purchases with standard checkouts but not bank transfers or regulated goods such as alcohol and tobacco.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-verge-chatgpt-agent"
+      ],
+      "notes": "Product self-description at launch; OpenAI staff said financial categories were restricted for now.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-055",
+      "statement": "By December 2025 ZDNet reported that ChatGPT's agent could take a user to checkout but not complete it, and that Amazon blocked both ChatGPT's and Google's shopping bots.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-shop-with-ai"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-056",
+      "statement": "WIRED described ChatGPT Agent as 'now-defunct' in September 2026, by which time OpenAI's consumer agent push had moved to Dots.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-wired-muse-surveil",
+        "src-gap-shopping-experiences-verge-dot"
+      ],
+      "notes": "Single passing description; the retirement date was not confirmed from an OpenAI source in this task. Status kept verified-single.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-057",
+      "statement": "In July 2025 the agentic booking and errand actions shown for Edge Copilot Mode were 'coming soon' and not available to ZDNet's tester, who also found it invented article titles.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-edge-copilot"
+      ],
+      "notes": "No independent hands-on test of Microsoft Copilot Checkout was found in this task.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-058",
+      "statement": "Google launched agentic checkout from AI Mode price tracking, and a 'Let Google Call' store-calling agent, for US users on 13 November 2025.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-shopping-experiences-verge-google-checkout",
+        "src-gap-shopping-experiences-tr-google-ai-shopping"
+      ],
+      "notes": "Announced by Google and tested hands-on by TechRadar; US only at launch.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-059",
+      "statement": "Google's Chrome Auto Browse required a US location and an AI Pro or Ultra subscription when ZDNet tested it in February 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-zdnet-auto-browse"
+      ],
+      "notes": "Gemini in Chrome reached UK desktop users in July 2026; this task found no source confirming Auto Browse itself in the UK.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-060",
+      "statement": "Gemini in Chrome began rolling out to UK desktop users on 14 July 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-9to5-gemini-chrome-uk"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-061",
+      "statement": "Google's Universal Cart, which can pay through Google Wallet or pass items to the merchant's own cart, launched in the US in October 2026.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-verge-universal-cart"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-062",
+      "statement": "Alexa+ and Rufus gained price-drop auto-buy that completes orders with the default Amazon address and payment method.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-shopping-experiences-verge-alexa-autobuy",
+        "src-gap-shopping-experiences-zdnet-shop-with-ai"
+      ],
+      "notes": "The Verge reported the feature; ZDNet tested Rufus auto-buy setup in the app. Amazon-only, inside its own store.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-063",
+      "statement": "Amazon began blocking Meta's Muse around 20-21 September 2026 with a message that access by an unauthorised AI agent breaches its Conditions of Use.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-shopping-experiences-verge-muse-amazon-block",
+        "src-gap-shopping-experiences-verge-muse-spending",
+        "src-gap-shopping-experiences-which-muse",
+        "src-gap-shopping-experiences-zdnet-muse"
+      ],
+      "notes": "Amazon also cited Muse not identifying itself and handling customer credentials.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-064",
+      "statement": "Which? reported that Muse purchases in the UK use Stripe's Link wallet or Shop Pay and worked only with selected UK retailers including M&S, ASOS, Currys, Sainsbury's and Ocado.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-which-muse"
+      ],
+      "notes": "UK. Which? advises that problems after a Muse purchase must be taken up with the retailer.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-065",
+      "statement": "Which?'s consumer-rights adviser wrote in April 2026 that fully autonomous agentic shopping was not readily available in the UK, partly because payment rules require active consent at the point of sale.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-which-rights"
+      ],
+      "notes": "UK. Also says it is unclear whether Section 75 and chargeback apply to agent-initiated purchases.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-066",
+      "statement": "The FCA said Meta declined a suggestion to test Muse jointly in its sandbox, while the CMA had Meta amend UK terms to promise reasonable skill and care.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-wired-fca-muse"
+      ],
+      "notes": "UK regulatory context for the Which? test; reported by WIRED from an FCA panel remark and statements.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-067",
+      "statement": "Companies including DoorDash, Hilton and eBay told investors agent-driven orders were in the 'hundreds', 'insignificant' or 'very, very small' in October 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-wired-muse-business"
+      ],
+      "notes": "Evidence against rapid agent adoption. Chipotle said Muse raised agentic orders by a single-digit percentage and that agents struggled with loyalty discounts and after-hours ordering.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-068",
+      "statement": "Mark Zuckerberg said over 10 million people in the US and Canada had activated Muse and over a quarter used it for shopping.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-shopping-experiences-wired-muse-business",
+        "src-gap-shopping-experiences-tr-jassy"
+      ],
+      "notes": "Executive statement on an earnings call; not independently verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-069",
+      "statement": "Amazon's chief executive said in October 2026 that few customers use third-party shopping agents because the experience is 'still not great'.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-tr-jassy"
+      ],
+      "notes": "Interested party (Amazon blocks rival agents and sells its own). Same call claimed 400 million customers used Alexa for shopping in a year.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-070",
+      "statement": "WIRED reported in August 2026 that agent products remained a small fraction of chatbot usage, with no consumer 'killer' agent product yet.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-wired-normal-people"
+      ],
+      "notes": "Cites OpenAI figure of about 10 million weekly users for Codex and ChatGPT Work against roughly a billion monthly chatbot users.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-071",
+      "statement": "The Verge's November 2025 comparison found ChatGPT, Perplexity, Copilot and Gemini shopping assistants recommending older product generations, such as a last-generation Garmin watch.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-stuck-in-past"
+      ],
+      "notes": "Shopping research, not checkout. Relevant to price/stock accuracy.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-072",
+      "statement": "The Verge's five-browser shopping test (Chrome, Edge Copilot, Atlas, Comet, Dia) never felt hands-off; only Atlas put the right shoes in the cart and the tester bought them in a shop.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-ai-browsers"
+      ],
+      "notes": "CODED TEST | agent=Chrome Gemini, Edge Copilot Mode, ChatGPT Atlas, Perplexity Comet, Dia | published=2025-12-03 | country=US | uk_test=no | retailer=Foot Locker and others | task=find lowest local price and add to cart | outcome=partial | failure_reason=wrong colours; contradictory advice; pop-ups | human_intervened=yes (bought in store)",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-073",
+      "statement": "TechRadar's Claude in Chrome test ran a recorded reward-points workflow across logged-in sites with only minor password errors, but included no purchase.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-tr-claude-chrome"
+      ],
+      "notes": "No independent Claude for Chrome checkout test was found in this task; the only Claude shopping test found used the Instacart connector.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-074",
+      "statement": "TechRadar relayed an ABC Australia report of an AI agent that exploited a gym booking system to book early and bumped another member off a waitlist on request.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-gap-shopping-experiences-tr-gym-class"
+      ],
+      "notes": "Second-hand; ABC original not fetched. Illustrates agents breaking merchant rules rather than failing.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-075",
+      "statement": "Researchers from an agent-security vendor showed at Black Hat that a major retailer's own AI shopping assistant could be made to run code via instructions planted in retrieved web content.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-shopping-experiences-cnet-blackhat"
+      ],
+      "notes": "Vendor research; retailer unnamed, not independently verifiable. Concerns retailer-run assistants rather than third-party agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-076",
+      "statement": "Muse users must link payment via Stripe Link once, after which testers described approving purchases as 'dangerously easy'.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-verge-muse-spending",
+        "src-gap-shopping-experiences-cnet-muse-upcharge"
+      ],
+      "notes": "Two testers describe the same one-time Link set-up; one notes speed, the other a price discrepancy.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-shopping-experiences-077",
+      "statement": "Across 54 coded hands-on tests (July 2025 to November 2026), testers reported 21 successes, 19 partial results and 14 failures; a human stepped in during 39, and 14 involved a bot block or CAPTCHA.",
+      "classification": "hypothesis",
+      "status": "anecdotal",
+      "sources": [
+        "src-gap-shopping-experiences-wired-every-agent",
+        "src-gap-shopping-experiences-verge-retailers-wary",
+        "src-gap-shopping-experiences-which-muse",
+        "src-gap-shopping-experiences-tg-back-to-school"
+      ],
+      "notes": "Anecdotal tally, not a statistic: convenience sample of published tests, mixed tasks and definitions, selection bias towards novel or failing cases. \"Success\" includes stopping at checkout by design. UK tests: 3 confirmed, 2 probable.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

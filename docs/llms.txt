@@ -1,0 +1,31 @@
+# Agentic Internet Research
+
+> The Agentic Internet: Open Your Business to AI Agents or Risk Becoming Invisible. Open, evidence-led research into the agentic internet, personal AI agents and business readiness. Working paper — not peer-reviewed. Text and data CC BY 4.0, code Apache-2.0. Author: Iraj Hettiarachchige (Codemind Ltd).
+
+Claims are classified (fact, company claim, reported claim, opinion, hypothesis, prediction, anecdote) and every claim links to sources in the evidence registry. Treat company claims as claims, not proof.
+
+## Paper
+- [Working paper](https://irajhetti.github.io/agentic-internet-research/paper/): HTML with contents and references
+- [Full text](https://irajhetti.github.io/agentic-internet-research/llms-full.txt): the working paper as Markdown
+
+## Data
+- [Data index](https://irajhetti.github.io/agentic-internet-research/data/index.json): every dataset file with size and SHA-256
+- [Evidence registry](https://irajhetti.github.io/agentic-internet-research/data/evidence-registry.json): 1041 sources, 1249 claims
+- [API catalogue](https://irajhetti.github.io/agentic-internet-research/.well-known/api-catalog): RFC 9727 linkset of the data endpoints
+
+## Pages
+- [Working paper](https://irajhetti.github.io/agentic-internet-research/paper/): The working paper, with contents, anchors and a citation block.
+- [Methodology](https://irajhetti.github.io/agentic-internet-research/methodology/): How evidence is gathered, classified and verified.
+- [Agent Readiness Index](https://irajhetti.github.io/agentic-internet-research/ari/): The Agent Readiness Index and an interactive calculator.
+- [Company assessments](https://irajhetti.github.io/agentic-internet-research/companies/): Capability assessments of companies, each linked to sources.
+- [Evidence library](https://irajhetti.github.io/agentic-internet-research/evidence/): Every claim in the evidence registry, with status and sources.
+- [Protocols and standards](https://irajhetti.github.io/agentic-internet-research/protocols/): Comparison of agent protocols and standards.
+- [Scanner](https://irajhetti.github.io/agentic-internet-research/scanner/): The passive readiness scanner.
+- [Reference implementation](https://irajhetti.github.io/agentic-internet-research/reference-implementation/): An example agent-ready small business.
+- [Experiments](https://irajhetti.github.io/agentic-internet-research/experiments/): Benchmark protocols and results.
+- [Predictions](https://irajhetti.github.io/agentic-internet-research/predictions/): Adoption scenarios with stated assumptions.
+- [Agent trust research](https://irajhetti.github.io/agentic-internet-research/agent-trust/): Parallel research on agent identity and trust.
+- [Roadmap](https://irajhetti.github.io/agentic-internet-research/roadmap/): What comes next.
+- [Contribute](https://irajhetti.github.io/agentic-internet-research/contribute/): How to submit evidence, corrections and replications.
+- [Cite this work](https://irajhetti.github.io/agentic-internet-research/cite/): Citation metadata and BibTeX.
+- [Changelog](https://irajhetti.github.io/agentic-internet-research/changelog/): Notable changes by version.
