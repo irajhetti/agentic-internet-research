@@ -1,0 +1,104 @@
+{
+  "company": "Ocado Retail Ltd",
+  "slug": "ocado",
+  "domain": "ocado.com",
+  "region": "UK",
+  "sector": "grocery-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Product pages carry JSON-LD Product, Offer and AggregateRating markup and were readable by WebFetch, though a plain curl or honest research user agent got HTTP 403.",
+      "sources": [
+        "src-uk-retail-obs-ocado-pdp"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "public-production",
+      "summary": "Terms clause 1.8 lets customers allow 'an AI agent, assistant or other automated tool' to use their account, including placing, amending and cancelling orders. This is a published permission in force for all customers; agent use was not tested.",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public developer API found; robots.txt disallows internal API paths.",
+      "sources": [
+        "src-uk-retail-ocado-robots"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Ocado Group licenses the Ocado Smart Platform (webshop, fulfilment, aggregator integration) to retailers including Morrisons and, from 2027, Asda.",
+      "sources": [
+        "src-uk-retail-ocado-asda",
+        "src-uk-retail-ocado-hy26"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No dedicated feed; JSON-LD shows current price and InStock on the page.",
+      "sources": [
+        "src-uk-retail-obs-ocado-pdp"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Ocado may block or limit agent access but publishes no way for agents to identify themselves.",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No scoped delegation; the terms tell customers to share login details only with an agent they trust.",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ]
+    },
+    "automated_checkout": {
+      "status": "unknown",
+      "summary": "No dedicated agent checkout. Terms clause 1.8 permits a customer’s agent to place orders through the normal website checkout, but whether agents get through in practice was not tested, and non-browser clients received HTTP 403.",
+      "sources": [
+        "src-uk-retail-ocado-terms",
+        "src-uk-retail-obs-ocado-pdp"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No agent-specific payment method; the terms cover payments an agent selects as the customer's.",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "First-party online grocer.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "No agent-facing interface; agents may amend or cancel orders through the website under clause 1.8.",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "Not found for agents; clause 1.8 preserves statutory rights.",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Clause 1.8 is an explicit published agent policy: permitted uses, customer liability, no bulk or speculative orders or slot holding, and Ocado's right to block agents. robots.txt has no AI rules.",
+      "sources": [
+        "src-uk-retail-ocado-terms",
+        "src-uk-retail-ocado-robots"
+      ]
+    }
+  },
+  "notes": "Joint venture of M&S and Ocado Group. Only one of the eight with a terms clause written for AI agents. A low-reliability outlet lists Ocado as a Meta Muse partner (unconfirmed). Ocado's webshop UI includes an AI-generated suggestions feature (string observed in page code; not researched further)."
+}

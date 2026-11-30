@@ -1,0 +1,1238 @@
+{
+  "topic": "uk-smb",
+  "title": "UK small businesses and the agentic internet",
+  "as_of": "2026-11-30",
+  "description": "Business population, digital adoption, local discovery in AI assistants, booking and ordering platforms, SMB website platforms, and a disclosed self-assessment of Codemind and InstaWebsite (affiliated).",
+  "sources": [
+    {
+      "id": "src-uk-smb-dbt-bpe-2025",
+      "title": "Business population estimates for the UK and regions 2025: statistical release",
+      "url": "https://www.gov.uk/government/statistics/business-population-estimates-2025/business-population-estimates-for-the-uk-and-regions-2025-statistical-release",
+      "publisher": "Department for Business and Trade",
+      "author": null,
+      "published": "2025-10-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Official statistics in development."
+    },
+    {
+      "id": "src-uk-smb-dbt-bpe-2026",
+      "title": "Business population estimates for the UK and regions 2026: statistical release",
+      "url": "https://www.gov.uk/government/statistics/business-population-estimates-2026/business-population-estimates-for-the-uk-and-regions-2026-statistical-release",
+      "publisher": "Department for Business, Innovation, Science and Trade",
+      "author": null,
+      "published": "2026-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-dsit-ukbds-2024",
+      "title": "UK Business Data Survey 2024",
+      "url": "https://www.gov.uk/government/statistics/uk-business-data-survey-2024/uk-business-data-survey-2024",
+      "publisher": "Department for Science, Innovation and Technology",
+      "author": null,
+      "published": "2024-06-27",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Base 3,911 UK businesses."
+    },
+    {
+      "id": "src-uk-smb-dsit-ukbds-2026",
+      "title": "UK Business Data Survey 2026",
+      "url": "https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026",
+      "publisher": "Department for Culture, Media and Sport; Department for Science, Innovation and Technology",
+      "author": null,
+      "published": "2026-06-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Read first 100,000 characters of a 144,626-character page."
+    },
+    {
+      "id": "src-uk-smb-ons-bics-2026-01",
+      "title": "Business insights and impact on the UK economy: 8 January 2026",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/8january2026",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-01-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "BICS excludes businesses with no employees."
+    },
+    {
+      "id": "src-uk-smb-ons-bics-latest",
+      "title": "Business insights and impact on the UK economy: latest (wave 168)",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/latest",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-11-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Latest wave did not include AI questions."
+    },
+    {
+      "id": "src-uk-smb-workplacejournal-2025",
+      "title": "A third of UK businesses remain offline despite digital growth",
+      "url": "https://workplacejournal.co.uk/2025/09/a-third-of-uk-businesses-remain-offline-despite-digital-growth/",
+      "publisher": "Workplace Journal",
+      "author": null,
+      "published": "2025-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Secondary write-up of UKBDS 2024 analysis by an SEO agency; no link to gov.uk."
+    },
+    {
+      "id": "src-uk-smb-lloyds-bdi",
+      "title": "Lloyds Bank Business Digital Index URL (now serves the Consumer Digital Index page)",
+      "url": "https://lloydsbank.com/business/resource-centre/businessdigitalindex.html",
+      "publisher": "Lloyds Bank",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Page returned an internet-banking error on 2026-11-30; no current edition could be retrieved."
+    },
+    {
+      "id": "src-uk-smb-brightlocal-lcrs-2026",
+      "title": "Local Consumer Review Survey 2026",
+      "url": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+      "publisher": "BrightLocal",
+      "author": null,
+      "published": "2026-02-11",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "US sample of 1,002 adults; vendor research."
+    },
+    {
+      "id": "src-uk-smb-google-letgooglecall",
+      "title": "Ask Google to call nearby shops for you",
+      "url": "https://support.google.com/googleshopping/answer/16742225?hl=en-GB",
+      "publisher": "Google (Shopping Help)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-google-gbp-automated-calls",
+      "title": "Automated calls from Google (Business Profile Help)",
+      "url": "https://support.google.com/business/answer/16190256?hl=en-GB",
+      "publisher": "Google (Business Profile Help)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-google-gbp-claim",
+      "title": "Add or claim your Business Profile",
+      "url": "https://support.google.com/business/answer/2911778?hl=en-GB",
+      "publisher": "Google (Business Profile Help)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-google-ai-features-doc",
+      "title": "AI features and your website",
+      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "publisher": "Google Search Central",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-google-localbusiness-sd",
+      "title": "Local business (LocalBusiness) structured data",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      "publisher": "Google Search Central",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-google-sitelinks-searchbox",
+      "title": "Simplifying the search results page: sitelinks search box",
+      "url": "https://developers.google.com/search/blog/2024/10/sitelinks-search-box",
+      "publisher": "Google Search Central Blog",
+      "author": null,
+      "published": "2024-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-google-uk-ai-mode-restaurants",
+      "title": "Use Google Search AI Mode to book restaurants in the UK",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/ai-mode-restaurants-uk/",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-04-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-openai-search-help",
+      "title": "ChatGPT search (Help Center)",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-openai-release-notes",
+      "title": "ChatGPT release notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2026-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Read first 100,000 characters; entries dated 2026-06-24, 2026-08-10, 2026-10-01 and 2026-11-13 used."
+    },
+    {
+      "id": "src-uk-smb-apple-business-2026",
+      "title": "Introducing Apple Business, a new all-in-one platform for businesses of all sizes",
+      "url": "https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/",
+      "publisher": "Apple",
+      "author": null,
+      "published": "2026-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-fresha-ai-2026",
+      "title": "Fresha Becomes First Beauty and Wellness Marketplace to Launch Bookings via ChatGPT and Claude (Business Wire release, syndicated)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/fresha-becomes-first-beauty-wellness-132700051.html",
+      "publisher": "Fresha via Business Wire (Yahoo Finance syndication)",
+      "author": null,
+      "published": "2026-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Company press release. Business Wire copy on Morningstar returned 403."
+    },
+    {
+      "id": "src-uk-smb-fresha-robots",
+      "title": "fresha.com robots.txt",
+      "url": "https://www.fresha.com/robots.txt",
+      "publisher": "Fresha",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-checkatrade-chatgpt-insightdiy",
+      "title": "Checkatrade is now available within ChatGPT",
+      "url": "https://www.insightdiy.co.uk/news/checkatrade-is-now-available-within-chatgpt/16343.htm",
+      "publisher": "Insight DIY",
+      "author": null,
+      "published": "2026-04-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-checkatrade-chatgpt-blog",
+      "title": "Checkatrade app inside ChatGPT brings consumers a new way to find vetted tradespeople",
+      "url": "https://www.checkatrade.com/blog/news/checkatrade-chatgpt-app/",
+      "publisher": "Checkatrade",
+      "author": null,
+      "published": "2026-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false,
+      "notes": "Blocked by a Cloudflare JavaScript challenge (HTTP 403) on 2026-11-30; not bypassed."
+    },
+    {
+      "id": "src-uk-smb-checkatrade-claude-blog",
+      "title": "Using Checkatrade on Claude",
+      "url": "https://www.checkatrade.com/blog/checkatrade-on-claude/",
+      "publisher": "Checkatrade",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false,
+      "notes": "HTTP 403 on 2026-11-30; existence known only from search results."
+    },
+    {
+      "id": "src-uk-smb-checkatrade-robots",
+      "title": "checkatrade.com robots.txt",
+      "url": "https://www.checkatrade.com/robots.txt",
+      "publisher": "Checkatrade",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-treatwell-robots",
+      "title": "treatwell.co.uk robots.txt",
+      "url": "https://www.treatwell.co.uk/robots.txt",
+      "publisher": "Treatwell",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-treatwell-terms",
+      "title": "Treatwell website terms of use",
+      "url": "https://www.treatwell.co.uk/info/terms-of-use/",
+      "publisher": "Treatwell",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-justeat-voice-2026",
+      "title": "Introducing the next evolution of ordering: Just Eat Takeaway.com unveils AI voice assistant",
+      "url": "https://newsroom.justeattakeaway.com/en-WW/259937-introducing-the-next-evolution-of-ordering-just-eat-takeaway-com-unveils-ai-voice-assistant/",
+      "publisher": "Just Eat Takeaway.com",
+      "author": null,
+      "published": "2026-01-27",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-justeat-robots",
+      "title": "just-eat.co.uk robots.txt",
+      "url": "https://www.just-eat.co.uk/robots.txt",
+      "publisher": "Just Eat",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-deliveroo-robots",
+      "title": "deliveroo.co.uk robots.txt",
+      "url": "https://deliveroo.co.uk/robots.txt",
+      "publisher": "Deliveroo",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-deliveroo-api-docs",
+      "title": "Deliveroo developer documentation",
+      "url": "https://api-docs.deliveroo.com/",
+      "publisher": "Deliveroo",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-deliveroo-legal",
+      "title": "Deliveroo legal terms",
+      "url": "https://deliveroo.co.uk/legal",
+      "publisher": "Deliveroo",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-bark-robots",
+      "title": "bark.com robots.txt",
+      "url": "https://www.bark.com/robots.txt",
+      "publisher": "Bark",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-mybuilder-robots",
+      "title": "mybuilder.com robots.txt",
+      "url": "https://www.mybuilder.com/robots.txt",
+      "publisher": "MyBuilder",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-opentable-robots",
+      "title": "opentable.co.uk robots.txt",
+      "url": "https://www.opentable.co.uk/robots.txt",
+      "publisher": "OpenTable",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false,
+      "notes": "Connection timed out on 2026-11-30 (WebFetch and curl)."
+    },
+    {
+      "id": "src-uk-smb-wix-agentic-commerce",
+      "title": "Agentic commerce on Wix and how AI agents can sell your products",
+      "url": "https://www.wix.com/blog/agentic-commerce-on-wix",
+      "publisher": "Wix",
+      "author": null,
+      "published": "2026-11-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Page shows 'November 29' without a year."
+    },
+    {
+      "id": "src-uk-smb-wix-geo-features",
+      "title": "Wix and Wix Studio tools and features for GEO and AI search",
+      "url": "https://www.wix.com/studio/ai-search-lab/wix-geo-features",
+      "publisher": "Wix Studio AI Search Lab",
+      "author": null,
+      "published": "2026-03-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Page date shown as 9/10/26; day/month order ambiguous."
+    },
+    {
+      "id": "src-uk-smb-wix-llmstxt-myths",
+      "title": "Debunking LLMs.txt myths",
+      "url": "https://www.wix.com/studio/ai-search-lab/llms-txt-myths",
+      "publisher": "Wix Studio AI Search Lab",
+      "author": "Crystal Carter",
+      "published": "2026-06-01",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-wordpress-mcp-adapter",
+      "title": "WordPress/mcp-adapter (GitHub repository)",
+      "url": "https://github.com/WordPress/mcp-adapter",
+      "publisher": "WordPress project",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-shopify-agentic-2026",
+      "title": "Shopify newsroom: agentic commerce momentum",
+      "url": "https://www.shopify.com/news/agentic-commerce-momentum",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "2026-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-codemind-home",
+      "title": "Codemind homepage (HTML, JSON-LD, response headers, Markdown negotiation)",
+      "url": "https://codemind.uk/",
+      "publisher": "Codemind Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Affiliated organisation (conflict of interest)."
+    },
+    {
+      "id": "src-uk-smb-codemind-robots",
+      "title": "codemind.uk robots.txt",
+      "url": "https://codemind.uk/robots.txt",
+      "publisher": "Codemind Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-codemind-llmstxt",
+      "title": "codemind.uk llms.txt and llms-full.txt",
+      "url": "https://codemind.uk/llms.txt",
+      "publisher": "Codemind Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-codemind-sitemap",
+      "title": "codemind.uk sitemap.xml",
+      "url": "https://codemind.uk/sitemap.xml",
+      "publisher": "Codemind Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-codemind-terms",
+      "title": "Codemind terms of use",
+      "url": "https://codemind.uk/terms",
+      "publisher": "Codemind Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-instawebsite-home",
+      "title": "InstaWebsite homepage (HTML, JSON-LD, response headers)",
+      "url": "https://instawebsite.co.uk/",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Affiliated organisation (conflict of interest)."
+    },
+    {
+      "id": "src-uk-smb-instawebsite-robots",
+      "title": "instawebsite.co.uk robots.txt",
+      "url": "https://instawebsite.co.uk/robots.txt",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-instawebsite-llmstxt",
+      "title": "instawebsite.co.uk llms.txt",
+      "url": "https://instawebsite.co.uk/llms.txt",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-instawebsite-aiplugin",
+      "title": "instawebsite.co.uk /.well-known/ai-plugin.json",
+      "url": "https://instawebsite.co.uk/.well-known/ai-plugin.json",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-instawebsite-llm-summaries",
+      "title": "instawebsite.co.uk /api/llm-summaries",
+      "url": "https://instawebsite.co.uk/api/llm-summaries",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-instawebsite-sitemap",
+      "title": "instawebsite.co.uk sitemap.xml",
+      "url": "https://instawebsite.co.uk/sitemap.xml",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-instawebsite-terms",
+      "title": "InstaWebsite terms of service",
+      "url": "https://instawebsite.co.uk/terms",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-smb-instawebsite-agent-ready",
+      "title": "InstaWebsite 'Agent-Ready Websites' page",
+      "url": "https://instawebsite.co.uk/agent-ready",
+      "publisher": "Codemind Ltd (InstaWebsite)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-uk-smb-001",
+      "statement": "At the start of 2025 the UK had 5,690,265 private sector businesses, of which 4,272,535 (75%) had no employees.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dbt-bpe-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-002",
+      "statement": "At the start of 2025 there were 1,150,875 micro businesses (1-9 employees), 220,085 small (10-49), 38,435 medium (50-249) and 8,335 large (250+) businesses in the UK.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dbt-bpe-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Shares calculated by this project: micro 20.2%, small 3.9%, medium 0.7%, large 0.15%."
+    },
+    {
+      "id": "clm-uk-smb-003",
+      "statement": "SMEs (0-249 employees) were 99.85% of UK private sector businesses at the start of 2025 and accounted for 60% of private sector employment and 51% of turnover.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dbt-bpe-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-004",
+      "statement": "Counting non-employers with micro businesses, businesses with fewer than 10 employees were about 95% of the UK business population at the start of 2025.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dbt-bpe-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Derived: (4,272,535 + 1,150,875) / 5,690,265 = 95.3%."
+    },
+    {
+      "id": "clm-uk-smb-005",
+      "statement": "The 2026 release (published 5 November 2026) estimates 5,586,835 private sector businesses at the start of 2026, down 104,000 (1.8%) on 2025, with non-employers down 3.7% and employers up 3.8%.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dbt-bpe-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-006",
+      "statement": "At the start of 2026 non-employing businesses were 73.7% and micro businesses (1-9 employees) 21.5% of the UK business population; businesses with 0-49 employees were 99.15%.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dbt-bpe-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier: 73.7% and 21.5% are derived by this project from Table C (4,115,175 and 1,198,870 of 5,586,835); 99.15% is stated in the release."
+    },
+    {
+      "id": "clm-uk-smb-007",
+      "statement": "In the UK Business Data Survey 2024, 68% of UK businesses said they had a website: 65% of sole traders, 74% of micro, 93% of small, 97% of medium and 99% of large businesses.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dsit-ukbds-2024",
+        "src-uk-smb-workplacejournal-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Secondary coverage framed this as 32% with no website. Verifier: downgraded from verified-multiple; Workplace Journal restates the DSIT figures, so it is not an independent source."
+    },
+    {
+      "id": "clm-uk-smb-008",
+      "statement": "In the UK Business Data Survey 2026, 78% of UK businesses had a website, including 76% of sole traders and 84% of micro businesses.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dsit-ukbds-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Different sample from 2024; the 10-point rise should be read with sampling error in mind."
+    },
+    {
+      "id": "clm-uk-smb-009",
+      "statement": "Roughly one in four sole traders and one in six micro businesses still had no website in 2026 (DSIT UKBDS 2026).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dsit-ukbds-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Derived from 76% and 84% website ownership."
+    },
+    {
+      "id": "clm-uk-smb-010",
+      "statement": "Among UK businesses with a website in 2026, 24% had it run entirely by an external web developer or platform and a further 29% used a mix of in-house and external support.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dsit-ukbds-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-011",
+      "statement": "41% of UK businesses handling digitised data used AI in 2026 (40% of sole traders, 41% of micro, 82% of large), but only 3% of sole-trader and 8% of micro AI users had a formal written AI policy.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-dsit-ukbds-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-012",
+      "statement": "ONS BICS found about 25% of UK businesses were using some form of AI technology in late December 2025, rising to 44% among businesses with 250 or more employees.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-ons-bics-2026-01"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "BICS and UKBDS use different samples and AI definitions, so the 25% and 41% figures are not comparable. Verifier: an earlier note said BICS covers only businesses with employees; the bulletin does not say this, so that wording was removed."
+    },
+    {
+      "id": "clm-uk-smb-013",
+      "statement": "The Lloyds Bank Business Digital Index URL now serves Lloyds' Consumer Digital Index page, which lists consumer reports up to 2024 and no Business Digital Index edition.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-lloyds-bdi"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier: corrected; the earlier statement that the page returned an error was wrong (it returned HTTP 200 with consumer content). Whether a newer business index exists elsewhere is unverified."
+    },
+    {
+      "id": "clm-uk-smb-014",
+      "statement": "In BrightLocal's 2026 US survey, use of ChatGPT and other generative AI tools for local business recommendations rose from 6% to 45% of consumers in a year.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-brightlocal-lcrs-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "US sample of 1,002; vendor research; no equivalent UK figure was found."
+    },
+    {
+      "id": "clm-uk-smb-015",
+      "statement": "In the same survey Google's share as a review source fell from 83% to 71%, and 82% of consumers read AI-generated review summaries.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-brightlocal-lcrs-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-016",
+      "statement": "BrightLocal's 2026 survey found 40% of consumers trust AI platforms for business recommendations while 32% do not.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-brightlocal-lcrs-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Evidence of growing but not dominant trust."
+    },
+    {
+      "id": "clm-uk-smb-017",
+      "statement": "Google states there are no additional requirements, special schema or AI text files needed to appear in AI Overviews or AI Mode; standard indexing and snippet eligibility apply.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-ai-features-doc"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Contradicts vendor claims that llms.txt or special markup is required for AI visibility."
+    },
+    {
+      "id": "clm-uk-smb-018",
+      "statement": "Google's AI features guidance lists keeping Merchant Center and Business Profile information up to date as a good practice for AI features.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-ai-features-doc"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-019",
+      "statement": "Adding or claiming a Google Business Profile is free of charge.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-gbp-claim"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-020",
+      "statement": "Google's LocalBusiness structured data requires only name and address and recommends properties such as openingHoursSpecification, telephone, url, geo, priceRange, menu and servesCuisine.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-localbusiness-sd"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-021",
+      "statement": "Google's 'Let Google call' feature, which phones nearby shops to check stock, prices and deals, supports English queries from signed-in users in the US only, excluding five states.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-letgooglecall"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "No UK availability was found as of 2026-11-30."
+    },
+    {
+      "id": "clm-uk-smb-022",
+      "statement": "Let Google call depends on the merchant having an accurate phone number on its Business Profile; most apparel and grocery categories are not supported.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-letgooglecall"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-023",
+      "statement": "Google may make automated calls, texts or WhatsApp messages to the number on a Business Profile to verify details or handle customer enquiries (bookings, waiting times, prices, stock, hours), and businesses can opt out in Business Profile advanced settings.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-gbp-automated-calls"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Google says these features are available only in select regions and languages; no UK list was given."
+    },
+    {
+      "id": "clm-uk-smb-024",
+      "statement": "Since 10 April 2026 Google AI Mode in the UK finds restaurant availability and shows a curated list with direct links to finalise the booking through partners such as TheFork, SevenRooms, ResDiary, Mozrest, Foodhub, Dojo, DesignMyNight and OpenTable.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-google-uk-ai-mode-restaurants"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Google calls this 'agentic restaurant bookings'; the user finalises the booking on the partner, and 'partners like' means the list may not be exhaustive. Verifier: earlier wording said bookings are completed through eight partners; corrected. The post does not say whether restaurants must act to be included."
+    },
+    {
+      "id": "clm-uk-smb-025",
+      "statement": "Google removed the sitelinks search box from results from 21 November 2024; WebSite SearchAction markup is no longer used for that feature but does not cause problems.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-google-sitelinks-searchbox"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-026",
+      "statement": "OpenAI says ChatGPT may use an approximate IP-based location for local results and may share location with unnamed third-party providers of nearby business listings.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-openai-search-help"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "OpenAI does not publish which listings providers it uses; SEO-industry claims about Yelp, Foursquare or Mapbox are unverified here."
+    },
+    {
+      "id": "clm-uk-smb-027",
+      "statement": "Since 10 August 2026 ChatGPT can find and book restaurant reservations via OpenTable (global), Resy (US) and Yelp (US and Canada).",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-openai-release-notes"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "For UK restaurants only OpenTable applies. Release note says the feature was rolling out across all plans from that date."
+    },
+    {
+      "id": "clm-uk-smb-028",
+      "statement": "ChatGPT Wallet, letting an agent make purchases after biometric user approval, was rolling out from 13 November 2026 only to US ChatGPT Pro subscribers aged 18+.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-openai-release-notes"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Not available to UK consumers at the time of writing."
+    },
+    {
+      "id": "clm-uk-smb-029",
+      "statement": "Apple announced on 24 March 2026 that Apple Business, a free service, would be available from 14 April 2026 in the US and 200+ countries and regions, taking over Apple Business Connect's brand and location tools for Maps, Wallet and other apps.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-apple-business-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Maps ads were announced for the US and Canada only. Verifier: the source is a pre-launch announcement; actual availability on 14 April was not separately verified."
+    },
+    {
+      "id": "clm-uk-smb-030",
+      "statement": "Fresha says it launched bookings via ChatGPT and Claude on 4 August 2026, built on its public MCP server, with confirmation and payment completed in Fresha's own flow.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-fresha-ai-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Press release does not state whether all 140,000+ partner businesses are included or whether opt-in is needed."
+    },
+    {
+      "id": "clm-uk-smb-031",
+      "statement": "Fresha's robots.txt has no AI-specific user-agent groups; AI crawlers fall under the general rules, which block only specific paths.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-fresha-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-032",
+      "statement": "Checkatrade launched an app inside ChatGPT (reported 20 April 2026) that lists vetted tradespeople and, for simple jobs, gives a fixed price and lets users book inside ChatGPT.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-checkatrade-chatgpt-insightdiy"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Checkatrade's own announcement and its Claude connector page were blocked by bot protection and are not verified. Verifier: Insight DIY credits the text to Checkatrade ('Source: Checkatrade'), so this is a republished company announcement, not independent reporting."
+    },
+    {
+      "id": "clm-uk-smb-033",
+      "statement": "Checkatrade's robots.txt gives GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Amazonbot, Meta-ExternalAgent, PerplexityBot and others one group with a crawl delay of 1 and extra disallowed sections (including review, booking and checkout paths), and blocks Bytespider entirely.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-checkatrade-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Shows a platform opening an official agent channel while limiting crawlers. Verifier: the crawl delay applies to the whole AI group, not only PerplexityBot. ChatGPT-User, Claude-User and Perplexity-User are not named and fall under the general group."
+    },
+    {
+      "id": "clm-uk-smb-034",
+      "statement": "Treatwell's robots.txt explicitly allows GPTBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended and CCBot.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-treatwell-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-035",
+      "statement": "Treatwell's terms prohibit using any automated system to extract content or data from its website or apps without a written licence.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-treatwell-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Crawler permission in robots.txt and contractual restriction on automated extraction coexist."
+    },
+    {
+      "id": "clm-uk-smb-036",
+      "statement": "No Treatwell agent integration (ChatGPT app, MCP server or public booking API) was found.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [],
+      "as_of": "2026-11-30",
+      "notes": "Not found is not proof of absence; search budget was exhausted."
+    },
+    {
+      "id": "clm-uk-smb-037",
+      "statement": "Just Eat Takeaway.com launched an in-app AI voice ordering assistant, first in the UK, on 27 January 2026; the release mentions no third-party agent integration.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-justeat-voice-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-038",
+      "statement": "Just Eat and Deliveroo UK robots.txt files contain no AI-specific user-agent rules.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-justeat-robots",
+        "src-uk-smb-deliveroo-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-039",
+      "statement": "Deliveroo publishes developer documentation for Order, Menu, Catalogue, Site and other APIs aimed at partner integrations.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-deliveroo-api-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The page did not state who can obtain access."
+    },
+    {
+      "id": "clm-uk-smb-040",
+      "statement": "Bark and MyBuilder robots.txt files block several SEO and copying bots but contain no rules naming AI crawlers or AI user agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-bark-robots",
+        "src-uk-smb-mybuilder-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-041",
+      "statement": "Wix says every Wix site includes a site MCP server for agents to query products, business details, blog posts and services, plus automatic llms.txt and NLWeb on eligible sites.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-wix-agentic-commerce"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Another Wix page says llms.txt is automatic only on premium eCommerce plans, with wider rollout planned. Wix post dated 29 November 2026."
+    },
+    {
+      "id": "clm-uk-smb-042",
+      "statement": "Wix's GEO features page says llms.txt is generated automatically for sites on a premium eCommerce plan, with a plan to extend it to all users.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-wix-geo-features"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Inconsistent with the agentic commerce post; eligibility unclear."
+    },
+    {
+      "id": "clm-uk-smb-043",
+      "statement": "Wix's own AI Search Lab says further research is needed on whether llms.txt feeds into AI answers, while reporting Google indexed about 120,000 llms.txt files by May 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-wix-llmstxt-myths"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-044",
+      "statement": "WordPress has an official MCP Adapter package that exposes Abilities API abilities as MCP tools, with abilities private by default; it was at a pre-1.0 version.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-wordpress-mcp-adapter"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier: latest GitHub release v0.7.2, published 2026-11-19 (GitHub releases API, fetched 2026-11-30)."
+    },
+    {
+      "id": "clm-uk-smb-045",
+      "statement": "Shopify's Agentic Storefronts give merchants access to ChatGPT, Microsoft Copilot, Google AI Mode and the Gemini app from Shopify Admin, with products discoverable in ChatGPT by default.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-shopify-agentic-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Country availability for UK merchants was not stated."
+    },
+    {
+      "id": "clm-uk-smb-046",
+      "statement": "No primary source on Squarespace llms.txt or MCP support was retrieved in this session.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [],
+      "as_of": "2026-11-30",
+      "notes": "Search budget exhausted; status unknown."
+    },
+    {
+      "id": "clm-uk-smb-047",
+      "statement": "Codemind's site publishes llms.txt and llms-full.txt, serves Markdown when requested with Accept: text/markdown, and sends a content-signal header (ai-train=no, search=yes, ai-input=yes).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-codemind-home",
+        "src-uk-smb-codemind-llmstxt"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Affiliated organisation; observed directly."
+    },
+    {
+      "id": "clm-uk-smb-048",
+      "statement": "Codemind's homepage JSON-LD includes Organization with legal name, Companies House number, locality, contact point and sameAs, plus WebSite and WebPage.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-codemind-home"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-049",
+      "statement": "Codemind's robots.txt has a single group for all user agents that allows the site except two path prefixes, names no AI crawlers and lists a 34-URL sitemap; its terms of use contain no clause on automated or agent access.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-codemind-robots",
+        "src-uk-smb-codemind-sitemap",
+        "src-uk-smb-codemind-terms"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-050",
+      "statement": "InstaWebsite's robots.txt explicitly allows GPTBot, ClaudeBot, PerplexityBot, Amazonbot and CCBot, but also lists many non-public paths.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-instawebsite-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Paths deliberately not reproduced."
+    },
+    {
+      "id": "clm-uk-smb-051",
+      "statement": "InstaWebsite publishes llms.txt, a 558-URL sitemap, homepage JSON-LD (Organization, WebSite, ProfessionalService, Service and WebPage with a GBP 19.99 Offer) and a JSON page-summary endpoint listing 49 pages.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-instawebsite-llmstxt",
+        "src-uk-smb-instawebsite-sitemap",
+        "src-uk-smb-instawebsite-home",
+        "src-uk-smb-instawebsite-llm-summaries"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-052",
+      "statement": "InstaWebsite's /.well-known/ai-plugin.json declares an OpenAPI API, but the URL it points to returns a schema.org ItemList JSON document, not an OpenAPI description.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-instawebsite-aiplugin",
+        "src-uk-smb-instawebsite-llm-summaries"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-053",
+      "statement": "InstaWebsite's homepage WebSite markup includes a SearchAction, a feature Google stopped displaying in November 2024.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-instawebsite-home",
+        "src-uk-smb-google-sitelinks-searchbox"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-054",
+      "statement": "InstaWebsite's agent-ready page claims machine-readable, API-ready booking endpoints, but no MCP manifest, OpenAPI description or booking endpoint was found on instawebsite.co.uk itself.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-smb-instawebsite-agent-ready",
+        "src-uk-smb-instawebsite-aiplugin"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Customer sites were not examined, by policy; /.well-known/mcp.json returned 404."
+    },
+    {
+      "id": "clm-uk-smb-055",
+      "statement": "InstaWebsite does not serve Markdown on content negotiation and sends no content-signal header; its terms contain no clause on automated or agent access.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-instawebsite-home",
+        "src-uk-smb-instawebsite-terms"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-056",
+      "statement": "For most UK micro businesses, agent visibility in 2026 is mediated by intermediaries (Google Business Profile, booking marketplaces and directories) rather than by the business's own website.",
+      "classification": "hypothesis",
+      "status": "unverified",
+      "sources": [
+        "src-uk-smb-google-uk-ai-mode-restaurants",
+        "src-uk-smb-openai-release-notes",
+        "src-uk-smb-fresha-ai-2026",
+        "src-uk-smb-checkatrade-chatgpt-insightdiy"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Inference from which integrations exist; not measured."
+    },
+    {
+      "id": "clm-uk-smb-057",
+      "statement": "Agentic actions on UK local businesses (calling, booking, buying) mostly reached UK users through partner platforms in 2026, while Google's calling features and ChatGPT Wallet remained US-only.",
+      "classification": "hypothesis",
+      "status": "unverified",
+      "sources": [
+        "src-uk-smb-google-letgooglecall",
+        "src-uk-smb-openai-release-notes",
+        "src-uk-smb-google-uk-ai-mode-restaurants"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-smb-058",
+      "statement": "Deliveroo's UK legal terms say that obtaining Credits or Restaurant Offers by scripts, macros or 'any other automated means' renders the order and the Credit or offer invalid.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-smb-deliveroo-legal"
+      ],
+      "notes": "Added by verifier: the narrative note cited this clause without a claim. The clause covers promotions, not agent ordering in general.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

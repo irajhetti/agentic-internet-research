@@ -1,0 +1,1616 @@
+{
+  "topic": "ai-platforms",
+  "title": "AI companies and agent platforms",
+  "as_of": "2026-11-30",
+  "description": "What the main AI platforms (OpenAI, Anthropic, Google, Meta, Microsoft, Perplexity, Amazon) and the leading open-source browser agents actually ship for agentic browsing and commerce, with launch status, regional (UK) availability, agent identification and published policies. Researched 2026-11-30. The web-search budget ran out part-way through; Apple and some Microsoft and Meta primary sources were not reached (see the narrative note).",
+  "sources": [
+    {
+      "id": "src-ai-platforms-openai-agent",
+      "title": "Introducing ChatGPT agent: bridging research and action",
+      "url": "https://openai.com/index/introducing-chatgpt-agent/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-07-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Page now carries a note that the launch post is outdated."
+    },
+    {
+      "id": "src-ai-platforms-openai-instant-checkout",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-openai-merchants",
+      "title": "Power product discovery in ChatGPT (merchants page)",
+      "url": "https://chatgpt.com/merchants/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-cnbc-openai-pivot",
+      "title": "OpenAI revamps shopping experience in ChatGPT after struggling with Instant Checkout offering",
+      "url": "https://www.cnbc.com/2026/03/24/openai-revamps-shopping-experience-in-chatgpt-after-instant-checkout.html",
+      "publisher": "CNBC",
+      "author": null,
+      "published": "2026-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-modernretail-shopify",
+      "title": "Shopify says purchases are coming 'inside ChatGPT' through agentic storefronts as OpenAI retreats on Instant Checkout",
+      "url": "https://www.modernretail.co/technology/shopify-says-purchases-are-coming-inside-chatgpt-through-agentic-storefronts-as-openai-retreats-on-instant-checkout/",
+      "publisher": "Modern Retail",
+      "author": null,
+      "published": "2026-03-12",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-shopify-community-checkout",
+      "title": "ChatGPT can now check out your products for shoppers, and it's on by default for many stores (Shopify Community thread)",
+      "url": "https://community.shopify.com/t/chatgpt-can-now-check-out-your-products-for-shoppers-and-its-on-by-default-for-many-stores/722140",
+      "publisher": "Shopify Community",
+      "author": null,
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Written by a community member, not Shopify staff; links to an official Shopify changelog entry that was not fetched."
+    },
+    {
+      "id": "src-ai-platforms-openai-atlas",
+      "title": "Introducing ChatGPT Atlas",
+      "url": "https://openai.com/index/introducing-chatgpt-atlas/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Page now states Atlas has since been deprecated."
+    },
+    {
+      "id": "src-ai-platforms-openai-atlas-retired",
+      "title": "Evolving Atlas into ChatGPT for browser-based agentic work (OpenAI Help Center)",
+      "url": "https://help.openai.com/en/articles/20001371",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Fetched text says Atlas has been retired and no longer receives updates; no retirement date shown in the fetched version."
+    },
+    {
+      "id": "src-ai-platforms-openai-apps",
+      "title": "Introducing apps in ChatGPT and the new Apps SDK",
+      "url": "https://openai.com/index/introducing-apps-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-10-06",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-openai-shopping-research",
+      "title": "Introducing shopping research in ChatGPT",
+      "url": "https://openai.com/index/chatgpt-shopping-research/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-openai-agent-allowlisting",
+      "title": "ChatGPT agent allowlisting (OpenAI Help Center)",
+      "url": "https://help.openai.com/en/articles/11845367-chatgpt-agent-allowlisting",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-openai-bots",
+      "title": "Overview of OpenAI crawlers",
+      "url": "https://developers.openai.com/api/docs/bots",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-openai-terms",
+      "title": "OpenAI Europe Terms of Use (EEA, Switzerland and UK; updated 16 January 2026)",
+      "url": "https://openai.com/policies/terms-of-use/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2026-01-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Fetched from a UK connection, which serves the Europe Terms of Use; the US version was not compared."
+    },
+    {
+      "id": "src-ai-platforms-acp-site",
+      "title": "Agentic Commerce Protocol",
+      "url": "https://www.agenticcommerce.dev/",
+      "publisher": "OpenAI and Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-linas-walmart",
+      "title": "Claude Commerce Agents: Anthropic's Bet on Agentic Commerce (newsletter)",
+      "url": "https://linas.substack.com/p/claude-commerce-agents",
+      "publisher": "Substack newsletter",
+      "author": null,
+      "published": "2026-09-04",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Contains an unsourced statement about Walmart conversion inside ChatGPT."
+    },
+    {
+      "id": "src-ai-platforms-anthropic-computer-use",
+      "title": "Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2024-10-22",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-claude-chrome-pilot",
+      "title": "Piloting Claude in Chrome",
+      "url": "https://claude.com/blog/claude-for-chrome",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2025-08-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "anthropic.com/news/claude-for-chrome redirects here; page carries updates dated 2025-11-24 and 2025-12-18."
+    },
+    {
+      "id": "src-ai-platforms-claude-chrome-ga",
+      "title": "Claude in Chrome is generally available",
+      "url": "https://claude.com/blog/claude-in-chrome-generally-available",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2026-08-26",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-anthropic-mcp-aaif",
+      "title": "Donating the Model Context Protocol and establishing the Agentic AI Foundation",
+      "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2025-12-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-anthropic-crawlers",
+      "title": "Does Anthropic crawl data from the web, and how can site owners block the crawler?",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-anthropic-hosted-browsers",
+      "title": "How do Anthropic-hosted browsers identify themselves when they browse the web on a user's behalf?",
+      "url": "https://support.claude.com/en/articles/18234133",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-anthropic-consumer-terms",
+      "title": "Anthropic Consumer Terms of Service (effective 8 October 2025)",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2025-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-claude-commerce",
+      "title": "Building commerce agents with Claude",
+      "url": "https://claude.com/blog/claude-for-commerce-agents",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2026-09-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-google-holiday-shopping",
+      "title": "New agentic shopping features in Search, AI Mode and the Gemini app (holiday 2025)",
+      "url": "https://blog.google/products/shopping/agentic-checkout-holiday-ai-shopping/",
+      "publisher": "Google",
+      "author": null,
+      "published": "2025-11-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-google-gemini-agent",
+      "title": "A new era of intelligence with Gemini 3 in the Gemini app",
+      "url": "https://blog.google/products/gemini/gemini-3-gemini-app/",
+      "publisher": "Google",
+      "author": null,
+      "published": "2025-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-google-ucp-blog",
+      "title": "Under the hood: Universal Commerce Protocol (UCP)",
+      "url": "https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/",
+      "publisher": "Google for Developers",
+      "author": null,
+      "published": "2026-01-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-google-ucp-dev",
+      "title": "Getting started with Universal Commerce Protocol on Google",
+      "url": "https://developers.google.com/merchant/ucp",
+      "publisher": "Google",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-google-ucp-merchant-help",
+      "title": "About the Universal Commerce Protocol (UCP) and UCP-powered checkout feature on Google (Merchant Center Help)",
+      "url": "https://support.google.com/merchants/answer/16837055?hl=en",
+      "publisher": "Google",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-google-fetchers",
+      "title": "Google's user-triggered fetchers",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/google-user-triggered-fetchers",
+      "publisher": "Google Search Central",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-google-terms",
+      "title": "Google Terms of Service (effective 30 July 2026)",
+      "url": "https://policies.google.com/terms?hl=en-GB",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-07-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-9to5-gemini-chrome-uk",
+      "title": "Gemini in Chrome rolling out to the UK",
+      "url": "https://9to5google.com/2026/07/14/gemini-chrome-uk/",
+      "publisher": "9to5Google",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-365i-auto-browse",
+      "title": "Chrome Gemini auto browse: AI agent shops and books for you",
+      "url": "https://www.365iwebdesign.co.uk/news/2026/01/30/chrome-gemini-auto-browse-agent-uk-websites/",
+      "publisher": "365i Web Design",
+      "author": null,
+      "published": "2026-01-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "UK web-design agency blog (commercial interest in agent-readiness work); secondary."
+    },
+    {
+      "id": "src-ai-platforms-ppc-auto-browse",
+      "title": "Chrome auto browse lets AI agents book travel and fill forms alone",
+      "url": "https://ppc.land/chrome-auto-browse-lets-ai-agents-book-travel-and-fill-forms-alone/",
+      "publisher": "PPC Land",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Fetched summary dated the announcement 14 July 2026, which conflicts with the 28 January 2026 date given by src-ai-platforms-365i-auto-browse; publication date left unknown. Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-ppc-gemini-spark",
+      "title": "Gemini Spark blocks EU and UK users as Google adds 160 countries",
+      "url": "https://ppc.land/gemini-spark-blocks-eu-and-uk-users-as-google-adds-160-countries/",
+      "publisher": "PPC Land",
+      "author": null,
+      "published": "2026-07-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-androidcentral-meta-hatch",
+      "title": "Meta's AI plans look agentic with a potential Instagram bot that shops for you",
+      "url": "https://www.androidcentral.com/apps-software/meta/metas-ai-plans-look-agentic-with-a-potential-instagram-bot-that-shops-for-you",
+      "publisher": "Android Central",
+      "author": null,
+      "published": "2026-05-08",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-lds-meta-hatch",
+      "title": "Meta develops agentic AI shopping assistant for Instagram",
+      "url": "https://letsdatascience.com/news/meta-develops-agentic-ai-shopping-assistant-for-instagram-21d11803",
+      "publisher": "Let's Data Science",
+      "author": null,
+      "published": "2026-05-08",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-emergent-meta-launch",
+      "title": "Meta AI shopping agent challenges Amazon ad business",
+      "url": "https://emergent.sh/news/meta-ai-shopping-agent-challenges-amazon-ad",
+      "publisher": "Emergent",
+      "author": null,
+      "published": "2026-11-02",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Single, uncorroborated outlet; cites no Meta primary source."
+    },
+    {
+      "id": "src-ai-platforms-coruzant-instagram",
+      "title": "Instagram Commerce in 2026: What Meta Removed and What Replaced It",
+      "url": "https://coruzant.com/digital-strategy/instagram-commerce-report/",
+      "publisher": "Coruzant",
+      "author": null,
+      "published": "2026-08-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-meta-crawlers",
+      "title": "Meta Web Crawlers",
+      "url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
+      "publisher": "Meta",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-meta-terms",
+      "title": "Facebook Terms of Service (effective 4 March 2026)",
+      "url": "https://www.facebook.com/terms.php",
+      "publisher": "Meta",
+      "author": null,
+      "published": "2026-03-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-ppc-copilot-checkout",
+      "title": "Microsoft launches checkout inside Copilot as AI commerce battle intensifies",
+      "url": "https://ppc.land/microsoft-launches-checkout-inside-copilot-as-ai-commerce-battle-intensifies/",
+      "publisher": "PPC Land",
+      "author": null,
+      "published": "2026-01-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-sel-copilot-checkout",
+      "title": "Microsoft launches Copilot Checkout and Brand Agents",
+      "url": "https://searchengineland.com/microsoft-launches-copilot-checkout-and-brand-agents-467175",
+      "publisher": "Search Engine Land",
+      "author": null,
+      "published": "2026-01",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": false,
+      "notes": "Returned HTTP 403 to our fetch; listed for follow-up only."
+    },
+    {
+      "id": "src-ai-platforms-ms-edge-copilot-mode",
+      "title": "Introducing Copilot Mode in Edge: a new way to browse the web",
+      "url": "https://blogs.windows.com/msedgedev/2025/07/28/introducing-copilot-mode-in-edge-a-new-way-to-browse-the-web/",
+      "publisher": "Microsoft",
+      "author": null,
+      "published": "2025-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-ms-nlweb",
+      "title": "Introducing NLWeb: bringing conversational interfaces directly to the web",
+      "url": "https://news.microsoft.com/source/features/company-news/introducing-nlweb-bringing-conversational-interfaces-directly-to-the-web/",
+      "publisher": "Microsoft",
+      "author": null,
+      "published": "2025-05-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-ms-services-agreement",
+      "title": "Microsoft Services Agreement (published 30 July 2026, effective 30 September 2026)",
+      "url": "https://www.microsoft.com/en-gb/servicesagreement",
+      "publisher": "Microsoft",
+      "author": null,
+      "published": "2026-07-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-perplexity-comet-launch",
+      "title": "Introducing Comet: browse at the speed of thought",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-comet",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "2025-07-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-perplexity-comet-free",
+      "title": "Comet is now available to everyone worldwide",
+      "url": "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "2025-10-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-perplexity-bullying",
+      "title": "Bullying is not innovation",
+      "url": "https://www.perplexity.ai/hub/blog/bullying-is-not-innovation",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "2025-11-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-perplexity-terms",
+      "title": "Perplexity Terms of Service (version effective 1 January 2027)",
+      "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "The fetched page shows a version marked 'Effective: January 1, 2027' and links to the prior (current) version, which was not fetched. Plain curl returned 403/400 on re-check; content re-verified via WebFetch on 2026-11-30."
+    },
+    {
+      "id": "src-ai-platforms-paypal-perplexity",
+      "title": "Perplexity Selects PayPal to Power Agentic Commerce",
+      "url": "https://newsroom.paypal-corp.com/2025-05-14-Perplexity-Selects-PayPal-to-Power-Agentic-Commerce",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "2025-05-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-cnbc-amazon-injunction",
+      "title": "Amazon wins court order to block Perplexity's AI shopping agent",
+      "url": "https://www.cnbc.com/2026/03/10/amazon-wins-court-order-to-block-perplexitys-ai-shopping-agent.html",
+      "publisher": "CNBC",
+      "author": null,
+      "published": "2026-03-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-geekwire-injunction",
+      "title": "Judge blocks Perplexity's AI bot from shopping on Amazon in early test of agentic commerce",
+      "url": "https://www.geekwire.com/2026/judge-blocks-perplexitys-ai-bot-from-shopping-on-amazon-in-early-test-of-agentic-commerce/",
+      "publisher": "GeekWire",
+      "author": null,
+      "published": "2026-03-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-ca9-opinion",
+      "title": "Amazon.com Services, LLC v. Perplexity AI, Inc., No. 26-1444 (9th Cir. 4 August 2026), opinion",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/04/26-1444.pdf",
+      "publisher": "US Court of Appeals for the Ninth Circuit",
+      "author": null,
+      "published": "2026-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true,
+      "notes": "Text extracted from the PDF: marked FOR PUBLICATION; vacated the preliminary injunction and remanded."
+    },
+    {
+      "id": "src-ai-platforms-troutman-ca9",
+      "title": "Ninth Circuit holds human user, not developer of AI agent, responsible for websites accessed",
+      "url": "https://www.troutmanprivacy.com/2026/08/ninth-circuit-holds-human-user-not-developer-of-ai-agent-responsible-for-websites-accessed/",
+      "publisher": "Troutman Pepper Locke (law firm blog)",
+      "author": null,
+      "published": "2026-08-21",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-amazon-buy-for-me",
+      "title": "Amazon tests new 'Buy for Me' feature",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-shopping-app-buy-for-me-brands",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "2025-04-03",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-amazon-alexa-shopping-uk",
+      "title": "Meet Alexa for Shopping, your personalised AI assistant on Amazon",
+      "url": "https://www.aboutamazon.co.uk/news/retail/meet-alexa-for-shopping-your-personalised-ai-assistant-on-amazon",
+      "publisher": "Amazon UK",
+      "author": null,
+      "published": "2026-11-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-resultsense-alexa-shopping",
+      "title": "Amazon launches Alexa for Shopping, retiring Rufus across the search bar",
+      "url": "https://www.resultsense.com/news/2026-05-14-amazon-alexa-for-shopping-launch/",
+      "publisher": "Resultsense",
+      "author": null,
+      "published": "2026-05-14",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Secondary; attributes its facts to TechCrunch (13 May 2026), not to an Amazon primary source."
+    },
+    {
+      "id": "src-ai-platforms-robots-openai",
+      "title": "openai.com robots.txt",
+      "url": "https://openai.com/robots.txt",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-chatgpt",
+      "title": "chatgpt.com robots.txt",
+      "url": "https://chatgpt.com/robots.txt",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-anthropic",
+      "title": "anthropic.com robots.txt",
+      "url": "https://anthropic.com/robots.txt",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-claudeai",
+      "title": "claude.ai robots.txt",
+      "url": "https://claude.ai/robots.txt",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-google",
+      "title": "www.google.com robots.txt",
+      "url": "https://www.google.com/robots.txt",
+      "publisher": "Google",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-meta",
+      "title": "www.meta.com robots.txt",
+      "url": "https://www.meta.com/robots.txt",
+      "publisher": "Meta",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-microsoft",
+      "title": "www.microsoft.com robots.txt",
+      "url": "https://www.microsoft.com/robots.txt",
+      "publisher": "Microsoft",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-perplexity",
+      "title": "www.perplexity.ai robots.txt",
+      "url": "https://www.perplexity.ai/robots.txt",
+      "publisher": "Perplexity",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-amazon-com",
+      "title": "www.amazon.com robots.txt",
+      "url": "https://www.amazon.com/robots.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-robots-amazon-uk",
+      "title": "www.amazon.co.uk robots.txt",
+      "url": "https://www.amazon.co.uk/robots.txt",
+      "publisher": "Amazon",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-browser-use",
+      "title": "GitHub API: browser-use/browser-use repository metadata",
+      "url": "https://api.github.com/repos/browser-use/browser-use",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-openhands",
+      "title": "GitHub API: OpenHands/OpenHands repository metadata",
+      "url": "https://api.github.com/repos/OpenHands/OpenHands",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "All-Hands-AI/OpenHands redirects here."
+    },
+    {
+      "id": "src-ai-platforms-gh-skyvern",
+      "title": "GitHub API: Skyvern-AI/skyvern repository metadata",
+      "url": "https://api.github.com/repos/Skyvern-AI/skyvern",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-nanobrowser",
+      "title": "GitHub API: nanobrowser/nanobrowser repository metadata",
+      "url": "https://api.github.com/repos/nanobrowser/nanobrowser",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-stagehand",
+      "title": "GitHub API: browserbase/stagehand repository metadata",
+      "url": "https://api.github.com/repos/browserbase/stagehand",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-playwright-mcp",
+      "title": "GitHub API: microsoft/playwright-mcp repository metadata",
+      "url": "https://api.github.com/repos/microsoft/playwright-mcp",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-mcp-spec",
+      "title": "GitHub API: modelcontextprotocol/modelcontextprotocol repository metadata",
+      "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-acp",
+      "title": "GitHub API: agentic-commerce-protocol/agentic-commerce-protocol repository metadata",
+      "url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-ap2",
+      "title": "GitHub API: google-agentic-commerce/AP2 repository metadata",
+      "url": "https://api.github.com/repos/google-agentic-commerce/AP2",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-ucp",
+      "title": "GitHub API: Universal-Commerce-Protocol/ucp repository metadata",
+      "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ai-platforms-gh-nlweb",
+      "title": "GitHub API: nlweb-ai/NLWeb repository metadata",
+      "url": "https://api.github.com/repos/nlweb-ai/NLWeb",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "microsoft/NLWeb redirects here."
+    },
+    {
+      "id": "src-ai-platforms-shopify-changelog-chatgpt",
+      "title": "Manage agentic checkout for ChatGPT (Shopify Changelog)",
+      "url": "https://changelog.shopify.com/posts/manage-whether-ai-agents-can-buy-your-products-for-shoppers-through-chatgpt",
+      "publisher": "Shopify",
+      "author": null,
+      "published": "2026-11-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Company announcement; does not state regional scope."
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ai-platforms-001",
+      "statement": "OpenAI launched ChatGPT agent on 17 July 2025 for Pro, Plus and Team users, folding Operator into it, and said the agent was not yet available in the EEA or Switzerland.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-agent"
+      ],
+      "notes": "The launch post does not mention the UK. The post is now marked outdated by OpenAI; the product has since been reorganised (see clm-ai-platforms-013).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-002",
+      "statement": "OpenAI says ChatGPT agent asks for explicit permission before consequential actions such as purchases and is trained to refuse high-risk tasks such as bank transfers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-openai-agent"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-003",
+      "statement": "Instant Checkout launched in ChatGPT on 29 September 2025 for US users buying single items from US Etsy sellers, built on the Agentic Commerce Protocol with Stripe, with the merchant remaining merchant of record and paying a fee on completed purchases.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-instant-checkout"
+      ],
+      "notes": "Shopify merchants were announced as 'coming soon'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-004",
+      "statement": "The Agentic Commerce Protocol is an Apache-2.0 open standard developed by OpenAI and Stripe that lets businesses expose an agent-ready checkout over REST or MCP and accept delegated payment credentials.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-acp-site",
+        "src-ai-platforms-gh-acp"
+      ],
+      "notes": "Both sources come from the protocol project itself. The GitHub repository had 1,612 stars and its last push was in July 2026 when checked on 2026-11-30. Verifier 2026-11-30: downgraded from verified-multiple: both sources come from the protocol project itself.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-005",
+      "statement": "By March 2026 OpenAI had moved away from a standalone Instant Checkout, refocusing ChatGPT shopping on product discovery with purchases completed on merchants' own sites or apps.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ai-platforms-cnbc-openai-pivot",
+        "src-ai-platforms-openai-merchants",
+        "src-ai-platforms-modernretail-shopify"
+      ],
+      "notes": "OpenAI told CNBC the first version 'did not offer the level of flexibility that we aspire to provide'. This is evidence against early in-chat checkout traction.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-006",
+      "statement": "Analysts told CNBC that OpenAI underestimated the difficulty of in-chat transactions, including merchant onboarding, accurate product data, multi-item carts and loyalty-scheme connections.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-cnbc-openai-pivot"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-007",
+      "statement": "An OpenAI spokesperson told Modern Retail in March 2026 that 'Instant Checkout is moving to Apps' and that the company was prioritising ChatGPT search and product discovery.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-modernretail-shopify"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-008",
+      "statement": "OpenAI's merchant page states that ChatGPT shopping is live only in the US, that merchants send shoppers to their own site or app by default, and that there are no fees for purchases made on the merchant's site or app.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-merchants"
+      ],
+      "notes": "The page says shopping will expand to more regions over time but gives no UK date. Verifier 2026-11-30: corrected; the page says no fees for purchases made on the merchant's own site or app, not for all purchases that start in ChatGPT.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-009",
+      "statement": "Shopify's changelog (23 November 2026) says 'direct checkout' is now called 'agentic checkout', is available for ChatGPT, and is enabled by default for eligible stores with 'Manage for me' or 'Automatically enable new channels' switched on.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-shopify-changelog-chatgpt",
+        "src-ai-platforms-shopify-community-checkout"
+      ],
+      "notes": "Verifier 2026-11-30: upgraded from unverified after fetching the official changelog. Regional scope is not stated; order volumes unknown. Partly reverses clm-ai-platforms-005 for Shopify merchants.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-010",
+      "statement": "OpenAI launched apps in ChatGPT and the Apps SDK, built on MCP, on 6 October 2025, but apps were not available to users in the EEA, Switzerland or the UK at launch.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-apps"
+      ],
+      "notes": "Current UK availability of apps was not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-011",
+      "statement": "OpenAI launched 'shopping research' on 24 November 2025 for logged-in Free, Go, Plus and Pro users; it produces buyer's guides and users click through to retailers to buy.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-shopping-research"
+      ],
+      "notes": "Merchants are pointed to an allowlisting process to appear in results.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-012",
+      "statement": "ChatGPT Atlas launched on 21 October 2025 on macOS only, with agent mode in preview for Plus, Pro and Business users; OpenAI said agent mode could not run code, download files or install extensions.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-atlas"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-013",
+      "statement": "OpenAI has retired the ChatGPT Atlas browser: its launch post now says Atlas 'has since been deprecated' and its help centre says Atlas no longer receives updates.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-atlas",
+        "src-ai-platforms-openai-atlas-retired"
+      ],
+      "notes": "Both sources are OpenAI's. Press reports giving a shutdown date of 9 August 2026 and a replacement desktop app were seen in search results but not fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-014",
+      "statement": "OpenAI's cloud browser signs its outbound requests with RFC 9421 HTTP Message Signatures, with a Signature-Agent header of https://chatgpt.com and keys published under chatgpt.com/.well-known, and Akamai, Cloudflare, HUMAN and Vercel verify these automatically.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-agent-allowlisting"
+      ],
+      "notes": "The help page names the product 'ChatGPT Work's Cloud browser'; CDNs still label it ChatGPT agent or Operator.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-015",
+      "statement": "OpenAI's crawler documentation says ChatGPT-User makes user-initiated fetches for which 'robots.txt rules may not apply', while OAI-SearchBot governs inclusion in ChatGPT search and GPTBot governs training.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-bots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-016",
+      "statement": "OpenAI's Europe Terms of Use, which apply to users in the EEA, Switzerland and the UK (updated 16 January 2026), prohibit automatically or programmatically extracting data or Output from its services.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-openai-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier 2026-11-30: narrowed to the Europe version actually fetched."
+    },
+    {
+      "id": "clm-ai-platforms-017",
+      "statement": "chatgpt.com's robots.txt disallows CCBot, Google-Extended, anthropic-ai, Claude-Web, Bytespider and PerplexityBot, and its Perplexity-User rule is written with a non-breaking hyphen (U+2011), so a byte-exact matcher would not apply it to the real Perplexity-User token.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-robots-chatgpt"
+      ],
+      "notes": "Observed in the file fetched on 2026-11-30. Whether any crawler normalises the character is unknown. Shows that even AI platforms block rival AI agents from their own properties.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-018",
+      "statement": "The robots.txt files of openai.com, anthropic.com, www.meta.com, www.microsoft.com and www.perplexity.ai contain no rules naming AI crawlers or agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-robots-openai",
+        "src-ai-platforms-robots-anthropic",
+        "src-ai-platforms-robots-meta",
+        "src-ai-platforms-robots-microsoft",
+        "src-ai-platforms-robots-perplexity"
+      ],
+      "notes": "They contain only general (User-agent: *) rules and, for Meta and Perplexity, rules for a few non-AI bots. Verifier 2026-11-30: downgraded from verified-multiple: each domain's rules rest on its own single file.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-019",
+      "statement": "claude.ai's robots.txt disallows GPTBot, OAI-SearchBot, ChatGPT-User and Google-Extended from the whole site.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-robots-claudeai"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-020",
+      "statement": "Anthropic released computer use as an experimental public beta on 22 October 2024, describing it as 'at times cumbersome and error-prone', with Claude 3.5 Sonnet scoring 14.9% on OSWorld (screenshot-only).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-anthropic-computer-use"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-021",
+      "statement": "Anthropic piloted Claude for Chrome with 1,000 Max-plan users from 25 August 2025 and blocked it from financial-services, adult and pirated-content sites.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-claude-chrome-pilot"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-022",
+      "statement": "Anthropic reported that prompt-injection attacks on browser use succeeded 23.6% of the time without mitigations and 11.2% with its new mitigations in autonomous mode during the 2025 pilot.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-claude-chrome-pilot"
+      ],
+      "notes": "Evidence of the security cost of letting agents act on arbitrary websites.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-023",
+      "statement": "Claude in Chrome became generally available on every paid Claude plan on 26 August 2026, runs only in Google Chrome (not other Chromium browsers or mobile), and can act without per-step approval under a classifier that users can switch off.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-claude-chrome-ga"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-024",
+      "statement": "Anthropic says that on its current evaluation, attacks succeeded against Claude Opus 4.5 17.6% of the time before extra safeguards, and that with probes and a safety classifier success fell to 0% for most current models and 0.3% for one.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-claude-chrome-ga"
+      ],
+      "notes": "Self-reported, unaudited figures.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-025",
+      "statement": "Anthropic donated the Model Context Protocol to the Agentic AI Foundation, a directed fund under the Linux Foundation co-founded by Anthropic, Block and OpenAI, on 9 December 2025.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-anthropic-mcp-aaif"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-026",
+      "statement": "Anthropic stated in December 2025 that there were more than 10,000 active public MCP servers and 97 million monthly SDK downloads, with MCP supported in ChatGPT, Gemini, Microsoft Copilot, Visual Studio Code and Cursor.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-anthropic-mcp-aaif"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-027",
+      "statement": "Anthropic documents three web bots (ClaudeBot for training, Claude-User for user-directed fetches, Claude-SearchBot for search), says they honour robots.txt and Crawl-delay, and publishes their IP addresses.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-anthropic-crawlers"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-028",
+      "statement": "Anthropic-hosted browsers acting for users add a 'Claude-Agent' token to a real browser user agent and publish source IPs, but Anthropic does not say these requests are cryptographically signed.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-anthropic-hosted-browsers"
+      ],
+      "notes": "The article cites the draft-kelley-webbotauth-sail-00 IP format, which it says is not yet a standard. It does not cover Claude in Chrome running in the user's own browser.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-029",
+      "statement": "Anthropic's Consumer Terms (effective 8 October 2025) prohibit accessing its services through bots or scripts except via an API key or with explicit permission.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-anthropic-consumer-terms"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-030",
+      "statement": "On 2 September 2026 Anthropic published a commerce-agent blueprint with reference shopping and merchant agents that leaves payment to the retailer's checkout or a payments provider, naming Accenture, Mastercard and Visa as partners.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ],
+      "notes": "No consumer Claude shopping or checkout feature was found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-031",
+      "statement": "Anthropic claims retailers running Claude shopping agents have seen carts up to 35% larger and shoppers 60% more likely to complete a purchase, without publishing methodology.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-032",
+      "statement": "On 13 November 2025 Google began rolling out agentic checkout in Search, including AI Mode, which can buy a tracked item with Google Pay after user confirmation from eligible US merchants such as Wayfair, Chewy, Quince and select Shopify merchants.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-google-holiday-shopping"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-033",
+      "statement": "Google's 'Let Google Call' feature, launched in the US in November 2025 for categories including toys, health and beauty and electronics, uses Duplex to phone nearby stores about stock, price and promotions.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-google-holiday-shopping"
+      ],
+      "notes": "Relevant to small shops: an AI agent may contact them by phone even if they have no website integration.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-034",
+      "statement": "Gemini Agent launched on 18 November 2025 as an experimental feature for US Google AI Ultra subscribers on the web, built on Project Mariner work, and seeks confirmation before purchases or sending messages.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-google-gemini-agent"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-035",
+      "statement": "Google announced the Universal Commerce Protocol on 11 January 2026, co-developed with Shopify, Etsy, Wayfair, Target and Walmart, endorsed by more than 20 partners including Adyen, American Express, Mastercard, Stripe and Visa, and compatible with AP2, A2A and MCP.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-google-ucp-blog"
+      ],
+      "notes": "UCP GitHub repository: 3,532 stars, created 31 December 2025, checked 2026-11-30 (src-ai-platforms-gh-ucp).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-036",
+      "statement": "Google's Merchant Center help states that UCP-powered checkout covers only products eligible in the US, Canada and Australia, is open to select merchants through early access, and leaves the merchant as merchant of record.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-google-ucp-merchant-help",
+        "src-ai-platforms-google-ucp-dev"
+      ],
+      "notes": "The UK appears only in the title of a related UCP checkout terms page; no UK launch was found. Verifier 2026-11-30: downgraded from verified-multiple: both sources are Google's own.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-037",
+      "statement": "Chrome 'auto browse', an agent that completes multi-step web tasks, is available only to US Google AI Pro and Ultra subscribers and pauses for confirmation before steps such as purchases.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ai-platforms-365i-auto-browse",
+        "src-ai-platforms-ppc-auto-browse"
+      ],
+      "notes": "Launch date conflicts between sources (28 January 2026 per 365i vs coverage dated 14 July 2026 by PPC Land). Both sources are secondary; no Google primary page was fetched. Verifier 2026-11-30: removed 'on desktop', which neither source states.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-038",
+      "statement": "Gemini in Chrome began rolling out to UK desktop users on 14 July 2026, but the report does not include auto browse in the UK rollout.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-9to5-gemini-chrome-uk"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-039",
+      "statement": "As of 30 July 2026, Google's Gemini Spark background agent was reported unavailable in the EEA, the UK, Switzerland and Nigeria, and hands payment steps back to the user.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-ppc-gemini-spark"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-040",
+      "statement": "Google documents a 'Google-Agent' user-triggered fetcher for agents acting on user request, says user-triggered fetchers generally ignore robots.txt, and is experimenting with Web Bot Auth signing under the identity https://agent.bot.goog.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-google-fetchers"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-041",
+      "statement": "Google's Terms of Service (effective 30 July 2026) prohibit using automated means to access content from its services in breach of machine-readable instructions such as robots.txt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-google-terms"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-042",
+      "statement": "www.google.com's robots.txt groups about 40 AI crawler tokens (including GPTBot, ClaudeBot, Meta-ExternalAgent, Amazonbot, Applebot-Extended, CCBot and Bytespider) under path restrictions similar to its general rules rather than a site-wide disallow.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-robots-google"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-043",
+      "statement": "In May 2026 Reuters, the Financial Times and The Information reported that Meta was building an agentic assistant codenamed 'Hatch', including an Instagram shopping agent targeted before Q4 2026, which Meta had not confirmed.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-androidcentral-meta-hatch",
+        "src-ai-platforms-lds-meta-hatch"
+      ],
+      "notes": "Both outlets relay the same underlying reports, so independence is limited. Verifier 2026-11-30: downgraded from verified-multiple: both outlets relay the same Reuters/The Information/FT reports.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-044",
+      "statement": "One outlet claims Meta officially launched an AI shopping agent on 1 November 2026 in the US, UK, Canada and Germany, but it cites no Meta source and no corroboration was found.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-ai-platforms-emergent-meta-launch"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-045",
+      "statement": "Meta phased out native Instagram in-app checkout for US merchants from June 2025, so product tags now send shoppers to the merchant's own site.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-coruzant-instagram"
+      ],
+      "notes": "Secondary source. It also reports Meta announcing single-tap purchasing via Stripe and PayPal at Shoptalk 2026, not verified with Meta.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-046",
+      "statement": "Meta documents a 'meta-externalfetcher' agent for user-requested fetches, including helping AI navigate websites to complete tasks, and says it may bypass robots.txt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-meta-crawlers"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-047",
+      "statement": "Meta's Terms of Service (effective 4 March 2026) prohibit accessing or collecting data from its products by automated means without prior permission.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-meta-terms"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-048",
+      "statement": "Microsoft announced Copilot Checkout on 8 January 2026 for US users on Copilot.com, with PayPal, Shopify and Stripe as partners, merchants as merchant of record, and Shopify merchants enrolled automatically after an opt-out window.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-ppc-copilot-checkout"
+      ],
+      "notes": "Search Engine Land coverage returned HTTP 403; Microsoft's primary announcement was not fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-049",
+      "statement": "Microsoft launched Copilot Mode in Edge on 28 July 2025 as an experimental, opt-in mode, saying the ability to use history and credentials to complete bookings was coming later.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-ms-edge-copilot-mode"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-050",
+      "statement": "Microsoft introduced NLWeb on 19 May 2025 as an open project in which every instance is also an MCP server built on Schema.org, RSS and similar data; the repository now sits in the nlweb-ai organisation with about 6,300 stars and a last push in August 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-ms-nlweb",
+        "src-ai-platforms-gh-nlweb"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple: each part rests on one source."
+    },
+    {
+      "id": "clm-ai-platforms-051",
+      "statement": "The Microsoft Services Agreement published 30 July 2026 prohibits web scraping or data extraction from Microsoft's AI services unless explicitly permitted.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-ms-services-agreement"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-052",
+      "statement": "Perplexity launched the Comet agentic browser for Max subscribers on 9 July 2025 and made it a free download on 2 October 2025.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-perplexity-comet-launch",
+        "src-ai-platforms-perplexity-comet-free"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-053",
+      "statement": "PayPal and Perplexity announced on 14 May 2025 an agentic-commerce partnership with in-chat checkout via PayPal or Venmo, starting in the US.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-paypal-perplexity"
+      ],
+      "notes": "The later 'Instant Buy' launch (reported as November 2025) was seen only in search snippets and is not verified here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-054",
+      "statement": "Perplexity says Comet completes Amazon purchases using the user's logged-in session with credentials stored only on the user's device, and called Amazon's demand to stop it 'a bully tactic'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ai-platforms-perplexity-bullying"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-055",
+      "statement": "On 9 March 2026 a US district judge granted Amazon a preliminary injunction blocking Perplexity's Comet agent from password-protected parts of Amazon, finding it acted with the user's permission but without Amazon's authorisation.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ai-platforms-cnbc-amazon-injunction",
+        "src-ai-platforms-geekwire-injunction"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-056",
+      "statement": "Amazon alleged that Comet disguised itself as an ordinary Chrome session, that it had warned Perplexity at least five times from November 2024, and that Perplexity circumvented a technical barrier within 24 hours in August 2025.",
+      "classification": "reported-claim",
+      "status": "disputed",
+      "sources": [
+        "src-ai-platforms-geekwire-injunction"
+      ],
+      "notes": "Allegations in litigation, contested by Perplexity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-057",
+      "statement": "In a published opinion on 4 August 2026 the Ninth Circuit vacated the injunction and remanded, holding on the record before it that the user, not Perplexity, accessed Amazon using the assistant as a tool, so Amazon was unlikely to succeed under the CFAA and CDAFA.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ai-platforms-ca9-opinion",
+        "src-ai-platforms-troutman-ca9"
+      ],
+      "notes": "The court said it did not address whether a different record could show Perplexity gaining entry, and did not address other contexts such as tort claims. US law only; no UK equivalent ruling found. Verifier 2026-11-30: removed 'contract claims', which the opinion does not mention.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-058",
+      "statement": "Perplexity's terms (version marked effective 1 January 2027) make users responsible for the instructions and permissions they give 'Agentic Actions', state that purchases via its Shop feature are from the merchant directly, and ban robots, scrapers and crawlers on its own services.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-perplexity-terms"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-059",
+      "statement": "Amazon began testing 'Buy for Me' on 3 April 2025 with a subset of US users: Amazon's agent buys selected products on brands' own websites using the customer's encrypted payment and address details, built on Amazon Bedrock with Nova and Claude models.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-amazon-buy-for-me"
+      ],
+      "notes": "Brands can choose whether to participate; no opt-out mechanism for non-participating sites is described.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-060",
+      "statement": "Amazon launched Alexa for Shopping in the UK on 11 November 2026, free to any signed-in customer, describing it as combining Rufus's product expertise with Alexa+, with price alerts and scheduled actions announced for later and no mention of Buy for Me.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-amazon-alexa-shopping-uk"
+      ],
+      "notes": "A secondary report dates the US launch to about 13-14 May 2026, says it retired Rufus in the US and includes Buy for Me and conditional purchases (src-ai-platforms-resultsense-alexa-shopping). Verifier 2026-11-30: removed 'replacing Rufus', which the UK primary page does not say.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-061",
+      "statement": "amazon.com and amazon.co.uk robots.txt files disallow the whole site to dozens of named AI crawlers and agents, including GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, GoogleAgent-Mariner, GoogleAgent-Shopping, Google-Extended, Copilot and meta-externalagent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-robots-amazon-com",
+        "src-ai-platforms-robots-amazon-uk"
+      ],
+      "notes": "amazon.com had 100 'Disallow: /' lines on 2026-11-30. Amazon blocks rival agents while running its own (Buy for Me, Alexa for Shopping). Strong evidence that large marketplaces restrict, rather than open to, third-party agents. Verifier 2026-11-30: downgraded from verified-multiple: each domain's rules rest on its own single file.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-062",
+      "statement": "On 30 November 2026 the leading open-source browser-agent repositories had these GitHub star counts: browser-use 122,385 (MIT), OpenHands 94,600 (MIT), Playwright MCP 40,334 (Apache-2.0), Stagehand 26,192 (MIT), Skyvern 23,566 (AGPL-3.0) and Nanobrowser 14,437 (Apache-2.0).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-gh-browser-use",
+        "src-ai-platforms-gh-openhands",
+        "src-ai-platforms-gh-playwright-mcp",
+        "src-ai-platforms-gh-stagehand",
+        "src-ai-platforms-gh-skyvern",
+        "src-ai-platforms-gh-nanobrowser"
+      ],
+      "notes": "Stars measure developer attention, not production use or commerce volume. All except Nanobrowser (last push 23 November) were pushed to within the previous week. Verifier 2026-11-30: downgraded from verified-multiple: each figure rests on one GitHub API response.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-063",
+      "statement": "Agent-commerce protocol repositories draw far less developer attention than general agent tooling: on 30 November 2026 UCP had 3,532 stars, AP2 3,288 and ACP 1,612, against 9,796 for the MCP specification repository.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ai-platforms-gh-ucp",
+        "src-ai-platforms-gh-ap2",
+        "src-ai-platforms-gh-acp",
+        "src-ai-platforms-gh-mcp-spec"
+      ],
+      "notes": "AP2's last push was June 2026 and ACP's July 2026, against November 2026 for UCP. Verifier 2026-11-30: downgraded from verified-multiple: each figure rests on one GitHub API response.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-064",
+      "statement": "A newsletter reported that Walmart found conversion inside ChatGPT ran about three times below its own site, but cites no source for the figure.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-ai-platforms-linas-walmart"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ai-platforms-065",
+      "statement": "As of 30 November 2026 no native in-assistant checkout from OpenAI, Google, Microsoft or Perplexity was found to be available to UK consumers; each documented launch is US-only, plus Canada and Australia for Google UCP.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ai-platforms-openai-merchants",
+        "src-ai-platforms-google-ucp-merchant-help",
+        "src-ai-platforms-ppc-copilot-checkout",
+        "src-ai-platforms-paypal-perplexity"
+      ],
+      "notes": "An absence finding: 'not found' is not proof of absence. Perplexity's Comet can still act on UK sites as a general browser agent, and Amazon's own assistant is live in the UK. Verifier 2026-11-30: Shopify's 23 Nov 2026 ChatGPT agentic checkout (clm-ai-platforms-009) does not state regional scope; if it covers UK stores this finding would need revisiting.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

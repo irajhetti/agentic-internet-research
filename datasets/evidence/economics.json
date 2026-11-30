@@ -1,0 +1,1151 @@
+{
+  "topic": "economics",
+  "title": "Economic impact evidence and forecasts for agentic commerce and AI-mediated discovery",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-economics-mck-agentic-2025",
+      "title": "The agentic commerce opportunity: How AI agents are ushering in a new era for consumers and merchants",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-agentic-commerce-opportunity-how-ai-agents-are-ushering-in-a-new-era-for-consumers-and-merchants",
+      "publisher": "McKinsey & Company",
+      "author": null,
+      "published": "2025-10",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": false
+    },
+    {
+      "id": "src-economics-dc360-mck-2025",
+      "title": "McKinsey forecasts up to $5 trillion in agentic commerce sales by 2030",
+      "url": "https://www.digitalcommerce360.com/2025/10/20/mckinsey-forecast-5-trillion-agentic-commerce-sales-2030/",
+      "publisher": "Digital Commerce 360",
+      "author": null,
+      "published": "2025-10-20",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ms-shopbots-2025",
+      "title": "Here Come the Shopping Bots",
+      "url": "https://www.morganstanley.com/insights/articles/agentic-commerce-market-impact-outlook",
+      "publisher": "Morgan Stanley Research",
+      "author": null,
+      "published": "2025-12-08",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-dc360-ms-2025",
+      "title": "Morgan Stanley: AI 'agentic shoppers' could drive $385 billion in online sales",
+      "url": "https://www.digitalcommerce360.com/2025/12/09/morgan-stanley-ai-agentic-shoppers-385-billion-online-sales/",
+      "publisher": "Digital Commerce 360",
+      "author": null,
+      "published": "2025-12-09",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ms-30t-2026",
+      "title": "How AI Agents Could Disrupt Consumer Industries",
+      "url": "https://www.morganstanley.com/insights/articles/agentic-commerce-ai-agents-30-trillion-consumer-spending",
+      "publisher": "Morgan Stanley Research",
+      "author": null,
+      "published": "2026-11-09",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-bcg-2025",
+      "title": "Agentic Commerce: Shopping and Payments Re-(AI)magined (white paper)",
+      "url": "https://media-publications.bcg.com/Agentic-Commerce.pdf",
+      "publisher": "Boston Consulting Group",
+      "author": "Inderpreet Batra; Rohan Panjwani; Neema Aggarwal; Ankit Mathur; Alexandria Donohue",
+      "published": "2025-09",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-bain-2025",
+      "title": "Agentic AI poised to disrupt retail, even with 50% of consumers cautious of fully autonomous purchases (press release)",
+      "url": "https://www.bain.com/about/media-center/press-releases/20252/agentic-ai-poised-to-disrupt-retail-even-with-50-of-consumers-cautious-of-fully-autonomous-purchasesbain--company/",
+      "publisher": "Bain & Company",
+      "author": null,
+      "published": "2025-11-13",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-paypers-bain-2025",
+      "title": "Bain & Company issues report on consumer trust in AI-driven commerce",
+      "url": "https://thepaypers.com/payments/news/bain-company-issues-report-on-consumer-trust-in-ai-driven-commerce",
+      "publisher": "The Paypers",
+      "author": null,
+      "published": "2025-07-07",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-gartner-search-2024",
+      "title": "Gartner Predicts Search Engine Volume Will Drop 25% by 2026, Due to AI Chatbots and Other Virtual Agents",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2024-02-19-gartner-predicts-search-engine-volume-will-drop-25-percent-by-2026-due-to-ai-chatbots-and-other-virtual-agents",
+      "publisher": "Gartner",
+      "author": null,
+      "published": "2024-02-19",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": false
+    },
+    {
+      "id": "src-economics-mediapost-gartner-2024",
+      "title": "Traditional Search Forecast To Fall 25% By 2026: Gartner",
+      "url": "https://www.mediapost.com/research/article/393629/traditional-search-forecast-to-fall-25-by-2026-g.html",
+      "publisher": "MediaPost",
+      "author": null,
+      "published": "2024-02-19",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-sej-gartner-2024",
+      "title": "7 Reasons To Be Skeptical of 25% Search Drop by 2026",
+      "url": "https://www.searchenginejournal.com/why-prediction-of-25-search-volume-drop-due-to-chatbots-fails-scrutiny/511270/",
+      "publisher": "Search Engine Journal",
+      "author": "Roger Montti",
+      "published": "2024-03-15",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-gartner-predictions-2025",
+      "title": "Gartner Unveils Top Predictions for IT Organizations and Users in 2026 and Beyond",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2025-10-21-gartner-unveils-top-predictions-for-it-organizations-and-users-in-2026-and-beyond",
+      "publisher": "Gartner",
+      "author": null,
+      "published": "2025-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": false
+    },
+    {
+      "id": "src-economics-siliconangle-gartner-2025",
+      "title": "Gartner predicts AI will upend job markets, trigger lawsuits and rewire global commerce",
+      "url": "https://siliconangle.com/2025/10/21/gartner-predicts-ai-will-upend-job-markets-trigger-lawsuits-rewire-global-commerce-2027/",
+      "publisher": "SiliconANGLE",
+      "author": null,
+      "published": "2025-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-dc360-gartner-2025",
+      "title": "Gartner: AI agents will command $15 trillion in B2B purchases by 2028",
+      "url": "https://www.digitalcommerce360.com/2025/11/28/gartner-ai-agents-15-trillion-in-b2b-purchases-by-2028/",
+      "publisher": "Digital Commerce 360",
+      "author": null,
+      "published": "2025-11-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-forrester-p26-2025",
+      "title": "Predictions 2026: The \"Agentic Commerce\" Race, And Some Potential Regrets, In Digital Commerce",
+      "url": "https://www.forrester.com/blogs/predictions-2026-the-agentic-commerce-race-and-some-potential-regrets-in-digital-commerce",
+      "publisher": "Forrester",
+      "author": null,
+      "published": "2025-10-28",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-forrester-mid26-2026",
+      "title": "The State Of Agentic Commerce In Mid-2026",
+      "url": "https://www.forrester.com/blogs/the-state-of-agentic-commerce-in-mid-2026/",
+      "publisher": "Forrester",
+      "author": null,
+      "published": "2026-05-28",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-forrester-p27-2026",
+      "title": "Predictions 2027: Digital Commerce Enters Its Post-Click Era",
+      "url": "https://forrester.com/blogs/predictions-2027-digital-commerce-enters-its-post-click-era",
+      "publisher": "Forrester",
+      "author": null,
+      "published": "2026-10-23",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-forrester-b2b27-2026",
+      "title": "Forrester's 2027 B2B Go-To-Market Predictions: AI Agents Will Influence 75% Of B2B Purchase Decisions",
+      "url": "https://www.forrester.com/press-newsroom/forresters-2027-b2b-go-to-market-predictions-ai-agents-will-influence-75-of-b2b-purchase-decisions/",
+      "publisher": "Forrester",
+      "author": null,
+      "published": "2026-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-adobe-holiday-2025",
+      "title": "Adobe: Holiday Shopping Season Drove a Record $257.8 Billion Online with Consumers Embracing Generative AI Tools (press release PDF)",
+      "url": "https://news.adobe.com/news/downloads/pdfs/2026/01/010726-2025-holiday-shopping-season.pdf",
+      "publisher": "Adobe",
+      "author": null,
+      "published": "2026-01-07",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-adobe-holiday-page-2026",
+      "title": "2026 Holiday Shopping Trends, Statistics & Actuals",
+      "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+      "publisher": "Adobe",
+      "author": null,
+      "published": "2026-11",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": false
+    },
+    {
+      "id": "src-economics-reuters-bf-2026",
+      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion (Reuters, syndicated)",
+      "url": "https://whbl.com/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/",
+      "publisher": "Reuters (via WHBL)",
+      "author": null,
+      "published": "2026-11-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-cmswire-bf-2026",
+      "title": "Who Won Black Friday Conversions? AI in a Landslide",
+      "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+      "publisher": "CMSWire",
+      "author": null,
+      "published": "2026-11-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-sf-cw25-pred",
+      "title": "Salesforce Data: Amid Record-Breaking Cyber Week, AI Agents Expected to Influence $73B in Sales",
+      "url": "https://www.salesforce.com/news/stories/2025-cyber-week-predictions/",
+      "publisher": "Salesforce",
+      "author": null,
+      "published": "2025-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-sf-cw25-results",
+      "title": "Salesforce Data: AI and Agents Propel Cyber Week to Record $336.6B in Global Spend",
+      "url": "https://www.salesforce.com/news/press-releases/2025/12/05/cyber-week-ai-agents-sales/",
+      "publisher": "Salesforce",
+      "author": null,
+      "published": "2025-12-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-sf-cw26-pred",
+      "title": "Salesforce Cyber Week 2026 predictions (AI to influence $75.8B)",
+      "url": "https://www.salesforce.com/news/stories/cyber-week-ai-sales-2026/",
+      "publisher": "Salesforce",
+      "author": null,
+      "published": "2026-11-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-sf-aifirst-2026",
+      "title": "AI-first holiday: Salesforce Consumer Shopping survey (US, UK, Canada, Australia)",
+      "url": "https://www.salesforce.com/news/stories/ai-first-holiday/",
+      "publisher": "Salesforce",
+      "author": null,
+      "published": "2026-11-12",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-sf-anz-2026",
+      "title": "Beyond Browsing: How AI Agents Are Rewriting the Rules of Cyber Week Shopping in ANZ",
+      "url": "https://www.salesforce.com/au/news/stories/cyber-week-ai-sales-australia-newzealand-2026/",
+      "publisher": "Salesforce",
+      "author": null,
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-pew-aio-2025",
+      "title": "Google users are less likely to click on links when an AI summary appears in the results",
+      "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+      "publisher": "Pew Research Center",
+      "author": "Athena Chapekis; Anna Lieb",
+      "published": "2025-07-22",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-economics-register-pew-2025",
+      "title": "Google AI Overviews are killing the web, Pew study shows (again)",
+      "url": "https://www.theregister.com/2025/07/22/google_ai_overviews_suppress_search/",
+      "publisher": "The Register",
+      "author": null,
+      "published": "2025-07-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-google-reid-2025",
+      "title": "AI in Search is driving more queries and higher quality clicks",
+      "url": "https://blog.google/products/search/ai-search-driving-more-queries-higher-quality-clicks/",
+      "publisher": "Google",
+      "author": "Liz Reid",
+      "published": "2025-08-06",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ahrefs-aio-2025",
+      "title": "AI Overviews Reduce Clicks by 34.5%",
+      "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks/",
+      "publisher": "Ahrefs",
+      "author": "Ryan Law",
+      "published": "2025-04-17",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ahrefs-aio-2026",
+      "title": "Update: AI Overviews Reduce Clicks by 58%",
+      "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/",
+      "publisher": "Ahrefs",
+      "author": "Ryan Law",
+      "published": "2026-02-04",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-seer-aio-2025",
+      "title": "AIO Impact on Google CTR: September 2025 Update",
+      "url": "https://www.seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update",
+      "publisher": "Seer Interactive",
+      "author": null,
+      "published": "2025-11-04",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-techcrunch-similarweb-2025",
+      "title": "ChatGPT referrals to news sites are growing, but not enough to offset search declines",
+      "url": "https://techcrunch.com/2025/07/02/chatgpt-referrals-to-news-sites-are-growing-but-not-enough-to-offset-search-declines/",
+      "publisher": "TechCrunch",
+      "author": null,
+      "published": "2025-07-02",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-digiday-similarweb-2025",
+      "title": "In Graphic Detail: AI platforms are driving more traffic, but not enough to offset 'zero-click' search",
+      "url": "https://digiday.com/media/in-graphic-detail-ai-platforms-are-driving-more-traffic-but-not-enough-to-offset-zero-click-search/",
+      "publisher": "Digiday",
+      "author": null,
+      "published": "2025-07-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ofcom-online-nation-2025",
+      "title": "Online Nation 2025 report",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/online-nation/2025/online-nations-report-2025.pdf",
+      "publisher": "Ofcom",
+      "author": null,
+      "published": "2025-12-10",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ofcom-amu-2026",
+      "title": "Adults' Media Use and Attitudes Report 2026",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/adults/adults-media-use-and-attitudes-2026/adults-media-use-and-attitudes-2026-report.pdf",
+      "publisher": "Ofcom",
+      "author": null,
+      "published": "2026-04-02",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ofcom-cmr-2018",
+      "title": "Communications Market Report 2018 (narrative report)",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/cmr/cmr2018/cmr-2018-narrative-report.pdf",
+      "publisher": "Ofcom",
+      "author": null,
+      "published": "2018-08-02",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-economics-ons-j4mc",
+      "title": "Internet sales as a percentage of total retail sales (ratio) (%), series J4MC, dataset DRSI",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc/drsi",
+      "publisher": "Office for National Statistics",
+      "author": null,
+      "published": "2026-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-economics-google-mobile-feb-2015",
+      "title": "Finding more mobile-friendly search results",
+      "url": "https://developers.google.com/search/blog/2015/02/finding-more-mobile-friendly-search",
+      "publisher": "Google Search Central Blog",
+      "author": null,
+      "published": "2015-02-26",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-google-mobile-apr-2015",
+      "title": "Rolling out the mobile-friendly update",
+      "url": "https://developers.google.com/search/blog/2015/04/rolling-out-mobile-friendly-update",
+      "publisher": "Google Search Central Blog",
+      "author": null,
+      "published": "2015-04-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-google-ads-mobile-2015",
+      "title": "Building for the next moment (Inside AdWords)",
+      "url": "https://adwords.googleblog.com/2015/05/building-for-next-moment.html",
+      "publisher": "Google",
+      "author": null,
+      "published": "2015-05-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-economics-cma-sms-2025",
+      "title": "CMA confirms Google has strategic market status in search services",
+      "url": "https://www.gov.uk/government/news/cma-confirms-google-has-strategic-market-status-in-search-services",
+      "publisher": "Competition and Markets Authority",
+      "author": null,
+      "published": "2025-10-10",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-economics-iab-uk-adspend-2026",
+      "title": "IAB UK Digital Adspend (H1 2026 and full-year 2025 summaries)",
+      "url": "https://www.iabuk.com/adspend",
+      "publisher": "IAB UK",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-oxford-synchrony-2026",
+      "title": "The Future of AI Shopping Depends on Trust",
+      "url": "https://www.oxfordeconomics.com/resource/the-future-of-ai-shopping-depends-on-trust/",
+      "publisher": "Oxford Economics (in partnership with Synchrony)",
+      "author": null,
+      "published": "2026-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-economics-dsit-attitudes-w4-2024",
+      "title": "Public attitudes to data and AI: Tracker survey (Wave 4) report",
+      "url": "https://www.gov.uk/government/publications/public-attitudes-to-data-and-ai-tracker-survey-wave-4/public-attitudes-to-data-and-ai-tracker-survey-wave-4-report",
+      "publisher": "Department for Science, Innovation and Technology",
+      "author": null,
+      "published": "2024-12-16",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-economics-001",
+      "statement": "McKinsey estimates agentic commerce could orchestrate up to about US$1 trillion of US B2C retail revenue by 2030, and US$3-5 trillion globally.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-dc360-mck-2025",
+        "src-economics-mck-agentic-2025"
+      ],
+      "notes": "Primary McKinsey page timed out on fetch (not verified directly); figures confirmed via Digital Commerce 360 coverage. 'Orchestrated' revenue is broader than agent-completed purchases. McKinsey sells AI transformation consulting (commercial interest).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-002",
+      "statement": "McKinsey argues the agentic transition could be faster than the web and mobile shifts because agents can use existing digital commerce infrastructure.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-dc360-mck-2025"
+      ],
+      "notes": "An argument for speed, not evidence of it; compare with the slower historical curves in clm-economics-046, clm-economics-048 and clm-economics-051.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-003",
+      "statement": "Morgan Stanley Research estimates agentic shoppers could account for US$190-385 billion of US e-commerce spending by 2030, a likely 10% share and an optimistic 20% share.",
+      "classification": "prediction",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-ms-shopbots-2025",
+        "src-economics-dc360-ms-2025"
+      ],
+      "notes": "Investment-bank research; Morgan Stanley covers listed internet and retail companies that benefit from the narrative. Base and bull case only; no published bear case found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-004",
+      "statement": "A Morgan Stanley AlphaWise survey found LLM platform adoption nearing 50% in the US, with about half of LLM users researching or comparing prices and 30-40% reporting purchases; Morgan Stanley infers roughly 23% of Americans bought something via AI in the past month.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ms-shopbots-2025"
+      ],
+      "notes": "'Bought via AI' is not defined as an agent-completed checkout; it likely includes AI-assisted research followed by a normal purchase. Conflicts with much lower agent-purchase figures (clm-economics-023, clm-economics-025).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-005",
+      "statement": "Morgan Stanley identifies grocery and consumer packaged goods as the leading categories for AI-driven purchases and possibly the largest agentic opportunity over five years.",
+      "classification": "prediction",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-ms-shopbots-2025",
+        "src-economics-dc360-ms-2025"
+      ],
+      "notes": "Replenishment purchases are low-risk and repeatable, which is consistent with Forrester's view that autonomy concentrates in low-risk repeat buying (clm-economics-022).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-006",
+      "statement": "In November 2026 Morgan Stanley estimated roughly US$30 trillion of consumer spending could be digitised through AI agents across advertising, e-commerce, travel, food delivery, ridesharing, logistics and other sectors.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ms-30t-2026"
+      ],
+      "notes": "A total-addressable-market figure, not a forecast of agent-intermediated spend. No time horizon or method given on the public page.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-007",
+      "statement": "Morgan Stanley analysts argue agents may affect where shoppers discover products more than where they complete purchases, putting retail media advertising revenue at greater risk than retail transactions.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ms-30t-2026"
+      ],
+      "notes": "Also suggests consumers may be less willing to move data and transactions away from trusted retail platforms, which favours incumbents over new entrants.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-008",
+      "statement": "Morgan Stanley's auto analyst suggests agents could help competitively priced local dealerships reach consumers who would not otherwise discover their inventory, while pressuring models that profit from search friction.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ms-30t-2026"
+      ],
+      "notes": "One of few forecast statements directly about local businesses; it frames agent visibility as an opportunity conditional on price competitiveness.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-009",
+      "statement": "BCG's July 2025 survey of 2,532 US consumers found 53% had used GenAI tools, 81% expect to use GenAI for shopping in at least one category, and 42% would let an agent shop entirely on their behalf in at least one category.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-bcg-2025"
+      ],
+      "notes": "Stated intent, not behaviour. BCG sells consulting to payments firms and retailers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-010",
+      "statement": "BCG estimates that of US$2.3 trillion US e-commerce spend (2024), 55% (US$1.3 trillion) could be agent-assisted and 18% (about US$0.4 trillion) driven by autonomous agents, with no target date stated.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-bcg-2025"
+      ],
+      "notes": "Derived by mapping survey category-suitability onto BEA e-commerce data; a potential ceiling, not a dated forecast. Useful as an upper-bound input for the accelerated scenario.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-011",
+      "statement": "BCG reports consumers cite familiarity, full-refund return or cancellation, and lower product cost as the most critical factors in deciding whether an agent should have purchase autonomy.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-bcg-2025"
+      ],
+      "notes": "Indicates trust is conditional on reversibility; relevant to returns/refunds capability in company files.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-012",
+      "statement": "Bain reported in November 2025 that 30-45% of US consumers use generative AI for product research and comparison, but around half are cautious about letting agents handle purchases end to end.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-bain-2025"
+      ],
+      "notes": "Bain Consumer Lab survey; sample size not stated in the press release.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-013",
+      "statement": "Bain, with Similarweb, found AI accounts for up to 25% of referral traffic for some retailers but still under 1% of total retailer traffic.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-bain-2025"
+      ],
+      "notes": "Key scale caveat: AI referrals are growing fast from a very small base (as of late 2025).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-014",
+      "statement": "Bain reports consumers trust retailers' on-site agents about three times more than third-party agents such as ChatGPT or Perplexity, and that about 65% of retail media spend still occurs on-site.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-bain-2025"
+      ],
+      "notes": "On-site retail media is the revenue pool most exposed if discovery moves to third-party agents (see clm-economics-007).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-015",
+      "statement": "A Bain survey of over 2,000 US consumers (with ROI Rocket, 2025) found 72% had used AI tools but only 10% had completed a purchase using AI and 24% felt comfortable doing so, citing privacy and fraud concerns.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-paypers-bain-2025"
+      ],
+      "notes": "Secondary coverage of a Bain payments report; primary not fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-016",
+      "statement": "In February 2024 Gartner predicted traditional search engine volume would drop 25% by 2026 as users shift to AI chatbots and virtual agents.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-mediapost-gartner-2024",
+        "src-economics-gartner-search-2024"
+      ],
+      "notes": "Gartner primary returned HTTP 403; confirmed via MediaPost. The 2026 horizon has arrived; no measured 25% fall was found (see clm-economics-036 and clm-economics-041). Disputed at publication (clm-economics-017).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-017",
+      "statement": "Search Engine Journal argued in March 2024 that Gartner's 25% search-drop prediction was premature because AI answer engines still depend on traditional search indexes.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-sej-gartner-2024"
+      ],
+      "notes": "Contradicting evidence for fast-substitution forecasts.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-018",
+      "statement": "Gartner predicted in October 2025 that by 2028, 90% of B2B purchases will be AI-agent intermediated, pushing over US$15 trillion of B2B spend through agent exchanges.",
+      "classification": "prediction",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-siliconangle-gartner-2025",
+        "src-economics-dc360-gartner-2025",
+        "src-economics-gartner-predictions-2025"
+      ],
+      "notes": "Gartner primary returned HTTP 403; two independent news reports agree. 'Intermediated' is broad and undefined in coverage. Forrester expects full autonomy to stay in high-volume, low-risk, repeatable purchases (clm-economics-022).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-019",
+      "statement": "Forrester's Predictions 2026 noted only 24% of US online adults had used ChatGPT (Consumer Benchmark Survey 2025) and predicted a third of retail marketplace projects would be abandoned as answer engines take traffic.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-forrester-p26-2025"
+      ],
+      "notes": "Low adoption baseline in 2025 alongside a disruptive prediction.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-020",
+      "statement": "Forrester's mid-2026 assessment found true agent autonomy rare, with very few consumers letting agents complete purchases without oversight, and said hype is running ahead of behaviour.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-forrester-mid26-2026"
+      ],
+      "notes": "Strong counter-evidence to near-term transaction-shift claims; full report is client-only.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-021",
+      "statement": "Forrester predicts that in 2027 one in 20 US and UK consumers will replace traditional shopping with conversations, shifting commoditised repeat purchases to autonomous agents, while most only experiment with conversational discovery.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-forrester-p27-2026"
+      ],
+      "notes": "One of very few forecasts that names the UK; implies about 5% of consumers as heavy adopters in 2027. Forrester also predicts one-third of commerce service providers will launch agentic commerce platforms.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-022",
+      "statement": "Forrester's 2027 B2B predictions say agents will play a role in 75% of B2B purchase decisions, but truly autonomous buying will remain concentrated in high-volume, low-risk, repeatable purchases.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-forrester-b2b27-2026"
+      ],
+      "notes": "Forrester also predicts buyers will double human interactions to validate AI recommendations.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-023",
+      "statement": "A November 2026 Salesforce survey of over 2,500 shoppers in the US, UK, Canada and Australia found 31% had tried a personal AI agent, but 73% are not comfortable giving an agent payment details and 49% are not interested in agents browsing or buying for them.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-sf-aifirst-2026",
+        "src-economics-sf-cw26-pred"
+      ],
+      "notes": "Includes UK respondents but no UK-only breakdown on these questions. Salesforce sells Agentforce and Commerce Cloud (commercial interest) yet the data cut against fast delegation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-024",
+      "statement": "In the same Salesforce survey, 27% of personal-agent users said their agent had bought something too expensive, 22% had an agent blocked from completing a purchase, and only 32% reported no major errors.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-sf-aifirst-2026"
+      ],
+      "notes": "Evidence of reliability problems and of merchants blocking agents in 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-025",
+      "statement": "Salesforce reports 8% of consumers have had a personal agent make purchases for them, and only 19% of personal-agent users have deployed agents at checkout.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-sf-cw26-pred",
+        "src-economics-sf-aifirst-2026"
+      ],
+      "notes": "Agent-completed purchase is still a small minority behaviour in late 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-026",
+      "statement": "Salesforce's survey found 25% of UK AI shoppers say general AI assistants frequently introduce them to new brands, versus 31% in the US and 42% in Australia, and 14% of UK AI shoppers would never stop using an assistant regardless of mistakes.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-sf-anz-2026"
+      ],
+      "notes": "Only UK-specific breakdown found in this topic; suggests UK shoppers are less influenced than US or Australian shoppers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-027",
+      "statement": "Salesforce reported AI and agents influenced US$67 billion (20% of global orders) of a record US$336.6 billion global Cyber Week 2025, mainly through product recommendations and conversational customer service.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-sf-cw25-results"
+      ],
+      "notes": "'Influenced' is not defined and is mostly retailer-side AI, not third-party agents buying. Below the US$73bn Salesforce had predicted (clm-economics-028). Modelled from first- and third-party data with market assumptions.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-028",
+      "statement": "Salesforce predicted on 20 November 2025 that AI and agents would influence US$73 billion (about 22% of a predicted US$334 billion) of Cyber Week 2025 sales; it later reported US$67 billion.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-sf-cw25-pred",
+        "src-economics-sf-cw25-results"
+      ],
+      "notes": "Verifier correction (2026-11-30): the \"22%\" printed in the prediction is year-on-year growth from 2024, not a share; the share (73/334) happens to be about 22%. The windows also differ: the prediction covered 27 November-1 December, the results 25 November-1 December, so the AI-influenced figure fell short (by about US$6bn, 8-9%) even over a longer window, while total sales (US$336.6bn) beat the US$334bn forecast.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-029",
+      "statement": "Salesforce predicted in November 2026 that AI and agents would influence US$75.8 billion (21%) of a record US$357 billion global Cyber Week 2026, with AI-driven traffic to retailer sites up 104% year on year.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-sf-cw26-pred"
+      ],
+      "notes": "Forecast, not outcome; final 2026 results not yet published at access date. Note the share influenced is roughly flat (20-22%) across 2025-2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-030",
+      "statement": "Adobe Analytics reported that traffic to US retail sites from generative AI tools rose 693.4% year on year in the 2025 holiday season, while describing the user base as still modest.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-adobe-holiday-2025"
+      ],
+      "notes": "Based on over 1 trillion visits to US retail sites. Adobe counts only clicks from AI services to retail sites; share of total traffic is not disclosed. Adobe sells analytics and has an interest in the trend.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-031",
+      "statement": "On Black Friday 2026 (27 November), US online spending reached a record US$13.1 billion, up about 11% year on year, according to Adobe Analytics.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-reuters-bf-2026",
+        "src-economics-cmswire-bf-2026",
+        "src-economics-adobe-holiday-page-2026"
+      ],
+      "notes": "Adobe's own page timed out; two independent news reports agree.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-032",
+      "statement": "Adobe reported that AI-referred traffic to US retail sites rose 100% year on year on Black Friday 2026, with AI visits converting 68% better than non-AI visits (38% in 2025) and generating 126% more revenue per visit.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-cmswire-bf-2026",
+        "src-economics-reuters-bf-2026"
+      ],
+      "notes": "Reuters phrases the 68% as conversion improvement versus a year earlier; CMSWire as a gap versus non-AI traffic (38% gap on Black Friday 2025). Treat the exact comparator as unresolved. The ~700% figure (clm-economics-030) is for the whole 2025 holiday season, while the 100% is for one day (Black Friday 2026), so the apparent slowdown compares different periods. Adobe does not disclose AI share of visits.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-033",
+      "statement": "CMSWire, citing EMARKETER's H1 2026 survey, reports fewer than 17% of US internet users use generative AI weekly for shopping tasks, and notes Adobe and Salesforce both have commercial interests in AI shopping growth.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-cmswire-bf-2026"
+      ],
+      "notes": "EMARKETER primary not fetched (403 on related page).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-034",
+      "statement": "Pew Research Center found in March 2025 browsing data from 900 US adults that users clicked a traditional result on 8% of visits to Google pages with an AI summary versus 15% without, and clicked a link inside the summary on 1%.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-pew-aio-2025"
+      ],
+      "notes": "68,879 searches, 18% of which produced an AI summary; sessions ended after 26% of AI-summary pages vs 16% otherwise. Google disputed the method (clm-economics-035).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-035",
+      "statement": "Google disputed Pew's study as using a flawed methodology and a skewed query set not representative of Search traffic.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-register-pew-2025"
+      ],
+      "notes": "Google statement to The Register, added 22 July 2025. Verifier (2026-11-30): status changed from disputed to company-claim; that Google made the statement is verified, its content is Google's own assertion.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-036",
+      "statement": "Google stated in August 2025 that total organic click volume from Search to websites was relatively stable year on year and that 'quality clicks' had slightly increased, calling third-party decline reports flawed.",
+      "classification": "company-claim",
+      "status": "disputed",
+      "sources": [
+        "src-economics-google-reid-2025"
+      ],
+      "notes": "Google released no underlying data; contradicted by third-party CTR studies (clm-economics-037 to 039) and Similarweb referral data (clm-economics-041). Aggregate stability can coexist with losses concentrated in informational publishers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-037",
+      "statement": "Ahrefs found, across 300,000 keywords, that an AI Overview correlated with a 34.5% lower position-one click-through rate (March 2025 vs March 2024).",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ahrefs-aio-2025"
+      ],
+      "notes": "Desktop CTR from aggregated Search Console data; informational keywords; correlational. Ahrefs sells SEO tools.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-038",
+      "statement": "Ahrefs' February 2026 re-run with December 2025 data found an AI Overview now correlated with a 58% lower position-one click-through rate.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ahrefs-aio-2026"
+      ],
+      "notes": "Same 300,000-keyword method, compared with December 2023; position-one CTR for AIO keywords fell from 0.073 to 0.016.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-039",
+      "statement": "Seer Interactive's study of 3,119 informational queries across 42 organisations found organic CTR of 0.52% where an AI Overview appeared and the brand was not cited (down 65% year on year) in Q3 2025, and paid CTR down 78%.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-seer-aio-2025"
+      ],
+      "notes": "Organic CTR on non-AIO queries also fell 41% from June 2024 to September 2025, suggesting broader shifts beyond AI Overviews. Seer notes citation-CTR causality is unproven.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-040",
+      "statement": "Similarweb data show news searches ending without a click to a news site rose from 56% to nearly 69% between May 2024 and May 2025, while ChatGPT referrals to news sites grew from under 1 million to over 25 million (January-May).",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-techcrunch-similarweb-2025",
+        "src-economics-digiday-similarweb-2025"
+      ],
+      "notes": "Similarweb primary not fetched; two news outlets report the same figures. Referral growth did not offset losses. Verifier (2026-11-30): both outlets carry the 56% to 69% zero-click figure; the ChatGPT referral figures (under 1m to over 25m) were found only in TechCrunch.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-041",
+      "statement": "Similarweb data show search referral traffic to 1,000 web domains fell from 12 billion global visits in June 2024 to 11.2 billion in June 2025 (about 6.7%), and ChatGPT supplied 81.7% of AI referral traffic to those sites.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-digiday-similarweb-2025"
+      ],
+      "notes": "A modest aggregate decline, far below Gartner's 25% forecast; concentration of AI referrals in one platform is a dependency risk.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-042",
+      "statement": "Ofcom reports ChatGPT had 1.8 billion UK web visits in January-August 2025 (368 million a year earlier), while Google still handled about 3 billion monthly UK web searches.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ofcom-online-nation-2025"
+      ],
+      "notes": "Ofcom citing Similarweb. Google remains several times larger in the UK; the CMA puts Google at over 90% of UK searches (clm-economics-047).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-043",
+      "statement": "Ofcom's Online Nation 2025 shows Similarweb data in which Google Search clicks fell by 26% six months after users first visited ChatGPT, using US data as a proxy for the UK market.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ofcom-online-nation-2025"
+      ],
+      "notes": "Verifier correction (2026-11-30): the original wording said UK users. Ofcom's Figure 21 is titled \"US used as proxy for UK market\" and sourced to Similarweb US data, so this is not UK behavioural evidence. Method detail (panel, sample) is not given in the report.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-044",
+      "statement": "Ofcom found 54% of UK adults said they used AI tools such as ChatGPT, Copilot or Gemini, up from 31% a year earlier, and 75% of online adults read AI search summaries at least sometimes.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ofcom-amu-2026"
+      ],
+      "notes": "Adults' Media Use and Attitudes 2026; Ofcom flags a methodology change that may affect comparisons. 57% of adults aware of AI would trust AI-written news less than human-written.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-045",
+      "statement": "ONS data show internet sales were 27.5% of Great Britain retail sales in 2025 and 29.3% in October 2026, after peaking at 37.8% in January 2021.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ons-j4mc"
+      ],
+      "notes": "Series J4MC, release 20 November 2026. Online share has been near-flat at 26.6-27.5% annually since 2022, so agentic commerce would redistribute within a slow-growing channel unless it lifts the share.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-046",
+      "statement": "ONS data show the internet share of GB retail sales rose from 3.4% in 2007 to 19.2% in 2019 (about 1.3 percentage points a year), then jumped to 28.1% in 2020 during the pandemic.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ons-j4mc"
+      ],
+      "notes": "Historical adoption curve: e-commerce took over a decade to reach one-fifth of retail; the step change came from an external shock, not technology alone.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-047",
+      "statement": "The CMA designated Google with strategic market status in general search and search advertising on 10 October 2025, including AI Overviews and AI Mode but excluding the Gemini assistant, and said over 90% of UK searches occur on Google.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-cma-sms-2025"
+      ],
+      "notes": "Regulatory lever over how AI search features treat publishers and businesses in the UK; designation itself imposes no immediate requirements.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-048",
+      "statement": "Ofcom data show the share of UK adults personally using a smartphone rose from 27% in 2011 to 78% in 2018.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-ofcom-cmr-2018",
+        "src-economics-ofcom-amu-2026"
+      ],
+      "notes": "Verifier correction (2026-11-30): a 66% figure for 2015 was removed; it does not appear in the cited report (the chart labels only end points and the text gives 27% in 2011). Analogue curve: about seven years from a quarter to over three-quarters of adults. Ofcom 2026 reports 20% of online adults are smartphone-only (about 12% in 2019).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-049",
+      "statement": "Google announced on 26 February 2015 that from 21 April 2015 mobile-friendliness would be a mobile ranking signal with a 'significant impact', and began the global rollout on 21 April 2015.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-google-mobile-feb-2015",
+        "src-economics-google-mobile-apr-2015"
+      ],
+      "notes": "Analogue for a platform setting readiness rules: about eight weeks' notice, applied page by page and only to mobile results. Post-update impact on small businesses was not measured in sources fetched here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-050",
+      "statement": "Google stated in May 2015 that more Google searches took place on mobile devices than on computers in 10 countries including the US and Japan.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-google-ads-mobile-2015"
+      ],
+      "notes": "The mobile-friendly ranking change followed, not preceded, majority mobile usage; by contrast, agent readiness is being urged before agents are a majority channel.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-051",
+      "statement": "Adobe reported that smartphones accounted for 56.4% of US online holiday transactions in 2025 (54.5% in 2024), and that affiliates and partners drove 20.4% of online revenue.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-economics-adobe-holiday-2025"
+      ],
+      "notes": "Mobile took well over a decade after the iPhone to pass half of US holiday transactions. Affiliate revenue share is a baseline for the channel most exposed if AI answers replace review and comparison sites. Adobe's affiliates and partners channel includes social media influencers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-052",
+      "statement": "IAB UK reports the UK digital ad market reached £40.5bn in 2025 (up 10%) and £21.2bn in H1 2026 (up 13%), with retail media growing 32% year on year.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-iab-uk-adspend-2026"
+      ],
+      "notes": "Retail media is still growing fast in the UK despite forecasts that agents could divert it (clm-economics-007, clm-economics-014).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-053",
+      "statement": "A Synchrony and Oxford Economics survey of 2,000 US consumers (May 2026) concluded consumers will let AI do more only when they feel protected, in control and able to approve the final decision.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-oxford-synchrony-2026"
+      ],
+      "notes": "Sponsored by a consumer-finance company with an interest in agentic payments. Reuses Morgan Stanley's 10-20% by 2030 figure rather than producing a new forecast.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-054",
+      "statement": "DSIT's Wave 4 public attitudes tracker (fieldwork July-August 2024, n=4,947 online) reported declining UK trust in organisations to keep data safe, especially social media and big technology companies, and only 33% trusted social media companies to act in their best interest.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-economics-dsit-attitudes-w4-2024"
+      ],
+      "notes": "Not specific to shopping agents, but indicates the trust base UK consumers bring to delegating purchases to big-tech assistants. No UK government survey on agent purchasing was found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-055",
+      "statement": "Published 2030 forecasts for agent-driven US e-commerce span roughly 10% (Morgan Stanley base) to 20% (Morgan Stanley bull), with BCG's undated 18% autonomous potential and McKinsey's broader US$1 trillion 'orchestrated' figure above that range.",
+      "classification": "hypothesis",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-ms-shopbots-2025",
+        "src-economics-bcg-2025",
+        "src-economics-dc360-mck-2025"
+      ],
+      "notes": "Synthesis by this project. All three forecasters have commercial interests; none is UK-specific; definitions differ (completed vs assisted vs orchestrated).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-economics-056",
+      "statement": "Measured late-2026 behaviour (8% of consumers have had an agent buy for them; 73% unwilling to share payment details) is far below the delegation implied by 2030 forecasts of 10-20% of e-commerce.",
+      "classification": "hypothesis",
+      "status": "verified-multiple",
+      "sources": [
+        "src-economics-sf-aifirst-2026",
+        "src-economics-sf-cw26-pred",
+        "src-economics-forrester-mid26-2026",
+        "src-economics-ms-shopbots-2025"
+      ],
+      "notes": "Synthesis by this project. The gap could close through embedded agents on trusted retail platforms rather than third-party agents.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

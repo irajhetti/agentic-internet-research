@@ -1,0 +1,118 @@
+{
+  "company": "PayPal Holdings, Inc.",
+  "slug": "paypal",
+  "domain": "paypal.com",
+  "region": "Global",
+  "sector": "payments",
+  "profile": "payments",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "restricted-partnership",
+      "summary": "Store Sync makes merchant catalogues discoverable on AI surfaces; PayPal said in January 2026 it was live on Microsoft Copilot and Perplexity, with access gated by a request form. UK merchants were told to sign up via PayPal.ai (June 2026); on Wix the agentic beta is limited to US stores selling in US dollars.",
+      "sources": [
+        "src-payments-paypal-acs-2025",
+        "src-payments-paypal-cymbio-2026",
+        "src-payments-paypal-dev-acs",
+        "src-gap-uk-smb-channels-paypal-heysavi",
+        "src-gap-uk-smb-channels-wix-agentic-commerce",
+        "src-gap-uk-smb-channels-paypal-acs"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "unknown",
+      "summary": "paypal.com's robots.txt names no AI crawlers and its llms.txt welcomes LLM use, but every legal-hub URL we tried (UK, GB and US user agreement, acceptable use, developer agreement) returned HTTP 403 on 30 November 2026, so its terms on automated access remain unread.",
+      "sources": [
+        "src-gap-uk-agent-payments-law-paypal-ua",
+        "src-payments-paypal-robots",
+        "src-payments-paypal-llms",
+        "src-payments-paypal-user-agreement"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "PayPal's developer documentation for ACP and UCP integrations (Braintree delegated tokens, Orders v2) is public, and the underlying REST APIs are public; access to the agentic commerce services themselves is gated by a request form.",
+      "sources": [
+        "src-payments-paypal-dev-agentready",
+        "src-payments-paypal-dev-acs"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Merchants must complete a form to request access to agentic commerce services.",
+      "sources": [
+        "src-payments-paypal-dev-acs"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "restricted-partnership",
+      "summary": "In the Hey Savi UK launch, PayPal's services surface current pricing and availability inside the app.",
+      "sources": [
+        "src-payments-paypal-heysavi-2026"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "unknown",
+      "summary": "No PayPal-specific agent identity scheme was found; PayPal is a participant in Google's AP2.",
+      "sources": [
+        "src-payments-google-ap2-2025"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "unknown",
+      "summary": "ACP integration uses delegated payment tokens through Braintree; no PayPal agent-delegation consent mechanism was verified.",
+      "sources": [
+        "src-payments-paypal-dev-agentready"
+      ]
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Agent Ready supports checkout in ChatGPT Apps (ACP) and Google AI Mode/Gemini (UCP); in the UK, Hey Savi offers in-app checkout via PayPal (company claim).",
+      "sources": [
+        "src-payments-paypal-dev-agentready",
+        "src-payments-paypal-heysavi-2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "restricted-partnership",
+      "summary": "Agent Ready payments are available to onboarded merchants on several AI surfaces; PayPal also joined Visa's Agentic Ready acceptance programme (November 2026) to let its merchants accept Visa agentic tokens.",
+      "sources": [
+        "src-payments-paypal-cymbio-2026",
+        "src-payments-techcrunch-paypal-openai-2025",
+        "src-payments-openai-discovery-2026",
+        "src-gap-uk-agent-payments-law-visa-nov-acceptance"
+      ]
+    },
+    "listing_management": {
+      "status": "restricted-partnership",
+      "summary": "Store Sync connects product feeds and catalogues (via Wix, Cymbio, Commerce, Shopware connectors).",
+      "sources": [
+        "src-payments-paypal-acs-2025",
+        "src-payments-paypal-dev-acs"
+      ]
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "Store Sync routes orders into merchants' existing order systems; agent-facing order tracking was not verified.",
+      "sources": [
+        "src-payments-paypal-acs-2025"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "announced",
+      "summary": "PayPal said Agent Ready brings buyer protection and dispute resolution to AI surfaces; not verified in operation.",
+      "sources": [
+        "src-payments-paypal-acs-2025"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "PayPal's llms.txt (version 2.0.0, updated 13 November 2026) contains \"Notes for agents\", but these are content-use guidance (cite linked pages, market variation), not rules on whether agents may transact or automate; user-agreement clauses on automated access could not be read (HTTP 403).",
+      "sources": [
+        "src-payments-paypal-llms",
+        "src-payments-paypal-user-agreement"
+      ]
+    }
+  },
+  "notes": "UK: PayPal's Hey Savi partnership (June 2026) is the most concrete consumer-facing UK agent checkout found, but it is a single fashion app. Gap fill (30 Nov 2026): user agreement still blocked (403) via alternative official URLs; Wayback not used."
+}

@@ -1,0 +1,111 @@
+{
+  "company": "Anthropic",
+  "slug": "anthropic",
+  "domain": "anthropic.com",
+  "region": "US",
+  "sector": "artificial-intelligence",
+  "profile": "ai-platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-found",
+      "summary": "No consumer shopping or product-discovery feature found; Anthropic's commerce work is a blueprint for retailers to build their own agents.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "public-production",
+      "summary": "Claude in Chrome became generally available on all paid plans on 26 Aug 2026 (Chrome only); it is blocked from financial-services, adult and pirated sites. Computer use has been an API beta since Oct 2024.",
+      "sources": [
+        "src-ai-platforms-claude-chrome-ga",
+        "src-ai-platforms-claude-chrome-pilot",
+        "src-ai-platforms-anthropic-computer-use"
+      ]
+    },
+    "public_api": {
+      "status": "pilot-beta",
+      "summary": "Computer use is offered through the API as a beta; Anthropic created MCP and donated it to the Linux Foundation's Agentic AI Foundation in Dec 2025.",
+      "sources": [
+        "src-ai-platforms-anthropic-computer-use",
+        "src-ai-platforms-anthropic-mcp-aaif"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "The commerce-agent blueprint (Sept 2026) is a fork-and-adapt reference, with Accenture, Mastercard and Visa as solution partners, not a partner API.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-applicable",
+      "summary": "Anthropic does not run a shopping surface that shows prices or stock.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "public-production",
+      "summary": "Hosted browsers add a Claude-Agent user-agent token and publish source IPs; crawlers ClaudeBot, Claude-User and Claude-SearchBot are documented. No cryptographic signing is stated.",
+      "sources": [
+        "src-ai-platforms-anthropic-hosted-browsers",
+        "src-ai-platforms-anthropic-crawlers"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No delegated sign-in mechanism found; Claude in Chrome acts inside the user's own browser sessions.",
+      "sources": [
+        "src-ai-platforms-claude-chrome-ga"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "No Anthropic checkout; the blueprint hands the cart to the retailer's checkout.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "The blueprint deliberately leaves payment to the retailer or an agentic-payments provider.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "No merchant listing surface.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "order_tracking": {
+      "status": "not-applicable",
+      "summary": "No merchant order surface.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-applicable",
+      "summary": "No merchant order surface.",
+      "sources": [
+        "src-ai-platforms-claude-commerce"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Anthropic documents its crawlers (which honour robots.txt) and its hosted-browser identity. Consumer terms ban bot access except via API or permission. claude.ai robots.txt blocks GPTBot, OAI-SearchBot, ChatGPT-User and Google-Extended; anthropic.com allows all.",
+      "sources": [
+        "src-ai-platforms-anthropic-crawlers",
+        "src-ai-platforms-anthropic-hosted-browsers",
+        "src-ai-platforms-anthropic-consumer-terms",
+        "src-ai-platforms-robots-claudeai",
+        "src-ai-platforms-robots-anthropic"
+      ]
+    }
+  },
+  "notes": "Profile ai-platform: capabilities describe what the platform offers as an agent operator to users and merchants (discovery, browser agents, checkout, identity), except published_agent_policy, which covers its documentation of its own crawlers/agents, its robots.txt and its terms on automated access to its own services. Researched 2026-11-30 for topic ai-platforms; statuses refer to the best-available region (usually the US) and the summary states UK availability where known. Prompt-injection figures are self-reported (see clm-ai-platforms-022 and -024)."
+}

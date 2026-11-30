@@ -1,0 +1,104 @@
+{
+  "company": "WooCommerce (Automattic)",
+  "slug": "woocommerce",
+  "domain": "woocommerce.com",
+  "region": "global",
+  "sector": "ecommerce-platform",
+  "profile": "platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "The unauthenticated Store API exposes customer-facing product, cart and checkout endpoints on each store.",
+      "sources": [
+        "src-global-west-woo-store-api"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-applicable",
+      "summary": "WooCommerce is self-hosted software; each merchant sets its own access rules. woocommerce.com robots.txt has no AI-specific rules.",
+      "sources": [
+        "src-global-west-woo-robots"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "Store API (unauthenticated) and REST API.",
+      "sources": [
+        "src-global-west-woo-store-api"
+      ]
+    },
+    "partner_api": {
+      "status": "not-applicable",
+      "summary": "No central partner API; integrations run per store.",
+      "sources": [
+        "src-global-west-woo-store-api"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "unknown",
+      "summary": "Not researched in this pass.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No agent identity verification in WooCommerce core was found. An experimental, officially unmaintained snippet only counts AI-agent visits from Web Bot Auth headers and user-agent signatures; that is detection, not verification.",
+      "sources": [
+        "src-global-west-woo-agentic-tools",
+        "src-global-west-woo-claude-agent"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "pilot-beta",
+      "summary": "MCP connections authenticate with WordPress Application Passwords (merchant side, developer preview).",
+      "sources": [
+        "src-global-west-woo-mcp-docs"
+      ]
+    },
+    "automated_checkout": {
+      "status": "public-production",
+      "summary": "The Store API can turn a cart into an order without API keys; WooCommerce's own reference shopper agent hands off to normal checkout instead. UCP checkout is a pilot with Google and a few merchants, planned for all stores by 11.4; Stripe catalogue sync for agent discovery was still \"coming soon\".",
+      "sources": [
+        "src-global-west-woo-store-api",
+        "src-global-west-woo-claude-agent",
+        "src-gap-uk-smb-channels-woo-agentic-payments",
+        "src-gap-uk-smb-channels-woo-stripe-extension"
+      ]
+    },
+    "agent_payments": {
+      "status": "public-production",
+      "summary": "Woo says agents paying with one-time cards from Stripe Link already check out on any Woo store that takes cards, with no Woo fee; Link agent payments were open only to US and Canadian shoppers (company claim, Nov 2026).",
+      "sources": [
+        "src-gap-uk-smb-channels-woo-agentic-payments"
+      ]
+    },
+    "listing_management": {
+      "status": "pilot-beta",
+      "summary": "MCP product abilities (query, create, update, delete) are in developer preview.",
+      "sources": [
+        "src-global-west-woo-mcp-docs",
+        "src-global-west-woo-113-mcp"
+      ]
+    },
+    "order_tracking": {
+      "status": "pilot-beta",
+      "summary": "MCP order abilities (query orders and notes, update status) are in developer preview.",
+      "sources": [
+        "src-global-west-woo-mcp-docs"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "unknown",
+      "summary": "Not researched in this pass.",
+      "sources": []
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "No platform-level agent policy found.",
+      "sources": [
+        "src-global-west-woo-robots"
+      ]
+    }
+  },
+  "notes": "Agent work is merchant-side and experimental (MCP developer preview; Claude Commerce Agent reference not officially maintained). Agent orders are not yet labelled and are attributed as direct visits (Woo, Nov 2026)."
+}

@@ -1,0 +1,93 @@
+{
+  "company": "JD.com",
+  "slug": "jd-com",
+  "domain": "jd.com",
+  "region": "CN",
+  "sector": "ecommerce-retail-and-marketplace",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "JD's own Dongdong assistant and AI shopping advisers help users find and compare products; JD reports nearly 80 million active users at Singles' Day 2026 (company claim).",
+      "sources": [
+        "src-global-asia-jd-blog-singles-day-2026"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "JD's User Service Agreement (effective 20 January 2026) forbids logging in or using JD via third-party software, plug-ins or systems not developed or authorised by JD, and crawlers.",
+      "sources": [
+        "src-global-asia-jd-user-agreement"
+      ]
+    },
+    "public_api": {
+      "status": "unknown",
+      "summary": "JD runs a Retail Open Platform, but its JavaScript-rendered content was not read.",
+      "sources": []
+    },
+    "partner_api": {
+      "status": "unknown",
+      "summary": "See public_api.",
+      "sources": []
+    },
+    "realtime_price_stock": {
+      "status": "unknown",
+      "summary": "Not established from sources fetched in this session.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Nothing found.",
+      "sources": []
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No delegated login for outside agents was found; terms prohibit unauthorised third-party login tools.",
+      "sources": [
+        "src-global-asia-jd-user-agreement"
+      ]
+    },
+    "automated_checkout": {
+      "status": "pilot-beta",
+      "summary": "JD gives an anecdote of its JoyAI app assistant placing a restock order during a video call; general availability of agent checkout is not described.",
+      "sources": [
+        "src-global-asia-jd-blog-singles-day-2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No agent payment rail was found.",
+      "sources": []
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "First-party merchant AI (Jingmai AI merchant operations centre, JoyAvatar) covers listings, marketing and customer service (company claim).",
+      "sources": [
+        "src-global-asia-jd-blog-singles-day-2026",
+        "src-global-asia-jd-blog-618-2026"
+      ]
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "Not described for JD's consumer assistants in fetched sources.",
+      "sources": []
+    },
+    "returns_refunds_support": {
+      "status": "public-production",
+      "summary": "Dongdong is described as giving access to after-sales services, and merchant AI handles after-sales support (company claim; scope of returns unclear).",
+      "sources": [
+        "src-global-asia-jd-blog-singles-day-2026",
+        "src-global-asia-jd-blog-618-2026"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "No AI-agent policy was found; jd.com robots.txt names only search-engine crawlers and disallows query-string URLs for all others.",
+      "sources": [
+        "src-global-asia-robots-jd"
+      ]
+    }
+  },
+  "notes": "JoyInside (AI agent for smart hardware, about 200 brand partners) shows no shopping function in JD's descriptions (src-global-asia-jd-blog-joyinside-sep2026)."
+}

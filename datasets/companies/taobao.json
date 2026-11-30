@@ -1,0 +1,104 @@
+{
+  "company": "Taobao and Tmall (Alibaba Group)",
+  "slug": "taobao",
+  "domain": "taobao.com",
+  "region": "CN",
+  "sector": "ecommerce-marketplace",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "The first-party Qwen Shopping Assistant in the Taobao app and the Qwen app search and compare the full Taobao/Tmall catalogue by conversation (company claim).",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-alibaba-6k-aug2026"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "The service agreement bars crawlers and similar programs that take data without authorisation (in its prohibited-information clause). In December 2025 Taobao and other Alibaba apps challenged or refused the Doubao phone agent, and by October 2026 Taobao was reported on Doubao's opt-out refusal list.",
+      "sources": [
+        "src-global-asia-taobao-service-agreement",
+        "src-global-asia-sina-doubao-taobao-dec2025",
+        "src-global-asia-ithome-doubao-alibaba-apps-dec2025",
+        "src-global-asia-techflow-doubao-153-apps"
+      ]
+    },
+    "public_api": {
+      "status": "unknown",
+      "summary": "The Taobao Open Platform did not respond in this session, so its scope was not verified.",
+      "sources": []
+    },
+    "partner_api": {
+      "status": "unknown",
+      "summary": "Not established from sources fetched in this session.",
+      "sources": []
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "Price tracking exists inside Alibaba's own assistant; no feed for outside agents was found.",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No scheme for identifying or allowing outside agents was found.",
+      "sources": []
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No delegated login for third-party agents was found; the Doubao episode shows logins from an agent-controlled phone being refused.",
+      "sources": [
+        "src-global-asia-ithome-doubao-alibaba-apps-dec2025"
+      ]
+    },
+    "automated_checkout": {
+      "status": "public-production",
+      "summary": "Orders can be placed through Alibaba's own Qwen agent, including automatic purchase when a tracked price target is met (company claim). Not available to outside agents.",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-alibaba-qwen-jan2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "public-production",
+      "summary": "Alipay AI Pay completes in-chat payment for Taobao Instant Commerce orders after user confirmation (company claim).",
+      "sources": [
+        "src-global-asia-alibaba-qwen-jan2026",
+        "src-global-asia-financialit-alipay-actp-feb2026"
+      ]
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "Alibaba reports agentic merchant tools for listings and store management on its domestic platform.",
+      "sources": [
+        "src-global-asia-alibaba-6k-aug2026"
+      ]
+    },
+    "order_tracking": {
+      "status": "public-production",
+      "summary": "Users can manage deliveries by conversation in the Qwen Shopping Assistant (company claim).",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "unknown",
+      "summary": "After-sales service is listed in the Qwen skills library; returns and refunds handling is not described.",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "No agent-specific policy was found. robots.txt names no AI bots and disallows query-string URLs for all crawlers on taobao.com and tmall.com.",
+      "sources": [
+        "src-global-asia-robots-taobao",
+        "src-global-asia-robots-tmall"
+      ]
+    }
+  },
+  "notes": "Taobao is the clearest example of a closed agentic-commerce loop: rich first-party agent capabilities, outside agents restricted by terms and risk controls."
+}

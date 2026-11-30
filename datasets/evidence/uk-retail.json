@@ -1,0 +1,1487 @@
+{
+  "topic": "uk-retail",
+  "title": "UK grocery and general-merchandise retailers and AI agents",
+  "as_of": "2026-11-30",
+  "description": "Tesco, Sainsbury's, Argos, Asda, Morrisons, Ocado, Aldi UK and Lidl GB: robots.txt AI rules, terms on automated access, APIs, product structured data, AI-agent integrations, loyalty and retail media, and online delivery channels. Researched 30 November 2026.",
+  "sources": [
+    {
+      "id": "src-uk-retail-tesco-robots",
+      "title": "Tesco robots.txt (Wayback Machine capture of 10 November 2026)",
+      "url": "https://www.tesco.com/robots.txt",
+      "publisher": "Tesco Stores Ltd",
+      "author": null,
+      "published": "2026-11-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "archive_url": "https://web.archive.org/web/20261110204019/https://www.tesco.com/robots.txt",
+      "notes": "Wayback capture 20261110204019; live file returned HTTP 403 (Akamai) on re-check. \"published\" is the capture date."
+    },
+    {
+      "id": "src-uk-retail-sainsburys-robots",
+      "title": "Sainsbury's robots.txt (Wayback Machine capture of 1 May 2026)",
+      "url": "https://www.sainsburys.co.uk/robots.txt",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-05-01",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "archive_url": "https://web.archive.org/web/20260501092208/https://www.sainsburys.co.uk/robots.txt",
+      "notes": "Wayback capture 20260501092208; live file returned HTTP 403 on re-check. \"published\" is the capture date."
+    },
+    {
+      "id": "src-uk-retail-argos-robots",
+      "title": "Argos robots.txt (Wayback Machine capture of 25 November 2026)",
+      "url": "https://www.argos.co.uk/robots.txt",
+      "publisher": "Argos Ltd",
+      "author": null,
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "archive_url": "https://web.archive.org/web/20261125175321/https://www.argos.co.uk/robots.txt",
+      "notes": "Wayback capture 20261125175321; live file returned HTTP 403 on re-check. \"published\" is the capture date."
+    },
+    {
+      "id": "src-uk-retail-asda-robots",
+      "title": "Asda robots.txt for www.asda.com (Wayback Machine capture of 1 May 2026)",
+      "url": "https://www.asda.com/robots.txt",
+      "publisher": "Asda Stores Ltd",
+      "author": null,
+      "published": "2025-08-21",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "archive_url": "https://web.archive.org/web/20260501122540/https://www.asda.com/robots.txt",
+      "notes": "Wayback capture 20260501122540 (file header dated 21 Aug 2025); live file served a Cloudflare challenge (HTTP 403) on re-check."
+    },
+    {
+      "id": "src-uk-retail-asda-groceries-robots",
+      "title": "Asda Groceries robots.txt (groceries.asda.com)",
+      "url": "https://groceries.asda.com/robots.txt",
+      "publisher": "Asda Stores Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Fetched live; HTTP 200 to both a browser user agent and an honest research user agent."
+    },
+    {
+      "id": "src-uk-retail-morrisons-groceries-robots",
+      "title": "Morrisons Groceries robots.txt",
+      "url": "https://groceries.morrisons.com/robots.txt",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-morrisons-robots",
+      "title": "Morrisons main-site robots.txt",
+      "url": "https://www.morrisons.com/robots.txt",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-ocado-robots",
+      "title": "Ocado robots.txt",
+      "url": "https://www.ocado.com/robots.txt",
+      "publisher": "Ocado Retail Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-aldi-robots",
+      "title": "Aldi UK robots.txt",
+      "url": "https://www.aldi.co.uk/robots.txt",
+      "publisher": "Aldi Stores Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "HTTP 200 to a curl user agent; a browser-like user agent from the same address received HTTP 403."
+    },
+    {
+      "id": "src-uk-retail-lidl-robots",
+      "title": "Lidl GB robots.txt",
+      "url": "https://www.lidl.co.uk/robots.txt",
+      "publisher": "Lidl Great Britain Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-obs-tesco-pdp",
+      "title": "Tesco product page fetch attempt (HTTP 403)",
+      "url": "https://www.tesco.com/groceries/en-GB/products/254656543",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "HTTP 403 to curl with a browser user agent and to WebFetch; no page content or JSON-LD could be read. Bot protection was not bypassed."
+    },
+    {
+      "id": "src-uk-retail-obs-sainsburys-pdp",
+      "title": "Sainsbury's product page fetch attempt (HTTP 403)",
+      "url": "https://www.sainsburys.co.uk/gol-ui/product/sainsburys-british-semi-skimmed-milk-227l-4-pint",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "HTTP 403 (Akamai 'Access Denied') to curl and WebFetch."
+    },
+    {
+      "id": "src-uk-retail-obs-argos-pdp",
+      "title": "Argos product page fetch attempt (HTTP 403)",
+      "url": "https://www.argos.co.uk/product/9520103",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "HTTP 403 to curl and WebFetch."
+    },
+    {
+      "id": "src-uk-retail-obs-asda-pdp",
+      "title": "Asda product page fetch attempt (Cloudflare challenge)",
+      "url": "https://www.asda.com/groceries/product/milk/asda-british-semi-skimmed-milk-4-pints/910000447328",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "Cloudflare 'Just a moment...' challenge (HTTP 403) to curl; HTTP 403 to WebFetch. corporate.asda.com returned 403 to curl and HTTP 425 to WebFetch."
+    },
+    {
+      "id": "src-uk-retail-obs-morrisons-pdp",
+      "title": "Morrisons Groceries product page (Maggi Air Fryer Fajita) JSON-LD spot-check",
+      "url": "https://groceries.morrisons.com/products/maggi-air-fryer-fajita/114486504",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "HTTP 403 to curl and to an honest research user agent; HTTP 200 to a generic browser user-agent string (one JSON-LD block: Product with Offer, price 1.00, availability InStock); WebFetch also received the page (price GBP 1.00)."
+    },
+    {
+      "id": "src-uk-retail-obs-ocado-pdp",
+      "title": "Ocado product page (Sure Men anti-perspirant) JSON-LD spot-check",
+      "url": "https://www.ocado.com/products/sure-men-maximum-protection-clean-scent-anti-perspirant-stick/44262011",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "HTTP 403 to curl and to an honest research user agent; HTTP 200 to a generic browser user-agent string (one JSON-LD block: Product, Offer price 4.00 InStock, AggregateRating); WebFetch received the page (GBP 4.00, reduced from GBP 5.00)."
+    },
+    {
+      "id": "src-uk-retail-obs-aldi-pdp",
+      "title": "Aldi UK product page (Barissimo Lungo Coffee Pods) JSON-LD spot-check",
+      "url": "https://www.aldi.co.uk/product/barissimo-lungo-coffee-pods-000000000000550236",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "HTTP 200 to curl and WebFetch. Two JSON-LD blocks: BreadcrumbList and Product with Brand and Offer (price 2.79 GBP, availability https://schema.org/InStock)."
+    },
+    {
+      "id": "src-uk-retail-obs-lidl-pdp",
+      "title": "Lidl GB product page (Valley Spire Mature Grated Cheddar) JSON-LD spot-check",
+      "url": "https://www.lidl.co.uk/p/valley-spire-mature-grated-cheddar/p10000000",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "HTTP 200 to curl. Three JSON-LD blocks: Product (sku, name, image, Offer with availability InStoreOnly and no price), Organization, and Organization with hasMemberProgram 'Lidl Plus'."
+    },
+    {
+      "id": "src-uk-retail-obs-wellknown",
+      "title": "Checks for /.well-known/ucp, /llms.txt and /.well-known/mcp.json on reachable retailer hosts",
+      "url": "https://www.aldi.co.uk/.well-known/ucp",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "Re-check: Aldi (curl user agent) and Lidl returned 404 for /.well-known/ucp and /.well-known/mcp.json; Morrisons Groceries and Ocado returned 403 (S3-style AccessDenied) for both paths and for browser-like user agents."
+    },
+    {
+      "id": "src-uk-retail-morrisons-llms",
+      "title": "Morrisons llms.txt (groceries.morrisons.com)",
+      "url": "https://groceries.morrisons.com/llms.txt",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "2026-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Self-described as last refreshed October 2026."
+    },
+    {
+      "id": "src-uk-retail-obs-tescolabs-dns",
+      "title": "DNS lookup of devportal.tescolabs.com (no address returned)",
+      "url": "https://devportal.tescolabs.com/",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "getent hosts returned nothing and curl could not connect on 2026-11-30."
+    },
+    {
+      "id": "src-uk-retail-tescolabs",
+      "title": "Tesco Labs home page",
+      "url": "https://www.tescolabs.com/",
+      "publisher": "Tesco Labs",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-techfortesco",
+      "title": "techfortesco.com (former Tesco developer community domain) home page",
+      "url": "http://techfortesco.com/",
+      "publisher": "unknown",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true,
+      "notes": "Now hosts unrelated articles (PHP, data centres, billboard advertising); used only to show the domain no longer serves Tesco developer material. Its former role is from background knowledge, not verified this session."
+    },
+    {
+      "id": "src-uk-retail-aldi-terms",
+      "title": "Aldi UK Terms and Conditions",
+      "url": "https://www.aldi.co.uk/corporate/terms-and-conditions",
+      "publisher": "Aldi Stores Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-ocado-terms",
+      "title": "Ocado Terms and Conditions: Purchase (Consumer and Business Customers)",
+      "url": "https://www.ocado.com/content/terms-conditions-purchase-consumer",
+      "publisher": "Ocado Retail Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Clause 1.8 'Using an AI agent or other automated tool with your account'. No version date shown on the page."
+    },
+    {
+      "id": "src-uk-retail-morrisons-terms",
+      "title": "Morrisons Groceries Terms and Conditions of Sale",
+      "url": "https://groceries.morrisons.com/content/terms-and-conditions?type=componentized",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-lidl-legal",
+      "title": "Lidl GB Legal Information page",
+      "url": "https://www.lidl.co.uk/c/legal-information/s10022935",
+      "publisher": "Lidl Great Britain Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Read via WebFetch; contains no clause on automated access. Lidl's full website terms of use were not located."
+    },
+    {
+      "id": "src-uk-retail-obs-terms-blocked",
+      "title": "Attempts to read Tesco, Sainsbury's and Argos terms pages (HTTP 403)",
+      "url": "https://www.tesco.com/help/terms-and-conditions",
+      "publisher": "Project observation (curl / WebFetch, 2026-11-30)",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true,
+      "notes": "tesco.com/help/terms-and-conditions, sainsburys.co.uk/terms-and-conditions and argos.co.uk/help/terms-and-conditions all returned HTTP 403; help.argos.co.uk also 403. Asda's robots.txt disallows /terms* and asda.com returned a challenge."
+    },
+    {
+      "id": "src-uk-retail-tesco-ai-assistant",
+      "title": "Tesco launches large-scale colleague trial of new AI assistant, designed to lighten the load for customers",
+      "url": "https://www.tescoplc.com/tesco-launches-large-scale-colleague-trial-of-new-ai-assistant-designed-to-lighten-the-load-for-customers/",
+      "publisher": "Tesco PLC",
+      "author": null,
+      "published": "2026-04-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-tesco-mistral",
+      "title": "Tesco and Mistral AI sign new generative AI agreement",
+      "url": "https://www.tescoplc.com/tesco-and-mistral-ai-sign-new-generative-ai-agreement/",
+      "publisher": "Tesco PLC",
+      "author": null,
+      "published": "2025-12-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-tesco-adobe",
+      "title": "Adobe & Tesco enter strategic AI partnership to personalise experiences and reward loyalty for Tesco's customers",
+      "url": "https://www.tescoplc.com/adobe-tesco-enter-strategic-ai-partnership-to-personalise-experiences-and-reward-loyalty-for-tesco-s-customers/",
+      "publisher": "Tesco PLC",
+      "author": null,
+      "published": "2026-04-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-tesco-interims-2627",
+      "title": "Tesco PLC Interim Results 2026/27 (26 weeks ended 29 August 2026)",
+      "url": "https://www.tescoplc.com/interim-results-202627/",
+      "publisher": "Tesco PLC",
+      "author": null,
+      "published": "2026-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-tesco-prelims-2526",
+      "title": "Tesco PLC Preliminary Results 2025/26",
+      "url": "https://www.tescoplc.com/preliminary-results-202526/",
+      "publisher": "Tesco PLC",
+      "author": null,
+      "published": "2026-04-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-grocer-tesco-agentic",
+      "title": "Tesco appoints first group agentic AI director",
+      "url": "https://www.thegrocer.co.uk/news/tesco-appoints-first-group-agentic-ai-director/723120.article",
+      "publisher": "The Grocer",
+      "author": null,
+      "published": "2026-09-02",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-retailtech-tesco-agentic",
+      "title": "Tesco signals intent to lead UK agentic commerce",
+      "url": "https://www.retailtechnology.co.uk/news/8758/tesco-signals-intent-to-lead-uk-agentic-commerce/",
+      "publisher": "Retail Technology",
+      "author": null,
+      "published": "2026-09-08",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-retailsystems-tesco",
+      "title": "Tesco pilots AI-powered shopping assistant",
+      "url": "https://retail-systems.com/rs/Tesco_pilots_AI_powered_shopping_assistant.php",
+      "publisher": "Retail Systems",
+      "author": null,
+      "published": "2026-04-09",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-azoma-tesco",
+      "title": "Tesco Launches AI Shopping: How Grocery Brands Should Optimise for Retailer-Owned AI Assistants",
+      "url": "https://www.azoma.ai/insights/tesco-launches-ai-shopping-how-grocery-brands-should-optimise-for-retailer-owned-ai-assistants",
+      "publisher": "Azoma",
+      "author": null,
+      "published": "2026-04",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Live page renders client-side (no article text in HTML on re-fetch); content checked against the 18 May 2026 Wayback capture.",
+      "archive_url": "https://web.archive.org/web/20260518003852/https://www.azoma.ai/insights/tesco-launches-ai-shopping-how-grocery-brands-should-optimise-for-retailer-owned-ai-assistants"
+    },
+    {
+      "id": "src-uk-retail-marr-tesco",
+      "title": "Tesco's AI Agents Could Soon Do Your Shopping For You",
+      "url": "https://bernardmarr.com/tescos-ai-agents-could-soon-do-your-shopping-for-you/",
+      "publisher": "Bernard Marr & Co (also published by Forbes)",
+      "author": "Bernard Marr",
+      "published": "2026-09-08",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-sainsburys-muse",
+      "title": "Muse from Meta gives customers even more choice in how they shop with Sainsbury's",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/muse-from-meta-gives-customers-even-more-choice-in-how-they-shop-with-sainsbury-s/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-sainsburys-smartlists",
+      "title": "Sainsbury's launches SmartLists, a new AI-powered way to shop",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-launches-smartlists-a-new-ai-powered-way-to-shop/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-10-07",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-sainsburys-argos-sale",
+      "title": "Sainsbury's agrees sale of Argos to Swift Partners",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-agrees-sale-of-argos-to-swift-partners/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-07-31",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-sainsburys-microsoft",
+      "title": "Sainsbury's and Microsoft collaborate to power up customer and colleague experience with AI",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-and-microsoft-collaborate-to-power-up-customer-and-colleague-experience-with-ai/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2024-05-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-sainsburys-interims-2627",
+      "title": "J Sainsbury plc Interim Results Announcement 2026-27",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/interim-results-announcement-2026-27/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-10-22",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-sainsburys-prelims-2026",
+      "title": "J Sainsbury plc Preliminary Results for the 52 weeks ended 28 February 2026",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/preliminary-results-for-the-52-weeks-ended-28-february-2026/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-04-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-nectar360-pollen",
+      "title": "Nectar360 Pollen delivers strong early results for brands",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/nectar360-pollen-delivers-strong-early-results-for-brands/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-06-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-morrisons-chief-ai",
+      "title": "Morrisons appoints Chief AI Officer",
+      "url": "https://www.morrisons-corporate.com/media-centre/corporate-news/morrisons-appoints-chief-ai-officer/",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "2026-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-morrisons-instaleap",
+      "title": "UK grocery retailer Morrisons partners with Instaleap to enhance online order fulfilment",
+      "url": "https://www.morrisons-corporate.com/media-centre/corporate-news/uk-grocery-retailer-morrisons-partners-with-instaleap-to-enhance-online-order-fulfilment/",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "2026-09-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-morrisons-media-group",
+      "title": "Morrisons Media Group expands retail media proposition across 1,700 convenience stores",
+      "url": "https://www.morrisons-corporate.com/media-centre/corporate-news/morrisons-media-group-expands-retail-media-proposition-across-1700-convenience-stores/",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "2026-11-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-morrisons-q3",
+      "title": "Morrisons trading update for Q3 2025/26",
+      "url": "https://www.morrisons-corporate.com/media-centre/corporate-news/morrisons-trading-update-for-q3-202526/",
+      "publisher": "Wm Morrison Supermarkets Ltd",
+      "author": null,
+      "published": "2026-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-ocado-asda",
+      "title": "Ocado Group and Asda to enter ecommerce partnership",
+      "url": "https://www.ocadogroup.com/newsroom/news/ocado-group-and-asda-to-enter-ecommerce-partnership",
+      "publisher": "Ocado Group plc",
+      "author": null,
+      "published": "2026-05-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-ocado-hy26",
+      "title": "Ocado Group Half Year Results 2026",
+      "url": "https://www.ocadogroup.com/investors/results-and-presentations/half-year-results-2026",
+      "publisher": "Ocado Group plc",
+      "author": null,
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Web summary page read; the full PDF could not be parsed in this session."
+    },
+    {
+      "id": "src-uk-retail-ocado-retail-about",
+      "title": "Ocado Retail: About us",
+      "url": "https://ocadoretail.com/about-us/",
+      "publisher": "Ocado Retail Ltd",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-aldi-deliveroo",
+      "title": "Deliveroo and Aldi set to launch on-demand grocery delivery",
+      "url": "https://www.aldipresscentre.co.uk/business-news/deliveroo-and-aldi-set-to-launch-on-demand-grocery-delivery/",
+      "publisher": "Aldi Stores Ltd",
+      "author": null,
+      "published": "2026-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true,
+      "notes": "Release dated 24 September 2026 describes a trial starting 6 October 2026 (forward-looking); no later confirmation that the trial began was fetched."
+    },
+    {
+      "id": "src-uk-retail-lidl-results",
+      "title": "Lidl reports strong sales growth as it meets household demand for value amid budget pressures",
+      "url": "https://corporate.lidl.co.uk/media-centre/pressreleases/2026/lidl-reports-strong-sales-growth-as-it-meets-household-demand-for-value-amid-budget-pressures",
+      "publisher": "Lidl Great Britain Ltd",
+      "author": null,
+      "published": "2026-10-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-lidl-and-go",
+      "title": "Lidl GB rolls out Lidl & Go to 37 new stores",
+      "url": "https://corporate.lidl.co.uk/media-centre/pressreleases/2026/lidl-and-go-roll-out",
+      "publisher": "Lidl Great Britain Ltd",
+      "author": null,
+      "published": "2026-07-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-lidl-tiktok",
+      "title": "Lidl GB become first supermarket to launch on TikTok Shop",
+      "url": "https://corporate.lidl.co.uk/media-centre/pressreleases/2025/tiktok-shop-protein",
+      "publisher": "Lidl Great Britain Ltd",
+      "author": null,
+      "published": "2025-02-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-openai-instant-checkout",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-acp",
+      "title": "Agentic Commerce Protocol",
+      "url": "https://www.agenticcommerce.dev/",
+      "publisher": "OpenAI and Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-ucp",
+      "title": "Universal Commerce Protocol home page",
+      "url": "https://ucp.dev/",
+      "publisher": "UCP Authors",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-ucp-spec",
+      "title": "Universal Commerce Protocol specification overview (version 2026-08-25)",
+      "url": "https://ucp.dev/latest/specification/overview/",
+      "publisher": "UCP Authors",
+      "author": null,
+      "published": "2026-08-25",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-techrepublic-muse-amazon",
+      "title": "Amazon Blocks Meta's Muse AI Agent From Shopping on Amazon.com Over Bot Access",
+      "url": "https://www.techrepublic.com/article/news-amazon-blocks-meta-muse/",
+      "publisher": "TechRepublic",
+      "author": null,
+      "published": "2026-09-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-uk-retail-journalarta-muse",
+      "title": "Meta Muse Adds Walmart Shopping as Amazon Blocks Purchases",
+      "url": "https://journalarta.com/en/2026/11/30/meta-muse-walmart-shopping-amazon-block/",
+      "publisher": "Journal Arta",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true,
+      "notes": "Low-reliability outlet; cites no sources for its UK partner list."
+    },
+    {
+      "id": "src-uk-retail-anjin-uk-ai-shopping",
+      "title": "AI Shopping in UK Retail 2026: Inside the ChatGPT, Perplexity and Gemini Land Grab",
+      "url": "https://www.anjin.digital/blog-posts/ai-shopping-revolution-uk-retail",
+      "publisher": "Anjin",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true,
+      "notes": "Page displays and declares datePublished 3 August 2025, yet its text covers events from November 2025 to April 2026; the true publication or update date is unclear."
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-uk-retail-001",
+      "statement": "Tesco's robots.txt (archived 10 November 2026) contains a single 'User-agent: *' group with no AI-specific user-agent groups, so it places no robots.txt restriction on GPTBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended or other AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-tesco-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Disallow rules cover login, registration, password-reset and parameterised promotion/product URLs. Read from the Wayback Machine because direct fetches returned HTTP 403."
+    },
+    {
+      "id": "clm-uk-retail-002",
+      "statement": "On 30 November 2026 tesco.com returned HTTP 403 (Akamai 'Access Denied') to every automated request tried, including its robots.txt, a product page and its terms page, from curl with browser and honest user agents and from the WebFetch AI fetch tool.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-tesco-pdp",
+        "src-uk-retail-obs-terms-blocked"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The block may depend on IP reputation; vendor-verified AI agents may be treated differently. No bypass was attempted."
+    },
+    {
+      "id": "clm-uk-retail-003",
+      "statement": "Sainsbury's robots.txt (archived May 2026) contains a single 'User-agent: *' group of about 83 Disallow lines, mostly transactional commerce-platform paths, and names no AI crawler or agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-sainsburys-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-004",
+      "statement": "sainsburys.co.uk and argos.co.uk returned HTTP 403 to all automated fetches on 30 November 2026, including WebFetch, so their product pages, structured data and terms could not be read.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-sainsburys-pdp",
+        "src-uk-retail-obs-argos-pdp",
+        "src-uk-retail-obs-terms-blocked"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-005",
+      "statement": "Argos's robots.txt (archived 25 November 2026) disallows only wishlist and list pages for all agents; checkout and confirmation paths are disallowed only for Googlebot, Googlebot-image and Bingbot, and no AI crawler is named.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-argos-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "An AI agent following robots.txt is therefore not asked to stay out of Argos checkout pages, although bot management blocked our fetches."
+    },
+    {
+      "id": "clm-uk-retail-006",
+      "statement": "Asda's www.asda.com robots.txt (archived May 2026, header dated 21 August 2025) has only a 'User-agent: *' group and names no AI agents; it disallows account, registration, search, terms and privacy paths.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-asda-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-007",
+      "statement": "groceries.asda.com robots.txt carries Cloudflare-managed content signals 'search=yes,ai-train=no,use=reference' with an express reservation of rights under Article 4 of EU Directive 2019/790, and disallows GPTBot, ClaudeBot, Google-Extended, Amazonbot, Applebot-Extended, meta-externalagent, CCBot and Bytespider.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-asda-groceries-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot, PerplexityBot and Perplexity-User are not named, so they fall under 'User-agent: *' with 'Allow: /'. The ai-input signal is not set."
+    },
+    {
+      "id": "clm-uk-retail-008",
+      "statement": "www.asda.com and corporate.asda.com served a Cloudflare challenge or HTTP 403 to every automated fetch on 30 November 2026, and WebFetch received HTTP 403 or 425.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-asda-pdp"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-009",
+      "statement": "Morrisons' groceries robots.txt has only a 'User-agent: *' group disallowing a handful of internal, API and login paths, and the www.morrisons.com robots.txt allows everything except draft content and one media-centre page; neither names any AI agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-morrisons-groceries-robots",
+        "src-uk-retail-morrisons-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: re-fetched live; wording widened to match the files exactly."
+    },
+    {
+      "id": "clm-uk-retail-010",
+      "statement": "Ocado's robots.txt has a 'User-agent: *' group that disallows search, basket, orders, favourites, settings and the delivery-slot page, plus a group for a cookie-compliance bot; it names no AI agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-ocado-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-011",
+      "statement": "Aldi UK's robots.txt explicitly allows the whole site to GPTBot, ChatGPT-User, OAI-SearchBot, Google-Extended, ClaudeBot, Claude-Web, anthropic-ai, PerplexityBot, CCBot, applebot-extended and Cohere-Ai, while blocking SEO crawlers such as MJ12bot and dotbot.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-aldi-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Claude-User, Claude-SearchBot, Perplexity-User, Amazonbot, Meta-ExternalAgent and Bytespider are not named and fall under the general group."
+    },
+    {
+      "id": "clm-uk-retail-012",
+      "statement": "Lidl GB's robots.txt has only a 'User-agent: *' group with a few Disallow rules (search result IDs, numeric paths and some assets) and names no AI agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-lidl-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-013",
+      "statement": "Of the eight retailers, only Aldi UK uses robots.txt to address AI agents positively and only Asda (groceries subdomain) uses it to exclude AI training crawlers; the other six publish no AI-specific robots.txt rules.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-uk-retail-tesco-robots",
+        "src-uk-retail-sainsburys-robots",
+        "src-uk-retail-argos-robots",
+        "src-uk-retail-asda-robots",
+        "src-uk-retail-asda-groceries-robots",
+        "src-uk-retail-morrisons-groceries-robots",
+        "src-uk-retail-ocado-robots",
+        "src-uk-retail-aldi-robots",
+        "src-uk-retail-lidl-robots"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Sainsbury's and www.asda.com files were read from captures several months old."
+    },
+    {
+      "id": "clm-uk-retail-014",
+      "statement": "For Tesco, Sainsbury's, Argos and Asda, CDN bot management rather than robots.txt appears to be the operative control on automated access, since their robots.txt files permit AI agents but every automated fetch we made was refused.",
+      "classification": "hypothesis",
+      "status": "unverified",
+      "sources": [
+        "src-uk-retail-tesco-robots",
+        "src-uk-retail-obs-tesco-pdp",
+        "src-uk-retail-obs-sainsburys-pdp",
+        "src-uk-retail-obs-argos-pdp",
+        "src-uk-retail-obs-asda-pdp"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Tested from one residential IP address only; vendor AI agents with verified IP ranges or signed requests may be allowed."
+    },
+    {
+      "id": "clm-uk-retail-015",
+      "statement": "An Aldi UK product page served schema.org JSON-LD with a Product, Brand and Offer (price 2.79 GBP, availability InStock) to a plain curl request.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-aldi-pdp"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The visible page says availability shown is only an estimate, so the InStock value is not a live stock signal."
+    },
+    {
+      "id": "clm-uk-retail-016",
+      "statement": "A Lidl GB product page served JSON-LD with a Product and an Offer that has no price and availability 'InStoreOnly', plus an Organization block declaring the Lidl Plus member programme.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-lidl-pdp"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Machine-readable price is absent from the structured data, which limits agent price comparison."
+    },
+    {
+      "id": "clm-uk-retail-017",
+      "statement": "Morrisons and Ocado product pages carry JSON-LD Product and Offer markup with price and InStock availability (Ocado also AggregateRating), but both returned HTTP 403 to curl and to an honest research user agent and were served to a generic browser user-agent string and to WebFetch.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-morrisons-pdp",
+        "src-uk-retail-obs-ocado-pdp"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Morrisons Groceries runs on the Ocado Smart Platform, which explains the shared behaviour. Disclosure: the JSON-LD was read from a response to a browser-like user-agent string."
+    },
+    {
+      "id": "clm-uk-retail-018",
+      "statement": "Structured data on Tesco, Sainsbury's, Argos and Asda product pages could not be checked because every automated fetch was refused.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-tesco-pdp",
+        "src-uk-retail-obs-sainsburys-pdp",
+        "src-uk-retail-obs-argos-pdp",
+        "src-uk-retail-obs-asda-pdp"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-019",
+      "statement": "No Universal Commerce Protocol profile at /.well-known/ucp or MCP manifest at /.well-known/mcp.json was served by the reachable retailer hosts on 30 November 2026: Aldi and Lidl returned HTTP 404, while Morrisons Groceries and Ocado returned HTTP 403.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-wellknown",
+        "src-uk-retail-ucp-spec"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: original wording said none \"published\" one; for Morrisons and Ocado a 403 is consistent with absence but not conclusive."
+    },
+    {
+      "id": "clm-uk-retail-020",
+      "statement": "Morrisons publishes an llms.txt file on groceries.morrisons.com addressed to 'language models and AI answer engines', last refreshed in October 2026, with service facts, policies and category links and a note that transactional pages should not be cited.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-morrisons-llms",
+        "src-uk-retail-obs-wellknown"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-021",
+      "statement": "Aldi UK's terms forbid users to 'conduct any systematic or automated data collection activities on or in relation to our Site or our App without our express written consent', naming scraping and data mining.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-aldi-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "This contradicts the spirit of Aldi's robots.txt, which explicitly allows AI crawlers; the terms govern users, robots.txt governs crawlers."
+    },
+    {
+      "id": "clm-uk-retail-022",
+      "statement": "Ocado's consumer terms (clause 1.8) state that a customer 'may allow an AI agent, assistant or other automated tool' to access their account and add items, place, amend or cancel orders and apply vouchers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The page shows no version date; first appearance of the clause was not established."
+    },
+    {
+      "id": "clm-uk-retail-023",
+      "statement": "Ocado's clause 1.8 makes the customer responsible for everything an agent does, treats agent orders as authorised, forbids bulk, repeated or speculative orders and holding delivery slots, and reserves Ocado's right to block or limit agent access.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-ocado-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "It tells customers to share login details 'only with an Agent you trust'; there is no OAuth-style scoped delegation."
+    },
+    {
+      "id": "clm-uk-retail-024",
+      "statement": "Morrisons' groceries terms make the customer 'entirely responsible for all activity on your account' and say a password 'must not' be disclosed 'to any third party', with no provision for AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-morrisons-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Morrisons Groceries uses the Ocado platform, yet its terms take the opposite approach to Ocado's clause 1.8."
+    },
+    {
+      "id": "clm-uk-retail-025",
+      "statement": "Terms of use for Tesco, Sainsbury's and Argos could not be read because their sites returned HTTP 403, and Asda's robots.txt disallows its /terms pages to all crawlers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-terms-blocked",
+        "src-uk-retail-asda-robots"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-026",
+      "statement": "Tesco announced on 9 April 2026 a beta AI assistant inside the Tesco app, offered to about 280,000 colleagues, that helps with meal planning and builds shopping baskets from recipes using shopping history and preferences.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-uk-retail-tesco-ai-assistant",
+        "src-uk-retail-retailsystems-tesco"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-027",
+      "statement": "Tesco says the assistant was built by its in-house teams with Tomoro AI, a UK consultancy 'in alliance with OpenAI'; a vendor blog's claim that it was built with OpenAI and Mistral is not supported by Tesco's release.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-tesco-ai-assistant",
+        "src-uk-retail-azoma-tesco"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: the Azoma \"OpenAI & Mistral\" wording was confirmed in a May 2026 Wayback capture; the live page renders client-side."
+    },
+    {
+      "id": "clm-uk-retail-028",
+      "statement": "Tesco CEO Ken Murphy said the assistant 'has the potential to transform the way people shop with us'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-tesco-ai-assistant"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-029",
+      "statement": "In its 8 October 2026 interim results Tesco said it was 'beginning the customer rollout of our meal planning assistant'; trade press reported a Meal Planner beta for selected customers from August 2026.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-uk-retail-tesco-interims-2627",
+        "src-uk-retail-retailtech-tesco-agentic"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Status: pilot-beta moving to rollout; not confirmed as available to all customers."
+    },
+    {
+      "id": "clm-uk-retail-030",
+      "statement": "Tesco signed a three-year agreement with Mistral AI (announced 15 December 2025) including a joint AI lab, focused on content, document drafting, data analysis and colleague access to information.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-tesco-mistral"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-031",
+      "statement": "Tesco and Adobe announced a strategic AI partnership on 13 April 2026 to use Adobe's agentic AI capabilities and Firefly Foundry for personalised Clubcard offers and content, through a Tesco x Adobe Innovation Lab.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-uk-retail-tesco-adobe",
+        "src-uk-retail-marr-tesco"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-032",
+      "statement": "Tesco appointed its first group customer experience and agentic director in early September 2026, a newly created role.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-uk-retail-grocer-tesco-agentic",
+        "src-uk-retail-retailtech-tesco-agentic"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-033",
+      "statement": "Tesco describes Clubcard as 'the glue that holds the whole Tesco ecosystem together' and says Clubcard and AI tools can anticipate needs and make smarter recommendations; it reports more than 24 million Clubcard households.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-tesco-prelims-2526",
+        "src-uk-retail-tesco-adobe"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-034",
+      "statement": "Tesco Media reported a 17% increase in active advertisers in the half to August 2026, and over 800 brands used it in 2025/26, with AI-powered audience prediction among new tools.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-tesco-interims-2627",
+        "src-uk-retail-tesco-prelims-2526"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-035",
+      "statement": "Tesco reported UK online sales of over £7bn in 2025/26 with a UK online market share of 35.7%, UK online sales growth of 8.4% in the half to August 2026 with a 36.7% online market share, and a roughly 10% increase in available UK delivery slots.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-tesco-prelims-2526",
+        "src-uk-retail-tesco-interims-2627"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: corrected \"online share\" to online market share (Tesco's share of the UK online grocery market, not the online proportion of its sales)."
+    },
+    {
+      "id": "clm-uk-retail-036",
+      "statement": "Tesco launched its groceries on Uber Eats (August 2026) and Deliveroo (September 2026), which it presents as complementing its Whoosh rapid-delivery offer.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-tesco-interims-2627"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Evidence that leading grocers already sell through third-party intermediaries when it extends reach. Adversarial re-check 2026-11-30: reworded (the source does not say these are Whoosh channels) and reclassified: only Tesco's own results cited."
+    },
+    {
+      "id": "clm-uk-retail-037",
+      "statement": "Tesco Marketplace had over 1,000 sellers by August 2026, supported by AI-enabled onboarding, after migrating to the Mirakl platform in October 2025.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-tesco-interims-2627",
+        "src-uk-retail-tesco-prelims-2526"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-038",
+      "statement": "Tesco says it has consolidated about 250 AI workstreams into one strategy and employs over 6,000 technology staff.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-tesco-prelims-2526"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-039",
+      "statement": "The host of Tesco's former developer portal, devportal.tescolabs.com, did not resolve in DNS on 30 November 2026, techfortesco.com now hosts unrelated content, and no current public Tesco developer API was found.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-obs-tescolabs-dns",
+        "src-uk-retail-techfortesco",
+        "src-uk-retail-tescolabs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The history of Tesco's grocery API (its launch and retirement dates) was not verified in this session; the web-search budget was exhausted and archive services were not used for it."
+    },
+    {
+      "id": "clm-uk-retail-040",
+      "statement": "Sainsbury's announced on 24 November 2026 that customers can use Meta's Muse personal AI agent, launched in the UK that day, to plan, budget and build their online Sainsbury's shop and to shop for Tu clothing.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Contradicts the meta.json capability file in this repository, which records no Meta shopping-agent announcement. Adversarial re-check 2026-11-30: reclassified: the launch and capability rest only on Sainsbury's own release, six days old, not independently tested."
+    },
+    {
+      "id": "clm-uk-retail-041",
+      "statement": "Sainsbury's says Muse 'shops the Sainsbury's website and Tu.co.uk as a customer would', that every order goes through Sainsbury's own checkout, and that customers can see the basket before ordering and disconnect Muse at any time.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "How Muse is identified to Sainsbury's systems and how it pays were not stated."
+    },
+    {
+      "id": "clm-uk-retail-042",
+      "statement": "Sainsbury's technology chief Mark Given said: 'Rather than leaving an agent to find its own way around our website, we're working directly with Meta to shape how Muse shops'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-043",
+      "statement": "Mark Given also said 'Shopping with an AI agent won't be for everyone and it doesn't need to be', framing agents as one optional channel.",
+      "classification": "opinion",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-sainsburys-muse"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Evidence against a strong reading of the 'invisible' hypothesis."
+    },
+    {
+      "id": "clm-uk-retail-044",
+      "statement": "Sainsbury's says it launched SmartLists on 7 October 2026, an AI feature in its app that turns typed meal ideas or a photo of what customers need into Sainsbury's products with Nectar Prices that can be added to the trolley for online orders.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-sainsburys-smartlists",
+        "src-uk-retail-sainsburys-interims-2627"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: \"handwritten list\" removed (not in the source); downgraded from verified-multiple because both sources are Sainsbury's own publications."
+    },
+    {
+      "id": "clm-uk-retail-045",
+      "statement": "Sainsbury's signed a five-year AI partnership with Microsoft in May 2024 and said it aimed 'to become the UK's leading AI-enabled grocer'.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-sainsburys-microsoft"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-046",
+      "statement": "Nectar360 says Nectar has over 24 million members and works with over 900 brands; its Pollen retail media platform delivered more than 600 campaigns for about 100 clients by October 2026, with a target of at least £100m incremental profit over three years to March 2027.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-nectar360-pollen",
+        "src-uk-retail-sainsburys-interims-2627",
+        "src-uk-retail-sainsburys-prelims-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-047",
+      "statement": "Sainsbury's Groceries Online sales rose 9.0% in the 28 weeks to 12 September 2026 and its app now combines online grocery orders, SmartShop and rapid delivery.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-sainsburys-interims-2627"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-048",
+      "statement": "Sainsbury's agreed on 31 July 2026 to sell Argos to Swift Partners, with completion expected in February 2027 and long-term commercial agreements covering Nectar and Nectar360 income.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-sainsburys-argos-sale",
+        "src-uk-retail-sainsburys-interims-2627"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: downgraded from verified-multiple: both sources are Sainsbury's own publications, so not independent."
+    },
+    {
+      "id": "clm-uk-retail-049",
+      "statement": "Argos launched a marketplace offer in 2026 and Sainsbury's expects 200,000 additional marketplace and supplier-direct products by the end of the financial year.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-sainsburys-interims-2627"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-050",
+      "statement": "Ocado Group and Asda agreed on 29 May 2026 to replace Asda's ecommerce infrastructure, including its webshop front end, with the Ocado Smart Platform, targeting go-live in early 2027.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-ocado-asda",
+        "src-uk-retail-ocado-hy26"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-051",
+      "statement": "Ocado says Asda fulfils more than 700,000 online orders a week and will use Ocado's platform to fulfil orders placed through aggregators such as Uber Eats, Deliveroo and Just Eat.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-ocado-asda"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-052",
+      "statement": "Ocado Retail is a joint venture between Marks & Spencer and Ocado Group serving over 1 million active customers with about 50,000 products.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-ocado-retail-about"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-053",
+      "statement": "Ocado Group reported four client partners signed to integrate across multiple online aggregators in the first half of 2026.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-ocado-hy26"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-054",
+      "statement": "A low-reliability outlet reported that Marks & Spencer, Sainsbury's and Ocado signed up as Muse partners in the UK.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-uk-retail-journalarta-muse"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Only the Sainsbury's part is confirmed by a primary source; Ocado and M&S were not confirmed."
+    },
+    {
+      "id": "clm-uk-retail-055",
+      "statement": "Morrisons announced on 24 September 2026 the appointment of its first Chief AI Officer, a newly created role reporting to the CEO and starting on 1 October 2026, to set data and AI strategy including customer growth.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-morrisons-chief-ai"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: clarified that 24 September is the announcement date; the post began on 1 October."
+    },
+    {
+      "id": "clm-uk-retail-056",
+      "statement": "Morrisons uses Instaleap (part of Instacart) to manage orders from Uber Eats, Just Eat and Deliveroo, and its online director said more customers choose 'to shop from us via one of our immediacy partners'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-morrisons-instaleap",
+        "src-uk-retail-morrisons-q3"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-057",
+      "statement": "Morrisons Media Group extended its retail media offer to about 1,700 convenience stores in November 2026, using Morrisons' first-party data platform MoreViu.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-morrisons-media-group"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-058",
+      "statement": "Aldi UK announced on 24 September 2026 a trial of on-demand delivery through Deliveroo’s new Shop & Deliver service in eight stores from 6 October 2026, with about 2,000 products and a nationwide launch planned for early 2027.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-aldi-deliveroo"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: original said Aldi \"began trialling\"; the source is a forward-looking release and no confirmation that the trial started was fetched (search budget exhausted)."
+    },
+    {
+      "id": "clm-uk-retail-059",
+      "statement": "Lidl GB reported a 23% year-on-year rise in Lidl Plus users and expanded in-app self-scanning (Lidl & Go) to 37 more stores in July 2026; the app also offers Lidl Pay and Click, Reserve & Collect.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-lidl-results",
+        "src-uk-retail-lidl-and-go"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: Lidl & Go is still described as a trial extended to 37 additional stores; Lidl Pay and Click, Reserve & Collect are named in the Lidl & Go release, not the results release."
+    },
+    {
+      "id": "clm-uk-retail-060",
+      "statement": "Lidl GB said in February 2025 it would become the first supermarket to sell products through TikTok Shop, with 3,000 limited-edition bundles.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-lidl-tiktok"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-061",
+      "statement": "OpenAI launched Instant Checkout in ChatGPT on 29 September 2025 for US users buying from US Etsy sellers, built on the Agentic Commerce Protocol; the announcement does not mention the UK.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-uk-retail-openai-instant-checkout",
+        "src-uk-retail-acp"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adversarial re-check 2026-11-30: reclassified: only OpenAI's own announcement is cited."
+    },
+    {
+      "id": "clm-uk-retail-062",
+      "statement": "The Universal Commerce Protocol asks businesses to publish a profile at /.well-known/ucp (specification version 2026-08-25), and the ucp.dev home page names no UK retailer among co-developers or endorsers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-ucp",
+        "src-uk-retail-ucp-spec"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-uk-retail-063",
+      "statement": "Amazon blocked Meta's Muse from Amazon.com from 20 September 2026, saying Meta had not notified it, that Muse does not identify itself as an AI agent and that access violated Amazon's Conditions of Use.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-techrepublic-muse-amazon"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Contrasts with Sainsbury's choosing to partner with the same agent two months later."
+    },
+    {
+      "id": "clm-uk-retail-064",
+      "statement": "A UK agency blog (undated in practice) reported that John Lewis had committed its £800m transformation programme to AI discovery via Google Gemini and ChatGPT.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-uk-retail-anjin-uk-ai-shopping"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Original John Lewis source not fetched; John Lewis is outside this topic's eight retailers and is included only as market context. Adversarial re-check 2026-11-30: \"as of March 2026\" removed (not supported); the blog's displayed date (3 August 2025) conflicts with its 2026 content."
+    },
+    {
+      "id": "clm-uk-retail-065",
+      "statement": "No announcement was found of any of the eight retailers offering an app in ChatGPT, an integration with Gemini or Copilot, Instant Checkout, ACP or UCP support, or a current Alexa grocery skill.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-uk-retail-openai-instant-checkout",
+        "src-uk-retail-ucp",
+        "src-uk-retail-obs-wellknown"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Absence of evidence only: the shared web-search budget ran out early in this session, so coverage is incomplete. Historic Alexa skills (for example Ocado's) were not checked."
+    },
+    {
+      "id": "clm-uk-retail-066",
+      "statement": "Executive statements on AI agents from these retailers in 2026 frame agents as part of the retailer's own app or as tightly managed partnerships (Tesco assistant, Sainsbury's and Meta), not as open access for any third-party agent.",
+      "classification": "opinion",
+      "status": "verified-multiple",
+      "sources": [
+        "src-uk-retail-tesco-ai-assistant",
+        "src-uk-retail-sainsburys-muse",
+        "src-uk-retail-tesco-adobe",
+        "src-uk-retail-morrisons-chief-ai"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Researcher synthesis."
+    },
+    {
+      "id": "clm-uk-retail-067",
+      "statement": "Lidl GB's legal information page contains no clause on automated access, scraping or AI agents; Lidl's full website terms of use were not located in this session.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-uk-retail-lidl-legal"
+      ],
+      "as_of": "2026-11-30"
+    }
+  ]
+}

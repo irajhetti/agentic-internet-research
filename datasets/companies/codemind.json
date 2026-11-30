@@ -1,0 +1,106 @@
+{
+  "company": "Codemind Ltd",
+  "slug": "codemind",
+  "domain": "codemind.uk",
+  "region": "UK",
+  "sector": "custom-software",
+  "profile": "service-provider",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Services are described in llms.txt and llms-full.txt, pages are served as Markdown on Accept: text/markdown, and the homepage carries Organization, WebSite and WebPage JSON-LD with the Companies House number. Services are bespoke, so no machine-readable prices are published.",
+      "sources": [
+        "src-uk-smb-codemind-llmstxt",
+        "src-uk-smb-codemind-home"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "robots.txt allows all user agents and the content-signal header permits ai-input, but no statement authorises agents to act (for example, submit the contact form) on a person's behalf.",
+      "sources": [
+        "src-uk-smb-codemind-robots",
+        "src-uk-smb-codemind-home",
+        "src-uk-smb-codemind-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public API, OpenAPI description or MCP manifest was found; /.well-known/mcp.json returned 404.",
+      "sources": [
+        "src-uk-smb-codemind-home"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "No partner API is described on the public site.",
+      "sources": [
+        "src-uk-smb-codemind-llmstxt"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-applicable",
+      "summary": "Custom software projects are quoted individually; there is no price list or stock.",
+      "sources": [
+        "src-uk-smb-codemind-llmstxt"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No mechanism to verify agent identity (for example, signed agent requests) was observed.",
+      "sources": [
+        "src-uk-smb-codemind-home"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No customer login or delegated authorisation for agents was observed on the public site.",
+      "sources": [
+        "src-uk-smb-codemind-home"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-applicable",
+      "summary": "Services are not sold through an online checkout; engagements start by enquiry and a signed agreement.",
+      "sources": [
+        "src-uk-smb-codemind-terms"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-applicable",
+      "summary": "No online payment flow on the public site.",
+      "sources": [
+        "src-uk-smb-codemind-terms"
+      ]
+    },
+    "listing_management": {
+      "status": "unknown",
+      "summary": "Whether Codemind maintains Google Business Profile, Apple Business or Bing Places listings was not researched.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-applicable",
+      "summary": "No orders are placed through the site.",
+      "sources": [
+        "src-uk-smb-codemind-terms"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-applicable",
+      "summary": "No consumer purchases through the site.",
+      "sources": [
+        "src-uk-smb-codemind-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Machine-readable AI usage preferences are published via a content-signal response header (ai-train=no, search=yes, ai-input=yes). robots.txt names no AI crawlers and the terms say nothing about automated access, so the policy covers content use only, not agent actions.",
+      "sources": [
+        "src-uk-smb-codemind-home",
+        "src-uk-smb-codemind-robots",
+        "src-uk-smb-codemind-terms"
+      ]
+    }
+  },
+  "notes": "Conflict of interest: Codemind Ltd is the company this research project is affiliated with; InstaWebsite is its website brand for UK small businesses. This file is a disclosed self-assessment of public pages fetched on 2026-11-30, not an endorsement. Statuses describe what was observed, not what the company markets. robots.txt discloses some non-public paths (not reproduced); consider removing them and relying on authentication instead."
+}

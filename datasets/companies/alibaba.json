@@ -1,0 +1,120 @@
+{
+  "company": "Alibaba Group (Alibaba.com, Qwen app, Accio)",
+  "slug": "alibaba",
+  "domain": "alibaba.com",
+  "region": "CN / global",
+  "sector": "ecommerce-b2b-and-ai",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "Alibaba's own Qwen app offers conversational product discovery over the Taobao and Tmall catalogue in China, and Accio offers AI B2B sourcing search. These are first-party agents; figures are company claims.",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-alibaba-6k-aug2026",
+        "src-global-asia-dc360-accio-agent-aug2025"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "No programme authorising third-party agents to operate Alibaba.com or Qwen accounts was found. Alibaba.com's Terms of Use page is JavaScript-rendered and was not read.",
+      "sources": [
+        "src-global-asia-robots-alibaba"
+      ]
+    },
+    "public_api": {
+      "status": "restricted-partnership",
+      "summary": "The Alibaba.com Open Platform publicly documents 76 APIs, including buyer product search, inventory, BuyNow ordering and logistics tracking, described as for partners; access terms were not read.",
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-openapi-catalogue"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "The affiliated Alipay says partners such as Rokid can add AI payments to their own agents via MCP; this is a named-partner arrangement, not an open programme.",
+      "sources": [
+        "src-global-asia-asianbanker-alipay-aipay-feb2026",
+        "src-global-asia-financialit-alipay-actp-feb2026"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "restricted-partnership",
+      "summary": "Partner buyer APIs check inventory by product and shipping origin and return product detail; Qwen uses live Taobao data internally.",
+      "sources": [
+        "src-gap-weak-asia-companies-alibaba-openapi-catalogue"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "announced",
+      "summary": "Affiliate Ant International's open-source Agentic Mobile Protocol says agents are registered and verified before wallet access; no production adopter was found. Alibaba's own governance principles cover only its own agents.",
+      "sources": [
+        "src-global-asia-alibaba-agent-governance",
+        "src-gap-weak-asia-companies-amp-site",
+        "src-gap-weak-asia-companies-alipayplus-amp",
+        "src-gap-weak-asia-companies-amp-github"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "announced",
+      "summary": "AMP (Ant International, Apache 2.0) binds an agent to a wallet with a passkey and spending limits, using an SD-JWT mandate chain; ACTP (Alipay, January 2026) has no published specification. No delegated login to Alibaba marketplaces for outside agents was found.",
+      "sources": [
+        "src-global-asia-alibaba-agent-governance",
+        "src-gap-weak-asia-companies-alipayplus-amp",
+        "src-gap-weak-asia-companies-amp-github",
+        "src-gap-weak-asia-companies-financialit-alipay-actp-feb2026"
+      ]
+    },
+    "automated_checkout": {
+      "status": "public-production",
+      "summary": "Qwen completes orders inside the chat in China (first for Taobao Instant Commerce, then the full Taobao/Tmall catalogue), with user confirmation before payment. First-party only; company claims.",
+      "sources": [
+        "src-global-asia-alibaba-qwen-jan2026",
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-alibaba-6k-aug2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "public-production",
+      "summary": "Alipay AI Pay processes agent-initiated payments and reported over 120 million transactions in one week (February 2026). Alipay is an affiliate (Ant Group); the figure is a company claim.",
+      "sources": [
+        "src-global-asia-asianbanker-alipay-aipay-feb2026",
+        "src-global-asia-financialit-alipay-actp-feb2026"
+      ]
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "Alibaba says QwenWork E-commerce (October 2026) automates merchant store operations, analytics, advertising and customer service for Taobao and Tmall, and Accio Work claims to build stores and listings (company claims).",
+      "sources": [
+        "src-global-asia-alibaba-6k-aug2026",
+        "src-global-asia-technode-accio-work-mar2026",
+        "src-gap-weak-asia-companies-alibaba-6k-nov2026"
+      ]
+    },
+    "order_tracking": {
+      "status": "public-production",
+      "summary": "The Qwen shopping skills library covers order management and logistics, and users can manage deliveries by conversation (company claim).",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "None of the 76 Alibaba.com Open Platform APIs handles refunds, returns or disputes. Alibaba says Qwen skills cover after-sales service, without specifics.",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-gap-weak-asia-companies-alibaba-openapi-catalogue"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "blocked",
+      "summary": "alibaba.com's robots.txt disallows GPTBot and Google-Extended from the whole site; user-triggered agents are not named. Separate governance principles cover Alibaba's own agents only.",
+      "sources": [
+        "src-global-asia-robots-alibaba",
+        "src-global-asia-alibaba-agent-governance",
+        "src-gap-weak-asia-companies-robots-alibaba"
+      ]
+    }
+  },
+  "notes": "Alibaba builds agentic commerce inside its own ecosystem (Qwen, Taobao, Alipay). Group-level file; see taobao and aliexpress for those domains. accio.com robots.txt names no AI agents (src-global-asia-robots-accio). Statuses reflect China availability unless stated. Protocols: Alipay ACTP (January 2026) has no published specification or verified non-Alibaba adopter; Ant International AMP is open source (Apache 2.0, github.com/ant-intl/AMP) but no production adopter was found (src-gap-weak-asia-companies-amp-github). Ant International, not Alibaba, is a UCP endorser (src-gap-weak-asia-companies-ucp-site)."
+}

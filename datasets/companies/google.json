@@ -1,0 +1,109 @@
+{
+  "company": "Google",
+  "slug": "google",
+  "domain": "google.com",
+  "region": "US",
+  "sector": "artificial-intelligence",
+  "profile": "ai-platform",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "AI Mode and the Gemini app offer conversational shopping over the Shopping Graph (US launches Nov 2025).",
+      "sources": [
+        "src-ai-platforms-google-holiday-shopping"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "pilot-beta",
+      "summary": "Chrome auto browse (US AI Pro/Ultra subscribers) and the experimental Gemini Agent (US AI Ultra) act on websites with confirmation before purchases. Gemini in Chrome reached the UK in July 2026 but auto browse was not reported there.",
+      "sources": [
+        "src-ai-platforms-365i-auto-browse",
+        "src-ai-platforms-ppc-auto-browse",
+        "src-ai-platforms-google-gemini-agent",
+        "src-ai-platforms-9to5-gemini-chrome-uk"
+      ]
+    },
+    "public_api": {
+      "status": "pilot-beta",
+      "summary": "UCP is a public open-source specification, but Google's implementation is onboarded through an interest form and early-access programme.",
+      "sources": [
+        "src-ai-platforms-google-ucp-blog",
+        "src-ai-platforms-google-ucp-dev"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "UCP-powered checkout in AI Mode and Gemini is limited to select merchants with products eligible in the US, Canada and Australia.",
+      "sources": [
+        "src-ai-platforms-google-ucp-merchant-help"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "public-production",
+      "summary": "'Let Google Call' phones nearby US stores about stock, price and promotions (Nov 2025, selected categories).",
+      "sources": [
+        "src-ai-platforms-google-holiday-shopping"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "pilot-beta",
+      "summary": "Google-Agent is a documented user-triggered fetcher; Google is experimenting with Web Bot Auth signing for it (identity https://agent.bot.goog).",
+      "sources": [
+        "src-ai-platforms-google-fetchers"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "pilot-beta",
+      "summary": "Auto browse can use Google Password Manager credentials with the user's permission (US only).",
+      "sources": [
+        "src-ai-platforms-ppc-auto-browse"
+      ]
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Agentic checkout in Search/AI Mode buys tracked items with Google Pay from eligible US merchants after confirmation; UCP checkout covers US, Canada and Australia. No UK launch found.",
+      "sources": [
+        "src-ai-platforms-google-holiday-shopping",
+        "src-ai-platforms-google-ucp-merchant-help"
+      ]
+    },
+    "agent_payments": {
+      "status": "restricted-partnership",
+      "summary": "Payments run through Google Pay; UCP is compatible with the Agent Payments Protocol (AP2).",
+      "sources": [
+        "src-ai-platforms-google-holiday-shopping",
+        "src-ai-platforms-google-ucp-blog"
+      ]
+    },
+    "listing_management": {
+      "status": "restricted-partnership",
+      "summary": "Eligible listings carry a native_commerce checkout attribute in Merchant Center for participating merchants.",
+      "sources": [
+        "src-ai-platforms-google-ucp-merchant-help"
+      ]
+    },
+    "order_tracking": {
+      "status": "unknown",
+      "summary": "Not established from fetched sources.",
+      "sources": []
+    },
+    "returns_refunds_support": {
+      "status": "not-applicable",
+      "summary": "The merchant remains merchant of record and handles fulfilment and returns.",
+      "sources": [
+        "src-ai-platforms-google-ucp-merchant-help"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Google documents user-triggered fetchers (which generally ignore robots.txt); its terms ban automated access that breaches robots.txt. google.com robots.txt gives about 40 AI crawler tokens path rules similar to the general rules.",
+      "sources": [
+        "src-ai-platforms-google-fetchers",
+        "src-ai-platforms-google-terms",
+        "src-ai-platforms-robots-google"
+      ]
+    }
+  },
+  "notes": "Profile ai-platform: capabilities describe what the platform offers as an agent operator to users and merchants (discovery, browser agents, checkout, identity), except published_agent_policy, which covers its documentation of its own crawlers/agents, its robots.txt and its terms on automated access to its own services. Researched 2026-11-30 for topic ai-platforms; statuses refer to the best-available region (usually the US) and the summary states UK availability where known. Gemini Spark was reported unavailable in the UK and EEA as of July 2026 (clm-ai-platforms-039). Chrome auto browse launch date conflicts between sources."
+}

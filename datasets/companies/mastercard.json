@@ -1,0 +1,112 @@
+{
+  "company": "Mastercard Incorporated",
+  "slug": "mastercard",
+  "domain": "mastercard.com",
+  "region": "Global",
+  "sector": "payments",
+  "profile": "payments",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-applicable",
+      "summary": "Mastercard is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "Mastercard's Newsroom Terms of Use bar using robots or spiders to access or extract the site, and www.mastercard.com returned HTTP 403 to our client for every URL; developer.mastercard.com, by contrast, has no AI-specific robots rules and publishes an llms.txt.",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-newsroom-tou",
+        "src-gap-uk-agent-payments-law-mc-www-robots",
+        "src-gap-uk-agent-payments-law-mc-dev-robots",
+        "src-gap-uk-agent-payments-law-mc-dev-llms",
+        "src-payments-mc-robots"
+      ]
+    },
+    "public_api": {
+      "status": "unknown",
+      "summary": "No public, self-serve Agent Pay API was verified; the April 2025 launch described a programme with partners.",
+      "sources": [
+        "src-payments-mc-agentpay-2025"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Agent Pay runs through partners (Microsoft, Braintree, Checkout.com, PayOS and others); Agent Pay for Machines (June 2026) lists dozens of initial participants, including Adyen, Checkout.com, Coinbase, Stripe and Skyfire.",
+      "sources": [
+        "src-payments-mc-agentpay-2025",
+        "src-payments-mc-ap4m-2026",
+        "src-payments-santander-mc-2026"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-applicable",
+      "summary": "Mastercard is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "agent_identity_verification": {
+      "status": "restricted-partnership",
+      "summary": "Agents must be registered and verified to use Agent Pay; Cloudflare says Agent Pay uses Web Bot Auth. In September 2026 Mastercard added a US-only test probability score for AI-initiated transactions and named Skyfire's Know Your Agent tokens as a partner.",
+      "sources": [
+        "src-payments-mc-agentpay-2025",
+        "src-payments-cloudflare-agentic-2025",
+        "src-payments-mc-europe-2026",
+        "src-gap-uk-agent-payments-law-mc-sep-2026"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "pilot-beta",
+      "summary": "European controlled live transactions used passkeys for authentication; Agentic Tokens build on Mastercard Payment Passkeys and tokenisation.",
+      "sources": [
+        "src-payments-mc-europe-2026",
+        "src-payments-mc-agentpay-2025"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-applicable",
+      "summary": "Mastercard is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "agent_payments": {
+      "status": "pilot-beta",
+      "summary": "Mastercard says all European issuers are network-enabled and 36 banks (none UK-headquartered) completed controlled live transactions. Its September 2025 promise to enable all US cardholders by holiday 2025 is now read from the investor site, but we found no confirmation that it happened, nor that the UK Proto sandbox (due August 2026) went live or that UK issuers were enabled.",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-sep-2025",
+        "src-gap-uk-agent-payments-law-mc-proto",
+        "src-gap-uk-agent-payments-law-mc-investor-feed",
+        "src-gap-uk-agent-payments-law-mc-uk-newsroom",
+        "src-payments-santander-mc-2026",
+        "src-payments-mc-europe-2026"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "Mastercard is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "order_tracking": {
+      "status": "not-applicable",
+      "summary": "Mastercard is a payments network/provider, not a seller of goods, so this capability does not apply to it directly.",
+      "sources": []
+    },
+    "returns_refunds_support": {
+      "status": "unknown",
+      "summary": "Proto was meant to let UK retailers test agent dispute handling, but no published agent dispute or liability rules were found; EMVCo's September 2026 draft framework covers intent records, not liability.",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-proto",
+        "src-gap-uk-agent-payments-law-emvco-framework",
+        "src-payments-worldpay-liability-2026"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "developer.mastercard.com publishes an llms.txt listing Agent Suite for Merchants and an Agent Toolkit (MCP docs) for developers' agents; the newsroom's terms forbid robots, and the main site's terms could not be read (403).",
+      "sources": [
+        "src-gap-uk-agent-payments-law-mc-dev-llms",
+        "src-gap-uk-agent-payments-law-mc-newsroom-tou",
+        "src-gap-uk-agent-payments-law-mc-www-robots"
+      ]
+    }
+  },
+  "notes": "UK angle: Mastercard announced its Proto testing sandbox in the UK (due live there in August 2026; not stated to be the first market), but no UK issuer appears in Mastercard's June 2026 list of banks completing agent transactions. Most mastercard.com pages were inaccessible to us; newsroom and investor subdomains were used. Gap fill (30 Nov 2026): newsroom terms of use and developer-portal robots/llms.txt read; Proto's UK launch still unconfirmed (see datasets/evidence/gap-uk-agent-payments-law.json)."
+}

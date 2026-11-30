@@ -1,0 +1,1232 @@
+{
+  "topic": "global-asia",
+  "title": "Agentic commerce on major Asian platforms (Alibaba, Taobao/Tmall, AliExpress, JD.com, Temu, Rakuten, Flipkart)",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-global-asia-alibaba-qwen-jan2026",
+      "title": "Alibaba's Qwen App Advances Agentic AI Strategy by Turning Core Ecosystem Services into Executable AI Capabilities",
+      "url": "https://www.alibabagroup.com/en-US/document-1948497434959151104",
+      "publisher": "Alibaba Group",
+      "author": null,
+      "published": "2026-01-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-alibaba-taobao-qwen-may2026",
+      "title": "Alibaba Opens All of Taobao to Qwen AI, Ushering in a New Agentic Shopping Experience",
+      "url": "https://www.alibabagroup.com/en-US/document-1991231293551017984",
+      "publisher": "Alibaba Group",
+      "author": null,
+      "published": "2026-05-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-alibaba-6k-aug2026",
+      "title": "Alibaba Group Holding Ltd, Form 6-K, Exhibit 99.1 (results for the quarter ended 30 June 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001577552/000110465926099220/tm2623667d1_ex99-1.htm",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR filing by Alibaba Group)",
+      "author": null,
+      "published": "2026-08-20",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-reuters-qwen-taobao-may2026",
+      "title": "Alibaba to integrate Qwen AI with Taobao, launch agentic shopping, source says (Reuters, via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/alibaba-integrate-qwen-ai-taobao-014347932.html",
+      "publisher": "Reuters (republished by Yahoo Finance)",
+      "author": "Sophie Yu; Casey Hall",
+      "published": "2026-05-10",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-cnbc-china-agentic-jan2026",
+      "title": "Chinese tech giants enter the 'agentic commerce' race as AI reshapes super apps",
+      "url": "https://www.cnbc.com/2026/01/21/china-tech-ai-agentic-commerce-super-apps-alibaba-taobao-qwen-tencent-wechat-doubbao-weixin.html",
+      "publisher": "CNBC",
+      "author": "Dylan Butts; Matthew Chin",
+      "published": "2026-01-21",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-ciw-qwen-doubao-may2026",
+      "title": "Qwen and Doubao closed China's AI shopping loop. Paid ranking is the next fight.",
+      "url": "https://www.ciw.news/p/china-ai-shopping-2026",
+      "publisher": "China Innovation Watch (newsletter)",
+      "author": "Elaine Wong",
+      "published": "2026-05-26",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-asianbanker-alipay-aipay-feb2026",
+      "title": "Alipay AI Pay surpasses 120 million weekly transactions as agentic commerce expands in China",
+      "url": "https://www.theasianbanker.com/press-releases/alipay-ai-pay-surpasses-120-million-weekly-transactions-as-agentic-commerce-expands-in-china",
+      "publisher": "The Asian Banker (press release)",
+      "author": null,
+      "published": "2026-02-12",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-financialit-alipay-actp-feb2026",
+      "title": "Alipay AI payment exceeds 120 million transactions in one week",
+      "url": "https://financialit.net/news/payments/alipay-ai-payment-exceeds-120-million-transactions-one-week-agentic-commerce",
+      "publisher": "Financial IT",
+      "author": null,
+      "published": "2026-02-16",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-alibaba-agent-governance",
+      "title": "Agent Governance (Alibaba Responsible AI)",
+      "url": "https://www.alibabagroup.com/en-US/ai-governance/agent-governance",
+      "publisher": "Alibaba Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-dc360-accio-agent-aug2025",
+      "title": "Alibaba B2B search engine hits milestone, launches Accio Agent",
+      "url": "https://www.digitalcommerce360.com/2025/08/14/alibaba-b2b-search-engine-accio-agent/",
+      "publisher": "Digital Commerce 360",
+      "author": "Mark Brohan",
+      "published": "2025-08-14",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-technode-accio-work-mar2026",
+      "title": "Alibaba International launches Accio Work AI agent, says it can build online stores in 30 minutes",
+      "url": "https://technode.com/2026/03/24/alibaba-international-launches-accio-work-ai-agent-says-it-can-build-online-stores-in-30-minutes/",
+      "publisher": "TechNode",
+      "author": null,
+      "published": "2026-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-accio",
+      "title": "accio.com robots.txt",
+      "url": "https://www.accio.com/robots.txt",
+      "publisher": "Alibaba International (Accio)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-alibaba",
+      "title": "alibaba.com robots.txt",
+      "url": "https://www.alibaba.com/robots.txt",
+      "publisher": "Alibaba.com",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-taobao",
+      "title": "taobao.com robots.txt",
+      "url": "https://www.taobao.com/robots.txt",
+      "publisher": "Taobao (Alibaba Group)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-tmall",
+      "title": "tmall.com robots.txt",
+      "url": "https://www.tmall.com/robots.txt",
+      "publisher": "Tmall (Alibaba Group)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-taobao-service-agreement",
+      "title": "淘宝平台服务协议 (Taobao Platform Service Agreement), effective 2 September 2025",
+      "url": "https://terms.alicdn.com/legal-agreement/terms/TD/TD201609301342_19559.html",
+      "publisher": "Taobao (Alibaba Group)",
+      "author": null,
+      "published": "2025-09-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-aliexpress",
+      "title": "aliexpress.com robots.txt",
+      "url": "https://www.aliexpress.com/robots.txt",
+      "publisher": "AliExpress (Alibaba Group)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-aliexpress-open-platform",
+      "title": "AliExpress Open Platform (landing page)",
+      "url": "https://openservice.aliexpress.com/",
+      "publisher": "AliExpress (Alibaba Group)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": false
+    },
+    {
+      "id": "src-global-asia-ithome-doubao-alibaba-apps-dec2025",
+      "title": "继微信出现'被动下线'之后，阿里系 App 禁止豆包手机登录 (Alibaba apps bar Doubao phone logins)",
+      "url": "https://www.ithome.com/0/903/017.htm",
+      "publisher": "IT之家 (ITHome)",
+      "author": null,
+      "published": "2025-12-06",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-21jingji-doubao-wechat-dec2025",
+      "title": "豆包手机助手被微信'限制操作'，多个AI智能体近期碰壁 (WeChat restricts Doubao phone assistant)",
+      "url": "https://www.21jingji.com/article/20251203/herald/c5bd5b6275684669e493723dc4c54e94.html",
+      "publisher": "21世纪经济报道 (21st Century Business Herald)",
+      "author": null,
+      "published": "2025-12-03",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-sina-doubao-taobao-dec2025",
+      "title": "豆包手机刚上线，就被微信淘宝'拉黑'了 (Doubao phone 'blacklisted' by WeChat and Taobao)",
+      "url": "https://finance.sina.com.cn/stock/t/2025-12-04/doc-infzrkva0477495.shtml",
+      "publisher": "Sina Finance",
+      "author": null,
+      "published": "2025-12-04",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-nbd-doubao-dec2025",
+      "title": "豆包手机助手掀翻超级App牌桌，攻防战全面开打 (Doubao phone assistant and the super-app offensive and defensive battle)",
+      "url": "https://www.nbd.com.cn/articles/2025-12-07/4171269.html",
+      "publisher": "每日经济新闻 (National Business Daily)",
+      "author": null,
+      "published": "2025-12-07",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-techflow-doubao-153-apps",
+      "title": "153 Popular Apps Block Doubao: When AI Agents Clash With the Mobile Internet's \"Walled Garden\"",
+      "url": "https://www.techflowpost.com/en-US/article/34566",
+      "publisher": "TechFlow",
+      "author": null,
+      "published": "2026-10-14",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-trendingtopics-agent-war-sep2026",
+      "title": "China Already Fought the AI Shopping-Agent War. Europe Is Next.",
+      "url": "https://www.trendingtopics.eu/china-ai-shopping-agent-war-europe/",
+      "publisher": "Trending Topics (guest post)",
+      "author": "Ting Wasner-Lian",
+      "published": "2026-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-jd-blog-singles-day-2026",
+      "title": "From Tokens to AI-Powered Shopping: How JD.com Brings AI into Singles' Day 2026",
+      "url": "https://jdcorporateblog.com/from-tokens-to-ai-powered-shopping-how-jd-com-brings-ai-into-singles-day-2026/",
+      "publisher": "JD.com (JD Corporate Blog)",
+      "author": null,
+      "published": "2026-11-12",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-jd-blog-618-2026",
+      "title": "JD.com Announces First Fully AI-Integrated 618 Grand Promotion, Kicking Off at 8 PM on May 30",
+      "url": "https://jdcorporateblog.com/jd-com-announces-first-fully-ai-integrated-618-grand-promotion-kicking-off-at-8-pm-on-may-30/",
+      "publisher": "JD.com (JD Corporate Blog)",
+      "author": null,
+      "published": "2026-05-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-jd-blog-joyinside-sep2026",
+      "title": "When AI Adapts to People: JD.com's JoyInside Brings AI Home",
+      "url": "https://jdcorporateblog.com/when-ai-adapts-to-people-jd-coms-joyinside-brings-ai-home/",
+      "publisher": "JD.com (JD Corporate Blog)",
+      "author": null,
+      "published": "2026-09-03",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-jd-user-agreement",
+      "title": "京东用户服务协议 (JD User Service Agreement), updated 13 January 2026, effective 20 January 2026",
+      "url": "https://in.m.jd.com/help/app/register_info.html",
+      "publisher": "JD.com",
+      "author": null,
+      "published": "2026-01-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-jd",
+      "title": "jd.com robots.txt",
+      "url": "https://jd.com/robots.txt",
+      "publisher": "JD.com",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-jd-open-platform",
+      "title": "京东零售开放平台 (JD Retail Open Platform, landing page)",
+      "url": "https://open.jd.com/v2/",
+      "publisher": "JD.com",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": false
+    },
+    {
+      "id": "src-global-asia-robots-temu",
+      "title": "temu.com robots.txt (request answered with a JavaScript bot challenge)",
+      "url": "https://www.temu.com/robots.txt",
+      "publisher": "Temu (PDD Holdings)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-global-asia-temu-terms",
+      "title": "Temu Terms of Use (request answered with a JavaScript bot challenge)",
+      "url": "https://www.temu.com/terms-of-use.html",
+      "publisher": "Temu (PDD Holdings)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-global-asia-temu-partner",
+      "title": "Temu partner platform (JavaScript-only page)",
+      "url": "https://partner.temu.com/",
+      "publisher": "Temu (PDD Holdings)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": false
+    },
+    {
+      "id": "src-global-asia-rakuten-ichiba-ai-jan2026",
+      "title": "Rakuten Integrates Cutting-Edge Agentic AI Tool 'Rakuten AI' into Rakuten Ichiba Mobile App",
+      "url": "https://global.rakuten.com/corp/news/press/2026/0105_02.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-01-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-rakuten-card-agent-feb2026",
+      "title": "Rakuten Card Launches AI Agent on Rakuten Card Lite App",
+      "url": "https://global.rakuten.com/corp/news/press/2026/0219_02.html",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2026-02-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-rakuten-superagent-sep2026",
+      "title": "Dawn of the Super Agent: Mikitani at Rakuten AI Optimism 2026 (returned HTTP 404 when fetched)",
+      "url": "https://global.rakuten.com/corp/innovation/rakuten_today/2026/0907-7910/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-global-asia-rakuten-member-terms",
+      "title": "楽天会員規約 (Rakuten Membership Terms)",
+      "url": "https://corp.rakuten.co.jp/terms/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "2025-12-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-rakuten",
+      "title": "rakuten.co.jp robots.txt",
+      "url": "https://www.rakuten.co.jp/robots.txt",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-rakuten-webservice",
+      "title": "Rakuten Web Service (developer API portal; returned HTTP 503 when fetched)",
+      "url": "https://webservice.rakuten.co.jp/",
+      "publisher": "Rakuten Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": false
+    },
+    {
+      "id": "src-global-asia-techcrunch-flipkart-gemini-sep2026",
+      "title": "Google tests buying from Walmart-owned Flipkart through Gemini and AI Mode in India",
+      "url": "https://techcrunch.com/2026/09/26/google-tests-buying-from-walmart-owned-flipkart-through-gemini-and-ai-mode-in-india/",
+      "publisher": "TechCrunch",
+      "author": "Jagmeet Singh",
+      "published": "2026-09-26",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-google-gml-india-sep2026",
+      "title": "Google Marketing Live: What's next for marketers in India (Think with Google)",
+      "url": "https://business.google.com/en-all/think/future-of-marketing/google-marketing-live-india-ai-search/",
+      "publisher": "Google",
+      "author": null,
+      "published": "2026-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-thepaypers-supermoney-sep2026",
+      "title": "super.money launches AI agents to challenge bigger rivals",
+      "url": "https://thepaypers.com/fintech/news/supermoney-launches-ai-agents-to-challenge-bigger-rivals",
+      "publisher": "The Paypers",
+      "author": null,
+      "published": "2026-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-flipkart-flippi-oct2023",
+      "title": "Flipkart introduces 'SwipeScreen'; brings the power of Gen AI and Video-led discovery to millions of Indians ahead of the festive season",
+      "url": "https://stories.flipkart.com/announcement/flipkart-introduces-swipe-screen-brings-the-power-of-gen-ai-and-video-led-discovery-to-millions-of-indians-ahead-of-the-festive-season",
+      "publisher": "Flipkart Stories",
+      "author": null,
+      "published": "2023-10-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-arxiv-flippi-2025",
+      "title": "Flippi: End To End GenAI Assistant for E-Commerce (arXiv:2507.05788)",
+      "url": "https://arxiv.org/abs/2507.05788",
+      "publisher": "arXiv",
+      "author": "Rajasekar, A. A. et al.",
+      "published": "2025-07-08",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-flipkart-terms",
+      "title": "Flipkart Terms of Use",
+      "url": "https://www.flipkart.com/pages/terms",
+      "publisher": "Flipkart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-robots-flipkart",
+      "title": "flipkart.com robots.txt",
+      "url": "https://www.flipkart.com/robots.txt",
+      "publisher": "Flipkart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-flipkart-seller-api",
+      "title": "Flipkart Marketplace Seller APIs, Developer API v3.0 documentation",
+      "url": "https://seller.flipkart.com/api-docs/FMSAPI.html",
+      "publisher": "Flipkart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-global-asia-flipkart-affiliate",
+      "title": "Flipkart Affiliate Program",
+      "url": "https://affiliate.flipkart.com/",
+      "publisher": "Flipkart",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-global-asia-001",
+      "statement": "On 15 January 2026 Alibaba announced that its Qwen app could act across Taobao, Taobao Instant Commerce, Alipay, Fliggy and Amap, with the upgrade available for public testing in China.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-asia-alibaba-qwen-jan2026",
+        "src-global-asia-cnbc-china-agentic-jan2026"
+      ],
+      "notes": "The announcement is a fact; whether each action works reliably is a company claim. CNBC independently describes food ordering and air-ticket booking inside Qwen.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-002",
+      "statement": "Alibaba said in-chat 'AI payment' in Qwen initially supported only Taobao Instant Commerce and completes a transaction after explicit user confirmation.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-qwen-jan2026"
+      ],
+      "notes": "Human-in-the-loop confirmation before payment is the stated design; expansion to other services was described as future work.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-003",
+      "statement": "In January 2026 Qwen's conversational shopping started with select product categories during an initial testing phase, with purchase completed by continuing to Taobao.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-qwen-jan2026"
+      ],
+      "notes": "Status at that date: pilot-beta for general shopping, public testing for food/drink ordering.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-004",
+      "statement": "Alibaba said the Qwen app passed 100 million monthly active users within two months of its public beta launch on 17 November 2025.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-qwen-jan2026"
+      ],
+      "notes": "China Innovation Watch, citing QuestMobile, gives 166 million Qwen MAU for Q1 2026 against about 345 million for ByteDance's Doubao (see clm-global-asia-013).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-005",
+      "statement": "On 11 May 2026 Alibaba opened the full Taobao and Tmall catalogue of over 4 billion products to the Qwen app, backed by a skills library covering order management, logistics and after-sales service.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-reuters-qwen-taobao-may2026",
+        "src-global-asia-ciw-qwen-doubao-may2026"
+      ],
+      "notes": "Reuters reported the plan a day earlier from a single unnamed source; Alibaba's release confirmed it. Catalogue size and skills are company figures.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-006",
+      "statement": "Alibaba launched a Qwen Shopping Assistant inside the Taobao app (via the messages tab) that lets users in China browse, compare, place orders and manage deliveries by conversation.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-alibaba-6k-aug2026"
+      ],
+      "notes": "The 6-K describes it as a one-stop agent across the shopping journey with rapid adoption since May; both sources are Alibaba's own.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-007",
+      "statement": "Alibaba described a 30-day price tracker in which the assistant automatically places an order once a user's target price is met.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026"
+      ],
+      "notes": "This is a conditional, standing purchase mandate: the clearest example of delegated autonomous buying found in this topic. Independent testing was not found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-008",
+      "statement": "In May 2026 AI virtual try-on in the Qwen app and proactive replenishment nudges were announced but not yet available.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026"
+      ],
+      "notes": "Status: announced.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-009",
+      "statement": "Alibaba's 6-K for the June 2026 quarter states that 250 million users have had their first AI-driven shopping experience through the Qwen app's agentic features since launch.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-6k-aug2026"
+      ],
+      "notes": "Cumulative 'first experience' count, no as-of date, and not limited to completed purchases; it does not measure repeat agent-mediated buying.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-010",
+      "statement": "Alibaba says it added agentic capabilities for product listings, store management, advertising and customer service to its merchant operations platform.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-alibaba-6k-aug2026",
+        "src-global-asia-alibaba-taobao-qwen-may2026"
+      ],
+      "notes": "Merchant-side agents are first-party tools inside Alibaba's platform, not interfaces for external agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-011",
+      "statement": "Reuters reported that Qwen's shopping recommendations would draw on users' order history and shopping preferences.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-reuters-qwen-taobao-may2026"
+      ],
+      "notes": "Single unnamed source. Illustrates the data advantage a platform-owned agent has over an outside agent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-012",
+      "statement": "China Innovation Watch reports that Alibaba and ByteDance signalled that paid placements would stay out of AI shopping recommendations at launch, while paid ranking remains central to both firms' revenue.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-ciw-qwen-doubao-may2026"
+      ],
+      "notes": "The newsletter gives no primary link for the companies' statements. Analysis rather than reporting.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-013",
+      "statement": "Citing QuestMobile, China Innovation Watch puts Doubao at about 345 million and Qwen at 166 million monthly active users in Q1 2026, and says Doubao launched closed-loop shopping with Douyin in May 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-ciw-qwen-doubao-may2026"
+      ],
+      "notes": "Shows at least two platform-owned shopping agents in China, each tied to its owner's commerce ecosystem.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-014",
+      "statement": "Alipay said its AI Pay service for agent-initiated transactions exceeded 120 million transactions in one week (February 2026).",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-asianbanker-alipay-aipay-feb2026",
+        "src-global-asia-financialit-alipay-actp-feb2026"
+      ],
+      "notes": "Both outlets relay Alipay's own figure; no independent audit. Alipay (Ant Group) is an Alibaba affiliate, not a subsidiary.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-015",
+      "statement": "Alipay launched an Agentic Commerce Trust Protocol (ACTP) with partners in January 2026, and the Qwen app was its first adopter, linked to Taobao Instant Commerce and AI Pay.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-asianbanker-alipay-aipay-feb2026",
+        "src-global-asia-financialit-alipay-actp-feb2026"
+      ],
+      "notes": "No public technical specification of ACTP was found. The English Wikipedia article (now titled 'Agent-based commerce', checked 30 November 2026) dates ACTP to January 2025 while citing the Financial IT piece, which says January 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-016",
+      "statement": "Alipay says that from December 2025 it worked with Rokid so developers on Rokid's Lingzhu platform can add AI payments to their own agents, based on MCP.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-asianbanker-alipay-aipay-feb2026",
+        "src-global-asia-financialit-alipay-actp-feb2026"
+      ],
+      "notes": "The only evidence found in this topic of a Chinese payment rail exposing agent payments to third-party agent builders, and it is via a named partner.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-017",
+      "statement": "Alibaba publishes six agent-governance principles: independent agent identity, task-scoped dynamic tokens, least-privilege authorisation, narrowing delegation chains, audit evidence and runtime isolation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-alibaba-agent-governance"
+      ],
+      "notes": "The page states no policy on external agents using Alibaba's consumer platforms. Its only implementation detail is that Alibaba co-developed the IETF OAuth Working Group draft 'Deferred Token Response' (the IETF datatracker lists draft-ietf-oauth-deferred-token-response, checked 30 November 2026). 'Narrowed' is the page's own wording for how authority passes along delegation chains.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-018",
+      "statement": "Alibaba International launched Accio Agent in August 2025 on its Accio B2B sourcing search engine, which had passed 2 million users; it can send RFQs to pre-vetted Alibaba.com suppliers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-dc360-accio-agent-aug2025"
+      ],
+      "notes": "Alibaba says the model was trained on 1 billion product listings and 50 million supplier profiles.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-019",
+      "statement": "A widely repeated claim that Accio Agent handles about 70% of manual sourcing steps could not be verified from a fetched source.",
+      "classification": "company-claim",
+      "status": "unverified",
+      "sources": [
+        "src-global-asia-dc360-accio-agent-aug2025"
+      ],
+      "notes": "The fetched Digital Commerce 360 article does not contain the 70% figure; it appeared only in search snippets.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-020",
+      "statement": "In March 2026 Alibaba International launched Accio Work overseas, claiming its agents can do market analysis, product selection, store design and listings within 30 minutes, plus supplier matching and procurement negotiation.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-technode-accio-work-mar2026"
+      ],
+      "notes": "No pricing, availability tier or independent evaluation found. The accio.com home page title now reads 'Accio Work'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-021",
+      "statement": "accio.com's robots.txt has a single generic user-agent group and names no AI crawler or agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-robots-accio"
+      ],
+      "notes": "Fetched 30 November 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-022",
+      "statement": "alibaba.com's robots.txt disallows GPTBot and Google-Extended from the whole site; ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, PerplexityBot and other listed agents are not named.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-robots-alibaba"
+      ],
+      "notes": "Unnamed agents fall under the generic group. Training crawlers are blocked while the user-triggered fetchers are not addressed.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-023",
+      "statement": "aliexpress.com's robots.txt disallows GPTBot, CCBot, Google-Extended, ClaudeBot, Amazonbot and Bytespider from the whole site; ChatGPT-User, OAI-SearchBot, PerplexityBot, Claude-User and Meta-ExternalAgent are not named.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-robots-aliexpress"
+      ],
+      "notes": "The most restrictive AI-crawler policy among the Alibaba-group domains checked.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-024",
+      "statement": "taobao.com's robots.txt names no AI user agents; it allows all crawlers the home page and list pages and disallows other URLs with query strings, and tmall.com disallows query-string URLs for all crawlers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-robots-taobao",
+        "src-global-asia-robots-tmall"
+      ],
+      "notes": "Two files from the same owner, so counted as one source of evidence.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-025",
+      "statement": "The Taobao Platform Service Agreement (latest effective date 2 September 2025) lists, among the information users must not provide or publish, viruses, trojans, crawlers and other malicious programs that obtain platform or user data without authorisation.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-asia-taobao-service-agreement",
+        "src-global-asia-nbd-doubao-dec2025"
+      ],
+      "notes": "Corrected by verifier: the clause sits under 'prohibited information' (content users provide or publish), not a stand-alone ban on running automation, and does not name AI agents. National Business Daily cited it as a prohibition in coverage of the Doubao episode.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-026",
+      "statement": "In early December 2025, some users of ByteDance's Doubao phone assistant (on the nubia M153 prototype) were forced offline by WeChat with an 'abnormal login environment' warning, and Doubao withdrew its ability to operate WeChat.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-asia-21jingji-doubao-wechat-dec2025",
+        "src-global-asia-sina-doubao-taobao-dec2025",
+        "src-global-asia-nbd-doubao-dec2025"
+      ],
+      "notes": "A WeChat source said there was no special action and existing risk controls were probably triggered.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-027",
+      "statement": "On 3 December 2025 Taobao presented risk-control verification challenges to users comparing prices through the Doubao phone assistant.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-asia-sina-doubao-taobao-dec2025",
+        "src-global-asia-nbd-doubao-dec2025"
+      ],
+      "notes": "Based on user reports compiled by the press; an unnamed Alibaba-related person attributed it to routine risk control.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-028",
+      "statement": "ITHome, citing Sohu Tech testing, reported that Taobao, Taobao Flash Sale, Xianyu and Damai began refusing logins from Doubao phones, showing a login-blocked prompt.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-ithome-doubao-alibaba-apps-dec2025"
+      ],
+      "notes": "No Alibaba statement was included. Bank apps (ABC, CCB) were reported to ask users to switch the AI assistant off.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-029",
+      "statement": "By 4-5 December 2025 Doubao itself restricted AI phone operation for finance and payment apps, ranking or reward farming and competitive games, and called for agreed rules rather than blanket bans.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-asia-nbd-doubao-dec2025",
+        "src-global-asia-ithome-doubao-alibaba-apps-dec2025"
+      ],
+      "notes": "Doubao said users must complete password and face checks themselves and that it cannot bypass them.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-030",
+      "statement": "TechFlow reported on 14 October 2026 that the refusal list under Doubao's screen-automation declaration scheme had reached 153 apps, including 65 Tencent apps (such as WeChat) and 23 Alibaba apps (such as Taobao and Alipay), plus Meituan, Pinduoduo, DeepSeek and Kimi.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-techflow-doubao-153-apps"
+      ],
+      "notes": "Verifier re-fetched the TechFlow page on 30 November 2026 (HTTP 200; the original session got 403). TechFlow is a secondary outlet; the refusal list itself and ByteDance's own documentation were not seen, and the web-search budget was exhausted before a primary source could be sought.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-031",
+      "statement": "360 founder Zhou Hongyi predicted that apps would respond to phone-level agents with page-structure changes, dynamic CAPTCHAs, limits on third-party access and joint defensive alliances.",
+      "classification": "prediction",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-nbd-doubao-dec2025"
+      ],
+      "notes": "A Knownsec security officer in the same article warned that 'security' can be stretched to justify blocking automation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-032",
+      "statement": "CNBC reported that some planned Doubao agent features were scaled back after rivals raised privacy and security concerns.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-cnbc-china-agentic-jan2026"
+      ],
+      "notes": "Corroborates the December 2025 episode from an international outlet.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-033",
+      "statement": "A September 2026 opinion piece argues that Chinese platforms block outside shopping agents because agent shopping removes the page views their advertising revenue depends on.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-trendingtopics-agent-war-sep2026"
+      ],
+      "notes": "Guest post by a consultant; useful as framing, not evidence.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-034",
+      "statement": "JD's User Service Agreement (effective 20 January 2026) prohibits logging in to or using JD through third-party software, plug-ins or systems not developed or authorised by JD, and crawler programs.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-jd-user-agreement"
+      ],
+      "notes": "Read literally this covers third-party AI agents operating a JD account; no agent-specific carve-out was found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-035",
+      "statement": "jd.com's robots.txt names no AI user agents; it disallows query-string URLs for all crawlers and allows them for named search engines (Google, Bing, Baidu, Sogou, 360, Yandex and others).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-robots-jd"
+      ],
+      "notes": "www.jd.com/robots.txt redirected to an HTML page on global.jd.com; the bare jd.com host served the file.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-036",
+      "statement": "JD said its AI shopping consultation services, including the Dongdong assistant, reached nearly 80 million active users during Singles' Day 2026, up more than 200% year on year.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-jd-blog-singles-day-2026"
+      ],
+      "notes": "Dongdong is described as helping find products, compare prices, navigate promotions and reach after-sales services.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-037",
+      "statement": "JD gave one example of its JoyAI app assistant placing a restock order for nappies during a video call, and said JoyAI app peak daily users were over five times typical levels during Singles' Day.",
+      "classification": "anecdote",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-jd-blog-singles-day-2026"
+      ],
+      "notes": "A single promotional anecdote; it does not establish general autonomous checkout.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-038",
+      "statement": "JD says its JoyAvatar digital avatars supported over 100,000 merchants, generated over RMB 1.8 billion GMV and handled over 3.6 million late-night orders, alongside a Jingmai AI merchant operations centre.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-jd-blog-singles-day-2026"
+      ],
+      "notes": "Merchant-side, first-party AI.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-039",
+      "statement": "For its 2026 618 promotion JD said AI would support merchant customer service and after-sales for more than one million merchants and power over 3,000 use cases.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-jd-blog-618-2026"
+      ],
+      "notes": "The 618 announcement did not describe consumer AI placing orders.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-040",
+      "statement": "JoyInside, JD's AI agent for smart hardware, has partnerships with nearly 200 brands and had recorded more than 70 million cumulative interactions by 11 November 2026, but JD describes no shopping or ordering function on JoyInside devices.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-jd-blog-joyinside-sep2026",
+        "src-global-asia-jd-blog-618-2026",
+        "src-global-asia-jd-blog-singles-day-2026"
+      ],
+      "notes": "Corrected by verifier: the 70 million figure comes from the Singles' Day 2026 post, not the September JoyInside post. The 618 post says JD expects JoyInside in more than 10 million devices in 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-041",
+      "statement": "JD operates a Retail Open Platform at open.jd.com, but its content is rendered by JavaScript and its API scope could not be read in this session.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-global-asia-jd-open-platform"
+      ],
+      "notes": "Only the page title was retrieved. No MCP or agent-facing interface was seen.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-042",
+      "statement": "AliExpress runs an Open Platform at openservice.aliexpress.com, but only its title was retrievable without JavaScript, so its API scope was not verified.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-global-asia-aliexpress-open-platform"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-043",
+      "statement": "No AliExpress consumer shopping agent was found in this session, and Alibaba's June 2026 quarter 6-K discusses AliExpress profitability without mentioning AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-alibaba-6k-aug2026"
+      ],
+      "notes": "'Not found' is not 'does not exist': the session's web-search budget ran out before AliExpress-specific searches could be repeated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-044",
+      "statement": "Requests for temu.com/robots.txt and Temu's Terms of Use page from a plain HTTP client returned an obfuscated JavaScript challenge rather than the documents, and partner.temu.com is a JavaScript-only app.",
+      "classification": "fact",
+      "status": "anecdotal",
+      "sources": [
+        "src-global-asia-robots-temu",
+        "src-global-asia-temu-terms",
+        "src-global-asia-temu-partner"
+      ],
+      "notes": "First-hand observation on 30 November 2026; the challenge was not bypassed. It shows anti-bot enforcement even on robots.txt, which makes Temu's AI-crawler rules unreadable to a compliant crawler.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-045",
+      "statement": "No Temu agentic-commerce feature, agent API or published agent policy was verified in this session.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-global-asia-robots-temu"
+      ],
+      "notes": "Absence of evidence under a limited search budget; treat as unknown.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-046",
+      "statement": "On 5 January 2026 Rakuten launched 'Rakuten AI' in the Rakuten Ichiba mobile app, a conversational concierge that recommends from about 500 million items using budget, purpose and usage scenario given by text, voice or image.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-rakuten-ichiba-ai-jan2026"
+      ],
+      "notes": "The release does not say the concierge can add to cart or complete a purchase.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-047",
+      "statement": "Rakuten Card's AI agent (February 2026) summarises statement data and estimates spending by category; it is informational, not transactional.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-rakuten-card-agent-feb2026"
+      ],
+      "notes": "Launched on the English-language Rakuten Card Lite app, free to members.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-048",
+      "statement": "Rakuten's 'super agent' acting across its services and per-merchant AI 'store manager' avatars on Ichiba were reportedly announced in 2026, but the primary page returned HTTP 404 and the claims were not verified.",
+      "classification": "company-claim",
+      "status": "unverified",
+      "sources": [
+        "src-global-asia-rakuten-superagent-sep2026"
+      ],
+      "notes": "Search snippets placed the announcement at Rakuten AI Optimism 2026 (August). Third-party claims that the avatars complete checkout were not confirmed.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-049",
+      "statement": "Rakuten's membership terms prohibit using or distributing external tools that cause effects the service does not normally intend, placing excessive load on Rakuten's servers, and unauthorised access.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-rakuten-member-terms"
+      ],
+      "notes": "General wording that could be read to cover third-party agents; it does not name robots, crawlers or AI.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-050",
+      "statement": "rakuten.co.jp's robots.txt contains no user-agent group for any AI crawler or agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-robots-rakuten"
+      ],
+      "notes": "Rakuten's public developer API portal (webservice.rakuten.co.jp) returned HTTP 503 when checked, so its current terms were not read. On re-fetch, a browser-like User-Agent received an Akamai error page while a plain client received the file.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-051",
+      "statement": "In September 2026 Google was testing a Buy button on select Flipkart listings in Gemini and AI Mode in India that opens a Flipkart-branded checkout inside the AI interface, for some users and a small set of electronics products.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-techcrunch-flipkart-gemini-sep2026"
+      ],
+      "notes": "Amazon listings shown alongside had no direct-purchase option. Google said only that it is always testing; Flipkart did not comment. Status: pilot-beta.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-052",
+      "statement": "TechCrunch reports the Flipkart checkout flow differs from the Google-hosted checkout demonstrated with the Universal Commerce Protocol and that the underlying technology is unclear.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-techcrunch-flipkart-gemini-sep2026"
+      ],
+      "notes": "A broader rollout 'later in October' came from one unnamed person; whether it happened was not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-053",
+      "statement": "Google holds a minority stake in Flipkart after investing about US$350 million in 2024 (TechCrunch), and Google itself names Flipkart as a merchant partnering with it on Universal Commerce Protocol agentic shopping in India (September 2026).",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-techcrunch-flipkart-gemini-sep2026",
+        "src-global-asia-google-gml-india-sep2026"
+      ],
+      "notes": "Verifier fetched Google's Think with Google post on 30 November 2026; it links Flipkart to UCP, whereas TechCrunch says the technology behind the Flipkart test is unclear. The partnership statement is a Google company claim.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-054",
+      "statement": "Flipkart-owned payments app super.money began rolling out consumer AI agents in September 2026, starting with shopping on Flipkart and automatic gold purchases at customer-set price levels.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-thepaypers-supermoney-sep2026"
+      ],
+      "notes": "The Paypers relays a Bloomberg interview with the CEO; agents free at first; no consent or spending-limit design published. Completion of the rollout was not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-055",
+      "statement": "Flipkart launched Flippi, a chat shopping assistant it described as powered by ChatGPT, in October 2023 for discovery and comparison; no ordering capability was stated.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-global-asia-flipkart-flippi-oct2023",
+        "src-global-asia-arxiv-flippi-2025"
+      ],
+      "notes": "Downgraded by verifier from verified-multiple: both sources come from Flipkart (the arXiv paper presents Flipkart's own system). The abstract gives no deployment metrics, and no fetched source shows Flippi is still live in 2026. No formal OpenAI-Flipkart commerce partnership was found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-056",
+      "statement": "Flipkart's Terms of Use forbid using any deep-link, page-scrape, robot, spider or other automatic device to access, copy or monitor the platform, and reserve the right to bar such activity.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-flipkart-terms"
+      ],
+      "notes": "No agent-specific exception was found in the portion read (first 100,000 characters).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-057",
+      "statement": "flipkart.com's robots.txt disallows Amazonbot and Amzn-SearchBot from the whole site but does not name GPTBot, ClaudeBot, PerplexityBot, Google-Extended or other AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-robots-flipkart"
+      ],
+      "notes": "The only AI-era bots blocked by name belong to Flipkart's main competitor.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-058",
+      "statement": "Flipkart documents Marketplace Seller APIs (listing, order and report management) with OAuth client-credentials and authorisation-code flows for third-party applications, open to registered sellers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-flipkart-seller-api"
+      ],
+      "notes": "Seller-side delegated access exists; no buyer-side API for agents was found. Flipkart also runs an affiliate API for listing products and deals (src-global-asia-flipkart-affiliate).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-059",
+      "statement": "Across the Chinese platforms examined, agentic shopping is delivered by each ecosystem's own agent (Qwen for Taobao/Tmall, Doubao for Douyin, JD's own assistants), while third-party agents operating accounts are restricted by terms and risk controls.",
+      "classification": "hypothesis",
+      "status": "verified-multiple",
+      "sources": [
+        "src-global-asia-alibaba-taobao-qwen-may2026",
+        "src-global-asia-ciw-qwen-doubao-may2026",
+        "src-global-asia-jd-user-agreement",
+        "src-global-asia-nbd-doubao-dec2025",
+        "src-global-asia-taobao-service-agreement"
+      ],
+      "notes": "Synthesis by this project. Evidence against the paper's title: on these platforms merchants become visible to agents by being on the platform, not by opening their own site to outside agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-060",
+      "statement": "Counterpoint Research's analyst told CNBC that agentic commerce enhances user stickiness and can help firms build a business moat.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-cnbc-china-agentic-jan2026"
+      ],
+      "notes": "Consistent with platforms keeping agents in-house rather than opening to outside agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-global-asia-061",
+      "statement": "TechFlow reports that when a 30-day notice period ended on 14 October 2026, Doubao's phone assistant moved to a default-open model: apps that have not declared refusal are progressively opened to agent operation by risk level, with fine-grained opt-outs.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-global-asia-techflow-doubao-153-apps"
+      ],
+      "notes": "TechFlow calls the scheme SAEP and likens it to a mobile robots.txt. Primary ByteDance documentation was not seen. It is an opt-out regime for app-level agents, and most large Chinese apps used it to refuse (clm-global-asia-030).",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

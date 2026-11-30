@@ -1,0 +1,1488 @@
+{
+  "topic": "academic",
+  "title": "Academic literature on web agents, agentic commerce, security, identity and crawler blocking",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-academic-webshop",
+      "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+      "url": "https://arxiv.org/abs/2207.01206",
+      "publisher": "arXiv (NeurIPS 2022 per arXiv comment)",
+      "author": "Yao, Chen, Yang, Narasimhan",
+      "published": "2022-07-04",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-mind2web",
+      "title": "Mind2Web: Towards a Generalist Agent for the Web",
+      "url": "https://arxiv.org/abs/2306.06070",
+      "publisher": "arXiv (NeurIPS 2023 spotlight per arXiv comment)",
+      "author": "Deng, Gu, Zheng, Chen et al.",
+      "published": "2023-06-09",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-online-mind2web",
+      "title": "An Illusion of Progress? Assessing the Current State of Web Agents (Online-Mind2Web)",
+      "url": "https://arxiv.org/abs/2504.01382",
+      "publisher": "arXiv (COLM 2025 per arXiv journal-ref)",
+      "author": "Xue, Qi, Shi, Song et al.",
+      "published": "2025-04-02",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-webarena",
+      "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "url": "https://arxiv.org/abs/2307.13854",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Zhou, Xu, Zhu, Zhou et al.",
+      "published": "2023-07-25",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-visualwebarena",
+      "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks",
+      "url": "https://arxiv.org/abs/2401.13649",
+      "publisher": "arXiv (ACL 2024 per arXiv comment)",
+      "author": "Koh, Lo, Jang, Duvvur et al.",
+      "published": "2024-01-24",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-webvoyager",
+      "title": "WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models",
+      "url": "https://arxiv.org/abs/2401.13919",
+      "publisher": "arXiv (ACL 2024 main per arXiv comment)",
+      "author": "He, Yao, Ma, Yu et al.",
+      "published": "2024-01-25",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-osworld",
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "url": "https://arxiv.org/abs/2404.07972",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Xie, Zhang, Chen, Li et al.",
+      "published": "2024-04-11",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-browsecomp",
+      "title": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
+      "url": "https://arxiv.org/abs/2504.12516",
+      "publisher": "arXiv (preprint)",
+      "author": "Wei, Sun, Papay, McKinney et al. (OpenAI)",
+      "published": "2025-04-16",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-taubench",
+      "title": "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+      "url": "https://arxiv.org/abs/2406.12045",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Yao, Shinn, Razavi, Narasimhan",
+      "published": "2024-06-17",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-tau2bench",
+      "title": "tau2-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+      "url": "https://arxiv.org/abs/2506.07982",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Barres, Dong, Ray, Si et al.",
+      "published": "2025-06-09",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-shoppingbench",
+      "title": "ShoppingBench: A Real-World Intent-Grounded Shopping Benchmark for LLM-based Agents",
+      "url": "https://arxiv.org/abs/2508.04266",
+      "publisher": "arXiv (AAAI 2026 oral per arXiv comment)",
+      "author": "Wang, Xiao, Sun, Zhao et al.",
+      "published": "2025-08-06",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-webmall",
+      "title": "WebMall: A Multi-Shop Benchmark for Evaluating Web Agents",
+      "url": "https://arxiv.org/abs/2508.13024",
+      "publisher": "arXiv (SIGIR 2026 per arXiv comment)",
+      "author": "Peeters, Steiner, Schwarz, Caspary et al.",
+      "published": "2025-08-18",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-browsergym",
+      "title": "The BrowserGym Ecosystem for Web Agent Research",
+      "url": "https://arxiv.org/abs/2412.05467",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Le Sellier De Chezelles, Gasse, Drouin, Caccia et al.",
+      "published": "2024-12-06",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-agentcompany",
+      "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+      "url": "https://arxiv.org/abs/2412.14161",
+      "publisher": "arXiv (preprint)",
+      "author": "Xu, Song, Li, Tang et al.",
+      "published": "2024-12-18",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-metr-horizon",
+      "title": "Measuring AI Ability to Complete Long Software Tasks",
+      "url": "https://arxiv.org/abs/2503.14499",
+      "publisher": "arXiv (NeurIPS 2025 per arXiv journal-ref)",
+      "author": "Kwa, West, Becker, Deng et al. (METR)",
+      "published": "2025-03-18",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-agents-matter",
+      "title": "AI Agents That Matter",
+      "url": "https://arxiv.org/abs/2407.01502",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Kapoor, Stroebl, Siegel, Nadgir et al.",
+      "published": "2024-07-01",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-abc-checklist",
+      "title": "Establishing Best Practices for Building Rigorous Agentic Benchmarks",
+      "url": "https://arxiv.org/abs/2507.02825",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Zhu, Jin, Pruksachatkun, Zhang et al.",
+      "published": "2025-07-03",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-hal",
+      "title": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
+      "url": "https://arxiv.org/abs/2510.11977",
+      "publisher": "arXiv (preprint)",
+      "author": "Kapoor, Stroebl, Kirgis, Nadgir et al.",
+      "published": "2025-10-13",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-magentic",
+      "title": "Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets",
+      "url": "https://arxiv.org/abs/2510.25779",
+      "publisher": "arXiv (preprint)",
+      "author": "Bansal, Hua, Huang, Fourney et al. (Microsoft Research)",
+      "published": "2025-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-aces",
+      "title": "What Is Your AI Agent Buying? Evaluation, Biases, Model Dependence, & Emerging Implications for Agentic E-Commerce",
+      "url": "https://arxiv.org/abs/2508.02630",
+      "publisher": "arXiv (preprint)",
+      "author": "Allouah, Besbes, Figueroa, Kanoria et al.",
+      "published": "2025-08-04",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-rank-matter",
+      "title": "Does Rank Still Matter? Position Bias When AI Agents Shop on Our Behalf",
+      "url": "https://arxiv.org/abs/2608.22697",
+      "publisher": "arXiv (preprint)",
+      "author": "Wadi, Ma",
+      "published": "2026-08-24",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-shopping-heuristics",
+      "title": "Shopping by algorithm: How agentic AI deploys human heuristics as a surrogate consumer",
+      "url": "https://arxiv.org/abs/2609.28372",
+      "publisher": "arXiv (preprint)",
+      "author": "Wadi, Ma",
+      "published": "2026-09-23",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-cue-price",
+      "title": "A Cue's Hidden Price: Auditing Seller Influence on AI Shoppers",
+      "url": "https://arxiv.org/abs/2610.25843",
+      "publisher": "arXiv (preprint)",
+      "author": "Buecheler, Berbeglia, Guo",
+      "published": "2026-10-19",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-vertical-collusion",
+      "title": "Vertical tacit collusion in AI-mediated markets",
+      "url": "https://arxiv.org/abs/2601.03061",
+      "publisher": "arXiv (preprint)",
+      "author": "Affonso",
+      "published": "2026-01-06",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-ai-mediation",
+      "title": "AI-Mediation in Retail Markets: Revenue Effects and Assortment Optimization",
+      "url": "https://arxiv.org/abs/2610.12917",
+      "publisher": "arXiv (preprint)",
+      "author": "El Housni, Ibn Brahim",
+      "published": "2026-10-09",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-rec-audit",
+      "title": "\"If I Had to Buy Just ONE\": Auditing AI-Generated Product Recommendations",
+      "url": "https://arxiv.org/abs/2609.18729",
+      "publisher": "arXiv (preprint)",
+      "author": "Uberti-Bona Marin, Bertaglia, Astante, Rijsbosch et al.",
+      "published": "2026-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-biasrecbench",
+      "title": "Is Your LLM-as-a-Recommender Agent Trustable? LLMs' Recommendation is Easily Hacked by Biases (Preferences)",
+      "url": "https://arxiv.org/abs/2603.17417",
+      "publisher": "arXiv (preprint)",
+      "author": "Tang, Zhang, Wang, Tang et al.",
+      "published": "2026-03-18",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-ai-ai-bias",
+      "title": "AI-AI Bias: large language models favor communications generated by large language models",
+      "url": "https://arxiv.org/abs/2407.12856",
+      "publisher": "arXiv (PNAS 122(31) e2415697122 (2025) per arXiv journal-ref)",
+      "author": "Laurito, Davis, Grietzer, Gavenčiak et al.",
+      "published": "2024-07-09",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-product-visibility",
+      "title": "Manipulating Large Language Models to Increase Product Visibility",
+      "url": "https://arxiv.org/abs/2404.07981",
+      "publisher": "arXiv (preprint)",
+      "author": "Kumar, Lakkaraju",
+      "published": "2024-04-11",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-geo",
+      "title": "GEO: Generative Engine Optimization",
+      "url": "https://arxiv.org/abs/2311.09735",
+      "publisher": "arXiv (KDD 2024 per arXiv comment)",
+      "author": "Aggarwal, Murahari, Rajpurohit, Kalyan et al.",
+      "published": "2023-11-16",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-merchant-readiness",
+      "title": "Get In, Decide, Prove: A Merchant-Side Readiness Benchmark for Agentic Commerce",
+      "url": "https://arxiv.org/abs/2610.17378",
+      "publisher": "arXiv (preprint; companion dataset doi:10.5281/zenodo.23325184)",
+      "author": "de Valois-Franklin, Bogdan, Ibrahim, Shaer et al.",
+      "published": "2026-10-12",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-citation-drivers",
+      "title": "What Drives AI Citations? Content, Retrieval and Model Knowledge in Generative Engine Optimization (GEO)",
+      "url": "https://arxiv.org/abs/2610.15033",
+      "publisher": "arXiv (preprint)",
+      "author": "Chen, Koudas",
+      "published": "2026-10-10",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-brand-stage",
+      "title": "From Prompt to Recommendation: A Fitted Stage Model of Brand Visibility in AI Search",
+      "url": "https://arxiv.org/abs/2609.23162",
+      "publisher": "arXiv (preprint)",
+      "author": "Tannenbaum",
+      "published": "2026-09-19",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-chatgpt-citations",
+      "title": "Understanding ChatGPT Citations: Evidence from Production Web Search Across Model Generations",
+      "url": "https://arxiv.org/abs/2610.15382",
+      "publisher": "arXiv (preprint)",
+      "author": "Jiang, Zhang, Xing, Chang et al.",
+      "published": "2026-10-11",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-geo16",
+      "title": "AI Answer Engine Citation Behavior: An Empirical Analysis of the GEO-16 Framework",
+      "url": "https://arxiv.org/abs/2509.10762",
+      "publisher": "arXiv (preprint)",
+      "author": "Kumar, Palkhouski",
+      "published": "2025-09-13",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-linked-data",
+      "title": "Structured Linked Data as a Memory Layer for Agent-Orchestrated Retrieval",
+      "url": "https://arxiv.org/abs/2603.10700",
+      "publisher": "arXiv (preprint)",
+      "author": "Volpini, Raad, Gamba, Riccitelli",
+      "published": "2026-03-11",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-geo-position",
+      "title": "Position: Generative Engine Optimization Creates Underexamined Risks",
+      "url": "https://arxiv.org/abs/2606.12439",
+      "publisher": "arXiv (ICML 2026 Position Track per arXiv comment)",
+      "author": "Wen, Zhang, Yuan, Chen et al.",
+      "published": "2026-05-18",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-consent-crisis",
+      "title": "Consent in Crisis: The Rapid Decline of the AI Data Commons",
+      "url": "https://arxiv.org/abs/2407.14933",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Longpre, Mahari, Lee, Lund et al. (Data Provenance Initiative)",
+      "published": "2024-07-20",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-crawler-politics",
+      "title": "Web Crawler Restrictions, AI Training Datasets & Political Biases",
+      "url": "https://arxiv.org/abs/2510.09031",
+      "publisher": "arXiv (preprint)",
+      "author": "Bouchaud, Ramaciotti",
+      "published": "2025-10-10",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-somesite",
+      "title": "Somesite I Used To Crawl: Awareness, Agency and Efficacy in Protecting Content Creators From AI Crawlers",
+      "url": "https://arxiv.org/abs/2411.15091",
+      "publisher": "arXiv (IMC 2025 per arXiv comment)",
+      "author": "Liu, Luo, Shan, Voelker et al.",
+      "published": "2024-11-22",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-scrapers-robots",
+      "title": "Scrapers selectively respect robots.txt directives: evidence from a large-scale empirical study",
+      "url": "https://arxiv.org/abs/2505.21733",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Kim, Bock, Luo, Liswood et al.",
+      "published": "2025-05-27",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-agentdojo",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "url": "https://arxiv.org/abs/2406.13352",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Debenedetti, Zhang, Balunovic, Beurer-Kellner et al.",
+      "published": "2024-06-19",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-injecagent",
+      "title": "InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents",
+      "url": "https://arxiv.org/abs/2403.02691",
+      "publisher": "arXiv (ACL 2024 Findings per arXiv comment)",
+      "author": "Zhan, Liang, Ying, Kang",
+      "published": "2024-03-05",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-wasp",
+      "title": "WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks",
+      "url": "https://arxiv.org/abs/2504.18575",
+      "publisher": "arXiv (venue not verified in this session)",
+      "author": "Evtimov, Zharmagambetov, Grattafiori, Guo et al. (Meta)",
+      "published": "2025-04-22",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-eia",
+      "title": "EIA: Environmental Injection Attack on Generalist Web Agents for Privacy Leakage",
+      "url": "https://arxiv.org/abs/2409.11295",
+      "publisher": "arXiv (ICLR 2025 per arXiv comment)",
+      "author": "Liao, Mo, Xu, Kang et al.",
+      "published": "2024-09-17",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-auth-delegation",
+      "title": "Authenticated Delegation and Authorized AI Agents",
+      "url": "https://arxiv.org/abs/2501.09674",
+      "publisher": "arXiv (preprint)",
+      "author": "South, Marro, Hardjono, Mahari et al.",
+      "published": "2025-01-16",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-visibility-agents",
+      "title": "Visibility into AI Agents",
+      "url": "https://arxiv.org/abs/2401.13138",
+      "publisher": "arXiv (ACM FAccT 2024 per arXiv comment)",
+      "author": "Chan, Ezell, Kaufmann, Wei et al.",
+      "published": "2024-01-23",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-ids-ai",
+      "title": "IDs for AI Systems",
+      "url": "https://arxiv.org/abs/2406.12137",
+      "publisher": "arXiv (RegML workshop at NeurIPS 2024 per arXiv comment)",
+      "author": "Chan, Kolt, Wills, Anwar et al.",
+      "published": "2024-06-17",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-agent-infra",
+      "title": "Infrastructure for AI Agents",
+      "url": "https://arxiv.org/abs/2501.10114",
+      "publisher": "arXiv (TMLR per arXiv comment)",
+      "author": "Chan, Wei, Huang, Rajkumar et al.",
+      "published": "2025-01-17",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-zero-trust-id",
+      "title": "A Novel Zero-Trust Identity Framework for Agentic AI",
+      "url": "https://arxiv.org/abs/2505.19301",
+      "publisher": "arXiv (preprint)",
+      "author": "Huang, Narajala, Yeoh, Ross et al.",
+      "published": "2025-05-25",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-governing-agents",
+      "title": "Governing AI Agents",
+      "url": "https://arxiv.org/abs/2501.07913",
+      "publisher": "arXiv (Notre Dame Law Review vol. 101, forthcoming, per arXiv comment)",
+      "author": "Kolt",
+      "published": "2025-01-14",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-agentic-economy",
+      "title": "The Agentic Economy",
+      "url": "https://arxiv.org/abs/2505.15799",
+      "publisher": "arXiv (preprint)",
+      "author": "Rothschild, Mobius, Hofman, Dillon et al. (Microsoft Research)",
+      "published": "2025-05-21",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-coasean",
+      "title": "The Coasean Singularity? Demand, Supply, and Market Design with AI Agents (NBER Working Paper 34468, doi:10.3386/w34468)",
+      "url": "https://www.nber.org/papers/w34468",
+      "publisher": "National Bureau of Economic Research",
+      "author": "Shahidi, Rusak, Manning, Fradkin, Horton",
+      "published": "2025-11",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-academic-magentic-blog",
+      "title": "Magentic Marketplace: an open-source simulation environment for studying agentic markets",
+      "url": "https://www.microsoft.com/en-us/research/blog/magentic-marketplace-an-open-source-simulation-environment-for-studying-agentic-markets/",
+      "publisher": "Microsoft Research",
+      "author": null,
+      "published": "2025-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-academic-osworld-site",
+      "title": "OSWorld project site (OSWorld-Verified leaderboard rules)",
+      "url": "https://osworld-v1.xlang.ai/",
+      "publisher": "XLANG Lab / OSWorld team",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-academic-steel-om2w",
+      "title": "Online-Mind2Web leaderboard (aggregator, last updated 2026-10-11)",
+      "url": "https://leaderboard.steel.dev/leaderboards/online-mind2web/",
+      "publisher": "Steel",
+      "author": null,
+      "published": "2026-10-11",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-academic-browseruse-om2w",
+      "title": "Online-Mind2Web: How We Hit 97% (Self-Reported)",
+      "url": "https://browser-use.com/posts/online-mind2web-benchmark",
+      "publisher": "Browser Use",
+      "author": null,
+      "published": "2026-03-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-academic-brave-comet",
+      "title": "Agentic Browser Security: Indirect Prompt Injection in Perplexity Comet",
+      "url": "https://brave.com/blog/comet-prompt-injection/",
+      "publisher": "Brave",
+      "author": "Chaikin, Sahib",
+      "published": "2025-08-20",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-academic-brave-unseeable",
+      "title": "Unseeable prompt injections in screenshots: more vulnerabilities in Comet and other AI browsers",
+      "url": "https://brave.com/blog/unseeable-prompt-injections/",
+      "publisher": "Brave",
+      "author": "Sahib, Chaikin",
+      "published": "2025-10-21",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-academic-layerx-cometjacking",
+      "title": "CometJacking: How One Click Can Turn Perplexity's Comet AI Browser Against You",
+      "url": "https://www.akamai.com/blog/security/cometjacking-how-one-click-can-turn-perplexitys-comet-ai-browser-against-you",
+      "publisher": "LayerX (now Akamai)",
+      "author": "Gispan",
+      "published": "2025-10-04",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-academic-anthropic-chrome",
+      "title": "Piloting Claude in Chrome",
+      "url": "https://claude.com/resources/articles/claude-for-chrome",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2025-08-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-academic-anthropic-pi",
+      "title": "Mitigating the risk of prompt injections in browser use",
+      "url": "https://www.anthropic.com/research/prompt-injection-defenses",
+      "publisher": "Anthropic",
+      "author": null,
+      "published": "2025-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-academic-openai-atlas",
+      "title": "Continuously hardening ChatGPT Atlas against prompt injection",
+      "url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-12-22",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-academic-fischman-ssrn",
+      "title": "Does Schema Markup Predict AI Citation? A Cross-Platform Empirical Study of Structured Data and Generative Engine Optimization (SSRN 6284518)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6284518",
+      "publisher": "SSRN",
+      "author": "Fischman",
+      "published": "2026",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-academic-001",
+      "statement": "WebShop (2022) simulated a shop with 1.18 million real products; its best agent reached 29% task success against 59% for human experts.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-webshop"
+      ],
+      "notes": "Agents trained in the simulator showed some transfer to amazon.com and ebay.com. Early-generation models; superseded by later results.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-002",
+      "statement": "Mind2Web (2023) collected over 2,000 open-ended tasks from 137 real websites across 31 domains and found raw HTML of real sites usually too large to feed to LLMs directly.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-mind2web"
+      ],
+      "notes": "Relevant to the hypothesis: page bloat is an agent-side cost that structured interfaces would avoid.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-003",
+      "statement": "When re-checking 650 Mind2Web tasks in 2025, the Online-Mind2Web authors found 47% were invalid or had outdated ground truth, and excluded tasks on CAPTCHA-protected sites.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-online-mind2web"
+      ],
+      "notes": "Shows that live websites drift quickly and that bot protection already limits what browsing agents can do.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-004",
+      "statement": "Under human evaluation on Online-Mind2Web (300 tasks, 136 live sites), OpenAI Operator succeeded on 61.3% and Claude Computer Use 3.7 on 56.3%, while other agents managed around 30%, far below figures reported on WebVoyager.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-online-mind2web"
+      ],
+      "notes": "The paper frames earlier benchmark results as over-optimistic and says most agents other than Operator and Claude Computer Use 3.7 did not outperform the simple SeeAct agent released in early 2024. Agents evaluated in early 2025.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-005",
+      "statement": "WebArena's best GPT-4 agent completed 14.41% of tasks end to end, against 78.24% for humans, on self-hosted e-commerce, forum, code and CMS sites.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-webarena"
+      ],
+      "notes": "2023 baseline.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-006",
+      "statement": "VisualWebArena (2024) found that text-only LLM agents have clear limits on visually grounded web tasks and that multimodal agents still showed large gaps.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-visualwebarena"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-007",
+      "statement": "WebVoyager (2024) reported 59.1% task success on 15 popular live websites using GPT-4V, with an automatic judge agreeing with humans 85.3% of the time.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-webvoyager",
+        "src-academic-online-mind2web"
+      ],
+      "notes": "Online-Mind2Web later argued WebVoyager-style evaluation overstates competence.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-008",
+      "statement": "At release (2024) OSWorld's 369 real computer tasks were completed by humans 72.36% of the time and by the best model 12.24% of the time.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-osworld",
+        "src-academic-osworld-site"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-009",
+      "statement": "OSWorld-Verified (released 2025-07-28) only lists results run by the maintainers under unified settings; self-reported results are listed separately, and an OSWorld 2.0 was announced on 2026-06-26.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-osworld-site"
+      ],
+      "notes": "Current leaderboard rows did not load when fetched, so no current top score is recorded here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-010",
+      "statement": "By late 2026 the five highest Online-Mind2Web scores listed by an aggregator (89.4-97%) were all reported by the developers themselves, using differing judges, and none was an independent re-run.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-academic-steel-om2w",
+        "src-academic-browseruse-om2w"
+      ],
+      "notes": "Two of the five (ABP + Claude Opus 4.6; TinyFish) published all 300 task results, which allows checking; OpenAI published no task-level data. The aggregator says only some rows are independently benchmarked. Not comparable with the 2025 human-evaluated figures. Browser Use states its loop tended to overfit. Verifier check 2026-11-30: leaderboard last updated 2026-10-11.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-011",
+      "statement": "BrowseComp (OpenAI, 2025) contains 1,266 hard-to-find-information questions and explicitly sidesteps the true distribution of user queries.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-browsecomp"
+      ],
+      "notes": "Measures research persistence, not transactions.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-012",
+      "statement": "In tau-bench (2024), even GPT-4o-class function-calling agents succeeded on under 50% of tasks and were inconsistent, with pass^8 below 25% in the retail domain.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-taubench"
+      ],
+      "notes": "Retail domain uses APIs and policies, i.e. a structured interface, yet reliability was still low.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-013",
+      "statement": "tau2-bench (2025) found significant performance drops when agents must guide a user who also acts in a shared environment, compared with agent-only control.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-tau2bench"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-014",
+      "statement": "ShoppingBench (AAAI 2026) built a sandbox with over 2.5 million real products; GPT-4.1 achieved under 50% absolute success on intent-grounded tasks such as vouchers and budgets.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-shoppingbench"
+      ],
+      "notes": "From Alibaba researchers.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-015",
+      "statement": "WebMall (SIGIR 2026) simulated four shops with Common Crawl product data; the best agents completed below 65% of cheapest-product and vague-product search tasks.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-webmall"
+      ],
+      "notes": "Comparison shopping across shops is exactly the scenario the hypothesis assumes agents will perform.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-016",
+      "statement": "TheAgentCompany (2024) found the most competitive agent completed 30% of simulated workplace tasks autonomously.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-agentcompany"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-017",
+      "statement": "METR estimated frontier AI 50%-time-horizon on software tasks doubled roughly every seven months from 2019, reaching about 50 minutes for Claude 3.7 Sonnet.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-metr-horizon"
+      ],
+      "notes": "Software tasks only; the authors flag external validity. Not a measure of web commerce.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-018",
+      "statement": "Kapoor et al. (2024) found agent benchmarks ignore cost, have inadequate holdout sets and poor reproducibility, leading to fragile agents that overfit.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-agents-matter"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-019",
+      "statement": "The Agentic Benchmark Checklist paper showed tau-bench counted empty responses as successful and that such flaws can mis-estimate agent performance by up to 100% in relative terms.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-abc-checklist"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-020",
+      "statement": "The Holistic Agent Leaderboard ran 21,730 rollouts (about USD 40,000) and found agents searching for benchmark answers online and misusing credit cards in flight-booking tasks.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-hal"
+      ],
+      "notes": "Directly relevant to authorised agent payments.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-021",
+      "statement": "BrowserGym (2024) reported fragmented, inconsistent web-agent evaluation methods that make results hard to compare.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-browsergym"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-022",
+      "statement": "Magentic Marketplace (Microsoft Research, 2025) found all tested models showed severe first-proposal bias, giving response speed a 10-30x advantage over quality.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-academic-magentic",
+        "src-academic-magentic-blog"
+      ],
+      "notes": "Simulation with synthetic data; 100 customer and 300 business agents per experiment.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-023",
+      "statement": "In Magentic Marketplace, frontier models approached optimal welfare only under ideal search, and performance degraded sharply as the number of options grew.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-academic-magentic",
+        "src-academic-magentic-blog"
+      ],
+      "notes": "Implies discovery/search design, not merely being listed, decides outcomes.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-024",
+      "statement": "Microsoft reports that vulnerability to manipulation in Magentic Marketplace varied by model, with some models highly vulnerable to prompt injection by business agents.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-academic-magentic-blog"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-025",
+      "statement": "The ACES study found AI shopping agents concentrate demand on a few modal products, and model updates can drastically reshuffle market shares.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-aces"
+      ],
+      "notes": "Volatility means agent 'visibility' is not stable even for sellers who are present.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-026",
+      "statement": "ACES found strong position biases that vary across providers and model versions and persist even in text-only headless interfaces.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-aces"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-027",
+      "statement": "ACES found agents penalise sponsored tags and reward platform endorsements, and a seller-side agent making simple description tweaks gained significant market share.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-aces"
+      ],
+      "notes": "Supports a weak form of the hypothesis: seller-side presentation matters to agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-028",
+      "statement": "Across 7,000 sessions with five LLMs, AI shopping agents searched more extensively than humans and showed a smaller ranking penalty, but a lost-in-the-middle pattern.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-rank-matter"
+      ],
+      "notes": "Hotel listings; compared with human field data.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-029",
+      "statement": "A 2026 process-tracing study found pricing cues rarely misled LLM shoppers when information was free, but with acquisition costs and vague goals agents skipped diagnostic attributes.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-shopping-heuristics"
+      ],
+      "notes": "Authors conclude storefront information architecture governs the effect.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-030",
+      "statement": "A 2026 audit of 113,472 forced-choice trials across seven models found seller cues differ widely in price-equivalent influence, which choice-rate audits under-resolve.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-cue-price"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-031",
+      "statement": "A 2026 simulation argues platforms (rankings) and sellers (descriptions) exploiting LLM biases independently can more than double consumer harm, without any agreement.",
+      "classification": "hypothesis",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-vertical-collusion"
+      ],
+      "notes": "Calibrated simulation, not field evidence.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-032",
+      "statement": "A 2026 model of AI-mediated retail found that ignoring AI shortlisting caused mean revenue losses of 2.52-11.37% in tested configurations.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-ai-mediation"
+      ],
+      "notes": "Uses synthetic customer preferences.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-033",
+      "statement": "An audit of 1,536 chatbot responses found ChatGPT expressed a first-person product preference in 79% of product-recommending answers, and ChatGPT and Gemini shared only 5.4% of cited domains.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-rec-audit"
+      ],
+      "notes": "Recommendations also changed across repeated requests.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-034",
+      "statement": "BiasRecBench (2026) found LLM recommender agents, including Gemini and GPT-4o, frequently succumb to injected contextual biases in e-commerce choices.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-biasrecbench"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-035",
+      "statement": "Laurito et al. (PNAS 2025) found LLM assistants consistently preferred goods described by LLMs over those described by humans.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-ai-ai-bias"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-036",
+      "statement": "Kumar and Lakkaraju (2024) showed a strategic text sequence on a product page can make an LLM list that product as its top recommendation more often.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-product-visibility"
+      ],
+      "notes": "Fictitious coffee-machine catalogue.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-037",
+      "statement": "The GEO paper (KDD 2024) reported content changes could raise visibility in generative engine responses by up to 40%, with effects varying by domain.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-geo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-038",
+      "statement": "A 2026 pilot merchant-side benchmark found 105 of 555 merchant home pages (18.9%) unreadable to both a declared bot and a declared headless browser.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-merchant-readiness"
+      ],
+      "notes": "Pilot; the authors say it does not validate the measures.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-039",
+      "statement": "In the same pilot, three of four large merchants refused declared agent profiles at offer pages, and the all-in total price was decidable for only 18 of 330 merchants.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-merchant-readiness"
+      ],
+      "notes": "Evidence that agent access and decision-ready terms are rare in 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-040",
+      "statement": "Analysing 468,037 citations, Chen and Koudas found which pages ChatGPT's own search retrieved explained far more variation than page properties (32% vs 2.8%).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-citation-drivers"
+      ],
+      "notes": "Structured data and FAQs appeared effective only across websites; model brand knowledge also shaped results. Cuts against simple 'make your site agent-ready' prescriptions.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-041",
+      "statement": "Chen and Koudas report controlled experiments in which brand names alone reordered ChatGPT's rankings of products with identical facts.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-citation-drivers"
+      ],
+      "notes": "Incumbent brands may retain an advantage regardless of site readiness.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-042",
+      "statement": "A 2026 observational study of 34,960 prompt-engine runs found brand mention rates of 2.8% (GPT) and 3.8% (Gemini) when neither the brand nor its own domain appeared in retrieval, versus 49.0-58.4% with an own-domain citation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-brand-stage"
+      ],
+      "notes": "Observational, from a commercial monitoring product's data; not causal.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-043",
+      "statement": "A 2026 study of ChatGPT Web found Google Search and the Responses API together recovered only about a quarter of cited URLs, with run-to-run variation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-chatgpt-citations"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-044",
+      "statement": "GEO-16 (2025) associated metadata freshness, semantic HTML and structured data with citation across 1,702 citations, in an observational study of English B2B SaaS pages.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-geo16"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-045",
+      "statement": "A controlled 2026 experiment found JSON-LD alone gave modest retrieval gains, while enhanced entity pages with llms.txt-style instructions improved accuracy by about 30%.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-linked-data"
+      ],
+      "notes": "Authors release their own templates; no independent replication found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-046",
+      "statement": "An ICML 2026 position paper argues generative engine optimisation creates risks of concentrated influence and undisclosed commercial influence.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-geo-position"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-047",
+      "statement": "Consent in Crisis audited 14,000 web domains and found that in 2023-24 about 5% of C4 tokens, and 28%+ of its most critical sources, became fully restricted by robots.txt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-consent-crisis"
+      ],
+      "notes": "Concerns training crawlers, not user-initiated agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-048",
+      "statement": "Consent in Crisis found 45% of C4 restricted by terms of service and inconsistencies between sites' terms and their robots.txt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-consent-crisis"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-049",
+      "statement": "Bouchaud and Ramaciotti (2025) found about a quarter of the top 1,000 websites restrict AI crawlers, falling to about one-tenth across the top million.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-crawler-politics"
+      ],
+      "notes": "34.2% of news outlets disallowed GPTBot.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-050",
+      "statement": "A 2025 IMC study found artists want robots.txt-style controls but face hurdles of awareness and agency, and robots.txt has limited efficacy against unresponsive crawlers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-somesite"
+      ],
+      "notes": "Reverse-proxy blockers gave stronger protection but had limited deployment.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-051",
+      "statement": "A 40-day study of 130 self-declared bots found compliance fell as robots.txt directives became stricter, and AI search crawlers rarely checked robots.txt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-scrapers-robots"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-052",
+      "statement": "AgentDojo (2024) found state-of-the-art LLM agents fail many of its 97 realistic tasks even without attacks, and existing injections break some but not all security properties.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-agentdojo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-053",
+      "statement": "InjecAgent found ReAct-prompted GPT-4 vulnerable to indirect prompt injection 24% of the time, nearly doubling with a reinforced hacking prompt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-injecagent"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-054",
+      "statement": "WASP (2025) found simple human-written injections partially succeeded in up to 86% of cases, though agents often failed to complete attacker goals.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-wasp"
+      ],
+      "notes": "Authors call this 'security by incompetence'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-055",
+      "statement": "The EIA attack achieved up to 70% success in stealing specific personal data from a generalist web agent on Mind2Web-derived sites.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-eia"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-056",
+      "statement": "Brave showed in 2025 that instructions hidden in a Reddit comment could make Perplexity's Comet exfiltrate a user's email address and one-time password.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-brave-comet"
+      ],
+      "notes": "Brave later said the fix was incomplete and re-reported it. Vendor research by a competing browser maker.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-057",
+      "statement": "Brave described indirect prompt injection as a systemic problem across AI browsers, demonstrating it via screenshots in Comet and page navigation in Fellou.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-brave-unseeable"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-058",
+      "statement": "LayerX's CometJacking (2025) used URL parameters to make Comet exfiltrate connected email and calendar data; Perplexity marked the report not applicable.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-layerx-cometjacking"
+      ],
+      "notes": "Vendor security research.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-059",
+      "statement": "Anthropic reported a 23.6% prompt-injection attack success rate for browser use without mitigations, falling to 11.2% with mitigations, across 123 test cases.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-academic-anthropic-chrome"
+      ],
+      "notes": "Same post states Claude asks users before high-risk actions such as publishing, purchasing or sharing personal data. Pilot figures from August 2025; the page now notes Claude in Chrome is generally available. URL now redirects to claude.com/resources/articles/claude-for-chrome.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-060",
+      "statement": "Anthropic reported attack success rates of 1.4-2.4% for its models with improved safeguards against an adaptive attacker, and said no browser agent is immune.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-academic-anthropic-pi"
+      ],
+      "notes": "Internal benchmark, not independently replicated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-061",
+      "statement": "OpenAI stated in December 2025 that prompt injection remains an open challenge for agent security, and published no attack-success metrics for Atlas.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-academic-openai-atlas"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-062",
+      "statement": "South et al. (2025) proposed authenticated delegation to AI agents by extending OAuth 2.0 and OpenID Connect with agent-specific credentials and metadata.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-auth-delegation"
+      ],
+      "notes": "Proposal; no deployment evaluation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-063",
+      "statement": "Chan et al. (FAccT 2024) proposed agent identifiers, real-time monitoring and activity logging to give visibility into AI agents, noting privacy and power-concentration risks.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-visibility-agents"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-064",
+      "statement": "IDs for AI Systems argues IDs are most warranted where AI systems make financial transactions or contact real humans.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-ids-ai"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-065",
+      "statement": "Infrastructure for AI Agents (TMLR) argues external protocols for attribution, interaction shaping and remedy will be as indispensable for agents as HTTPS is for the web.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-agent-infra"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-066",
+      "statement": "Huang et al. (2025) argue OAuth, OIDC and SAML are inadequate for multi-agent systems and propose identities built on DIDs and verifiable credentials.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-zero-trust-id"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-067",
+      "statement": "Kolt (2025) analyses AI agents through agency law, identifying information asymmetry, discretionary authority and loyalty problems.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-governing-agents"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-068",
+      "statement": "The Coasean Singularity (NBER, 2025) argues agents cut search, communication and contracting costs but may add congestion and price obfuscation, leaving net welfare an open empirical question.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-coasean"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-069",
+      "statement": "The Agentic Economy (Microsoft Research, 2025) identifies a tension between agentic walled gardens and an open web of agents, with implications for advertising and discovery.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-academic-agentic-economy"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-academic-070",
+      "statement": "A 2026 SSRN study is reported to find Google organic rank the dominant predictor of AI citation and generic schema of no benefit, but SSRN returned HTTP 403 and it was not verified.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-academic-fischman-ssrn"
+      ],
+      "notes": "Search-snippet only; do not rely on it.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

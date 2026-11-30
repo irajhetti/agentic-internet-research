@@ -1,0 +1,116 @@
+{
+  "company": "Etsy, Inc.",
+  "slug": "etsy",
+  "domain": "etsy.com",
+  "region": "US",
+  "sector": "handmade-vintage-marketplace",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "restricted-partnership",
+      "summary": "Etsy listings reached ChatGPT through OpenAI partnerships from September 2025, and in March 2026 Etsy called ChatGPT a valuable discovery channel. Etsy co-developed UCP, though UCP production use was not verified. robots.txt names no AI agents.",
+      "sources": [
+        "src-global-west-openai-instant-checkout",
+        "src-global-west-cnbc-openai-retreat",
+        "src-global-west-google-ucp-blog",
+        "src-global-west-etsy-robots",
+        "src-gap-weak-west-companies-etsy-q3-2026",
+        "src-gap-weak-west-companies-ucp-site"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "Terms updated 23 Nov 2026 (effective 16 Dec 2026) forbid automated bots that crawl or scrape without express permission; Etsy may permit, condition or prohibit any Automated Agent, including for transactions, and may block them.",
+      "sources": [
+        "src-gap-weak-west-companies-etsy-terms"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "Open API v3 with automatically approved seller apps scoped to the seller's own shop.",
+      "sources": [
+        "src-global-west-etsy-api-docs"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Commercial access for apps used by other sellers is reviewed manually.",
+      "sources": [
+        "src-global-west-etsy-api-docs"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "public-production",
+      "summary": "Open API v3 findAllListingsActive (general release) returns active listings with price and quantity using an API key. API Terms restrict use for machine learning or analytics without written permission.",
+      "sources": [
+        "src-gap-weak-west-companies-etsy-openapi",
+        "src-gap-weak-west-companies-etsy-api-terms"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "announced",
+      "summary": "The new terms say Etsy may require permitted agents to disclose automation, name whom they act for and provide verifiable identification, including user-agent data. No technical scheme is published.",
+      "sources": [
+        "src-gap-weak-west-companies-etsy-terms"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "public-production",
+      "summary": "Seller apps use OAuth 2.0 scopes on the Open API to act on a seller's shop. No buyer-side delegation for agents was found.",
+      "sources": [
+        "src-gap-weak-west-companies-etsy-openapi"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "Instant Checkout in ChatGPT (from Sept 2025) was wound down in March 2026. Etsy's Q3 2026 letter says shoppers who discover items in AI tools complete purchases on Etsy, and it mentions no ChatGPT app. No live in-agent checkout was found.",
+      "sources": [
+        "src-gap-weak-west-companies-openai-buy-it",
+        "src-gap-weak-west-companies-openai-discovery",
+        "src-gap-weak-west-companies-cnbc-retreat",
+        "src-gap-weak-west-companies-etsy-q3-2026"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "The ACP/Stripe payment route used by Instant Checkout ended with it; no current agent payment route was found.",
+      "sources": [
+        "src-gap-weak-west-companies-openai-discovery",
+        "src-gap-weak-west-companies-etsy-q3-2026"
+      ]
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "Open API supports inventory and shop management for seller apps.",
+      "sources": [
+        "src-global-west-etsy-api-docs"
+      ]
+    },
+    "order_tracking": {
+      "status": "public-production",
+      "summary": "Open API supports sales orders (receipts) for seller apps.",
+      "sources": [
+        "src-global-west-etsy-api-docs",
+        "src-gap-weak-west-companies-etsy-openapi"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "The Open API lets sellers manage return policies and read payment ledgers but has no endpoint for refunds or return cases.",
+      "sources": [
+        "src-gap-weak-west-companies-etsy-openapi"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "blocked",
+      "summary": "Etsy now publishes an Automated Agent clause in its Terms of Use (effective 16 Dec 2026): agents need permission, may have to identify themselves, and may be blocked. API Terms (5 Nov 2026) bar scraping and AI training. robots.txt names no AI agents.",
+      "sources": [
+        "src-gap-weak-west-companies-etsy-terms",
+        "src-gap-weak-west-companies-etsy-api-terms",
+        "src-gap-weak-west-companies-etsy-robots"
+      ]
+    }
+  },
+  "notes": "Gap-fill pass (2026-11-30): terms read via Wayback copies because live legal pages return HTTP 403. Etsy's stance: AI tools for discovery, purchase on Etsy, and permission-only access for agents."
+}

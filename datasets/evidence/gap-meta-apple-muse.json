@@ -1,0 +1,1121 @@
+{
+  "topic": "gap-meta-apple-muse",
+  "title": "Gap fill: Meta Muse and Apple Siri AI agentic actions",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-gap-meta-apple-muse-meta-muse-launch",
+      "title": "Introducing Muse, a personal AI agent",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "publisher": "Meta Newsroom",
+      "author": null,
+      "published": "2026-09-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-muse-safety-blog",
+      "title": "Security and safety for AI agents: our approach with Muse",
+      "url": "https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse",
+      "publisher": "Meta (muse.ai blog)",
+      "author": null,
+      "published": "2026-09-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-muse-smb",
+      "title": "The Future Is for Everyone: Muse for Small Business",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-small-business/",
+      "publisher": "Meta Newsroom",
+      "author": null,
+      "published": "2026-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-muse-sg",
+      "title": "Muse Is Now Available in Singapore: The World's First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "publisher": "Meta Newsroom",
+      "author": null,
+      "published": "2026-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-muse-au",
+      "title": "Muse Is Now Available in Australia",
+      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
+      "publisher": "Meta Newsroom",
+      "author": null,
+      "published": "2026-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-muse-loblaw",
+      "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
+      "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
+      "publisher": "Meta Newsroom",
+      "author": null,
+      "published": "2026-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-muse-uk",
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "publisher": "Meta Newsroom (EMEA)",
+      "author": null,
+      "published": "2026-11-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-muse-uk-control",
+      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+      "publisher": "Meta Newsroom (EMEA)",
+      "author": null,
+      "published": "2026-11-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-muse-security-privacy",
+      "title": "Muse security and privacy",
+      "url": "https://muse.ai/security-and-privacy",
+      "publisher": "Meta (muse.ai)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-muse-terms",
+      "title": "Muse Terms of Service",
+      "url": "https://muse.ai/terms",
+      "publisher": "Meta (muse.ai)",
+      "author": null,
+      "published": "2026-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-muse-platform",
+      "title": "Muse Connector Platform",
+      "url": "https://platform.muse.ai/",
+      "publisher": "Meta (muse.ai)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-muse-platform-docs",
+      "title": "Muse Connector Platform: connector guidelines and docs",
+      "url": "https://platform.muse.ai/docs",
+      "publisher": "Meta (muse.ai)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-help-browser",
+      "title": "How your Muse agent browses the web (Meta Help Centre)",
+      "url": "https://www.meta.com/help/artificial-intelligence/2124746764949121/",
+      "publisher": "Meta Help Centre",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": false
+    },
+    {
+      "id": "src-gap-meta-apple-muse-meta-crawlers",
+      "title": "Meta Web Crawlers",
+      "url": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
+      "publisher": "Meta for Developers",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-robots-muse",
+      "title": "muse.ai robots.txt",
+      "url": "https://muse.ai/robots.txt",
+      "publisher": "Meta (muse.ai)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-robots-facebook",
+      "title": "facebook.com robots.txt",
+      "url": "https://www.facebook.com/robots.txt",
+      "publisher": "Meta",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-robots-meta",
+      "title": "meta.com robots.txt",
+      "url": "https://www.meta.com/robots.txt",
+      "publisher": "Meta",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-facebook-terms",
+      "title": "Facebook Terms of Service (effective 4 March 2026)",
+      "url": "https://www.facebook.com/terms.php",
+      "publisher": "Meta",
+      "author": null,
+      "published": "2026-03-04",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-grocer-muse-uk",
+      "title": "Sainsbury's, M&S and Ocado partner with Meta on UK launch of AI agent Muse",
+      "url": "https://www.thegrocer.co.uk/news/sainsburys-mands-and-ocado-partner-with-meta-on-uk-launch-of-ai-agent-muse/726255.article",
+      "publisher": "The Grocer",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-sainsburys-muse",
+      "title": "Muse from Meta gives customers even more choice in how they shop with Sainsbury's",
+      "url": "https://corporate.sainsburys.co.uk/news/press-releases/muse-from-meta-gives-customers-even-more-choice-in-how-they-shop-with-sainsbury-s/",
+      "publisher": "J Sainsbury plc",
+      "author": null,
+      "published": "2026-11-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-techrepublic-muse-amazon",
+      "title": "Amazon blocks Meta's Muse",
+      "url": "https://www.techrepublic.com/article/news-amazon-blocks-meta-muse/",
+      "publisher": "TechRepublic",
+      "author": null,
+      "published": "2026-09-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-sej-muse-robots",
+      "title": "Amazon blocked Meta's Muse and robots.txt had nothing to say",
+      "url": "https://www.searchenginejournal.com/amazon-blocked-metas-muse-and-robots-txt-had-nothing-to-say/590494/",
+      "publisher": "Search Engine Journal",
+      "author": null,
+      "published": "2026-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-robots-ebay-com",
+      "title": "ebay.com robots.txt (v30.2_COM_August_2026)",
+      "url": "https://www.ebay.com/robots.txt",
+      "publisher": "eBay",
+      "author": null,
+      "published": "2026-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-robots-ebay-uk",
+      "title": "ebay.co.uk robots.txt (v28_UK_August_2026)",
+      "url": "https://www.ebay.co.uk/robots.txt",
+      "publisher": "eBay",
+      "author": null,
+      "published": "2026-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-ebay-ua-uk",
+      "title": "eBay User Agreement (UK, from 10 August 2026)",
+      "url": "https://www.ebay.co.uk/help/policies/member-behaviour-policies/user-agreement?id=4259",
+      "publisher": "eBay",
+      "author": null,
+      "published": "2026-08-10",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-ebayinc-news",
+      "title": "eBay Inc. news stories index",
+      "url": "https://www.ebayinc.com/stories/news/",
+      "publisher": "eBay Inc.",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-siri-ai-wwdc",
+      "title": "Apple introduces Siri AI, a profoundly more capable and personal assistant",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/",
+      "publisher": "Apple Newsroom",
+      "author": null,
+      "published": "2026-06-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-dev-frameworks",
+      "title": "Apple aids app development with new intelligence frameworks and advanced tools",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-aids-app-development-with-new-intelligence-frameworks-and-advanced-tools/",
+      "publisher": "Apple Newsroom",
+      "author": null,
+      "published": "2026-06-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-siri-eu-delay",
+      "title": "Due to DMA, Siri AI delayed in EU for iOS 27 and iPadOS 27",
+      "url": "https://www.apple.com/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/",
+      "publisher": "Apple Newsroom",
+      "author": null,
+      "published": "2026-06-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-siri-ai-here",
+      "title": "Siri AI, a profoundly more capable and personal assistant, is here",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "publisher": "Apple Newsroom",
+      "author": null,
+      "published": "2026-09-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-siri-ai-languages",
+      "title": "Siri AI is available in more languages starting today",
+      "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
+      "publisher": "Apple Newsroom",
+      "author": null,
+      "published": "2026-10-26",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-dev-siri-open",
+      "title": "Siri AI is now open to all developers",
+      "url": "https://developer.apple.com/news/?id=gdk2umrf",
+      "publisher": "Apple Developer News",
+      "author": null,
+      "published": "2026-11-03",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-appintents-docs",
+      "title": "App Intents (framework documentation)",
+      "url": "https://developer.apple.com/documentation/appintents",
+      "publisher": "Apple Developer Documentation",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-siri-devpreview-docs",
+      "title": "Siri AI Developer Preview (documentation)",
+      "url": "https://developer.apple.com/documentation/appintents/siri-ai-developer-preview",
+      "publisher": "Apple Developer Documentation",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-schema-domains",
+      "title": "App schema domains (documentation)",
+      "url": "https://developer.apple.com/documentation/appintents/app-schema-domains",
+      "publisher": "Apple Developer Documentation",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-intelligence-support",
+      "title": "Get started with the next generation of Apple Intelligence",
+      "url": "https://support.apple.com/en-us/121115",
+      "publisher": "Apple Support",
+      "author": null,
+      "published": "2026-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-uk-intelligence",
+      "title": "Apple Intelligence (UK page)",
+      "url": "https://www.apple.com/uk/apple-intelligence/",
+      "publisher": "Apple",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-applebot-docs",
+      "title": "About Applebot",
+      "url": "https://support.apple.com/en-us/119829",
+      "publisher": "Apple Support",
+      "author": null,
+      "published": "2026-09-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-robots-apple",
+      "title": "apple.com robots.txt",
+      "url": "https://www.apple.com/robots.txt",
+      "publisher": "Apple",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-site-terms",
+      "title": "Apple Website Terms of Use",
+      "url": "https://www.apple.com/legal/internet-services/terms/site.html",
+      "publisher": "Apple",
+      "author": null,
+      "published": "2009-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-pay-whats-new",
+      "title": "What's new in Apple Pay and Wallet (developer)",
+      "url": "https://developer.apple.com/apple-pay/whats-new/",
+      "publisher": "Apple Developer",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-gap-meta-apple-muse-apple-review-guidelines-oct",
+      "title": "Updated App Review Guidelines are now available",
+      "url": "https://developer.apple.com/news/?id=92th7e5i",
+      "publisher": "Apple Developer News",
+      "author": null,
+      "published": "2026-10-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-gap-meta-apple-muse-001",
+      "statement": "Meta announced Muse, a personal AI agent, on 8 September 2026, rolling out in the US on iOS, Android, the web (muse.ai) and inside WhatsApp, free for most uses with paid subscription plans.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-launch"
+      ],
+      "notes": "Primary Meta source closes the gap left by clm-ai-platforms-044. The page was updated on 10 November 2026.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-002",
+      "statement": "Meta's Muse security blog names the credential daemon 'hatch-authd', which is consistent with press reports that Meta's agent project was codenamed 'Hatch'.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-safety-blog"
+      ],
+      "notes": "Links Muse to the May 2026 Hatch reports (clm-ai-platforms-043). The link is an inference from a component name; Meta has not stated it.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-003",
+      "statement": "The claim that Meta launched its AI shopping agent on 1 November 2026 simultaneously in the US, UK, Canada and Germany is contradicted by Meta's own newsroom, which dates Muse to the US on 8 September 2026, Singapore on 27 October, Australia on 17 November and the UK on 23-24 November 2026.",
+      "classification": "reported-claim",
+      "status": "contradicted",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-launch",
+        "src-gap-meta-apple-muse-meta-muse-sg",
+        "src-gap-meta-apple-muse-meta-muse-au",
+        "src-gap-meta-apple-muse-meta-muse-uk"
+      ],
+      "notes": "Resolves clm-ai-platforms-044 (emergent.sh). Canada was already listed as available on 29 September 2026 (clm-gap-meta-apple-muse-008). No Germany or EU launch was found on the Meta newsroom pages fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-004",
+      "statement": "Meta says Muse runs on a dedicated cloud computer (Muse Secure VM) with its own browser, and can open web pages, fill in forms and negotiate on a person's behalf.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-launch",
+        "src-gap-meta-apple-muse-muse-security-privacy"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-005",
+      "statement": "At its US launch Muse checked out with Link, built by Stripe, whose agent wallet issues a one-time card number; Shop Pay was described as coming soon and 1Password support as planned.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-launch",
+        "src-gap-meta-apple-muse-muse-safety-blog"
+      ],
+      "notes": "Meta says Link's purchase protections (lost or damaged items, returns) apply to Muse purchases.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-006",
+      "statement": "Meta says each Muse payment uses a single-use card number tied to one merchant, one amount and a limited time window, and that the user approves every payment.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-safety-blog"
+      ],
+      "notes": "A scoped virtual card is the main payment safeguard; merchants receive a card payment, not an agent-specific payment credential.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-007",
+      "statement": "Meta says Muse's OAuth tokens are stored in the user's VM, the agent sees only surrogate tokens that a separate 'Sentinel' process swaps for real credentials at the network boundary, and browser passwords are injected at the point of need without the model seeing them.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-safety-blog",
+        "src-gap-meta-apple-muse-meta-muse-uk-control",
+        "src-gap-meta-apple-muse-muse-security-privacy"
+      ],
+      "notes": "Not independently audited. Amazon disputed the safety of Muse's credential handling (clm-gap-meta-apple-muse-030).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-008",
+      "statement": "Muse for Small Business, announced on 29 September 2026, connects to services such as Shopify, Stripe, QuickBooks, Klaviyo, Slack and Facebook and Instagram business accounts; Meta then said Muse was available in the US and Canada.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-smb"
+      ],
+      "notes": "The page does not mention the UK or explain how a business becomes discoverable or shoppable by consumers' Muse agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-009",
+      "statement": "Meta's own documentation says that when Muse browses the web 'it will appear as your activity', and none of the Muse pages fetched describe a user-agent string, request signature or IP range that identifies Muse to websites.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-safety-blog",
+        "src-gap-meta-apple-muse-muse-security-privacy",
+        "src-gap-meta-apple-muse-meta-muse-uk-control",
+        "src-gap-meta-apple-muse-sej-muse-robots"
+      ],
+      "notes": "SEJ independently found that Muse has no user-agent token. Absence in the documents read; the Help Centre article on browsing could not be read (cookie wall).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-010",
+      "statement": "Meta's crawler documentation lists meta-externalagent (training and indexing) and meta-externalfetcher (user-requested fetches, including helping AI navigate websites to complete tasks), says the fetcher may bypass robots.txt, lists no IP ranges, and does not mention Muse.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-crawlers"
+      ],
+      "notes": "Facebookexternalhit may also bypass robots.txt for security or integrity checks; the page suggests allow-listing by IP but publishes none.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-011",
+      "statement": "The Muse security blog gives website operators no mechanism to recognise, allow, block or opt out of Muse, and does not mention robots.txt.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-safety-blog"
+      ],
+      "notes": "Absence in one document. The route Meta offers businesses is the Connector Platform (clm-gap-meta-apple-muse-020).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-012",
+      "statement": "Muse launched in Singapore on 27 October 2026 with local partners including Shopee, Grab, Singapore Airlines, Agoda, ShopBack, Klook, Trip.com and Lazada.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-sg"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-013",
+      "statement": "Muse launched in Australia on 17 November 2026 with early connector partners including Kogan, MECCA, Officeworks, Ticketek, ShopBack and realestate.com.au, rolling out progressively.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-au"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-014",
+      "statement": "On 18 November 2026 Meta named Loblaw as the first Canadian retailer connected to Muse, letting shoppers plan meals, build a basket and check out within Muse.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-loblaw"
+      ],
+      "notes": "The page does not say whether the connector uses an API or browsing.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-015",
+      "statement": "Muse became available in the UK on 23-24 November 2026 to people aged 18 and over on iOS, Android, muse.ai and WhatsApp.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-uk",
+        "src-gap-meta-apple-muse-grocer-muse-uk",
+        "src-gap-meta-apple-muse-sainsburys-muse"
+      ],
+      "notes": "Meta's post is dated 23 November and updated 24 November; The Grocer and Sainsbury's give 24 November.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-016",
+      "statement": "Meta's UK launch post lists UK connectors for Marks & Spencer, Debenhams Group, Currys, Ocado Retail, Trainline, Argos, Sainsbury's, ASOS, Jet2, LOOKFANTASTIC, MyProtein, Cult Beauty, JustPark, easyJet and JD Sports, with PayPal coming soon.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-uk",
+        "src-gap-meta-apple-muse-grocer-muse-uk"
+      ],
+      "notes": "Confirms clm-community-071 from a primary source, and confirms the Ocado and M&S partnerships that clm-uk-retail-054 left unverified. The Grocer relays the same announcement, so it is not independent. Connector existence is a company claim; functionality was not tested.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-017",
+      "statement": "Meta's UK post says that with some connectors users can link their personal account so Muse can reorder a usual shop or retrieve a booking, while on other sites Muse navigates the website without a linked account.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-uk"
+      ],
+      "notes": "Two access routes: scoped connector or browser.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-018",
+      "statement": "Meta's UK post describes checkout via 'Onelink (built by Stripe)', whose agent wallet creates a unique digital version of the user's card, and via Shop Pay using saved payment and shipping details.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-uk",
+        "src-gap-meta-apple-muse-grocer-muse-uk"
+      ],
+      "notes": "The September launch post and The Grocer call the Stripe product 'Link'; the naming difference is unexplained. Shop Pay moved from 'coming soon' (September) to available (November).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-019",
+      "statement": "Sainsbury's says Muse shops its website and Tu.co.uk as a customer would, every order goes through Sainsbury's own checkout with the usual confirmation, and customers can disconnect Muse at any time; it does not say how Muse signs in or pays.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-sainsburys-muse"
+      ],
+      "notes": "Sainsbury's is listed as a connector by Meta, but its own wording describes browsing-style access. Whether it is an API connector or a sanctioned browser flow is unclear.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-020",
+      "statement": "Businesses can submit a Muse connector through a login-gated Connector Platform; Meta reviews functional, security and legal requirements and runs end-to-end tests before an approved connector appears in the Muse directory.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform",
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ],
+      "notes": "Review-gated partner access rather than an open protocol. Regions and any waitlist are not stated.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-021",
+      "statement": "Muse connector guidelines ask for OAuth client credentials or an API key with stated scopes, plus API or MCP documentation, and ask connectors to offer a read-only permission option where possible.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ],
+      "notes": "Evidence that scoped integration, not stored passwords, is Meta's preferred route for partners.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-022",
+      "statement": "Muse connector guidelines require a connector to complete purchases itself, stating that 'Sending the user to finish the entire checkout does not meet the completion requirement', and encourage guest checkout.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-023",
+      "statement": "Muse connector guidelines treat payment-related writes as sensitive actions that users can only allow once or deny each time, and require sellers to show seller identity, full price, recurring charges and refund policy before commitment and to issue receipts.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ],
+      "notes": "New money-movement and trade-order tools are not currently approved.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-024",
+      "statement": "Muse connector guidelines expect connectors to support order status, changes, cancellations, returns and refunds where the underlying product offers them.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs"
+      ],
+      "notes": "A documentation requirement; no evidence that any live connector supports returns through Muse was found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-025",
+      "statement": "Meta's documentation describes two ways for Muse to reach a retailer: a reviewed connector using OAuth or API keys, or its own cloud browser using credentials held in a secure store; the second route needs no agreement from the retailer.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-platform-docs",
+        "src-gap-meta-apple-muse-muse-safety-blog",
+        "src-gap-meta-apple-muse-meta-muse-uk"
+      ],
+      "notes": "Researcher synthesis. This is the central policy tension: the browser route is what Amazon objected to.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-026",
+      "statement": "The Muse Terms of Service (effective 17 November 2026) make users solely responsible for actions Muse takes and for financial losses, require them to comply with connected services' terms, and forbid using Muse to circumvent third-party terms or bypass CAPTCHAs.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-muse-terms"
+      ],
+      "notes": "Liability for breaching a retailer's terms is placed on the user. UK and EU users are referred to separate EU/UK terms, which were not fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-027",
+      "statement": "muse.ai's robots.txt carries a notice banning automated collection without written permission, fully disallows GPTBot, ClaudeBot, Google-Extended, Amazonbot and Applebot-Extended, and gives ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot, PerplexityBot and Perplexity-User path-level rules rather than a full block.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-robots-muse"
+      ],
+      "notes": "Own parse on 2026-11-30. Meta-ExternalAgent, CCBot and Bytespider are not named. Meta restricts other companies' training crawlers on its own agent's site while its agent browses other sites without identifying itself.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-028",
+      "statement": "facebook.com's robots.txt refers crawlers to Meta's Automated Data Collection Terms, names a list of permitted crawlers, fully disallows GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Amazonbot and Applebot-Extended, and ends with a catch-all group that disallows the whole site to every other agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-robots-facebook"
+      ],
+      "notes": "Own parse on 2026-11-30. ChatGPT-User, Claude-User, Perplexity-User, Meta-ExternalAgent, CCBot and Bytespider fall under the catch-all disallow.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-029",
+      "statement": "meta.com's robots.txt names no AI crawler or agent tokens, and Facebook's Terms of Service (effective 4 March 2026) prohibit accessing or collecting data from Meta products by automated means without prior permission.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-robots-meta",
+        "src-gap-meta-apple-muse-facebook-terms"
+      ],
+      "notes": "Consistent with clm-ai-platforms-018 and clm-ai-platforms-047.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-030",
+      "statement": "From 20 September 2026 Amazon showed Muse users a notice that access by an unauthorised AI agent violates Amazon's Conditions of Use, citing no notice from Meta, Muse not identifying itself and concerns over credential handling.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-techrepublic-muse-amazon",
+        "src-gap-meta-apple-muse-sej-muse-robots"
+      ],
+      "notes": "Both outlets rely on reporting by GeekWire and The Verge and on the notice text; no Amazon primary statement was fetched. Meta had not responded publicly to the allegations by 22 September.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-031",
+      "statement": "Search Engine Journal found that Muse has no user-agent token and is not among the agents listed in Meta's crawler documentation, so robots.txt could not express a rule for it.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-sej-muse-robots",
+        "src-gap-meta-apple-muse-meta-crawlers"
+      ],
+      "notes": "Our own fetch of Meta's crawler page also found no mention of Muse.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-032",
+      "statement": "TechRepublic reported that Shopify, by contrast, added Meta as an AI commerce channel and was expanding its partnership to support Muse purchases through Shop Pay.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-techrepublic-muse-amazon"
+      ],
+      "notes": "Consistent with Shop Pay appearing in Meta's UK post (clm-gap-meta-apple-muse-018).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-033",
+      "statement": "No primary source was found for the report that eBay blocked Muse in November 2026: eBay's robots.txt files do not name Muse or meta-externalfetcher, the eBay Inc. news index shows no Muse item, and eBay's UK User Agreement names no AI agent.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-gap-meta-apple-muse-robots-ebay-com",
+        "src-gap-meta-apple-muse-robots-ebay-uk",
+        "src-gap-meta-apple-muse-ebayinc-news",
+        "src-gap-meta-apple-muse-ebay-ua-uk"
+      ],
+      "notes": "Neither confirmed nor refuted. The search budget for this session was exhausted, so news coverage could not be searched; TechRepublic and SEJ (September) mention no eBay block.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-034",
+      "statement": "eBay's robots.txt files (labelled August 2026) state that checkouts are strictly for human users and that buy-for-me agents, LLM-driven bots or flows placing orders without human review are prohibited, pointing approved integrations to eBay's official API.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-robots-ebay-com",
+        "src-gap-meta-apple-muse-robots-ebay-uk"
+      ],
+      "notes": "A general rule that would cover Muse-driven checkout on eBay whether or not eBay acted against Muse specifically. Same company, so single source. Muse asks for human approval before purchase, so whether it counts as 'without human review' is open.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-035",
+      "statement": "eBay's robots.txt fully disallows meta-externalagent but does not name meta-externalfetcher, the agent Meta documents for user-requested tasks.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-robots-ebay-com"
+      ],
+      "notes": "Own parse on 2026-11-30.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-036",
+      "statement": "eBay's UK User Agreement (from 10 August 2026) bans robots, scrapers or other automated means without eBay's permission and bans sharing login credentials with third parties, directing authorised third parties to multi-user account access.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-ebay-ua-uk"
+      ],
+      "notes": "A user handing eBay credentials to an agent's credential store is arguably credential sharing; that is our reading, not eBay's stated position. The final 30% of the page was not read.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-037",
+      "statement": "Apple announced Siri AI on 8 June 2026, describing systemwide app actions, personal context across apps and on-screen awareness, with developer testing from that day and a user beta later in 2026 in English.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-wwdc"
+      ],
+      "notes": "Announcement; capability claims are company claims.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-038",
+      "statement": "Siri AI began rolling out in beta in English on 14 September 2026 with iOS 27 and related releases, working with third-party apps such as WhatsApp and Audible, with Outlook, Notability and Tripsy actions described as coming soon.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-here"
+      ],
+      "notes": "Status for users: pilot-beta. Server-side Siri AI use has daily limits, with expanded access to be charged for in future.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-039",
+      "statement": "On 26 October 2026 Apple extended the Siri AI beta (27.2 releases) to French, Japanese, Korean, Portuguese and Spanish, still labelled beta.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-languages"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-040",
+      "statement": "Siri AI is not available on iOS, iPadOS or watchOS in the EU; Apple blames the Digital Markets Act, says EU regulators rejected its proposed 'Trusted System Agent' for third-party assistants, and gives no timeline.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-eu-delay",
+        "src-gap-meta-apple-muse-apple-siri-ai-here",
+        "src-gap-meta-apple-muse-apple-dev-siri-open"
+      ],
+      "notes": "Apple's account of the regulatory dispute; the European Commission's view was not fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-041",
+      "statement": "None of Apple's Siri AI availability statements fetched exclude the UK: they exclude the EU (iOS, iPadOS, watchOS) and mainland China, require a supported language, and list English.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-intelligence-support",
+        "src-gap-meta-apple-muse-apple-uk-intelligence",
+        "src-gap-meta-apple-muse-apple-siri-ai-here",
+        "src-gap-meta-apple-muse-apple-siri-eu-delay"
+      ],
+      "notes": "So the Siri AI beta appears available to UK users with English devices; Apple's UK page does not say so explicitly. English (UK) is listed only for some features.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-042",
+      "statement": "Apple's App Intents framework, available since iOS 16, lets apps declare actions and data that Apple Intelligence, Siri, Spotlight and Shortcuts can discover and invoke.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-appintents-docs"
+      ],
+      "notes": "This is the route by which a business's own app, not its website, is exposed to Apple's assistant.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-043",
+      "statement": "Apple's app schema domains cover audio, calendar, camera, clock, mail, maps, messages, notes, phone, photos, reminders, search and video, plus assistant, visual intelligence and Shortcuts-only domains, with no domain for shopping, ordering or payments.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-schema-domains"
+      ],
+      "notes": "Absence as of 2026-11-30. Commerce apps would have to rely on custom actions, which are still in developer preview.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-044",
+      "statement": "Apple's Siri AI Developer Preview lets apps expose custom actions and content (Apple's example asks whether liked sneakers in an app are on sale), but it is unavailable to external TestFlight testers and App Store builds, and its APIs may change.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-devpreview-docs"
+      ],
+      "notes": "Third-party custom Siri AI actions therefore cannot reach customers yet.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-045",
+      "statement": "On 3 November 2026 Apple opened the Siri AI Developer Preview to all developers in the 27.3 betas, said App Store submission would open 'in the spring', and said terms and usage policies would be shared later.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-dev-siri-open"
+      ],
+      "notes": "Status: pilot-beta for developers; announced for consumers via third-party apps.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-046",
+      "statement": "Apple's June 2026 developer announcements said the next Apple Foundation Models were built with Google's Gemini models and added MCP and Agent Client Protocol support to Xcode 27, but described no agent-commerce or agent-payment API.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-dev-frameworks"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-047",
+      "statement": "Apple's WWDC 2026 Siri AI release mentions no shopping, ordering or Apple Pay features for Siri; its only payment feature is splitting a bill with Apple Cash in the US.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-siri-ai-wwdc",
+        "src-gap-meta-apple-muse-apple-siri-ai-here"
+      ],
+      "notes": "Absence in announcements.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-048",
+      "statement": "Apple's developer pages on Apple Pay list iOS 27 additions (an enhanced payment sheet and Tap to Share) but no feature for AI agents or delegated agent payments.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-pay-whats-new"
+      ],
+      "notes": "Not found is not proof of absence; no Apple Pay agent product was found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-049",
+      "statement": "Apple's October 2026 App Review Guidelines update contained no rules on AI agents, agentic purchasing or Siri AI actions.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-review-guidelines-oct"
+      ],
+      "notes": "Apple said Siri AI terms and usage policies would follow (clm-gap-meta-apple-muse-045).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-050",
+      "statement": "Apple's Applebot page (published 4 September 2026) says Applebot-Extended only controls whether crawled data trains Apple's foundation models, does not crawl and does not affect search, and that Applebot can be verified by reverse DNS under applebot.apple.com and published IP ranges.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-applebot-docs"
+      ],
+      "notes": "No user-triggered Siri fetcher or browsing agent is documented. Applebot follows Googlebot rules when not named.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-051",
+      "statement": "apple.com's robots.txt gives ChatGPT-User, GPTBot and OAI-SearchBot their own group containing only Allow rules, so no Disallow applies to them, while ClaudeBot, PerplexityBot, Meta-ExternalAgent and other AI agents fall under the general group.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-robots-apple"
+      ],
+      "notes": "Own parse on 2026-11-30. Applebot-Extended, Google-Extended, CCBot and Bytespider are not named.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-052",
+      "statement": "Apple's website terms of use (last updated 20 November 2009) prohibit any 'deep-link', 'page-scrape', 'robot', 'spider' or other automatic device to access or copy site content.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-apple-site-terms"
+      ],
+      "notes": "No AI-agent-specific clause.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-053",
+      "statement": "Meta and Apple take opposite routes to agentic actions: Meta's Muse operates websites from a cloud browser or through reviewed connectors, while Apple's Siri AI acts through actions that apps declare themselves, with third-party custom actions still in developer preview and no commerce schema.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-uk",
+        "src-gap-meta-apple-muse-muse-platform-docs",
+        "src-gap-meta-apple-muse-apple-siri-devpreview-docs",
+        "src-gap-meta-apple-muse-apple-schema-domains"
+      ],
+      "notes": "Researcher synthesis. For a small business, Muse can reach its website without its involvement; Siri AI reaches it only through an app it builds.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-054",
+      "statement": "The Grocer reported Meta naming Walmart as a US partner for Muse, but none of the Meta newsroom pages fetched name Walmart.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-grocer-muse-uk"
+      ],
+      "notes": "Bears on clm-community-029 (Walmart Agent Gateway), which remains unconfirmed by Meta or Walmart.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-055",
+      "statement": "The Grocer reported that the CMA said Meta changed its Muse terms after engagement and would monitor how Muse works in practice, and that the ICO engaged with Meta before launch; Meta says only that it engaged with the appropriate regulators.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-gap-meta-apple-muse-grocer-muse-uk",
+        "src-gap-meta-apple-muse-meta-muse-uk-control"
+      ],
+      "notes": "No CMA or ICO primary statement was fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-gap-meta-apple-muse-056",
+      "statement": "Meta says Muse conversations are not shared with its advertising systems, but AI training on Muse interactions is on by default with an opt-out in settings, excluding private messages such as emails.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-gap-meta-apple-muse-meta-muse-uk-control"
+      ],
+      "notes": "Relevant to trust in agents holding retailer accounts.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

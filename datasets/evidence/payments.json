@@ -1,0 +1,1379 @@
+{
+  "topic": "payments",
+  "title": "Agent payments: card networks, PSPs, wallets, machine-payment protocols and the UK regulatory angle",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-payments-visa-vic-2025",
+      "title": "Find and buy with AI: Visa unveils new era of commerce",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/product-drop-intelligent-commerce.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2025-04-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-tap-2025",
+      "title": "Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-unveils-trusted-agent-protocol-for-ai-commerce.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2025-10-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-tap-github",
+      "title": "Trusted Agent Protocol (README)",
+      "url": "https://github.com/visa/trusted-agent-protocol",
+      "publisher": "Visa (GitHub)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-agentic-ready-2026",
+      "title": "Visa Launches 'Agentic Ready' Programme to Advance Agentic Commerce in Europe",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3437886.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-03-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-icc-2026",
+      "title": "Visa Opens the Door to AI-Driven Shopping for Businesses Worldwide (Intelligent Commerce Connect)",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3442048.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-04-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-europe-live-2026",
+      "title": "Visa and Banks Across Europe Reach the Next Phase of Agentic Commerce, Unlocking Secure Access to Merchants",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3457328.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-07-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-robots-uk",
+      "title": "robots.txt for www.visa.co.uk",
+      "url": "https://www.visa.co.uk/robots.txt",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-robots-usa",
+      "title": "robots.txt for usa.visa.com",
+      "url": "https://usa.visa.com/robots.txt",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-visa-legal-uk",
+      "title": "Visa UK legal / website terms",
+      "url": "https://www.visa.co.uk/legal.html",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-mc-agentpay-2025",
+      "title": "Mastercard unveils Agent Pay, pioneering agentic payments technology to power commerce in the age of AI",
+      "url": "https://newsroom.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai/",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2025-04-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-mc-sept-2025",
+      "title": "Mastercard unveils new tools and collaborations to power smarter, safer agentic commerce",
+      "url": "https://www.mastercard.com/us/en/news-and-trends/press/2025/september/mastercard-unveils-new-tools-and-collaborations-to-power-smarter%2C-safer-agentic-commerce.html",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2025-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-payments-santander-mc-2026",
+      "title": "Santander and Mastercard complete Europe's first live end-to-end payment executed by an AI agent",
+      "url": "https://www.santander.com/en/press-room/press-releases/2026/03/santander-and-mastercard-complete-europes-first-live-end-to-end-payment-executed-by-an-ai-agent",
+      "publisher": "Banco Santander",
+      "author": null,
+      "published": "2026-03-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-mc-europe-2026",
+      "title": "Europe is Building the Foundations for Trusted Agentic Commerce",
+      "url": "https://newsroom.mastercard.com/news/europe/en/perspectives/en/2026/europe-is-building-the-foundations-for-trusted-agentic-commerce/",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-06-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-mc-uk-proto-2026",
+      "title": "Helping the UK get AI-ready",
+      "url": "https://newsroom.mastercard.com/news/europe/en-uk/perspectives/en-gb/helping-the-uk-get-ai-ready/",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-mc-ap4m-2026",
+      "title": "Mastercard Launches Agent Pay for Machines to Unlock Super-Fast, Always-On Payments",
+      "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-Launches-Agent-Pay-for-Machines-to-Unlock-Super-Fast-Always-On-Payments/default.aspx",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-06-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-mc-robots",
+      "title": "robots.txt for www.mastercard.com (HTTP 403 Access Denied to our client)",
+      "url": "https://www.mastercard.com/robots.txt",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-payments-stripe-acs-2025",
+      "title": "Stripe launches the Agentic Commerce Suite to help every business thrive in the AI-enabled commerce era",
+      "url": "https://stripe.com/newsroom/news/agentic-commerce-suite",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "2025-12-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-spt-docs",
+      "title": "Shared payment tokens (Stripe Docs, seller variant)",
+      "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-agentic-docs",
+      "title": "Agentic commerce (Stripe Docs overview)",
+      "url": "https://docs.stripe.com/agentic-commerce",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-retail-docs",
+      "title": "Sell products through agents / Stripe-managed checkout (Stripe Docs)",
+      "url": "https://docs.stripe.com/agentic-commerce/sellers/use-cases/retail",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-machine-docs",
+      "title": "Machine payments (Stripe Docs)",
+      "url": "https://docs.stripe.com/payments/machine",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-ucp-docs",
+      "title": "Universal Commerce Protocol (Stripe Docs)",
+      "url": "https://docs.stripe.com/agentic-commerce/protocols/ucp",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-ssa",
+      "title": "Stripe Services Agreement (UK), General Terms",
+      "url": "https://stripe.com/gb/legal/ssa",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "2026-09-28",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-service-terms",
+      "title": "Stripe Services Terms: Agentic Commerce Seller Services (Preview)",
+      "url": "https://stripe.com/legal/ssa-service-terms",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-consumer-terms",
+      "title": "Stripe Consumer Terms (incl. Onelink Agentic Terms)",
+      "url": "https://stripe.com/gb/legal/consumer",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "2026-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-robots",
+      "title": "robots.txt for stripe.com",
+      "url": "https://stripe.com/robots.txt",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-docs-robots",
+      "title": "robots.txt for docs.stripe.com",
+      "url": "https://docs.stripe.com/robots.txt",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-stripe-llms",
+      "title": "llms.txt for docs.stripe.com",
+      "url": "https://docs.stripe.com/llms.txt",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-openai-instant-checkout-2025",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-openai-discovery-2026",
+      "title": "Powering product discovery in ChatGPT",
+      "url": "https://openai.com/index/powering-product-discovery-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2026-03-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-secondary-instant-checkout-adoption",
+      "title": "OpenAI Kills Instant Checkout. Here's What Won.",
+      "url": "https://enterprisedna.co/resources/news/openai-agentic-commerce-protocol-walmart-sparky/",
+      "publisher": "Enterprise DNA",
+      "author": null,
+      "published": "2026-03-31",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-acs-2025",
+      "title": "PayPal Launches Agentic Commerce Services to Power AI-Driven Shopping",
+      "url": "https://newsroom.paypal-corp.com/2025-10-28-PayPal-Launches-Agentic-Commerce-Services-to-Power-AI-Driven-Shopping",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "2025-10-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-techcrunch-paypal-openai-2025",
+      "title": "PayPal partners with OpenAI to let users pay for their shopping within ChatGPT",
+      "url": "https://techcrunch.com/2025/10/28/paypal-partners-with-openai-to-let-users-pay-for-their-shopping-within-chatgpt/",
+      "publisher": "TechCrunch",
+      "author": null,
+      "published": "2025-10-28",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-cymbio-2026",
+      "title": "PayPal to Acquire Cymbio, Accelerating Agentic Commerce Capabilities",
+      "url": "https://newsroom.paypal-corp.com/2026-01-22-PayPal-to-Acquire-Cymbio,-Accelerating-Agentic-Commerce-Capabilities",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "2026-01-22",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-heysavi-2026",
+      "title": "Hey Savi and PayPal Launch UK's First Agentic Commerce Platform with In-App Checkout; Debenhams Group Joins as First Retail Adopter",
+      "url": "https://newsroom.paypal-corp.com/2026-06-02-Hey-Savi-and-PayPal-Launch-UKs-First-Agentic-Commerce-Platform-with-In-App-Checkout-Debenhams-Group-Joins-as-First-Retail-Adopter",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "2026-06-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-dev-acs",
+      "title": "Agentic commerce services overview (PayPal Developer)",
+      "url": "https://developer.paypal.com/agentic-commerce-services/about",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-dev-agentready",
+      "title": "Agent Ready overview (PayPal Developer)",
+      "url": "https://developer.paypal.com/agent-ready/overview",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-robots",
+      "title": "robots.txt for www.paypal.com",
+      "url": "https://www.paypal.com/robots.txt",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-llms",
+      "title": "llms.txt for www.paypal.com (Version 2.0.0)",
+      "url": "https://www.paypal.com/llms.txt",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "2026-11-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-paypal-user-agreement",
+      "title": "PayPal User Agreement (UK) — HTTP 403 to our client",
+      "url": "https://www.paypal.com/uk/legalhub/paypal/useragreement-full",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": false
+    },
+    {
+      "id": "src-payments-amex-playbook-2026",
+      "title": "American Express Launches Playbook to Help Businesses Prepare for Agentic Commerce",
+      "url": "https://www.americanexpress.com/en-us/newsroom/amex-for-business/agentic-commerce-business-playbook/",
+      "publisher": "American Express",
+      "author": null,
+      "published": "2026-10-06",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-adyen-agentic-page",
+      "title": "Adyen Agentic: Commerce infrastructure for the agent economy",
+      "url": "https://www.adyen.com/en_GB/agentic-commerce",
+      "publisher": "Adyen",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-adyen-agentic-docs",
+      "title": "Adyen Agentic (Adyen Docs)",
+      "url": "https://docs.adyen.com/online-payments/agentic-commerce",
+      "publisher": "Adyen",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-payments-klarna-adyen-2026",
+      "title": "Adyen merchants can now offer Klarna in AI agent checkout",
+      "url": "https://www.klarna.com/international/press/adyen-merchants-can-now-offer-klarna-in-ai-agent-checkout/",
+      "publisher": "Klarna",
+      "author": null,
+      "published": "2026-11-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-klarna-app-2025",
+      "title": "Klarna launches Agentic Product Protocol",
+      "url": "https://www.klarna.com/international/press/klarna-launches-agentic-product-protocol-the-open-standard-that-makes-100m/",
+      "publisher": "Klarna",
+      "author": null,
+      "published": "2025-12-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-klarna-ap2-2025",
+      "title": "Klarna strengthens collaboration with Google to support Agent Payments Protocol (AP2)",
+      "url": "https://www.klarna.com/international/press/klarna-strengthens-collaboration-with-google-to-support-agent-payments/",
+      "publisher": "Klarna",
+      "author": null,
+      "published": "2025-10-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-klarna-ucp-2026",
+      "title": "Klarna backs Google's Universal Commerce Protocol (UCP)",
+      "url": "https://www.klarna.com/international/press/klarna-backs-googles-universal-commerce-protocol-ucp-to-enable-agentic/",
+      "publisher": "Klarna",
+      "author": null,
+      "published": "2026-02-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-checkout-acp-2025",
+      "title": "Checkout.com adopts ACP, backed by OpenAI, to power agentic commerce for enterprise merchants",
+      "url": "https://www.checkout.com/newsroom/checkout-adopts-acp-backed-by-openai-to-power-agentic-commerce-for-enterprise-merchants",
+      "publisher": "Checkout.com",
+      "author": null,
+      "published": "2025-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-checkout-uk-research-2025",
+      "title": "Research from Checkout.com reveals 40% of Brits would let AI agents handle routine shopping tasks",
+      "url": "https://www.checkout.com/newsroom/research-from-checkout-com-reveals-40-of-brits-would-let-ai-agents-handle-routine-shopping-tasks",
+      "publisher": "Checkout.com",
+      "author": null,
+      "published": "2025-10-29",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-payments-checkout-trust-2026",
+      "title": "Consumer demand for AI shopping is forming fast, but trust for agentic commerce is still catching up",
+      "url": "https://www.checkout.com/newsroom/consumer-demand-for-ai-shopping-is-forming-fast-but-trust-for-agentic-commerce-is-still-catching-up",
+      "publisher": "Checkout.com",
+      "author": null,
+      "published": "2026-06-09",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-payments-worldpay-agentic-page",
+      "title": "Agentic commerce (Worldpay UK)",
+      "url": "https://www.worldpay.com/en-GB/agentic-commerce",
+      "publisher": "Worldpay",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-worldpay-liability-2026",
+      "title": "Agentic commerce liability is still being written",
+      "url": "https://www.worldpay.com/en-GB/insights/articles/agentic-commerce-liability-is-still-being-written",
+      "publisher": "Worldpay",
+      "author": null,
+      "published": "2026-07-30",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-payments-google-ap2-2025",
+      "title": "Powering AI commerce with the new Agent Payments Protocol (AP2)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+      "publisher": "Google Cloud",
+      "author": null,
+      "published": "2025-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-cloudflare-agentic-2025",
+      "title": "Securing agentic commerce: helping AI Agents transact with Visa and Mastercard",
+      "url": "https://blog.cloudflare.com/secure-agentic-commerce/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-10-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-x402-foundation-2026",
+      "title": "Linux Foundation Announces Operational Launch of x402 Foundation",
+      "url": "https://x402.org/linux-foundation-announces-operational-launch-of-x402-foundation-to-standardize-internet-native-payments-for-ai-agents-and-applications/",
+      "publisher": "x402 Foundation / Linux Foundation",
+      "author": null,
+      "published": "2026-07-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-x402-home",
+      "title": "x402: an open, neutral standard for internet-native payments",
+      "url": "https://www.x402.org",
+      "publisher": "x402 Foundation",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-payments-skyfire-home",
+      "title": "Skyfire: The Agent Trust Stack",
+      "url": "https://skyfire.xyz",
+      "publisher": "Skyfire",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-payments-uk-psrs-reg100",
+      "title": "The Payment Services Regulations 2017, regulation 100 (Authentication)",
+      "url": "https://www.legislation.gov.uk/uksi/2017/752/regulation/100",
+      "publisher": "legislation.gov.uk",
+      "author": null,
+      "published": "2017",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-payments-fca-sca",
+      "title": "Strong Customer Authentication (FCA)",
+      "url": "https://www.fca.org.uk/firms/strong-customer-authentication",
+      "publisher": "Financial Conduct Authority",
+      "author": null,
+      "published": "2019-09-01",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-payments-hmt-npv-2024",
+      "title": "National Payments Vision",
+      "url": "https://www.gov.uk/government/publications/national-payments-vision/national-payments-vision",
+      "publisher": "HM Treasury",
+      "author": null,
+      "published": "2024-11-14",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-payments-hmt-pvdc-roles-2026",
+      "title": "Payments Vision Delivery Committee update: Roles and Responsibilities in the future Retail Payments Ecosystem",
+      "url": "https://www.gov.uk/government/publications/national-payments-vision/payments-vision-delivery-committee-update-roles-and-responsibilities-in-the-future-retail-payments-ecosystem",
+      "publisher": "HM Treasury",
+      "author": null,
+      "published": "2026-07-02",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-payments-obl-vrp",
+      "title": "Variable Recurring Payments (VRPs)",
+      "url": "https://www.openbanking.org.uk/variable-recurring-payments-vrps/",
+      "publisher": "Open Banking Limited",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-payments-001",
+      "statement": "Visa announced Visa Intelligent Commerce on 30 April 2025: tokenised 'AI-ready' card credentials, consumer-set spending limits and conditions, and real-time commerce signals to Visa, with named AI collaborators Anthropic, IBM, Microsoft, Mistral AI, OpenAI, Perplexity, Samsung and Stripe.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-visa-vic-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The release gave no launch date, pilot detail or country availability; it is an announcement, not evidence of production use."
+    },
+    {
+      "id": "clm-payments-002",
+      "statement": "Visa published the Trusted Agent Protocol (TAP) on 14 October 2025, built on HTTP Message Signatures and aligned with the IETF Web Bot Auth effort, developed with Cloudflare and made available through the Visa Developer Center and GitHub.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-payments-visa-tap-2025",
+        "src-payments-visa-tap-github",
+        "src-payments-cloudflare-agentic-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Visa says the initial specification applies to the Visa network only. Early feedback partners named: Adyen, Ant International, Checkout.com, Coinbase, CyberSource, Elavon, Fiserv, Microsoft, Nuvei, Shopify, Stripe, Worldpay."
+    },
+    {
+      "id": "clm-payments-003",
+      "statement": "TAP lets an approved agent present cryptographically signed agent intent, consumer recognition and optional payment information to a merchant so the merchant can distinguish it from an unidentified bot.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-payments-visa-tap-2025",
+        "src-payments-visa-tap-github"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Describes the specification, not deployment scale."
+    },
+    {
+      "id": "clm-payments-004",
+      "statement": "Cloudflare states that both Visa's Trusted Agent Protocol and Mastercard's Agent Pay use Web Bot Auth as the agent-authentication layer, letting networks such as Cloudflare verify registered shopping agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-cloudflare-agentic-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Cloudflare is a commercial partner of both networks. Implication for small merchants: agent recognition may arrive through CDN/bot-management vendors rather than merchant-built integrations."
+    },
+    {
+      "id": "clm-payments-005",
+      "statement": "Visa's TAP announcement said AI-driven traffic to US retail websites grew by over 4,700% over the past year, with a footnote citing Adobe Data Insights (August 2025).",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-visa-tap-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The footnote marker sits on the adjacent 85% shopper statistic, so attribution of the 4,700% figure to Adobe is our reading. Third-party statistic repeated by Visa; it measures US referral traffic, not agent-completed payments, and is from a low base."
+    },
+    {
+      "id": "clm-payments-006",
+      "statement": "Visa launched the 'Agentic Ready' programme on 17 March 2026, first in Europe including the UK, focused on issuer readiness through what Visa called controlled, production-grade testing with selected merchants.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-visa-agentic-ready-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Phase one is a readiness and testing programme, not a general consumer launch."
+    },
+    {
+      "id": "clm-payments-007",
+      "statement": "Visa named Barclays, HSBC UK, Nationwide Building Society and Revolut among 21 early Agentic Ready issuing partners, the others including Banco Santander, Commerzbank, Nexi Group and three Israeli issuers (Bank Leumi, CAL, MAX).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-visa-agentic-ready-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Being named a partner does not show that a bank's customers can use agentic payments generally. The same release reported a single demonstration purchase (a book) by Banco Santander with a Santander España Visa card. Verifier (2026-11-30): earlier text said \"about 17 other European issuers\"; the list has 21 names in total and not all are European."
+    },
+    {
+      "id": "clm-payments-008",
+      "statement": "Visa announced Intelligent Commerce Connect on 9 April 2026 as a single integration through the Visa Acceptance Platform, in pilot with AWS, Diddo, Highnote, Mesh, Payabli and Sumvin, supporting TAP, MPP, ACP and UCP.",
+      "classification": "company-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-payments-visa-icc-2026",
+        "src-payments-worldpay-liability-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Worldpay independently describes it as in pilot with a handful of partners, with broader rollout planned during 2026. Status: pilot-beta."
+    },
+    {
+      "id": "clm-payments-009",
+      "statement": "On 2 July 2026 Visa said AI agents had completed live purchases at participating European merchants (lastminute.com, Frasers, Cleverbridge, BrickDepot), listing 31 issuers including Barclays, HSBC UK, Lloyds Banking Group, NatWest, Nationwide and Revolut.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-visa-europe-live-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "No AI agent providers, countries or volumes were named. lastminute.com was quoted as calling it 'Early days'. Merchant enablement uses TAP and the Visa Agent Directory, with implementation support from Cloudflare and Akamai."
+    },
+    {
+      "id": "clm-payments-010",
+      "statement": "Visa said all transactions in the Agentic Ready programme used Visa Payment Passkeys, which it says support European Strong Customer Authentication requirements.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-visa-europe-live-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Suggests SCA is handled by the cardholder authenticating with a passkey at delegation time rather than being waived for agents; regulators have not published a view that we found."
+    },
+    {
+      "id": "clm-payments-011",
+      "statement": "Neither Visa's July 2026 European announcement nor Mastercard's June 2026 European update disclosed any count or value of agent-initiated transactions.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-payments-visa-europe-live-2026",
+        "src-payments-mc-europe-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Absence of volume data is itself evidence that agent payments remain at demonstration scale in Europe as of late 2026."
+    },
+    {
+      "id": "clm-payments-012",
+      "statement": "Mastercard launched Agent Pay on 29 April 2025, introducing Mastercard Agentic Tokens built on its existing tokenisation, with Microsoft as first AI platform collaborator and Braintree and Checkout.com among acquirer/checkout partners.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-mc-agentpay-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The release said trusted agents must be registered and verified before they can pay."
+    },
+    {
+      "id": "clm-payments-013",
+      "statement": "Mastercard said in September 2025 that all US Mastercard cardholders would be enabled for Agent Pay by the 2025 holiday season, with global rollout to follow.",
+      "classification": "company-claim",
+      "status": "unverified",
+      "sources": [
+        "src-payments-mc-sept-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "We could not fetch the release (mastercard.com returned HTTP 403); claim seen only in search snippets. Whether the target was met is not verified."
+    },
+    {
+      "id": "clm-payments-014",
+      "statement": "Banco Santander and Mastercard announced on 2 March 2026 what they called Europe's first live end-to-end payment executed by an AI agent, run in a controlled environment on Santander's live payments infrastructure with PayOS orchestrating.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-santander-mc-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The release states the pilot 'does not constitute a commercial rollout at this stage'."
+    },
+    {
+      "id": "clm-payments-015",
+      "statement": "Mastercard stated on 2 June 2026 that all Mastercard issuers in Europe are enabled for Agent Pay at network level and that banks had completed controlled, live agentic transactions using passkeys on Priceless.com, Mastercard's own experiences platform.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-mc-europe-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Network-level enablement does not mean a cardholder can use it; transactions were on Mastercard's own merchant platform. The same post says Worldline and ING ran a live agentic transaction with the whole flow based in Europe."
+    },
+    {
+      "id": "clm-payments-016",
+      "statement": "The list of 36 banks that Mastercard says completed controlled agentic transactions in Europe (June 2026) contains no UK-headquartered bank.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-mc-europe-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Researcher's reading of the published list. Absence from the list does not prove UK banks are not working with Mastercard."
+    },
+    {
+      "id": "clm-payments-017",
+      "statement": "Mastercard announced on 14 July 2026, in a UK post, that it would expand Agent Suite with \"Proto\", a sandbox for retailers and partners to test agent discoverability, payment experience and dispute handling, due to be live in the UK in August 2026.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-mc-uk-proto-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "A sandbox, not live consumer agent payments. Verifier (2026-11-30): the post does not say the UK is the first market for Proto, so that wording was removed. We did not verify that Proto went live in August."
+    },
+    {
+      "id": "clm-payments-018",
+      "statement": "Mastercard introduced Agent Pay for Machines on 10 June 2026 for high-frequency, low-value machine-to-machine payments with settlement across cards, accounts and stablecoins; named participants include Adyen, Checkout.com, Cloudflare, Coinbase, Skyfire and Stripe.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-mc-ap4m-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Adyen's quoted spokesperson said machine-to-machine payments 'are still in their early stages'."
+    },
+    {
+      "id": "clm-payments-019",
+      "statement": "On 30 November 2026 www.mastercard.com and www.mastercard.co.uk returned HTTP 403 'Access Denied' to our automated client for every URL tried, including robots.txt, while newsroom.mastercard.com and investor.mastercard.com served pages.",
+      "classification": "anecdote",
+      "status": "anecdotal",
+      "sources": [
+        "src-payments-mc-robots",
+        "src-payments-mc-agentpay-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Single-client observation; may reflect generic bot management rather than an agent policy. Mastercard's robots.txt rules for AI crawlers could therefore not be read."
+    },
+    {
+      "id": "clm-payments-020",
+      "statement": "Stripe launched the Agentic Commerce Suite on 11 December 2025 as a low-code way for businesses to sell through multiple AI agents with one integration, including handling of Shared Payment Tokens; named platforms include Squarespace, Wix, Etsy, WooCommerce, commercetools and BigCommerce.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-stripe-acs-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Several named platforms serve small businesses, so SMB access may arrive through website platforms rather than direct integration."
+    },
+    {
+      "id": "clm-payments-021",
+      "statement": "Stripe's documentation says Stripe-managed checkout for agent sales is available in the US, Canada and select European countries; its Shared Payment Token docs are labelled \"Public preview\" and their examples use a \".preview\" API version (2026-09-30.preview).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-retail-docs",
+        "src-payments-stripe-spt-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Handling every checkout event is in private preview in the US. Stripe's agentic seller and agent service terms are labelled \"(Preview)\". Verifier (2026-11-30): the .preview API version appears in the SPT docs, not in the retail or landing pages, so sources were corrected. Status: pilot-beta / preview."
+    },
+    {
+      "id": "clm-payments-022",
+      "statement": "Stripe's Shared Payment Tokens are scoped grants of a customer's payment method with currency, maximum-amount and expiry limits, and Stripe lists GB and most EEA countries among supported countries.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-spt-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "SPT docs are labelled Public preview. Supported-country list (seller variant of the page) includes GB, CH, NO and EU/EEA states. An SPT can be resolved for a third-party processor one time only."
+    },
+    {
+      "id": "clm-payments-023",
+      "statement": "Stripe's SPT documentation says Stripe may use network tokens issued through Mastercard Agent Pay, Visa Intelligent Commerce and the American Express ACE Kit, and its resolve API can return an 'agentic_token' credential type.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-spt-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Shows the card-network agentic token programmes being wired into a major PSP, at least in documentation."
+    },
+    {
+      "id": "clm-payments-024",
+      "statement": "Stripe's Agentic Commerce Seller terms make the seller, not Stripe or the AI interface provider, the merchant of record, responsible for fulfilment, receipts, returns, disputes, refunds and transaction-fraud management.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-service-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Risk stays with the merchant, which matters for small businesses weighing agent sales. The terms section is titled \"Stripe Agentic Commerce Seller Services (Preview)\", last modified 28 September 2026."
+    },
+    {
+      "id": "clm-payments-025",
+      "statement": "Stripe's Services Agreement (last modified 28 September 2026) adds an 'AI Agent' clause: a business using an AI agent to access Stripe is solely responsible for its actions, which are legally binding as an 'electronic agent'.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-ssa"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Cites the US Uniform Electronic Transactions Act and 'similar Laws'; UK enforceability not assessed."
+    },
+    {
+      "id": "clm-payments-026",
+      "statement": "Stripe's consumer Onelink terms treat transactions by a connected agent as authorised by the consumer, including those 'caused by bugs, hallucinations and/or misinterpretations', except where Stripe's own technical failure caused them.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-consumer-terms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The terms say such transactions are not Unauthorized Transactions for the US protection section. Contrasts with American Express's Agent Purchase Protection."
+    },
+    {
+      "id": "clm-payments-027",
+      "statement": "Stripe documents 'machine payments' via the Machine Payments Protocol (cards via SPTs, stablecoins on Tempo and Solana) and x402 (USDC on Base); stablecoin acceptance is available to US businesses except New York, and outside the US on request.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-machine-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The minimum card payment through SPTs is 0.50 USD, so per-call micro-payments rely on stablecoins. The machine payments page carries Stripe's \"Frontier\" launch label, i.e. not general availability."
+    },
+    {
+      "id": "clm-payments-028",
+      "statement": "Stripe documents support for Google's Universal Commerce Protocol through a 'Stripe Payments handler' and says it is a member of the UCP Tech Council.",
+      "classification": "company-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-ucp-docs",
+        "src-payments-stripe-retail-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Stripe co-developed ACP with OpenAI and also supports UCP: a multi-protocol position."
+    },
+    {
+      "id": "clm-payments-029",
+      "statement": "docs.stripe.com's robots.txt declares 'Content-Signal: ai-train=yes, search=yes, ai-input=yes', stripe.com's robots.txt has no AI-crawler-specific rules, and Stripe publishes llms.txt files.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-stripe-docs-robots",
+        "src-payments-stripe-robots",
+        "src-payments-stripe-llms"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Stripe actively invites AI use of its documentation."
+    },
+    {
+      "id": "clm-payments-030",
+      "statement": "OpenAI launched Instant Checkout in ChatGPT on 29 September 2025 for US users, starting with US Etsy sellers and single-item purchases, and open-sourced the Agentic Commerce Protocol co-developed with Stripe.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-openai-instant-checkout-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Merchants paid a fee on completed purchases; the merchant charged payment through its own provider."
+    },
+    {
+      "id": "clm-payments-031",
+      "statement": "On 24 March 2026 OpenAI said the initial Instant Checkout 'did not offer the level of flexibility' it wanted, let merchants use their own checkout, and refocused ACP on product discovery.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-openai-discovery-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Strong evidence that native in-chat agent checkout retreated in 2026; discovery, not payment, became the main surface."
+    },
+    {
+      "id": "clm-payments-032",
+      "statement": "One secondary source (March 2026) claims only around 30 Shopify merchants completed Instant Checkout onboarding and fewer than 200,000 Walmart products were available before the feature was discontinued.",
+      "classification": "reported-claim",
+      "status": "unverified",
+      "sources": [
+        "src-payments-secondary-instant-checkout-adoption"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Single secondary source of unclear provenance; figures not confirmed by OpenAI, Shopify or Walmart. Verifier (2026-11-30): source re-fetched and does contain these figures."
+    },
+    {
+      "id": "clm-payments-033",
+      "statement": "PayPal announced agentic commerce services on 28 October 2025: 'Agent Ready' (payments on AI surfaces, due early 2026) and 'Store Sync' (catalogue discoverability), with Wix, Cymbio, Commerce (BigCommerce, Feedonomics) and Shopware as early connectors.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-paypal-acs-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Perplexity was named as a discovery surface by end of 2025; no region rollout was stated."
+    },
+    {
+      "id": "clm-payments-034",
+      "statement": "PayPal and OpenAI agreed in October 2025 that PayPal would adopt ACP so PayPal wallet users could check out in ChatGPT starting in 2026.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-techcrunch-paypal-openai-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "OpenAI's March 2026 retreat from Instant Checkout leaves the in-chat wallet status unclear; PayPal docs now describe ACP checkout inside 'ChatGPT Apps'."
+    },
+    {
+      "id": "clm-payments-035",
+      "statement": "PayPal said on 22 January 2026 that its agentic commerce services and checkout were available for merchants on Microsoft Copilot and Perplexity, with ChatGPT and Google's Gemini/AI Mode 'coming soon'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-paypal-cymbio-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Named live Store Sync merchants: Abercrombie & Fitch, Fabletics, Ashley Furniture, Newegg, Adorama."
+    },
+    {
+      "id": "clm-payments-036",
+      "statement": "PayPal's developer documentation describes Agent Ready integrations for ACP (ChatGPT, via Braintree delegated payment tokens) and UCP (Google AI Mode and Gemini, via a Google Pay payment handler through Braintree or PayPal Orders v2).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-paypal-dev-agentready"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Documentation, not proof of live merchant volume."
+    },
+    {
+      "id": "clm-payments-037",
+      "statement": "PayPal's developer documentation says merchants must complete a form to request access to its agentic commerce services, after which the team guides onboarding.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-paypal-dev-acs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Access is gated: restricted-partnership rather than self-serve."
+    },
+    {
+      "id": "clm-payments-038",
+      "statement": "PayPal and Hey Savi announced on 2 June 2026 what they called the UK's first agentic commerce platform with in-app checkout, with Debenhams Group as first retail adopter and the app live on web and iOS.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-paypal-heysavi-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "'First' is the companies' claim. UK merchants were invited to sign up at PayPal.ai."
+    },
+    {
+      "id": "clm-payments-039",
+      "statement": "PayPal's llms.txt (updated 13 November 2026) includes 'Notes for agents' and an agentic-commerce section, while paypal.com's robots.txt has no AI-crawler-specific rules; PayPal's UK user agreement and business AI pages returned HTTP 403 to our client.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-paypal-llms",
+        "src-payments-paypal-robots",
+        "src-payments-paypal-user-agreement"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "We could not check PayPal's user-agreement clauses on automated access."
+    },
+    {
+      "id": "clm-payments-040",
+      "statement": "American Express introduced an Agentic Commerce Experiences (ACE) Developer Kit and announced \"Amex Agent Purchase Protection\", through which it intends to protect eligible Card Members and Merchants from charges related to errors by registered AI agents.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-amex-playbook-2026",
+        "src-payments-worldpay-liability-2026",
+        "src-payments-stripe-spt-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "The October 2026 playbook describes the protection as an intention (\"intends to\", \"for the future\"), with terms to apply; no evidence it is in force. Worldpay dates the ACE kit and the protection announcement to April 2026; Stripe docs reference the ACE Kit. Verifier (2026-11-30): status changed from verified-multiple to company-claim because the protection itself is only an announced intention."
+    },
+    {
+      "id": "clm-payments-041",
+      "statement": "Amex's Trendex survey (August 2026, US) found 41% of businesses actively experimenting with or implementing agentic commerce, 52% of consumers comfortable letting an agent buy low-cost items and 15% comfortable for high-value items.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-amex-playbook-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Teneo online panel: 502 business leaders, 2,005 consumers; US only."
+    },
+    {
+      "id": "clm-payments-042",
+      "statement": "Adyen markets 'Adyen Agentic' (agentic feed, cart and payments) supporting ACP and UCP with Gemini, ChatGPT and Copilot; its UK product page shows an availability badge reading 'Available in us'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-adyen-agentic-page",
+        "src-payments-adyen-agentic-docs"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "We read the badge as US availability; UK availability was not confirmed."
+    },
+    {
+      "id": "clm-payments-043",
+      "statement": "Klarna and Adyen announced on 19 November 2026 that Klarna is the first non-card payment option in Adyen Agentic, built on Klarna's published open payment handler.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-klarna-adyen-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Shoppers confirm every purchase before completion, per the release."
+    },
+    {
+      "id": "clm-payments-044",
+      "statement": "Klarna launched an 'Agentic Product Protocol' on 15 December 2025, claiming a structured feed of over 100 million products and 400 million prices across 13 markets.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-klarna-app-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-payments-045",
+      "statement": "Klarna announced support for Google's Agent Payments Protocol on 13 October 2025 and for Google's Universal Commerce Protocol on 2 February 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-klarna-ap2-2025",
+        "src-payments-klarna-ucp-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-payments-046",
+      "statement": "Checkout.com announced support for the Agentic Commerce Protocol on 25 November 2025 so enterprise merchants could offer checkout inside AI platforms such as OpenAI's Instant Checkout.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-checkout-acp-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Four months later OpenAI scaled back Instant Checkout (clm-payments-031)."
+    },
+    {
+      "id": "clm-payments-047",
+      "statement": "Checkout.com research (October 2025, 4,000 UK and US consumers) found 40% of UK respondents would let an AI agent handle 'boring' purchases, with an average spending 'trust threshold' of about £200.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-checkout-uk-research-2025"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "40% also worried about fraud and data misuse. Company-commissioned survey."
+    },
+    {
+      "id": "clm-payments-048",
+      "statement": "Checkout.com research (June 2026) found 24% of consumers would never delegate purchases to AI and 27% trust no organisation to run an AI shopping agent, while 72% of merchants expect consumers to adopt agent shopping faster than merchants are ready.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-checkout-trust-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Evidence of a trust gap on the consumer side."
+    },
+    {
+      "id": "clm-payments-049",
+      "statement": "Worldpay's head of agentic commerce wrote in July 2026 that no liability shift exists yet for agent transactions and that liability for disputes short of outright fraud remains largely unresolved, with EMVCo forming a task force.",
+      "classification": "opinion",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-worldpay-liability-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "A processor's view, but consistent with the absence of scheme liability rules in the network releases we read."
+    },
+    {
+      "id": "clm-payments-050",
+      "statement": "Worldpay reported that its Agentic Commerce Report found 45% of consumers ready to let an AI agent complete a purchase while 95% reported at least one concern.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-worldpay-liability-2026"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-payments-051",
+      "statement": "Worldpay says merchants can accept agent-initiated Visa and Mastercard payments through existing acceptance and card agreements once an agent has onboarded to the network framework.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-worldpay-liability-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Implies merchants need little or no payment-side change to be paid by agents; agent readiness is more about discovery, bot policy and checkout structure. Verifier: the Worldpay product page did not contain this statement and was removed from the sources."
+    },
+    {
+      "id": "clm-payments-052",
+      "statement": "Google announced the Agent Payments Protocol (AP2) on 16 September 2025 as an open protocol extending A2A and MCP, developed with more than 60 organisations including Adyen, American Express, Mastercard, PayPal, Revolut and Worldpay.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-payments-google-ap2-2025",
+        "src-payments-klarna-ap2-2025"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-payments-053",
+      "statement": "The Linux Foundation announced the operational launch of the x402 Foundation on 14 July 2026 after Coinbase contributed the x402 protocol, with 40 members including Visa, Mastercard, American Express, Stripe, Adyen, Google, AWS, Shopify and Cloudflare.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-x402-foundation-2026",
+        "src-payments-x402-home"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "x402 returns HTTP 402 to unpaid requests so a client can pay and retry; the site claims zero protocol fees. No usage volumes were given."
+    },
+    {
+      "id": "clm-payments-054",
+      "statement": "Skyfire markets a 'Know Your Agent' identity token and agent wallet and claims the token is accepted by 'the majority of the commercial internet'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-skyfire-home"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Verified that Skyfire's site makes this claim (re-fetched 2026-11-30); no independent evidence for the \"majority\" claim was found; treat as marketing."
+    },
+    {
+      "id": "clm-payments-055",
+      "statement": "Under regulation 100 of the UK Payment Services Regulations 2017, a payment service provider must apply strong customer authentication when a payer initiates an electronic payment, with remote payments dynamically linked to a specific amount and payee.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-uk-psrs-reg100"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Agent payment designs must fit this (e.g. passkey authentication at delegation, merchant-initiated or exempt flows). How regulators view agent-initiated flows was not found."
+    },
+    {
+      "id": "clm-payments-056",
+      "statement": "The FCA's Strong Customer Authentication page was last updated on 15 February 2023 and contains no guidance on payments initiated by AI agents.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-fca-sca"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Absence on one page; the FCA may address agents elsewhere. We found no FCA primary statement on agentic payments."
+    },
+    {
+      "id": "clm-payments-057",
+      "statement": "HM Treasury's National Payments Vision (November 2024) described a Variable Recurring Payments 'phase 1 pilot' limited to lower-risk uses such as paying bills and asked the FCA to start work on a commercial model for e-commerce VRP use cases.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-hmt-npv-2024"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "E-commerce VRPs, which would suit agent spending mandates, were therefore not in the pilot scope."
+    },
+    {
+      "id": "clm-payments-058",
+      "statement": "A Payments Vision Delivery Committee update published by HM Treasury on 2 July 2026 lists agentic payments among functions future UK retail payments infrastructure should support and says agentic AI payments may need new rules.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-hmt-pvdc-roles-2026"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Policy direction only; no agent-specific rules exist yet."
+    },
+    {
+      "id": "clm-payments-059",
+      "statement": "Open Banking Limited describes VRPs as giving a third party ongoing permission to take payments within agreed limits, mandated for the CMA9 banks only for sweeping between a customer's own accounts.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-obl-vrp"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Hypothesis (not tested): VRP mandates are structurally close to agent spending limits, but we found no live agent product using UK VRPs."
+    },
+    {
+      "id": "clm-payments-060",
+      "statement": "The robots.txt files for www.visa.co.uk and usa.visa.com contain no rules naming AI crawlers or agents (every rule applies to all user agents), and Visa's UK legal page contains no clause on automated access that we found.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-payments-visa-robots-uk",
+        "src-payments-visa-robots-usa",
+        "src-payments-visa-legal-uk"
+      ],
+      "as_of": "2026-11-30",
+      "notes": "Absence of a published agent policy, not evidence of permission or prohibition."
+    },
+    {
+      "id": "clm-payments-061",
+      "statement": "Worldpay says it works across OpenAI's ACP and Google's UCP for agent checkout and uses Ravelin-powered detection to identify agent transactions.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-payments-worldpay-agentic-page",
+        "src-payments-worldpay-liability-2026"
+      ],
+      "notes": "Added by verifier (2026-11-30) to support a statement in the narrative note that previously cited clm-payments-051. Both sources are Worldpay's own.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "company": "Argos Ltd",
+  "slug": "argos",
+  "domain": "argos.co.uk",
+  "region": "UK",
+  "sector": "general-merchandise-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-found",
+      "summary": "No agent discovery offering found; product pages returned HTTP 403 to all automated fetches. Muse's Sainsbury's launch names Sainsbury's and Tu.co.uk, not Argos.",
+      "sources": [
+        "src-uk-retail-obs-argos-pdp",
+        "src-uk-retail-sainsburys-muse"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "not-found",
+      "summary": "No authorisation of third-party agents found; terms could not be read.",
+      "sources": [
+        "src-uk-retail-obs-terms-blocked"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public developer API found.",
+      "sources": [
+        "src-uk-retail-obs-argos-pdp"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Argos launched a marketplace in 2026 with supplier-direct fulfilment; this is a seller partnership, not an agent API.",
+      "sources": [
+        "src-uk-retail-sainsburys-interims-2627"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No agent-readable price or stock feed found; structured data could not be checked.",
+      "sources": [
+        "src-uk-retail-obs-argos-pdp"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Not found; site refused automated fetches.",
+      "sources": [
+        "src-uk-retail-obs-argos-pdp"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "Not found; terms could not be read.",
+      "sources": [
+        "src-uk-retail-obs-terms-blocked"
+      ]
+    },
+    "automated_checkout": {
+      "status": "not-found",
+      "summary": "No agent checkout found. robots.txt asks only Googlebot and Bingbot to avoid checkout pages.",
+      "sources": [
+        "src-uk-retail-argos-robots"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-obs-argos-pdp"
+      ]
+    },
+    "listing_management": {
+      "status": "restricted-partnership",
+      "summary": "Marketplace sellers list products on Argos; Sainsbury's expects 200,000 additional marketplace and supplier-direct products by year end.",
+      "sources": [
+        "src-uk-retail-sainsburys-interims-2627"
+      ]
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-obs-argos-pdp"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "Not found.",
+      "sources": [
+        "src-uk-retail-obs-argos-pdp"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "not-found",
+      "summary": "robots.txt (archived 25 Nov 2026) names no AI agents; terms unreadable (HTTP 403).",
+      "sources": [
+        "src-uk-retail-argos-robots",
+        "src-uk-retail-obs-terms-blocked"
+      ]
+    }
+  },
+  "notes": "Owned by J Sainsbury plc; sale to Swift Partners agreed 31 July 2026, completion expected February 2027, with continuing Nectar and Nectar360 agreements. argos.co.uk returned HTTP 403 to all automated fetches; robots.txt read from a Wayback capture."
+}

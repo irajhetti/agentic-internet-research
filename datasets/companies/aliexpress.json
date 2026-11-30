@@ -1,0 +1,101 @@
+{
+  "company": "AliExpress (Alibaba Group)",
+  "slug": "aliexpress",
+  "domain": "aliexpress.com",
+  "region": "global (CN-based)",
+  "sector": "ecommerce-cross-border-marketplace",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-found",
+      "summary": "No AliExpress consumer shopping agent was found; Alibaba's June 2026 quarter filing mentions AliExpress only for profitability and local supply.",
+      "sources": [
+        "src-global-asia-alibaba-6k-aug2026"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "The Terms of Use (effective 26 Sep 2026) ban systematic retrieval by robots, spiders or automatic devices without written permission and treat \"automated or bot-like activities\" as a breach; plain HTTP requests to the home page hit an anti-bot page.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-tou",
+        "src-gap-weak-asia-companies-aliexpress-home-challenge"
+      ]
+    },
+    "public_api": {
+      "status": "restricted-partnership",
+      "summary": "The Open Platform publicly documents 203 APIs, including affiliate product search; every call needs a registered app key and OAuth token, and the approval rules were not read.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Dropshipper, seller (product, order, logistics, settlement) and affiliate API families are available to registered developer apps.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "restricted-partnership",
+      "summary": "Affiliate APIs return SKU-level price and delivery detail and real-time promotion and coupon data; dropshipper APIs return freight quotes. Registered apps only.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "Nothing found.",
+      "sources": []
+    },
+    "delegated_authentication": {
+      "status": "unknown",
+      "summary": "Not established from sources fetched in this session.",
+      "sources": []
+    },
+    "automated_checkout": {
+      "status": "restricted-partnership",
+      "summary": "Registered dropshipping apps can place and pay for orders by API (aliexpress.ds.order.create); no consumer-agent checkout was found, and the terms treat bot-like buying on consumer accounts as a breach.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue",
+        "src-gap-weak-asia-companies-aliexpress-tou"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No AliExpress use of agent payments was found.",
+      "sources": []
+    },
+    "listing_management": {
+      "status": "restricted-partnership",
+      "summary": "Seller APIs cover posting and editing products and batch price and inventory updates.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ]
+    },
+    "order_tracking": {
+      "status": "restricted-partnership",
+      "summary": "Dropshipper API returns order tracking; seller APIs return order lists and details.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "restricted-partnership",
+      "summary": "A Refund & Return API family lets sellers list disputes, upload evidence and accept or propose resolutions; nothing buyer-side was found.",
+      "sources": [
+        "src-gap-weak-asia-companies-aliexpress-api-catalogue"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "blocked",
+      "summary": "robots.txt disallows GPTBot, CCBot, Google-Extended, ClaudeBot, Amazonbot and Bytespider from the whole site; user-triggered agents (ChatGPT-User, Claude-User, Perplexity-User) are not named. The terms ban automated retrieval without permission.",
+      "sources": [
+        "src-global-asia-robots-aliexpress",
+        "src-gap-weak-asia-companies-robots-aliexpress",
+        "src-gap-weak-asia-companies-aliexpress-tou"
+      ]
+    }
+  },
+  "notes": "AliExpress is closed to AI crawlers and consumer-side bots but open to approved software through a large Open Platform (affiliate, dropshipper, seller APIs), including API ordering for dropshippers (src-gap-weak-asia-companies-aliexpress-api-catalogue). No consumer AI shopping agent was verified; the search budget ran out, so treat not-found as not yet found."
+}

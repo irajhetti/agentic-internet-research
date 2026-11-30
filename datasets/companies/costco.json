@@ -1,0 +1,112 @@
+{
+  "company": "Costco Wholesale Corporation",
+  "slug": "costco",
+  "domain": "costco.com",
+  "region": "US",
+  "sector": "membership-warehouse-retail",
+  "profile": "retailer",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "not-found",
+      "summary": "No AI agent discovery partnership appears in Costco's 2025-2026 investor releases. robots.txt on costco.com and costco.ca names no AI agents, and costco.co.uk serves HTML instead of a robots file. A possible indirect route via Instacart's ChatGPT app was not verified.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-ir-news",
+        "src-gap-weak-west-companies-costco-robots",
+        "src-gap-weak-west-companies-costco-ca-robots",
+        "src-gap-weak-west-companies-costco-uk-robots",
+        "src-gap-weak-west-companies-openai-instacart"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "Terms prohibit robots, agents or similar data gathering methods and software interacting with the services without prior written consent.",
+      "sources": [
+        "src-global-west-costco-terms",
+        "src-gap-weak-west-companies-costco-terms"
+      ]
+    },
+    "public_api": {
+      "status": "not-found",
+      "summary": "No public API found.",
+      "sources": [
+        "src-global-west-costco-terms"
+      ]
+    },
+    "partner_api": {
+      "status": "not-found",
+      "summary": "No partner or agent API was found in the sources read.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-terms",
+        "src-gap-weak-west-companies-costco-ir-news"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "not-found",
+      "summary": "No price or stock API exists in the sources read, and the terms ban robots and agents from extracting data. Listings and availability may change without notice.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-terms"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No agent identity scheme. The terms have no AI-specific section.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-terms"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "not-found",
+      "summary": "No route for agents to act on a member account; software that interacts with the services needs prior written consent.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-terms"
+      ]
+    },
+    "automated_checkout": {
+      "status": "blocked",
+      "summary": "Terms bar unapproved software interacting with the services and let Costco refuse orders.",
+      "sources": [
+        "src-global-west-costco-terms",
+        "src-gap-weak-west-companies-costco-terms"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No agent payment mechanism was found.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-terms"
+      ]
+    },
+    "listing_management": {
+      "status": "not-applicable",
+      "summary": "Costco is a first-party retailer without a third-party seller marketplace in the sources read.",
+      "sources": [
+        "src-global-west-costco-terms"
+      ]
+    },
+    "order_tracking": {
+      "status": "not-found",
+      "summary": "Order status is an account-only feature; robots.txt disallows order-status views for all crawlers and no API was found.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-robots"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "not-found",
+      "summary": "No agent or API route for returns was found; Costco may refuse service or reject any order.",
+      "sources": [
+        "src-gap-weak-west-companies-costco-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "blocked",
+      "summary": "General anti-automation clause (Section 9, updated 7 Oct 2026); no AI-specific policy.",
+      "sources": [
+        "src-global-west-costco-terms",
+        "src-gap-weak-west-companies-costco-terms",
+        "src-gap-weak-west-companies-costco-uk-robots"
+      ]
+    }
+  },
+  "notes": "Gap-fill pass (2026-11-30): Costco has no published agent policy beyond a general anti-automation clause (terms updated 7 Oct 2026), no AI partnership in investor releases, and no valid robots.txt on costco.co.uk. UK terms could not be read (single-page app shell)."
+}

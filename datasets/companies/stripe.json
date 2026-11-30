@@ -1,0 +1,118 @@
+{
+  "company": "Stripe, Inc.",
+  "slug": "stripe",
+  "domain": "stripe.com",
+  "region": "Global",
+  "sector": "payments",
+  "profile": "payments",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "pilot-beta",
+      "summary": "Agentic Commerce Suite (launched December 2025) shares a merchant catalogue feed with AI agents; Stripe-managed checkout is available in the US, Canada and select European countries, and the seller terms are labelled Preview. The supported-country list includes GB.",
+      "sources": [
+        "src-payments-stripe-acs-2025",
+        "src-payments-stripe-retail-docs",
+        "src-payments-stripe-service-terms",
+        "src-gap-uk-smb-channels-stripe-acs-checkout"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "public-production",
+      "summary": "docs.stripe.com declares Content-Signal ai-train=yes, search=yes, ai-input=yes, stripe.com's robots.txt has no AI-specific blocks, and Stripe publishes llms.txt; Services Agreement clause 1.7 expressly contemplates businesses using AI agents to access Stripe Services.",
+      "sources": [
+        "src-payments-stripe-robots",
+        "src-payments-stripe-docs-robots",
+        "src-payments-stripe-llms",
+        "src-payments-stripe-ssa"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "Stripe's payments API is public; agentic endpoints (SPTs, checkout sessions for agents) are documented publicly but use '.preview' API versions.",
+      "sources": [
+        "src-payments-stripe-spt-docs",
+        "src-payments-stripe-agentic-docs"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "Listing in the Stripe Directory and stablecoin machine payments outside the US require emailing Stripe for approval.",
+      "sources": [
+        "src-payments-stripe-machine-docs"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "pilot-beta",
+      "summary": "Sellers can provide real-time price and availability to agents through checkout hooks; some hook modes are private preview in the US.",
+      "sources": [
+        "src-payments-stripe-retail-docs"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "unknown",
+      "summary": "The pages we fetched did not document a Stripe agent-identity verification mechanism; SPTs are granted by an agent to the seller's Stripe profile, and Stripe may use network agentic tokens (Mastercard Agent Pay, Visa Intelligent Commerce) whose programmes register agents.",
+      "sources": [
+        "src-payments-stripe-spt-docs"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "pilot-beta",
+      "summary": "Shared Payment Tokens are scoped grants (currency, maximum amount, expiry) of a customer's payment method, issued by agents or the Onelink Agent Wallet (preview terms).",
+      "sources": [
+        "src-payments-stripe-spt-docs",
+        "src-payments-stripe-consumer-terms"
+      ]
+    },
+    "automated_checkout": {
+      "status": "pilot-beta",
+      "summary": "Stripe-managed checkout for agents is the default path in Agentic Commerce Suite; seller terms are labelled Preview. GB is on the supported-country list, but the seller must request a connection that each AI agent has to accept.",
+      "sources": [
+        "src-payments-stripe-retail-docs",
+        "src-payments-stripe-service-terms",
+        "src-gap-uk-smb-channels-stripe-acs-checkout"
+      ]
+    },
+    "agent_payments": {
+      "status": "pilot-beta",
+      "summary": "SPTs supported in the US, Canada, GB and most EEA countries; machine payments via MPP and x402 (stablecoins for US businesses except New York). Instant Checkout in ChatGPT, the flagship surface, was scaled back in March 2026.",
+      "sources": [
+        "src-payments-stripe-spt-docs",
+        "src-payments-stripe-machine-docs",
+        "src-payments-openai-discovery-2026"
+      ]
+    },
+    "listing_management": {
+      "status": "pilot-beta",
+      "summary": "Sellers upload and update a catalogue feed with products, prices and availability for agents.",
+      "sources": [
+        "src-payments-stripe-retail-docs"
+      ]
+    },
+    "order_tracking": {
+      "status": "pilot-beta",
+      "summary": "Stripe documents handling orders for agent sales (fulfil, capture later, refunds and disputes); Stripe supports UCP, which includes order tracking.",
+      "sources": [
+        "src-payments-stripe-retail-docs",
+        "src-payments-stripe-ucp-docs"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "pilot-beta",
+      "summary": "Refunds work through the normal Refunds API, but the seller remains merchant of record and responsible for returns, refunds and disputes.",
+      "sources": [
+        "src-payments-stripe-machine-docs",
+        "src-payments-stripe-service-terms"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "public-production",
+      "summary": "Services Agreement clause 1.7 makes businesses responsible for AI agents' actions; consumer Onelink Agentic Terms bind consumers to agent transactions, including those caused by 'hallucinations'.",
+      "sources": [
+        "src-payments-stripe-ssa",
+        "src-payments-stripe-consumer-terms"
+      ]
+    }
+  },
+  "notes": "Co-developer of ACP with OpenAI and a UCP Tech Council member. Most agentic features are preview; the clearest production facts are its terms and robots signals. UK: \"select European countries\" in the Agentic Commerce Suite docs includes GB (checked 30 Nov 2026)."
+}

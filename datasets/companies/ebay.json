@@ -1,0 +1,113 @@
+{
+  "company": "eBay Inc.",
+  "slug": "ebay",
+  "domain": "ebay.com",
+  "region": "US",
+  "sector": "general-merchandise-marketplace",
+  "profile": "marketplace",
+  "as_of": "2026-11-30",
+  "capabilities": {
+    "agent_product_discovery": {
+      "status": "public-production",
+      "summary": "robots.txt blocks training crawlers but gives ChatGPT-User, OAI-SearchBot, Claude-User and Claude-SearchBot path-level access; an official read-only MCP server exposes public API data.",
+      "sources": [
+        "src-global-west-ebay-robots",
+        "src-global-west-ebay-mcp-github"
+      ]
+    },
+    "authorised_browser_automation": {
+      "status": "blocked",
+      "summary": "The User Agreement bans buy-for-me agents, LLM-driven bots and end-to-end order flows without human review unless eBay gives prior express permission.",
+      "sources": [
+        "src-global-west-ebay-user-agreement",
+        "src-global-west-valueadded-ebay"
+      ]
+    },
+    "public_api": {
+      "status": "public-production",
+      "summary": "eBay's developer programme offers REST and GraphQL APIs plus an official MCP server, read-only in production, using developer credentials.",
+      "sources": [
+        "src-global-west-ebay-ai-tools",
+        "src-global-west-ebay-mcp-github"
+      ]
+    },
+    "partner_api": {
+      "status": "restricted-partnership",
+      "summary": "The Buy Order API (checkout) is Limited Release, for select developers approved by business units.",
+      "sources": [
+        "src-global-west-ebay-order-api"
+      ]
+    },
+    "realtime_price_stock": {
+      "status": "public-production",
+      "summary": "The Browse API (application OAuth token) returns item price and estimated availability (in stock, limited, out of stock) with estimated quantity.",
+      "sources": [
+        "src-gap-weak-west-companies-ebay-browse-oas"
+      ]
+    },
+    "agent_identity_verification": {
+      "status": "not-found",
+      "summary": "No agent identity scheme found; robots.txt distinguishes crawlers by user-agent token only.",
+      "sources": [
+        "src-global-west-ebay-robots"
+      ]
+    },
+    "delegated_authentication": {
+      "status": "public-production",
+      "summary": "eBay APIs support OAuth user tokens, which the official MCP server can use to read a user's private data.",
+      "sources": [
+        "src-global-west-ebay-mcp-github"
+      ]
+    },
+    "automated_checkout": {
+      "status": "blocked",
+      "summary": "Robots policy and User Agreement say checkouts are for humans; approved integrations must use the official API.",
+      "sources": [
+        "src-global-west-ebay-robots",
+        "src-global-west-ebay-user-agreement"
+      ]
+    },
+    "agent_payments": {
+      "status": "not-found",
+      "summary": "No agent payment mechanism found.",
+      "sources": [
+        "src-global-west-ebay-order-api"
+      ]
+    },
+    "listing_management": {
+      "status": "public-production",
+      "summary": "Sellers manage listings through the Sell APIs, including the Inventory API.",
+      "sources": [
+        "src-global-west-ebay-inventory-api"
+      ]
+    },
+    "order_tracking": {
+      "status": "public-production",
+      "summary": "Sellers track orders and shipping fulfilments through the Sell Fulfillment API. Buyer-side order lookup is in the Limited Release Buy Order API.",
+      "sources": [
+        "src-gap-weak-west-companies-ebay-fulfillment-oas",
+        "src-gap-weak-west-companies-ebay-order-oas",
+        "src-gap-weak-west-companies-ebay-order-overview"
+      ]
+    },
+    "returns_refunds_support": {
+      "status": "public-production",
+      "summary": "The Post-Order API handles cancellations, returns, item-not-received inquiries with refunds and cases; the Fulfillment API can issue refunds.",
+      "sources": [
+        "src-gap-weak-west-companies-ebay-postorder",
+        "src-gap-weak-west-companies-ebay-fulfillment-oas"
+      ]
+    },
+    "published_agent_policy": {
+      "status": "blocked",
+      "summary": "A 'Robots & Agent Policy' block in robots.txt (August 2026) and User Agreement wording added in early 2026 restrict agents.",
+      "sources": [
+        "src-global-west-ebay-robots",
+        "src-global-west-ebay-user-agreement",
+        "src-global-west-valueadded-ebay",
+        "src-gap-weak-west-companies-ebay-robots"
+      ]
+    }
+  },
+  "notes": "API License Agreement and Browse API pages returned HTTP 403. Reports that eBay blocked Meta's Muse agent in November 2026 were not verified."
+}
