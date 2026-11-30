@@ -1,0 +1,61 @@
+name: Evidence submission
+description: Suggest a source or claim for the evidence registry.
+title: "[Evidence] "
+labels: ["evidence"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please read the research integrity rules in AGENTS.md first. Primary sources (official docs, specifications, company announcements, regulators, papers) are preferred.
+  - type: input
+    id: url
+    attributes:
+      label: Source URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Source title and publisher
+    validations:
+      required: true
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Source type
+      options: [standard, primary-official, primary-docs, academic, regulatory, industry-report, news, community, legal-filing, dataset]
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What does the source support?
+      description: One specific, checkable sentence per claim. Paraphrase; quotes of no more than about 25 words.
+    validations:
+      required: true
+  - type: dropdown
+    id: classification
+    attributes:
+      label: Classification
+      options: [fact, company-claim, reported-claim, opinion, hypothesis, prediction, anecdote]
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Topic (registry file), if known
+      placeholder: protocols
+  - type: textarea
+    id: contradicting
+    attributes:
+      label: Contradicting or qualifying evidence
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I read the source myself (not only a search snippet).
+          required: true
+        - label: The submission contains no personal data about private individuals.
+          required: true

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Fictional Crumb Bakery | Sourdough in Exampletown</title>
+<meta name="description" content="Fictional Crumb Bakery bakes sourdough daily. Order online for collection.">
+<link rel="canonical" href="/">
+<meta property="og:title" content="Fictional Crumb Bakery">
+<meta property="og:type" content="website">
+<meta property="og:url" content="/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Bakery",
+      "@id": "#business",
+      "name": "Fictional Crumb Bakery",
+      "telephone": "+44 1632 960000",
+      "email": "hello@example.test",
+      "address": { "@type": "PostalAddress", "streetAddress": "1 Example Street", "addressLocality": "Exampletown", "postalCode": "EX1 1AA", "addressCountry": "GB" },
+      "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday"], "opens": "07:00", "closes": "15:00" }],
+      "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "telephone": "+44 1632 960000" },
+      "sameAs": ["https://social.example.test/fictionalcrumb"],
+      "paymentAccepted": "Cash, Credit Card",
+      "currenciesAccepted": "GBP",
+      "potentialAction": { "@type": "OrderAction", "target": "/order" }
+    },
+    {
+      "@type": "WebSite",
+      "url": "/",
+      "potentialAction": { "@type": "SearchAction", "target": "/search?q={query}", "query-input": "required name=query" }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+[{ "@context": "https://schema.org", "@type": "Product", "name": "Sourdough loaf",
+   "offers": { "price": "4.50", "priceCurrency": "GBP", "availability": "https://schema.org/InStock" } }]
+</script>
+</head>
+<body>
+<nav itemscope itemtype="https://schema.org/BreadcrumbList"><a href="/">Home</a></nav>
+<h1>Fictional Crumb Bakery</h1>
+<p>Call <a href="tel:+441632960000">01632 960000</a> or email <a href="mailto:hello@example.test">hello@example.test</a>.</p>
+<form><div class="g-recaptcha"></div></form>
+</body>
+</html>

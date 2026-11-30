@@ -1,0 +1,1 @@
+{ "keys": [{ "kty": "OKP", "crv": "Ed25519", "x": "fixture-not-a-real-key" }] }

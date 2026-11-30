@@ -1,0 +1,31 @@
+{
+  "title": "The Agentic Internet: Open Your Business to AI Agents or Risk Becoming Invisible",
+  "description": "Open, evidence-led research into the agentic internet, autonomous commerce, personal AI agents, business readiness and human-authorised digital interactions. Working paper, not peer-reviewed. The archive also contains the evidence registry, datasets, a passive readiness scanner and a reference implementation. Text and data are licensed CC BY 4.0; code is licensed Apache-2.0.",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "creators": [
+    {
+      "name": "Hettiarachchige, Iraj Tharaka",
+      "affiliation": "Codemind Ltd"
+    }
+  ],
+  "version": "0.1.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "agentic internet",
+    "AI agents",
+    "agentic commerce",
+    "agent readiness",
+    "small businesses"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://irajhetti.github.io/agentic-internet-research/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Affiliation disclosure: the project is affiliated with Codemind Ltd. See GOVERNANCE.md for the conflict-of-interest policy."
+}

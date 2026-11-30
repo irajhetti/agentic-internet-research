@@ -1,0 +1,9 @@
+# Fictional Crumb Bakery
+
+> Small sourdough bakery in Exampletown (fictional test fixture).
+
+## Pages
+
+- [Menu and prices](/menu): loaves, pastries and prices in GBP
+- [Order for collection](/order): order online, collect in store
+- [Opening hours](/hours)

@@ -1,0 +1,32 @@
+name: Bug report
+description: Something in the scanner, reference implementation, tooling or site is broken.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Security vulnerabilities must not be reported here. Use private vulnerability reporting (see SECURITY.md).
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options: [scanner, reference-implementation, dataset tooling, website, other]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Node.js version, OS, commit

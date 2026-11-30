@@ -1,0 +1,28 @@
+name: Protocol update
+description: A protocol or standard changed (new version, new spec, deprecation).
+title: "[Protocol] "
+labels: ["protocols"]
+body:
+  - type: input
+    id: protocol
+    attributes:
+      label: Protocol or standard
+      placeholder: Model Context Protocol
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the specification or changelog
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date of the change (YYYY-MM-DD), if known

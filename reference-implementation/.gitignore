@@ -1,0 +1,2 @@
+# Keys, the demo password, state and audit logs are generated at first run. Never commit them.
+data/runtime/

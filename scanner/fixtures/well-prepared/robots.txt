@@ -1,0 +1,12 @@
+# Fixture: a well-prepared fictional small business.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /checkout/
+
+# Training crawlers opted out; user-triggered and search agents allowed.
+User-agent: GPTBot
+User-agent: CCBot
+Disallow: /
+
+Sitemap: /sitemap.xml

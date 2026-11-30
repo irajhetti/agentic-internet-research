@@ -1,0 +1,1 @@
+{ "name": "Fictional Crumb Bakery agent", "url": "/a2a", "version": "1.0.0", "skills": [{ "id": "order", "name": "Order bread" }] }

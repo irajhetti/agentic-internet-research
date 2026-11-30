@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Agentic Internet: Open Your Business to AI Agents or Risk Becoming Invisible"
+abstract: "Open, evidence-led research into the agentic internet, autonomous commerce, personal AI agents, business readiness and human-authorised digital interactions. Working paper, not peer-reviewed."
+authors:
+  - family-names: Hettiarachchige
+    given-names: "Iraj Tharaka"
+    affiliation: "Codemind Ltd"
+    website: "https://hetti.co.uk"
+version: "0.1.0"
+# Not released yet: date-released is added when v0.1.0 is tagged (see decisions/0005-zenodo-doi-plan.md).
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+repository-code: "https://github.com/irajhetti/agentic-internet-research"
+url: "https://irajhetti.github.io/agentic-internet-research/"
+keywords:
+  - agentic internet
+  - AI agents
+  - agentic commerce
+  - agent readiness
+  - small businesses
+preferred-citation:
+  type: report
+  title: "The Agentic Internet: Open Your Business to AI Agents or Risk Becoming Invisible"
+  authors:
+    - family-names: Hettiarachchige
+      given-names: "Iraj Tharaka"
+      affiliation: "Codemind Ltd"
+  institution:
+    name: "Codemind Ltd"
+  version: "0.1.0"
+  url: "https://irajhetti.github.io/agentic-internet-research/paper/"
+  notes: "Working paper, not peer-reviewed."

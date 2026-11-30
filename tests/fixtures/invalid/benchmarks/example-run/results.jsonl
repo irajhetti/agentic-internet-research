@@ -1,0 +1,1 @@
+{"timestamp":"2026-11-30T10:00:00Z","agent":"fixture-agent","model":null,"target":"reference-implementation","access_method":"api","permissions":["read"],"task_id":"t1","outcome":"won","failure_reason":null,"duration_s":1.5,"cost_gbp":0,"evidence_path":null}

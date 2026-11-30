@@ -1,0 +1,14 @@
+{
+  "name": "ari-scan",
+  "version": "0.1.0",
+  "description": "Passive, evidence-based Agent Readiness scanner for public websites (Agent Readiness Index v0.1 indicators).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "ari-scan": "bin/ari-scan.mjs" },
+  "main": "src/scan.mjs",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "files": ["bin", "src", "README.md"]
+}

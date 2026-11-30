@@ -1,0 +1,8 @@
+{
+  "experiment_id": "example-run",
+  "as_of": "2026-11-30",
+  "trials": 3,
+  "outcomes": {
+    "success": 1
+  }
+}

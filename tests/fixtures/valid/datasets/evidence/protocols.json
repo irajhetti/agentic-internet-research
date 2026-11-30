@@ -1,0 +1,51 @@
+{
+  "topic": "protocols",
+  "title": "Fixture protocols",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-example-spec",
+      "title": "Example specification src-example-spec",
+      "url": "https://example.org/spec",
+      "publisher": "Example Standards Body",
+      "author": null,
+      "published": "2025-11",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-example-paper",
+      "title": "Example specification src-example-paper",
+      "url": "https://example.org/paper",
+      "publisher": "Example Standards Body",
+      "author": "A. Researcher & B. Colleague",
+      "published": "2024-03-01",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-protocols-001",
+      "statement": "Fixture claim backed by two sources.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-example-spec",
+        "src-example-paper"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-002",
+      "statement": "Fixture hypothesis with no source yet.",
+      "classification": "hypothesis",
+      "status": "unverified",
+      "sources": [],
+      "as_of": "2026-11-30"
+    }
+  ]
+}

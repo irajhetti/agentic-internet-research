@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://irajhetti.github.io/agentic-internet-research/data/schema/benchmark-summary.schema.json",
+  "title": "Benchmark summary (benchmarks/<experiment-id>/summary.json)",
+  "description": "See AGENTS.md section 3.3. Experiments may add further fields; these are the ones every summary carries.",
+  "type": "object",
+  "required": ["experiment_id", "as_of", "trials", "outcomes"],
+  "additionalProperties": true,
+  "properties": {
+    "experiment_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "title": { "type": "string" },
+    "as_of": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "trials": { "type": "integer", "minimum": 0 },
+    "outcomes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "success": { "type": "integer", "minimum": 0 },
+        "partial": { "type": "integer", "minimum": 0 },
+        "failure": { "type": "integer", "minimum": 0 },
+        "not-attempted": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "notes": { "type": "string" }
+  }
+}

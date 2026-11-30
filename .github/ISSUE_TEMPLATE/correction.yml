@@ -1,0 +1,39 @@
+name: Correction
+description: Report an error in the paper, a claim, a dataset or a company assessment.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: Corrections are published as public errata (see GOVERNANCE.md). Companies correcting their own assessment are welcome; please say so below.
+  - type: input
+    id: location
+    attributes:
+      label: Where is the error?
+      description: Page URL, file path, claim id (clm-...) or source id (src-...).
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should say, with evidence
+      description: Link the source that supports the correction.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you affiliated with an organisation named in the item?
+      options: ["No", "Yes (please describe below)"]
+    validations:
+      required: true
+  - type: textarea
+    id: affiliation_details
+    attributes:
+      label: Affiliation details

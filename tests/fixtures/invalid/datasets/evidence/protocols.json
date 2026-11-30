@@ -1,0 +1,113 @@
+{
+  "topic": "protocols",
+  "title": "Fixture protocols",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-dup",
+      "title": "Example specification src-dup",
+      "url": "https://example.org/a",
+      "publisher": "Example Standards Body",
+      "author": null,
+      "published": "2025-11",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-bad-date",
+      "title": "Example specification src-bad-date",
+      "url": "https://example.org/b",
+      "publisher": "Example Standards Body",
+      "author": null,
+      "published": "2025-11",
+      "accessed": "2026-02-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-future",
+      "title": "Example specification src-future",
+      "url": "https://example.org/c",
+      "publisher": "Example Standards Body",
+      "author": null,
+      "published": "2025-11",
+      "accessed": "2999-01-01",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-dup-alias",
+      "title": "Example specification src-dup-alias",
+      "url": "https://example.org/a#same-url",
+      "publisher": "Example Standards Body",
+      "author": null,
+      "published": "2025-11",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-unverified",
+      "title": "Example specification src-unverified",
+      "url": "https://example.org/d",
+      "publisher": "Example Standards Body",
+      "author": null,
+      "published": "2025-11",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-protocols-001",
+      "statement": "One source only.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-dup"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-002",
+      "statement": "Cites a missing source.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-missing"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-wrongtopic-003",
+      "statement": "Wrong prefix.",
+      "classification": "opinion",
+      "status": "unverified",
+      "sources": [],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-004",
+      "statement": "Two ids, one URL.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-dup",
+        "src-dup-alias"
+      ],
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-protocols-005",
+      "statement": "Only an unverified source.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-unverified"
+      ],
+      "as_of": "2026-11-30"
+    }
+  ]
+}

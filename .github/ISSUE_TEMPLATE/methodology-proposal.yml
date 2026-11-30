@@ -1,0 +1,26 @@
+name: Methodology proposal
+description: Propose a change to the research methodology or the Agent Readiness Index.
+title: "[Methodology] "
+labels: ["methodology"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem with the current method
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Effect on existing scores or findings
+      description: Which results would change, and is the change backwards compatible? Methodology changes are versioned (vMAJOR.MINOR).
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence or prior work

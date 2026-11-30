@@ -1,0 +1,16 @@
+{
+  "name": "harbour-hearth-reference",
+  "version": "0.1.0",
+  "description": "Reference implementation of an agent-ready small business (the fictional Harbour & Hearth Bakery). Sandbox only: fake money, synthetic data.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "demo": "node scripts/demo.mjs",
+    "audit:verify": "node src/audit.mjs verify"
+  }
+}

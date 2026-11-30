@@ -4,7 +4,19 @@
   "private": true,
   "description": "Open research into the agentic internet, autonomous commerce, personal AI agents and business readiness.",
   "license": "Apache-2.0",
+  "homepage": "https://irajhetti.github.io/agentic-internet-research/",
+  "repository": { "type": "git", "url": "git+https://github.com/irajhetti/agentic-internet-research.git" },
   "engines": { "node": ">=20" },
   "type": "module",
-  "scripts": {}
+  "scripts": {
+    "test": "node scripts/run-tests.mjs",
+    "validate": "node tests/validate-datasets.mjs",
+    "refs": "node scripts/build-refs.mjs",
+    "site": "npm run refs && node scripts/build-site.mjs",
+    "pdf": "node scripts/build-pdf.mjs",
+    "links": "node scripts/check-links.mjs"
+  },
+  "devDependencies": {
+    "marked": "18.2.0"
+  }
 }

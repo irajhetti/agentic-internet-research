@@ -1,0 +1,10 @@
+# Fixture: minimal site behind bot protection.
+User-agent: *
+Disallow: /.well-known/
+Disallow: /openapi.json
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: ChatGPT-User
+Disallow: /

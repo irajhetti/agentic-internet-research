@@ -1,0 +1,40 @@
+name: Replication report
+description: Report the result of re-running an experiment or a scan.
+title: "[Replication] "
+labels: ["replication"]
+body:
+  - type: input
+    id: experiment
+    attributes:
+      label: Experiment id or scan
+      placeholder: benchmarks/<experiment-id>
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Set-up
+      description: Date (UTC), agent and model/version, access method, permissions, environment, repository commit.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Outcomes per task (success, partial, failure, not-attempted), failure reasons, durations and costs. Attach or link results.jsonl if you can.
+    validations:
+      required: true
+  - type: dropdown
+    id: agrees
+    attributes:
+      label: Do your results agree with the published ones?
+      options: ["Yes", "Partly", "No"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety
+      options:
+        - label: Transactions ran only against the reference implementation or a public sandbox that needs no account.
+          required: true

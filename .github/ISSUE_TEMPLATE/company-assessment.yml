@@ -1,0 +1,41 @@
+name: Company assessment
+description: Propose a new company assessment or an update to one.
+title: "[Company] "
+labels: ["company-assessment"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company and domain
+      placeholder: Example Ltd, example.co.uk
+    validations:
+      required: true
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Profile
+      options: [retailer, marketplace, local-business, service-provider, platform, payments, ai-platform]
+    validations:
+      required: true
+  - type: input
+    id: sector_region
+    attributes:
+      label: Sector and region
+      placeholder: grocery-retail, UK
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: Capabilities with evidence
+      description: For each of the 13 capabilities you checked, give the status (public-production, restricted-partnership, pilot-beta, announced, not-found, blocked, not-applicable) and a source URL. Leave the rest as unknown.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: '"Not found" means I searched and found no public evidence; it does not claim the capability does not exist.'
+          required: true
+        - label: I did not bypass access controls, bot protection or terms of service to gather this.
+          required: true
+        - label: This company is not a Codemind or InstaWebsite customer, as far as I know.

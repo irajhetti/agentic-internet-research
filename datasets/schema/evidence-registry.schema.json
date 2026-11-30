@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://irajhetti.github.io/agentic-internet-research/data/schema/evidence-registry.schema.json",
+  "title": "Evidence registry topic file (datasets/evidence/<topic-slug>.json)",
+  "description": "One file per research topic. See AGENTS.md section 3.1. Validated by tests/validate-datasets.mjs, which implements the subset of JSON Schema used here.",
+  "type": "object",
+  "required": ["topic", "title", "as_of", "sources", "claims"],
+  "additionalProperties": false,
+  "properties": {
+    "topic": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 1 },
+    "as_of": { "$ref": "#/$defs/date" },
+    "description": { "type": "string" },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "claims": { "type": "array", "items": { "$ref": "#/$defs/claim" } }
+  },
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "sourceId": { "type": "string", "pattern": "^src-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "source": {
+      "type": "object",
+      "required": ["id", "title", "url", "publisher", "author", "published", "accessed", "source_type", "verified"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/sourceId" },
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "pattern": "^https?://[^\\s]+$" },
+        "publisher": { "type": ["string", "null"] },
+        "author": { "type": ["string", "null"] },
+        "published": { "type": "string", "pattern": "^(\\d{4}(-\\d{2}(-\\d{2})?)?|unknown)$" },
+        "accessed": { "$ref": "#/$defs/date" },
+        "source_type": {
+          "enum": ["standard", "primary-official", "primary-docs", "academic", "regulatory", "industry-report", "news", "community", "legal-filing", "dataset"]
+        },
+        "verified": { "type": "boolean" },
+        "archive_url": { "type": ["string", "null"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "required": ["id", "statement", "classification", "status", "sources", "as_of"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^clm-[a-z0-9]+(-[a-z0-9]+)*-\\d{3,}$" },
+        "statement": { "type": "string", "minLength": 1 },
+        "classification": { "enum": ["fact", "company-claim", "reported-claim", "opinion", "hypothesis", "prediction", "anecdote"] },
+        "status": { "enum": ["verified-multiple", "verified-single", "company-claim", "anecdotal", "unverified", "contradicted", "disputed"] },
+        "sources": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/sourceId" } },
+        "notes": { "type": ["string", "null"] },
+        "as_of": { "$ref": "#/$defs/date" }
+      }
+    }
+  }
+}

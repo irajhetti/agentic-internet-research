@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://irajhetti.github.io/agentic-internet-research/data/schema/benchmark-trial.schema.json",
+  "title": "Benchmark trial (one line of benchmarks/<experiment-id>/results.jsonl)",
+  "description": "See AGENTS.md section 3.3. Unknown values are null, never guessed. Duration in seconds, cost in GBP.",
+  "type": "object",
+  "required": ["timestamp", "agent", "model", "target", "access_method", "permissions", "task_id", "outcome", "failure_reason", "duration_s", "cost_gbp", "evidence_path"],
+  "additionalProperties": true,
+  "properties": {
+    "timestamp": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$" },
+    "agent": { "type": "string", "minLength": 1 },
+    "model": { "type": ["string", "null"] },
+    "target": { "type": "string", "minLength": 1 },
+    "access_method": { "type": "string", "minLength": 1 },
+    "permissions": { "type": ["string", "array", "null"], "items": { "type": "string" } },
+    "task_id": { "type": "string", "minLength": 1 },
+    "outcome": { "enum": ["success", "partial", "failure", "not-attempted"] },
+    "failure_reason": { "type": ["string", "null"] },
+    "duration_s": { "type": ["number", "null"], "minimum": 0 },
+    "cost_gbp": { "type": ["number", "null"], "minimum": 0 },
+    "evidence_path": { "type": ["string", "null"] }
+  }
+}
