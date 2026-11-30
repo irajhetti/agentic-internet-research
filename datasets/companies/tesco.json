@@ -8,8 +8,8 @@
   "as_of": "2026-11-30",
   "capabilities": {
     "agent_product_discovery": {
-      "status": "pilot-beta",
-      "summary": "Tesco's own AI assistant in the Tesco app plans meals and builds baskets; it began with ~280,000 colleagues in April 2026 and customer rollout began by October 2026. No discovery offering for third-party agents was found, and tesco.com refused all our automated fetches.",
+      "status": "not-found",
+      "summary": "No discovery offering for third-party agents was found. Tesco's own AI assistant in the Tesco app (colleague trial from April 2026, customer rollout begun by October 2026) is first-party and earns no credit under the first-party rule; tesco.com refused all automated fetches.",
       "sources": [
         "src-uk-retail-tesco-ai-assistant",
         "src-uk-retail-tesco-interims-2627",
@@ -17,8 +17,8 @@
       ]
     },
     "authorised_browser_automation": {
-      "status": "not-found",
-      "summary": "No programme or terms clause authorising third-party browser agents was found; the terms page could not be read (HTTP 403).",
+      "status": "unknown",
+      "summary": "Not examined: the terms page could not be read (HTTP 403), and no programme for third-party browser agents appears in the Tesco releases read.",
       "sources": [
         "src-uk-retail-obs-terms-blocked"
       ]
@@ -40,22 +40,22 @@
       ]
     },
     "realtime_price_stock": {
-      "status": "not-found",
-      "summary": "No agent-readable price or stock feed found; product pages and their structured data could not be read.",
+      "status": "unknown",
+      "summary": "Not examined: product pages and their structured data could not be read (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-tesco-pdp"
       ]
     },
     "agent_identity_verification": {
-      "status": "not-found",
-      "summary": "Not found; tesco.com returned HTTP 403 to every automated fetch, so site-level evidence could not be read.",
+      "status": "unknown",
+      "summary": "Not examined: tesco.com returned HTTP 403 to every automated request.",
       "sources": [
         "src-uk-retail-obs-tesco-pdp"
       ]
     },
     "delegated_authentication": {
-      "status": "not-found",
-      "summary": "No delegated access scheme for agents found; Tesco's terms could not be read.",
+      "status": "unknown",
+      "summary": "Not examined: Tesco's terms could not be read (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-terms-blocked"
       ]
@@ -83,15 +83,15 @@
       ]
     },
     "order_tracking": {
-      "status": "not-found",
-      "summary": "No agent-facing order tracking found.",
+      "status": "unknown",
+      "summary": "Not examined: tesco.com returned HTTP 403 to every automated request.",
       "sources": [
         "src-uk-retail-obs-tesco-pdp"
       ]
     },
     "returns_refunds_support": {
-      "status": "not-found",
-      "summary": "No agent-facing returns or refunds support found.",
+      "status": "unknown",
+      "summary": "Not examined: tesco.com returned HTTP 403 to every automated request.",
       "sources": [
         "src-uk-retail-obs-tesco-pdp"
       ]

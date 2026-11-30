@@ -14,7 +14,7 @@ Public discussion between January 2025 and November 2026 shows that personal age
 
 The legal picture changed in August 2026. The Ninth Circuit held, at the preliminary-injunction stage, that a user directing Comet on Amazon is the one who "accesses" Amazon for CFAA purposes (clm-community-013). That weakens computer-misuse law as a way to stop user-directed agents in the US. It leaves terms of use and technical blocking in place.
 
-Community evidence partly supports the hypothesis and partly cuts against it. People do reroute purchases to sites where their agent works (clm-community-021, -020). Merchants who cannot control agents complain loudly about unwanted orders and lost control (clm-community-032). The companies most hostile to agents remain dominant, however, and most agent purchases that worked smoothly went through sanctioned rails (Instacart, Etsy via Instant Checkout, Walmart partnerships), not through ordinary small-business websites.
+Community evidence partly supports the hypothesis and partly cuts against it. People do reroute purchases to sites where their agent works (clm-community-021, -020). Merchants who cannot control agents complain loudly about unwanted orders and lost control (clm-community-032). The companies most hostile to agents are still among the largest retailers, however (no data show whether they have lost anything), and most agent purchases that worked smoothly went through sanctioned rails (Instacart, Etsy via Instant Checkout, Walmart partnerships), not through ordinary small-business websites.
 
 ## Method and sampling bias
 

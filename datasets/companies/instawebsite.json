@@ -26,8 +26,8 @@
       ]
     },
     "public_api": {
-      "status": "public-production",
-      "summary": "A read-only JSON endpoint of page summaries is public. It is content, not a transactional API, and the ai-plugin.json manifest wrongly labels it as OpenAPI.",
+      "status": "not-found",
+      "summary": "No documented public API. A read-only JSON endpoint of page summaries is public, but it is content rather than an API for services, prices or sign-up, its only description (the ai-plugin.json manifest) wrongly labels it as OpenAPI, and it is already credited under discovery.",
       "sources": [
         "src-uk-smb-instawebsite-llm-summaries",
         "src-uk-smb-instawebsite-aiplugin"

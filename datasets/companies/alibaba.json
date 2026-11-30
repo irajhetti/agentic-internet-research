@@ -8,8 +8,8 @@
   "as_of": "2026-11-30",
   "capabilities": {
     "agent_product_discovery": {
-      "status": "public-production",
-      "summary": "Alibaba's own Qwen app offers conversational product discovery over the Taobao and Tmall catalogue in China, and Accio offers AI B2B sourcing search. These are first-party agents; figures are company claims.",
+      "status": "not-found",
+      "summary": "No discovery route for outside agents was found. Alibaba's own Qwen app (conversational discovery over Taobao and Tmall in China) and Accio (AI B2B sourcing search) are first-party agents (company claims) and earn no credit under the first-party rule.",
       "sources": [
         "src-global-asia-alibaba-taobao-qwen-may2026",
         "src-global-asia-alibaba-6k-aug2026",
@@ -66,8 +66,8 @@
       ]
     },
     "automated_checkout": {
-      "status": "public-production",
-      "summary": "Qwen completes orders inside the chat in China (first for Taobao Instant Commerce, then the full Taobao/Tmall catalogue), with user confirmation before payment. First-party only; company claims.",
+      "status": "not-found",
+      "summary": "No checkout for outside agents was found. Qwen completes orders inside the chat in China with user confirmation before payment (company claims); first-party, so no credit under the first-party rule.",
       "sources": [
         "src-global-asia-alibaba-qwen-jan2026",
         "src-global-asia-alibaba-taobao-qwen-may2026",
@@ -75,8 +75,8 @@
       ]
     },
     "agent_payments": {
-      "status": "public-production",
-      "summary": "Alipay AI Pay processes agent-initiated payments and reported over 120 million transactions in one week (February 2026). Alipay is an affiliate (Ant Group); the figure is a company claim.",
+      "status": "restricted-partnership",
+      "summary": "Alipay AI Pay (affiliate Ant Group) processes agent-initiated payments, reporting over 120 million transactions in one week in February 2026 (company claim). Outside agents reach it only as named partners (for example Rokid via MCP), so partial credit; Qwen's own use is first-party.",
       "sources": [
         "src-global-asia-asianbanker-alipay-aipay-feb2026",
         "src-global-asia-financialit-alipay-actp-feb2026"
@@ -92,8 +92,8 @@
       ]
     },
     "order_tracking": {
-      "status": "public-production",
-      "summary": "The Qwen shopping skills library covers order management and logistics, and users can manage deliveries by conversation (company claim).",
+      "status": "not-found",
+      "summary": "No order tracking for outside agents was found. The Qwen shopping skills cover order management and deliveries by conversation (company claim); first-party, so no credit under the first-party rule.",
       "sources": [
         "src-global-asia-alibaba-taobao-qwen-may2026"
       ]

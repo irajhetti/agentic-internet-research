@@ -16,15 +16,15 @@
       ]
     },
     "authorised_browser_automation": {
-      "status": "not-found",
-      "summary": "No authorisation of third-party agents found; terms could not be read.",
+      "status": "unknown",
+      "summary": "Not examined: the Argos terms page refused every automated request (HTTP 403), so no statement on agents could be read.",
       "sources": [
         "src-uk-retail-obs-terms-blocked"
       ]
     },
     "public_api": {
-      "status": "not-found",
-      "summary": "No public developer API found.",
+      "status": "unknown",
+      "summary": "Not examined: argos.co.uk refused every automated request (HTTP 403), so the site could not be searched for developer documentation.",
       "sources": [
         "src-uk-retail-obs-argos-pdp"
       ]
@@ -37,22 +37,22 @@
       ]
     },
     "realtime_price_stock": {
-      "status": "not-found",
-      "summary": "No agent-readable price or stock feed found; structured data could not be checked.",
+      "status": "unknown",
+      "summary": "Not examined: product pages and their structured data could not be read (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-argos-pdp"
       ]
     },
     "agent_identity_verification": {
-      "status": "not-found",
-      "summary": "Not found; site refused automated fetches.",
+      "status": "unknown",
+      "summary": "Not examined: the site refused every automated request (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-argos-pdp"
       ]
     },
     "delegated_authentication": {
-      "status": "not-found",
-      "summary": "Not found; terms could not be read.",
+      "status": "unknown",
+      "summary": "Not examined: the terms could not be read (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-terms-blocked"
       ]
@@ -65,8 +65,8 @@
       ]
     },
     "agent_payments": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site refused every automated request (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-argos-pdp"
       ]
@@ -79,15 +79,15 @@
       ]
     },
     "order_tracking": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site refused every automated request (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-argos-pdp"
       ]
     },
     "returns_refunds_support": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site refused every automated request (HTTP 403).",
       "sources": [
         "src-uk-retail-obs-argos-pdp"
       ]

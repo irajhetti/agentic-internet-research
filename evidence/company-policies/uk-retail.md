@@ -20,7 +20,7 @@ Loyalty schemes and retail media give the grocers strong reasons to keep the cus
 ## Method and its limits
 
 - robots.txt was fetched live where possible (Asda Groceries, Morrisons, Ocado, Aldi, Lidl). For Tesco, Sainsbury's, Argos and www.asda.com, direct fetches returned HTTP 403 or a Cloudflare challenge, so their robots.txt files were read from Wayback Machine captures dated 10 Nov 2026, May 2026, 25 Nov 2026 and May 2026. Those captures were taken before the web-search budget ran out. After that, archives were not used for further research.
-- We spot-checked one product page per retailer for JSON-LD. Aldi and Lidl answered a plain curl request. Morrisons and Ocado returned 403 to curl and to an honest research user agent. Their JSON-LD was read from a response to a generic browser user-agent string, and WebFetch could also read the pages. That departs from AGENTS.md's honest-UA rule and is disclosed in the source notes. Tesco, Sainsbury's, Argos and Asda could not be read at all. No challenge was solved and no bot protection was bypassed.
+- We spot-checked one product page per retailer for JSON-LD. Aldi and Lidl answered a plain curl request. Morrisons and Ocado returned 403 to curl and to an honest research user agent. Their JSON-LD was then read from a response to a generic browser user-agent string. Switching to a browser user agent after an honest client was refused is a way round a user-agent block, which AGENTS.md section 2 forbids, so after internal review (30 November 2026) those reads are **quarantined**: they are kept in the source notes for the record and used nowhere. WebFetch, which identifies itself as Claude-User, could also read both pages; only those reads and the refusals are used (clm-uk-retail-017). Tesco, Sainsbury's, Argos and Asda could not be read at all. No challenge was solved.
 - The project-wide web-search budget ran out after one query. After that, all evidence came from fetching known primary URLs: corporate news sitemaps for Tesco, Sainsbury's, Morrisons, Ocado, Aldi and Lidl, plus a few trade-press pages. Coverage of Asda (whose corporate site blocked us), Argos and third-party trade press is thin as a result.
 
 ## Findings
@@ -56,7 +56,7 @@ Every automated request to tesco.com, sainsburys.co.uk, argos.co.uk and asda.com
 
 - Aldi: JSON-LD Product with Offer (GBP 2.79, InStock). The page itself says availability is only an estimate, so the machine-readable InStock is not a live stock signal (clm-uk-retail-015).
 - Lidl: JSON-LD Product whose Offer has **no price** and availability `InStoreOnly`, plus a `MemberProgram` block for Lidl Plus (clm-uk-retail-016). An agent comparing prices from structured data would find nothing to compare.
-- Morrisons and Ocado: Product and Offer with price and InStock, and Ocado adds AggregateRating (clm-uk-retail-017).
+- Morrisons and Ocado: markup seen only through a generic browser user agent, so quarantined and not reported here (clm-uk-retail-017). WebFetch (Claude-User) was served the Ocado page with name and price but no stock status.
 - Tesco, Sainsbury's, Argos and Asda: unknown, because their pages were blocked (clm-uk-retail-018).
 - Morrisons publishes an `llms.txt` addressed to "language models and AI answer engines" (refreshed October 2026). It is the only AI-specific discovery file we found (clm-uk-retail-020). No reachable host served a UCP profile at `/.well-known/ucp` (Aldi and Lidl returned 404, Morrisons and Ocado 403), which the UCP specification (version 2026-08-25) asks businesses to provide (clm-uk-retail-019, -062).
 
@@ -113,7 +113,7 @@ Evidence **for** the hypothesis, or for a weaker form of it, also exists. Sainsb
 ## Confidence
 
 - **High**: robots.txt contents for Asda Groceries, Morrisons, Ocado, Aldi and Lidl (fetched live). The Ocado, Morrisons and Aldi terms clauses (fetched, quoted). Primary press releases for Tesco, Sainsbury's, Morrisons, Ocado, Aldi and Lidl.
-- **Medium**: robots.txt for Tesco, Argos, Sainsbury's and www.asda.com (archived copies, some months old). JSON-LD for Morrisons and Ocado (browser-UA response). The "CDN is the operative control" interpretation, which rests on tests from one IP address.
+- **Medium**: robots.txt for Tesco, Argos, Sainsbury's and www.asda.com (archived copies, some months old). (JSON-LD for Morrisons and Ocado was read from a browser-UA response and is quarantined, not rated.) The "CDN is the operative control" interpretation, which rests on tests from one IP address.
 - **Low**: the absence of ChatGPT, Gemini, Copilot or Alexa integrations, because the search budget ran out. Anything about Asda beyond robots.txt and Ocado's release. The Ocado and M&S Muse partnership. Tesco API history.
 
 Adversarial re-check (30 November 2026): every robots.txt, terms clause, product page and press release behind the verified claims was re-fetched. Corrections: SmartLists no longer described as reading a "handwritten" list; Tesco online figures restated as online market share; Aldi's Deliveroo trial restated as announced (start not confirmed); `/.well-known` results restated as served/not served; several single-company launches reclassified as company claims; Ocado's `automated_checkout` and Aldi's `partner_api` and Sainsbury's `agent_product_discovery` capability statuses downgraded. No claims were deleted.

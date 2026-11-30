@@ -24,8 +24,8 @@
       ]
     },
     "public_api": {
-      "status": "not-found",
-      "summary": "No public developer API found.",
+      "status": "unknown",
+      "summary": "Not examined: sainsburys.co.uk refused every automated request (HTTP 403), so the site could not be searched for developer documentation.",
       "sources": [
         "src-uk-retail-obs-sainsburys-pdp"
       ]

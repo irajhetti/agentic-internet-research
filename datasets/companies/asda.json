@@ -8,22 +8,22 @@
   "as_of": "2026-11-30",
   "capabilities": {
     "agent_product_discovery": {
-      "status": "not-found",
-      "summary": "No agent discovery offering found; www.asda.com served a Cloudflare challenge to every automated fetch, so product pages and structured data could not be read.",
+      "status": "unknown",
+      "summary": "Not examined: www.asda.com served a Cloudflare challenge to every automated request, so product pages and structured data could not be read.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
     },
     "authorised_browser_automation": {
-      "status": "not-found",
-      "summary": "No authorisation of third-party agents found.",
+      "status": "unknown",
+      "summary": "Not examined: the site served a challenge to every automated request and its terms pages are disallowed in robots.txt.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
     },
     "public_api": {
-      "status": "not-found",
-      "summary": "No public developer API found.",
+      "status": "unknown",
+      "summary": "Not examined: the site served a challenge to every automated request.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
@@ -36,37 +36,37 @@
       ]
     },
     "realtime_price_stock": {
-      "status": "not-found",
-      "summary": "Not found; product pages unreadable.",
+      "status": "unknown",
+      "summary": "Not examined: product pages could not be read (challenge).",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
     },
     "agent_identity_verification": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site served a challenge to every automated request.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
     },
     "delegated_authentication": {
-      "status": "not-found",
-      "summary": "Not found; terms pages are disallowed in robots.txt and the site served a challenge.",
+      "status": "unknown",
+      "summary": "Not examined: terms pages are disallowed in robots.txt and the site served a challenge.",
       "sources": [
         "src-uk-retail-asda-robots",
         "src-uk-retail-obs-asda-pdp"
       ]
     },
     "automated_checkout": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site served a challenge to every automated request.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
     },
     "agent_payments": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site served a challenge to every automated request.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
@@ -77,15 +77,15 @@
       "sources": []
     },
     "order_tracking": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site served a challenge to every automated request.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]
     },
     "returns_refunds_support": {
-      "status": "not-found",
-      "summary": "Not found.",
+      "status": "unknown",
+      "summary": "Not examined: the site served a challenge to every automated request.",
       "sources": [
         "src-uk-retail-obs-asda-pdp"
       ]

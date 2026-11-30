@@ -182,7 +182,7 @@
       "accessed": "2026-11-30",
       "source_type": "dataset",
       "verified": true,
-      "notes": "HTTP 403 to curl and to an honest research user agent; HTTP 200 to a generic browser user-agent string (one JSON-LD block: Product with Offer, price 1.00, availability InStock); WebFetch also received the page (price GBP 1.00)."
+      "notes": "QUARANTINED (internal review, 30 Nov 2026): the read with a generic browser user-agent string departs from AGENTS.md section 2 and is not used in any company file, score or finding. Original record: HTTP 403 to curl and to an honest research user agent; HTTP 200 to a generic browser user-agent string (one JSON-LD block: Product with Offer, price 1.00, availability InStock); WebFetch also received the page (price GBP 1.00). Only the refusals are used."
     },
     {
       "id": "src-uk-retail-obs-ocado-pdp",
@@ -194,7 +194,7 @@
       "accessed": "2026-11-30",
       "source_type": "dataset",
       "verified": true,
-      "notes": "HTTP 403 to curl and to an honest research user agent; HTTP 200 to a generic browser user-agent string (one JSON-LD block: Product, Offer price 4.00 InStock, AggregateRating); WebFetch received the page (GBP 4.00, reduced from GBP 5.00)."
+      "notes": "QUARANTINED (internal review, 30 Nov 2026): the read with a generic browser user-agent string departs from AGENTS.md section 2 and is not used in any company file, score or finding. Original record: HTTP 403 to curl and to an honest research user agent; HTTP 200 to a generic browser user-agent string (one JSON-LD block: Product, Offer price 4.00 InStock, AggregateRating); WebFetch received the page (GBP 4.00, reduced from GBP 5.00). Re-checked on 30 Nov 2026 with WebFetch, whose user agent is Claude-User (claude-code; checked the same day against https://httpbin.org/headers): robots.txt does not disallow the path, and the page was served with the product name, GBP 4.00 (was GBP 5.00), GBP 88.89 per litre and \"Offer subject to availability\", but no stock status. Only the WebFetch reads and the refusals are used."
     },
     {
       "id": "src-uk-retail-obs-aldi-pdp",
@@ -918,7 +918,7 @@
     },
     {
       "id": "clm-uk-retail-017",
-      "statement": "Morrisons and Ocado product pages carry JSON-LD Product and Offer markup with price and InStock availability (Ocado also AggregateRating), but both returned HTTP 403 to curl and to an honest research user agent and were served to a generic browser user-agent string and to WebFetch.",
+      "statement": "On 30 November 2026 Morrisons and Ocado product pages returned HTTP 403 to curl and to an honest research user agent but were served to WebFetch, which identifies itself as Claude-User.",
       "classification": "fact",
       "status": "verified-single",
       "sources": [
@@ -926,7 +926,7 @@
         "src-uk-retail-obs-ocado-pdp"
       ],
       "as_of": "2026-11-30",
-      "notes": "Morrisons Groceries runs on the Ocado Smart Platform, which explains the shared behaviour. Disclosure: the JSON-LD was read from a response to a browser-like user-agent string."
+      "notes": "Corrected after internal review (30 Nov 2026). The original statement also reported JSON-LD Product and Offer markup with price and InStock availability (Ocado also AggregateRating), read from a response to a generic browser user-agent string; that read departs from AGENTS.md section 2 and is quarantined (see the source notes), so the markup claim is withdrawn from use. Morrisons Groceries runs on the Ocado Smart Platform, which explains the shared behaviour."
     },
     {
       "id": "clm-uk-retail-018",

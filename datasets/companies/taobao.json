@@ -8,8 +8,8 @@
   "as_of": "2026-11-30",
   "capabilities": {
     "agent_product_discovery": {
-      "status": "public-production",
-      "summary": "The first-party Qwen Shopping Assistant in the Taobao app and the Qwen app search and compare the full Taobao/Tmall catalogue by conversation (company claim).",
+      "status": "not-found",
+      "summary": "No discovery route for outside agents was found. The first-party Qwen Shopping Assistant in the Taobao app and the Qwen app searches the Taobao/Tmall catalogue by conversation (company claim); no credit under the first-party rule.",
       "sources": [
         "src-global-asia-alibaba-taobao-qwen-may2026",
         "src-global-asia-alibaba-6k-aug2026"
@@ -55,16 +55,16 @@
       ]
     },
     "automated_checkout": {
-      "status": "public-production",
-      "summary": "Orders can be placed through Alibaba's own Qwen agent, including automatic purchase when a tracked price target is met (company claim). Not available to outside agents.",
+      "status": "not-found",
+      "summary": "No checkout for outside agents was found. Orders can be placed through Alibaba's own Qwen agent, including automatic purchase at a price target (company claim); first-party, so no credit under the first-party rule.",
       "sources": [
         "src-global-asia-alibaba-taobao-qwen-may2026",
         "src-global-asia-alibaba-qwen-jan2026"
       ]
     },
     "agent_payments": {
-      "status": "public-production",
-      "summary": "Alipay AI Pay completes in-chat payment for Taobao Instant Commerce orders after user confirmation (company claim).",
+      "status": "not-found",
+      "summary": "No payment route for outside agents on Taobao was found. Alipay AI Pay completes in-chat payment for Taobao Instant Commerce orders inside Alibaba's own Qwen agent (company claim); first-party, so no credit under the first-party rule.",
       "sources": [
         "src-global-asia-alibaba-qwen-jan2026",
         "src-global-asia-financialit-alipay-actp-feb2026"
@@ -78,8 +78,8 @@
       ]
     },
     "order_tracking": {
-      "status": "public-production",
-      "summary": "Users can manage deliveries by conversation in the Qwen Shopping Assistant (company claim).",
+      "status": "not-found",
+      "summary": "No order tracking for outside agents was found. Users can manage deliveries by conversation in the first-party Qwen Shopping Assistant (company claim); no credit under the first-party rule.",
       "sources": [
         "src-global-asia-alibaba-taobao-qwen-may2026"
       ]

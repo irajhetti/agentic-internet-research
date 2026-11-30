@@ -9,7 +9,7 @@
   "capabilities": {
     "agent_product_discovery": {
       "status": "public-production",
-      "summary": "Product pages carry JSON-LD Product, Offer and AggregateRating markup and were readable by WebFetch, though a plain curl or honest research user agent got HTTP 403.",
+      "summary": "Product pages are served to WebFetch, an AI agent fetch tool that identifies itself as Claude-User (page with product name and price; re-checked 30 Nov 2026), though curl and the project's research user agent got HTTP 403. JSON-LD seen only through a generic browser user agent is quarantined and not used.",
       "sources": [
         "src-uk-retail-obs-ocado-pdp"
       ]
@@ -38,9 +38,10 @@
     },
     "realtime_price_stock": {
       "status": "not-found",
-      "summary": "No dedicated feed; JSON-LD shows current price and InStock on the page.",
+      "summary": "No dedicated price or stock feed found, and robots.txt disallows /api/. The product page as served to WebFetch shows a price and \"Offer subject to availability\" but no stock status.",
       "sources": [
-        "src-uk-retail-obs-ocado-pdp"
+        "src-uk-retail-obs-ocado-pdp",
+        "src-uk-retail-ocado-robots"
       ]
     },
     "agent_identity_verification": {
@@ -59,10 +60,9 @@
     },
     "automated_checkout": {
       "status": "unknown",
-      "summary": "No dedicated agent checkout. Terms clause 1.8 permits a customer’s agent to place orders through the normal website checkout, but whether agents get through in practice was not tested, and non-browser clients received HTTP 403.",
+      "summary": "No dedicated agent checkout. Terms clause 1.8 permits a customer's agent to place orders through the normal website checkout, but whether agents get through in practice was not tested.",
       "sources": [
-        "src-uk-retail-ocado-terms",
-        "src-uk-retail-obs-ocado-pdp"
+        "src-uk-retail-ocado-terms"
       ]
     },
     "agent_payments": {

@@ -9,10 +9,9 @@
   "capabilities": {
     "agent_product_discovery": {
       "status": "public-production",
-      "summary": "groceries.morrisons.com publishes an llms.txt for language models (refreshed Oct 2026) and product pages carry JSON-LD Product and Offer markup; however, product pages returned HTTP 403 to non-browser user agents.",
+      "summary": "groceries.morrisons.com publishes an llms.txt for language models (refreshed Oct 2026). Product pages refused curl and the project's research user agent; product-page JSON-LD seen only through a generic browser user agent is quarantined and not used.",
       "sources": [
-        "src-uk-retail-morrisons-llms",
-        "src-uk-retail-obs-morrisons-pdp"
+        "src-uk-retail-morrisons-llms"
       ]
     },
     "authorised_browser_automation": {
@@ -39,10 +38,9 @@
     },
     "realtime_price_stock": {
       "status": "not-found",
-      "summary": "No real-time feed; llms.txt says prices are set by country and availability depends on postcode. JSON-LD shows price and InStock.",
+      "summary": "No real-time feed found; llms.txt says prices are set by country and availability depends on postcode.",
       "sources": [
-        "src-uk-retail-morrisons-llms",
-        "src-uk-retail-obs-morrisons-pdp"
+        "src-uk-retail-morrisons-llms"
       ]
     },
     "agent_identity_verification": {
