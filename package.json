@@ -1,0 +1,10 @@
+{
+  "name": "agentic-internet-research",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open research into the agentic internet, autonomous commerce, personal AI agents and business readiness.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" },
+  "type": "module",
+  "scripts": {}
+}

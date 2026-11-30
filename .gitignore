@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+scanner/.cache/
+reference-implementation/data/*.db
+reference-implementation/data/runtime/
+tmp/
