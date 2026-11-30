@@ -1,0 +1,161 @@
+[
+  {
+    "title": "Outcome study: do agent capabilities or AI-assistant visibility change real enquiries, bookings or sales?",
+    "body": "The working paper's verdict is that the causal half of the title hypothesis is untested: no dataset in the registry links a business's agent capabilities to its traffic, orders or revenue (paper sections 13.4 and 15, limitation 1).\n\nWanted: a design for an outcome study, for example with small businesses that volunteer anonymised analytics (referrers, enquiries, bookings), with consent, a pre-registered analysis plan and attention to AI traffic that arrives as \"direct\".\n\nAcceptance: a written protocol in `benchmarks/` and a decision record before any data is collected. No personal data in the repository.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "methodology",
+      "help wanted"
+    ]
+  },
+  {
+    "title": "Larger language-model agent study (pre-registered, several models, browser agents, blind grading)",
+    "body": "Experiment 3 was a pilot: one model, one run, one network, 50 trials on ten UK retailers, graded by the agent under test (9 successes, 4 partial, 37 failures, 31 of them blocks).\n\nScope for the full study: a pre-registered sample of businesses and tasks; several models and agent products, including agents that run in a real browser; repeated runs on several days and from more than one network; graders blind to the agent; the same honest-identity and no-bypass rules as before (AGENTS.md section 2). No accounts on third-party services, no real orders, no spending.\n\nAcceptance: protocol README, results.jsonl and summary.json in `benchmarks/<id>/` passing `npm run validate`.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "experiment",
+      "methodology"
+    ]
+  },
+  {
+    "title": "Blind second grading of Experiment 3",
+    "body": "In `benchmarks/exp3-llm-information-pilot/` the agent that ran the trials also graded them. A second grader who has not seen the first grades should grade all 50 trials from `results.jsonl` and `fetches.jsonl`, and agreement should be reported.\n\nA human grader is preferred. Report disagreements, not only the agreement rate.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "experiment",
+      "replication",
+      "good first issue"
+    ]
+  },
+  {
+    "title": "Experiment 2: add a browser-agent arm with delegated authorisation",
+    "body": "Experiment 2 changed two things at once: the access path (HTML or API) and the authorisation model (shared session or scoped OAuth grant). A fair comparison needs a third arm: a browser-style agent that acts through a delegated, revocable grant (paper section 7.2).\n\nAcceptance: a new agent in `benchmarks/exp2-reference-agents/`, results reported per task-agent cell, README updated.\n\nDepends on the reference-implementation fixes for A2 and A3.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "experiment",
+      "reference-implementation"
+    ]
+  },
+  {
+    "title": "Reference implementation: fix sign-out (A2) and HTML re-pricing (A3) defects",
+    "body": "Two failures in Experiment 2 come from the sandbox's own HTML path:\n\n- A2: \"disconnect agents\" plus sign-out ended only the session it was pressed in, so a shared-session agent could still order.\n- A3: the HTML order form re-prices on submit, so a person who confirmed 1,150p was charged 1,450p. This would affect human customers too and conflicts with the rule that a consumer must acknowledge what they will pay [clm-gap-uk-agent-payments-law-046].\n\nThe paper says the reference implementation should not be presented as a model until these are fixed.\n\nAcceptance: tests that fail before the fix and pass after; Experiment 2 re-run and its README updated with the change recorded.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "reference-implementation",
+      "bug"
+    ]
+  },
+  {
+    "title": "Reference implementation: conformance with ACP and UCP (or a documented reason not to)",
+    "body": "`reference-implementation/docs/protocol-mapping.md` states that the bakery does not claim conformance with ACP, UCP, MCP or Web Bot Auth; its checkout sessions are modelled on ACP and UCP ideas and `/mcp` is a minimal subset.\n\nWanted: for each protocol, pick a published version, implement or map the required endpoints and states, and test against the specification or any official test suite that needs no account. Where full conformance would conflict with the sandbox's safety rules (person approves, spending limits), document the gap instead.\n\nAcceptance: conformance tests in `reference-implementation/test/`, protocol-mapping.md updated with the version tested.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "reference-implementation",
+      "protocols"
+    ]
+  },
+  {
+    "title": "Assess UK small and local businesses under the local-business profile",
+    "body": "ARI v0.1 has a local-business weight profile but no local business has been assessed (paper section 8). All 37 company files are large companies or enablers.\n\nWanted: a method for assessing small businesses with their consent, a sample that does not include any Codemind or InstaWebsite customer, and first assessments. Results should be published in aggregate; do not use them to shame individual small businesses.\n\nAcceptance: a methodology proposal (issue form) agreed under GOVERNANCE.md before any assessment; company files passing `npm run validate`.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "company-assessment",
+      "methodology"
+    ]
+  },
+  {
+    "title": "More companies: fill global coverage gaps (for example Mercado Libre, Shopee, Coupang)",
+    "body": "The limitations note that some important platforms were not covered because the search budget ran out (research/limitations.md section 2), and Asian-company evidence is thinner than UK evidence.\n\nWanted: company files for missing marketplaces and retailers, with all 13 capability keys, sources for every status other than unknown / not-found / not-applicable, and the two coding rules applied (unreadable is unknown; no credit for first-party assistants).\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "company-assessment",
+      "evidence",
+      "help wanted"
+    ]
+  },
+  {
+    "title": "Non-English markets: read sources and assess companies in the original language",
+    "body": "About 17% of distinct source URLs are on .uk hosts and only two on .cn hosts; Chinese, Japanese and Indian developments are mostly seen through English-language pages (paper limitation 4).\n\nWanted: contributors who read Chinese, Japanese, Hindi or an EU language to add primary sources in that language, re-check existing claims about companies in those markets, and record anything that contradicts the English-language picture.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "evidence",
+      "help wanted"
+    ]
+  },
+  {
+    "title": "ARI weight calibration and inter-rater agreement",
+    "body": "ARI v0.1 weights are judgements and were set after the affiliated companies' scores had been seen. Coding rules moved scores more than any weight choice, and coverage still counts \"not found\" as known (paper section 8).\n\nProposal: (1) fix a calibration procedure before looking at any score; (2) have two independent raters code a sample of companies and report agreement; (3) decide whether \"not found\" should count towards coverage. Changes go through the methodology process (seven-day comment period, decision record).\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "methodology"
+    ]
+  },
+  {
+    "title": "Scanner: optional, polite product-page checks",
+    "body": "`ari-scan` examines only the homepage for metadata and structured data, so it cannot see Product, Offer or return-policy markup (scanner/README.md, Limitations).\n\nProposal: an opt-in flag that follows at most a few product links found on the homepage or sitemap, within the existing 20-request budget, robots.txt checks and stop-on-block rules. Still passive, still no single score.\n\nNote: this changes scanner source code, which needs a maintainer's review under GOVERNANCE.md.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "scanner",
+      "enhancement"
+    ]
+  },
+  {
+    "title": "Scanner: replayable recorded responses and charset handling",
+    "body": "Two scanner limitations make results hard to check later: live pages were not archived, and bodies are decoded as UTF-8 regardless of the declared charset.\n\nProposal: (1) a mode that writes the responses the scanner saw (headers and capped bodies) so a scan can be replayed and re-graded without re-fetching, respecting copyright by keeping bodies out of the repository by default; (2) decode bodies using the declared charset.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "scanner",
+      "enhancement"
+    ]
+  },
+  {
+    "title": "Zenodo DOI for v0.1.0 (owner action)",
+    "body": "Plan: decisions/0005-zenodo-doi-plan.md. This needs the repository owner's own Zenodo account and is deliberately not automated.\n\n- [ ] Owner signs in to Zenodo with GitHub, syncs and switches this repository on\n- [ ] `npm test` and `npm run site` pass; `.zenodo.json` and `CITATION.cff` agree on version and date\n- [ ] Tag v0.1.0 and publish a GitHub release\n- [ ] Add the concept DOI to CITATION.cff, README.md, the site's citation block and CHANGELOG.md\n\nZenodo records are permanent, so cut the release deliberately.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "release"
+    ]
+  },
+  {
+    "title": "Independent review of the paper, the ARI weights and the affiliated self-assessments",
+    "body": "So far the paper has had only internal, AI-assisted review (research/review-responses.md). No independent person has reviewed the weights, the two self-assessments of Codemind and InstaWebsite, or the conclusions.\n\nWanted: reviewers with no affiliation to Codemind Ltd. Reviews and responses will be published in full, with the reviewer's permission. Longer term: submit to a journal, conference or documented open review for v1.0.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "review",
+      "help wanted"
+    ]
+  },
+  {
+    "title": "Human check of registry claims against their sources",
+    "body": "No person has checked every claim against its source, and the eight gap streams have no documented adversarial pass (paper limitation 2; research/limitations.md section 2).\n\nPlan: start with the 272 claims the paper cites, then a random sample of the rest. For each, record whether the source supports the claim as stated, and fix or downgrade any that do not (contradicted / disputed with a note, never silent deletion). Report error rates by stream.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "evidence",
+      "correction",
+      "help wanted"
+    ]
+  },
+  {
+    "title": "Integrate the agent trust infrastructure study",
+    "body": "A parallel study on agent identity and trust is on the branch `research/agent-trust-infrastructure`, under review, and is not used in the working paper. The site's Agent trust page shows a placeholder on main.\n\nTasks: review the branch against AGENTS.md (registry format, verification, validator), merge it as a separate research output with its own version, and decide how, if at all, the main paper should refer to it.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "agent-trust",
+      "review"
+    ]
+  },
+  {
+    "title": "Translations of the abstract, summary of findings and small-business guidance",
+    "body": "Only English exists. Translations would help non-English readers and reviewers.\n\nRules: translate from the published version and state which; keep claim ids so readers can trace them; mark the translation as a translation of a working paper that is not peer-reviewed; keep the conflict-of-interest disclosure.\n\nPriority languages are open for discussion.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "translation",
+      "help wanted"
+    ]
+  },
+  {
+    "title": "Annual prediction tracking: first check in December 2027",
+    "body": "predictions/tracking.md sets out an annual procedure, each December after the Black Friday and Cyber Week data: add new indicator values to the registry, mark each scenario range met or missed, score dated third-party forecasts, and publish changes in a new versioned scenarios file rather than overwriting.\n\nThis issue tracks the first check (December 2027). Interim: record new releases of the indicators as they appear.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "predictions"
+    ]
+  },
+  {
+    "title": "Conflict-of-interest disclosure: open items for the author",
+    "body": "The paper's disclosure lists three items the author has not yet stated: the author's role in Codemind Ltd and any shareholding; who paid for the work, including AI usage; and whether Codemind intends to use the reference implementation or the ARI commercially. Until they are stated, readers are told to assume a direct financial interest.\n\nAlso open: InstaWebsite's \"Agent-Ready Websites\" page claims booking endpoints the project could not find on instawebsite.co.uk [clm-uk-smb-054].\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "governance"
+    ]
+  },
+  {
+    "title": "Decide whether to retitle the project",
+    "body": "The title \"Open Your Business to AI Agents or Risk Becoming Invisible\" is a hypothesis, and as worded the evidence does not support it. Internal review suggested retitling (for example as a question); the decision was referred to the lead maintainer for v0.2 (research/review-responses.md, bias finding 1).\n\nA change affects CITATION.cff, .zenodo.json and the site build, and should be recorded as a decision record after the comment period in GOVERNANCE.md.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "labels": [
+      "governance",
+      "methodology"
+    ]
+  }
+]

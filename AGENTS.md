@@ -135,6 +135,7 @@ edit it by hand; edit the registry.
 | `datasets/` | Evidence registry, company capabilities, scan results, schemas |
 | `agent-readiness-index/` | ARI methodology, scoring rules, profiles, version history |
 | `protocols/` | Protocol and standards comparison |
+| `diagrams/` | SVG figures used by the working paper (each with a title, long description and source) |
 | `scanner/` | `ari-scan` CLI and local web UI (Node.js, no runtime dependencies) |
 | `reference-implementation/` | Example agent-ready small business (Node.js, no runtime dependencies) |
 | `benchmarks/` | Experiment protocols and results |
