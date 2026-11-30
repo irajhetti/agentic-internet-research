@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:oatp:0.1:schema:acceptance-policy",
+  "title": "OATP Agent Acceptance Policy (Draft 0.1, for discussion)",
+  "description": "Document served at https://<domain>/.well-known/agent-acceptance-policy. See ../agent-acceptance-policy.md.",
+  "type": "object",
+  "required": ["oatp", "policy_id", "domain", "mode", "issued_at", "expires_at", "actions"],
+  "additionalProperties": false,
+  "properties": {
+    "oatp": { "const": "0.1" },
+    "policy_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "domain": { "$ref": "#/$defs/hostname" },
+    "mode": { "enum": ["report", "enforce"] },
+    "issued_at": { "type": "string", "format": "date-time" },
+    "expires_at": { "type": "string", "format": "date-time" },
+    "signature": { "$ref": "#/$defs/signature" },
+    "trust": { "$ref": "#/$defs/trust" },
+    "actions": {
+      "type": "object",
+      "description": "Requirements per action. Keys outside the five core actions are extensions and MUST be prefixed 'x-'.",
+      "propertyNames": { "pattern": "^(read|quote|book|order|pay|x-[a-z0-9-]{1,32})$" },
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/actionRule" }
+    },
+    "tiers": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["min_requests_per_day", "actions"],
+        "additionalProperties": false,
+        "properties": {
+          "min_requests_per_day": { "type": "integer", "minimum": 1 },
+          "actions": {
+            "type": "object",
+            "propertyNames": { "pattern": "^(read|quote|book|order|pay|x-[a-z0-9-]{1,32})$" },
+            "additionalProperties": { "$ref": "#/$defs/actionRule" }
+          }
+        }
+      }
+    },
+    "routes": {
+      "type": "array",
+      "description": "Informative only. Tells agents which requests the site classes as which action. Verifiers classify from their own configuration, never from this list as sent by anyone else.",
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "required": ["path_prefix", "action"],
+        "additionalProperties": false,
+        "properties": {
+          "method": { "enum": ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE"] },
+          "path_prefix": { "type": "string", "pattern": "^/" },
+          "action": { "type": "string", "pattern": "^(read|quote|book|order|pay|x-[a-z0-9-]{1,32})$" }
+        }
+      }
+    },
+    "status": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_cache_seconds": { "type": "integer", "minimum": 0, "maximum": 86400 }
+      }
+    },
+    "disclosure": {
+      "type": "object",
+      "description": "The most a site will ask for. Agents MUST NOT disclose more than this to the site.",
+      "additionalProperties": false,
+      "properties": {
+        "operator_claims": { "type": "array", "items": { "enum": ["legal_name", "registration"] }, "uniqueItems": true },
+        "principal_claims": { "type": "array", "items": { "enum": ["pairwise_id"] }, "uniqueItems": true }
+      }
+    },
+    "reporting": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rua": { "type": "array", "items": { "$ref": "#/$defs/httpsUri" }, "maxItems": 4 },
+        "send_to_operators": { "type": "boolean" },
+        "interval_seconds": { "type": "integer", "minimum": 3600, "maximum": 604800 }
+      }
+    },
+    "contact": { "type": "string", "pattern": "^(mailto:|https://)" }
+  },
+  "$defs": {
+    "hostname": { "type": "string", "pattern": "^(?=.{1,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\\.)+[a-z]{2,63}$" },
+    "httpsUri": { "type": "string", "pattern": "^https://[^\\s]+$" },
+    "money": {
+      "type": "object",
+      "required": ["currency", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "value": { "type": "string", "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,4})?$" }
+      }
+    },
+    "signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tags": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1, "uniqueItems": true },
+        "algorithms": { "type": "array", "items": { "enum": ["ed25519", "ecdsa-p256-sha256"] }, "minItems": 1, "uniqueItems": true },
+        "required_components": { "type": "array", "items": { "type": "string", "pattern": "^(@[a-z-]+|[a-z0-9-]+)$" }, "uniqueItems": true, "description": "MUST include @method, @authority, @path and signature-agent; a list without all four is invalid (agent-acceptance-policy.md 5)." },
+        "max_age_seconds": { "type": "integer", "minimum": 1, "maximum": 3600 },
+        "max_skew_seconds": { "type": "integer", "minimum": 0, "maximum": 300 }
+      }
+    },
+    "trustListRef": {
+      "type": "object",
+      "required": ["url", "key_thumbprints"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "$ref": "#/$defs/httpsUri" },
+        "key_thumbprints": { "type": "array", "items": { "type": "string", "pattern": "^[A-Za-z0-9_-]{43}$" }, "minItems": 1 }
+      }
+    },
+    "issuerPin": {
+      "type": "object",
+      "required": ["issuer", "jwks_uri", "roles"],
+      "additionalProperties": false,
+      "properties": {
+        "issuer": { "$ref": "#/$defs/httpsUri" },
+        "jwks_uri": { "$ref": "#/$defs/httpsUri" },
+        "roles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["role", "max_level"],
+            "additionalProperties": false,
+            "properties": {
+              "role": { "enum": ["operator-verifier", "delegation-issuer", "identity-issuer", "assessor"] },
+              "max_level": { "type": "integer", "minimum": 1, "maximum": 3 }
+            }
+          }
+        }
+      }
+    },
+    "trust": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "trust_lists": { "type": "array", "items": { "$ref": "#/$defs/trustListRef" }, "maxItems": 8 },
+        "min_lists": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "distrust_veto": { "type": "boolean" },
+        "issuers": { "type": "array", "items": { "$ref": "#/$defs/issuerPin" }, "maxItems": 64 },
+        "deny_issuers": { "type": "array", "items": { "$ref": "#/$defs/httpsUri" }, "uniqueItems": true },
+        "deny_operators": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true }
+      }
+    },
+    "requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "signature": { "enum": ["none", "optional", "required"] },
+        "operator_assurance": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "owner_assurance": { "enum": ["none", "ial1", "ial2", "ial3"] },
+        "delegation": { "enum": ["none", "required"] },
+        "max_amount": { "$ref": "#/$defs/money" },
+        "assessment_level": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "accountability": { "type": "boolean" },
+        "on_status_unavailable": { "enum": ["reject", "accept-and-report"] }
+      }
+    },
+    "actionRule": {
+      "type": "object",
+      "required": ["requirements"],
+      "additionalProperties": false,
+      "properties": {
+        "requirements": { "$ref": "#/$defs/requirements" },
+        "on_fail": { "enum": ["allow-and-report", "challenge", "reject"] }
+      }
+    }
+  }
+}

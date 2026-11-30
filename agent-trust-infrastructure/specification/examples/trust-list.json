@@ -1,0 +1,35 @@
+{
+  "oatp_trust_list": "0.1",
+  "list_id": "https://lists.tl-one.example/oatp",
+  "list_operator": { "name": "Example Trust List One", "uri": "https://tl-one.example", "contact": "mailto:list@tl-one.example" },
+  "sequence": 12,
+  "issued_at": "2026-11-30T00:00:00Z",
+  "next_update": "2026-12-07T00:00:00Z",
+  "previous_sha256": "q1w2e3r4t5y6u7i8o9p0a1s2d3f4g5h6j7k8l9z0x1c",
+  "inclusion_policy_uri": "https://tl-one.example/inclusion-policy",
+  "entries": [
+    {
+      "issuer": "https://verify.idp-one.example",
+      "jwks_uri": "https://verify.idp-one.example/.well-known/jwks.json",
+      "roles": [ { "role": "operator-verifier", "max_level": 2 }, { "role": "delegation-issuer", "max_level": 2 } ],
+      "status": "active",
+      "accreditation": [ { "scheme": "example national identity trust framework", "evidence_uri": "https://register.example/providers/idp-one" } ],
+      "added_at": "2026-10-01T00:00:00Z"
+    },
+    {
+      "issuer": "https://assess.lab-one.example",
+      "jwks_uri": "https://assess.lab-one.example/jwks.json",
+      "roles": [ { "role": "assessor", "max_level": 3 } ],
+      "status": "active",
+      "added_at": "2026-11-01T00:00:00Z"
+    },
+    {
+      "issuer": "https://verify.failed-ca.example",
+      "jwks_uri": "https://verify.failed-ca.example/jwks.json",
+      "roles": [ { "role": "operator-verifier", "max_level": 2 } ],
+      "status": "active",
+      "distrust_issued_after": "2026-11-15T00:00:00Z",
+      "added_at": "2026-09-01T00:00:00Z"
+    }
+  ]
+}

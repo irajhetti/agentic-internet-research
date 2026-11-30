@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:oatp:0.1:schema:aggregate-report",
+  "title": "OATP Aggregate Report (Draft 0.1, for discussion)",
+  "description": "Counts only. No request URLs, IP addresses, nonces, credential identifiers, pairwise ids or timestamps finer than the reporting period. See ../agent-acceptance-policy.md section 8.",
+  "type": "object",
+  "required": ["oatp_report", "reporter", "policy_id", "period", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "oatp_report": { "const": "0.1" },
+    "reporter": {
+      "type": "object",
+      "required": ["domain"],
+      "additionalProperties": false,
+      "properties": {
+        "domain": { "type": "string" },
+        "contact": { "type": "string", "pattern": "^(mailto:|https://)" }
+      }
+    },
+    "policy_id": { "type": "string" },
+    "period": {
+      "type": "object",
+      "required": ["start", "end"],
+      "additionalProperties": false,
+      "properties": {
+        "start": { "type": "string", "format": "date-time" },
+        "end": { "type": "string", "format": "date-time" }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["operator_id", "action", "mode", "result", "count"],
+        "additionalProperties": false,
+        "properties": {
+          "operator_id": { "type": "string", "description": "Signature-Agent origin, or 'unsigned', or 'other' for rows folded under the k threshold." },
+          "agent_id": { "type": "string" },
+          "action": { "type": "string" },
+          "mode": { "enum": ["report", "enforce"] },
+          "result": { "enum": ["accept", "reject", "would-reject", "challenge"] },
+          "count": { "type": "integer", "minimum": 1 },
+          "errors": {
+            "type": "object",
+            "propertyNames": { "pattern": "^OATP-[A-Z]+-[A-Z0-9-]+$" },
+            "additionalProperties": { "type": "integer", "minimum": 1 }
+          },
+          "observed": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "operator_assurance": { "type": "integer", "minimum": 0, "maximum": 3 },
+              "assessment_level": { "type": "integer", "minimum": 0, "maximum": 3 },
+              "owner_assurance": { "enum": ["none", "ial1", "ial2", "ial3"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}
