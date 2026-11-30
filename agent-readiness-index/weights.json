@@ -1,0 +1,733 @@
+{
+  "version": "0.1",
+  "as_of": "2026-11-30",
+  "status": "draft: weights are provisional judgements informed by the evidence registry, not estimated from outcome data",
+  "method": "agent-readiness-index/scoring-rules.md",
+  "status_credit": {
+    "public-production": 1,
+    "restricted-partnership": 0.5,
+    "pilot-beta": 0.5,
+    "announced": 0,
+    "not-found": 0,
+    "blocked": 0
+  },
+  "negative_signal_statuses": [
+    "blocked"
+  ],
+  "excluded_statuses": {
+    "unknown": "excluded from the denominator and reported as lower coverage",
+    "not-applicable": "excluded and the remaining weights renormalised"
+  },
+  "min_coverage": 0.5,
+  "enablers": {
+    "profiles": [
+      "platform",
+      "payments",
+      "ai-platform"
+    ],
+    "scored": false,
+    "reason": "Enablers supply agent capabilities to other businesses; their capability statuses describe what they offer, not how ready they are to be used by agents. See profiles.md."
+  },
+  "categories": [
+    {
+      "id": "discoverability",
+      "label": "Discoverability",
+      "capabilities": [
+        "agent_product_discovery"
+      ],
+      "weights": {
+        "retailer": 20,
+        "marketplace": 20,
+        "local-business": 25,
+        "service-provider": 20
+      }
+    },
+    {
+      "id": "machine_readable_information",
+      "label": "Machine-readable information",
+      "capabilities": [
+        "public_api",
+        "listing_management"
+      ],
+      "weights": {
+        "retailer": 15,
+        "marketplace": 15,
+        "local-business": 20,
+        "service-provider": 15
+      }
+    },
+    {
+      "id": "authorised_agent_access",
+      "label": "Authorised agent access",
+      "capabilities": [
+        "authorised_browser_automation",
+        "partner_api",
+        "published_agent_policy"
+      ],
+      "weights": {
+        "retailer": 15,
+        "marketplace": 15,
+        "local-business": 10,
+        "service-provider": 15
+      }
+    },
+    {
+      "id": "pricing_availability",
+      "label": "Accurate pricing and availability",
+      "capabilities": [
+        "realtime_price_stock"
+      ],
+      "weights": {
+        "retailer": 15,
+        "marketplace": 15,
+        "local-business": 15,
+        "service-provider": 10
+      }
+    },
+    {
+      "id": "transaction_capabilities",
+      "label": "Transaction capabilities",
+      "capabilities": [
+        "automated_checkout"
+      ],
+      "weights": {
+        "retailer": 10,
+        "marketplace": 10,
+        "local-business": 10,
+        "service-provider": 15
+      }
+    },
+    {
+      "id": "identity_delegated_permissions",
+      "label": "Identity and delegated permissions",
+      "capabilities": [
+        "agent_identity_verification",
+        "delegated_authentication"
+      ],
+      "weights": {
+        "retailer": 10,
+        "marketplace": 10,
+        "local-business": 5,
+        "service-provider": 10
+      }
+    },
+    {
+      "id": "secure_payment",
+      "label": "Secure payment capabilities",
+      "capabilities": [
+        "agent_payments"
+      ],
+      "weights": {
+        "retailer": 5,
+        "marketplace": 5,
+        "local-business": 5,
+        "service-provider": 5
+      }
+    },
+    {
+      "id": "post_purchase_support",
+      "label": "Post-purchase support",
+      "capabilities": [
+        "order_tracking",
+        "returns_refunds_support"
+      ],
+      "weights": {
+        "retailer": 10,
+        "marketplace": 10,
+        "local-business": 10,
+        "service-provider": 10
+      }
+    }
+  ],
+  "profiles": {
+    "retailer": {
+      "discoverability": {
+        "weight": 20,
+        "criteria": [
+          {
+            "id": "d1-agent-discovery",
+            "label": "Products or services can be found through AI assistants, agent catalogues or agent-readable discovery surfaces",
+            "points": 1,
+            "capabilities": [
+              "agent_product_discovery"
+            ]
+          }
+        ]
+      },
+      "machine_readable_information": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "m1-public-interface",
+            "label": "A documented public machine-readable interface (API, feed or catalogue endpoint) usable without a bespoke partnership",
+            "points": 1,
+            "capabilities": [
+              "public_api"
+            ]
+          }
+        ]
+      },
+      "authorised_agent_access": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "a1-authorised-automation",
+            "label": "Third-party browser agents are authorised by a published programme, allowlist or terms clause",
+            "points": 2,
+            "capabilities": [
+              "authorised_browser_automation"
+            ]
+          },
+          {
+            "id": "a2-partner-api",
+            "label": "A partner or integration API through which agents or AI platforms can reach the business",
+            "points": 1,
+            "capabilities": [
+              "partner_api"
+            ]
+          },
+          {
+            "id": "a3-published-policy",
+            "label": "A published agent or AI-crawler policy that permits access on stated terms",
+            "points": 1,
+            "capabilities": [
+              "published_agent_policy"
+            ]
+          }
+        ]
+      },
+      "pricing_availability": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "p1-price-stock",
+            "label": "Current price and availability (stock, slots) readable by an agent",
+            "points": 1,
+            "capabilities": [
+              "realtime_price_stock"
+            ]
+          }
+        ]
+      },
+      "transaction_capabilities": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "t1-agent-checkout",
+            "label": "An agent can complete a purchase or booking through a supported checkout or booking channel",
+            "points": 1,
+            "capabilities": [
+              "automated_checkout"
+            ]
+          }
+        ]
+      },
+      "identity_delegated_permissions": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "i1-agent-identity",
+            "label": "Agents can identify themselves verifiably (signed requests, registered agent identity)",
+            "points": 1,
+            "capabilities": [
+              "agent_identity_verification"
+            ]
+          },
+          {
+            "id": "i2-delegated-auth",
+            "label": "A customer can grant an agent scoped, revocable permission (for example OAuth) instead of sharing credentials",
+            "points": 1,
+            "capabilities": [
+              "delegated_authentication"
+            ]
+          }
+        ]
+      },
+      "secure_payment": {
+        "weight": 5,
+        "criteria": [
+          {
+            "id": "y1-agent-payment",
+            "label": "Agent-initiated payment is supported with the customer’s authorisation (agent tokens, network programmes)",
+            "points": 1,
+            "capabilities": [
+              "agent_payments"
+            ]
+          }
+        ]
+      },
+      "post_purchase_support": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "s1-order-tracking",
+            "label": "Order or booking status is available to an agent",
+            "points": 1,
+            "capabilities": [
+              "order_tracking"
+            ]
+          },
+          {
+            "id": "s2-returns",
+            "label": "Returns, refunds or cancellations can be started or tracked through an agent-usable channel",
+            "points": 1,
+            "capabilities": [
+              "returns_refunds_support"
+            ]
+          }
+        ]
+      }
+    },
+    "marketplace": {
+      "discoverability": {
+        "weight": 20,
+        "criteria": [
+          {
+            "id": "d1-agent-discovery",
+            "label": "Products or services can be found through AI assistants, agent catalogues or agent-readable discovery surfaces",
+            "points": 1,
+            "capabilities": [
+              "agent_product_discovery"
+            ]
+          }
+        ]
+      },
+      "machine_readable_information": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "m1-public-interface",
+            "label": "A documented public machine-readable interface (API, feed or catalogue endpoint) usable without a bespoke partnership",
+            "points": 1,
+            "capabilities": [
+              "public_api"
+            ]
+          },
+          {
+            "id": "m2-listing-data",
+            "label": "Listings and catalogue data kept current through a managed, machine-readable channel (seller API, business-listing platforms)",
+            "points": 1,
+            "capabilities": [
+              "listing_management"
+            ]
+          }
+        ]
+      },
+      "authorised_agent_access": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "a1-authorised-automation",
+            "label": "Third-party browser agents are authorised by a published programme, allowlist or terms clause",
+            "points": 2,
+            "capabilities": [
+              "authorised_browser_automation"
+            ]
+          },
+          {
+            "id": "a2-partner-api",
+            "label": "A partner or integration API through which agents or AI platforms can reach the business",
+            "points": 1,
+            "capabilities": [
+              "partner_api"
+            ]
+          },
+          {
+            "id": "a3-published-policy",
+            "label": "A published agent or AI-crawler policy that permits access on stated terms",
+            "points": 1,
+            "capabilities": [
+              "published_agent_policy"
+            ]
+          }
+        ]
+      },
+      "pricing_availability": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "p1-price-stock",
+            "label": "Current price and availability (stock, slots) readable by an agent",
+            "points": 1,
+            "capabilities": [
+              "realtime_price_stock"
+            ]
+          }
+        ]
+      },
+      "transaction_capabilities": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "t1-agent-checkout",
+            "label": "An agent can complete a purchase or booking through a supported checkout or booking channel",
+            "points": 1,
+            "capabilities": [
+              "automated_checkout"
+            ]
+          }
+        ]
+      },
+      "identity_delegated_permissions": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "i1-agent-identity",
+            "label": "Agents can identify themselves verifiably (signed requests, registered agent identity)",
+            "points": 1,
+            "capabilities": [
+              "agent_identity_verification"
+            ]
+          },
+          {
+            "id": "i2-delegated-auth",
+            "label": "A customer can grant an agent scoped, revocable permission (for example OAuth) instead of sharing credentials",
+            "points": 1,
+            "capabilities": [
+              "delegated_authentication"
+            ]
+          }
+        ]
+      },
+      "secure_payment": {
+        "weight": 5,
+        "criteria": [
+          {
+            "id": "y1-agent-payment",
+            "label": "Agent-initiated payment is supported with the customer’s authorisation (agent tokens, network programmes)",
+            "points": 1,
+            "capabilities": [
+              "agent_payments"
+            ]
+          }
+        ]
+      },
+      "post_purchase_support": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "s1-order-tracking",
+            "label": "Order or booking status is available to an agent",
+            "points": 1,
+            "capabilities": [
+              "order_tracking"
+            ]
+          },
+          {
+            "id": "s2-returns",
+            "label": "Returns, refunds or cancellations can be started or tracked through an agent-usable channel",
+            "points": 1,
+            "capabilities": [
+              "returns_refunds_support"
+            ]
+          }
+        ]
+      }
+    },
+    "local-business": {
+      "discoverability": {
+        "weight": 25,
+        "criteria": [
+          {
+            "id": "d1-agent-discovery",
+            "label": "Products or services can be found through AI assistants, agent catalogues or agent-readable discovery surfaces",
+            "points": 1,
+            "capabilities": [
+              "agent_product_discovery"
+            ]
+          }
+        ]
+      },
+      "machine_readable_information": {
+        "weight": 20,
+        "criteria": [
+          {
+            "id": "m1-public-interface",
+            "label": "A documented public machine-readable interface (API, feed or catalogue endpoint) usable without a bespoke partnership",
+            "points": 1,
+            "capabilities": [
+              "public_api"
+            ]
+          },
+          {
+            "id": "m2-listing-data",
+            "label": "Listings and catalogue data kept current through a managed, machine-readable channel (seller API, business-listing platforms)",
+            "points": 1,
+            "capabilities": [
+              "listing_management"
+            ]
+          }
+        ]
+      },
+      "authorised_agent_access": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "a1-authorised-automation",
+            "label": "Third-party browser agents are authorised by a published programme, allowlist or terms clause",
+            "points": 2,
+            "capabilities": [
+              "authorised_browser_automation"
+            ]
+          },
+          {
+            "id": "a2-partner-api",
+            "label": "A partner or integration API through which agents or AI platforms can reach the business",
+            "points": 1,
+            "capabilities": [
+              "partner_api"
+            ]
+          },
+          {
+            "id": "a3-published-policy",
+            "label": "A published agent or AI-crawler policy that permits access on stated terms",
+            "points": 1,
+            "capabilities": [
+              "published_agent_policy"
+            ]
+          }
+        ]
+      },
+      "pricing_availability": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "p1-price-stock",
+            "label": "Current price and availability (stock, slots) readable by an agent",
+            "points": 1,
+            "capabilities": [
+              "realtime_price_stock"
+            ]
+          }
+        ]
+      },
+      "transaction_capabilities": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "t1-agent-checkout",
+            "label": "An agent can complete a purchase or booking through a supported checkout or booking channel",
+            "points": 1,
+            "capabilities": [
+              "automated_checkout"
+            ]
+          }
+        ]
+      },
+      "identity_delegated_permissions": {
+        "weight": 5,
+        "criteria": [
+          {
+            "id": "i1-agent-identity",
+            "label": "Agents can identify themselves verifiably (signed requests, registered agent identity)",
+            "points": 1,
+            "capabilities": [
+              "agent_identity_verification"
+            ]
+          },
+          {
+            "id": "i2-delegated-auth",
+            "label": "A customer can grant an agent scoped, revocable permission (for example OAuth) instead of sharing credentials",
+            "points": 1,
+            "capabilities": [
+              "delegated_authentication"
+            ]
+          }
+        ]
+      },
+      "secure_payment": {
+        "weight": 5,
+        "criteria": [
+          {
+            "id": "y1-agent-payment",
+            "label": "Agent-initiated payment is supported with the customer’s authorisation (agent tokens, network programmes)",
+            "points": 1,
+            "capabilities": [
+              "agent_payments"
+            ]
+          }
+        ]
+      },
+      "post_purchase_support": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "s1-order-tracking",
+            "label": "Order or booking status is available to an agent",
+            "points": 1,
+            "capabilities": [
+              "order_tracking"
+            ]
+          },
+          {
+            "id": "s2-returns",
+            "label": "Returns, refunds or cancellations can be started or tracked through an agent-usable channel",
+            "points": 1,
+            "capabilities": [
+              "returns_refunds_support"
+            ]
+          }
+        ]
+      }
+    },
+    "service-provider": {
+      "discoverability": {
+        "weight": 20,
+        "criteria": [
+          {
+            "id": "d1-agent-discovery",
+            "label": "Products or services can be found through AI assistants, agent catalogues or agent-readable discovery surfaces",
+            "points": 1,
+            "capabilities": [
+              "agent_product_discovery"
+            ]
+          }
+        ]
+      },
+      "machine_readable_information": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "m1-public-interface",
+            "label": "A documented public machine-readable interface (API, feed or catalogue endpoint) usable without a bespoke partnership",
+            "points": 1,
+            "capabilities": [
+              "public_api"
+            ]
+          },
+          {
+            "id": "m2-listing-data",
+            "label": "Listings and catalogue data kept current through a managed, machine-readable channel (seller API, business-listing platforms)",
+            "points": 1,
+            "capabilities": [
+              "listing_management"
+            ]
+          }
+        ]
+      },
+      "authorised_agent_access": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "a1-authorised-automation",
+            "label": "Third-party browser agents are authorised by a published programme, allowlist or terms clause",
+            "points": 2,
+            "capabilities": [
+              "authorised_browser_automation"
+            ]
+          },
+          {
+            "id": "a2-partner-api",
+            "label": "A partner or integration API through which agents or AI platforms can reach the business",
+            "points": 1,
+            "capabilities": [
+              "partner_api"
+            ]
+          },
+          {
+            "id": "a3-published-policy",
+            "label": "A published agent or AI-crawler policy that permits access on stated terms",
+            "points": 1,
+            "capabilities": [
+              "published_agent_policy"
+            ]
+          }
+        ]
+      },
+      "pricing_availability": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "p1-price-stock",
+            "label": "Current price and availability (stock, slots) readable by an agent",
+            "points": 1,
+            "capabilities": [
+              "realtime_price_stock"
+            ]
+          }
+        ]
+      },
+      "transaction_capabilities": {
+        "weight": 15,
+        "criteria": [
+          {
+            "id": "t1-agent-checkout",
+            "label": "An agent can complete a purchase or booking through a supported checkout or booking channel",
+            "points": 1,
+            "capabilities": [
+              "automated_checkout"
+            ]
+          }
+        ]
+      },
+      "identity_delegated_permissions": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "i1-agent-identity",
+            "label": "Agents can identify themselves verifiably (signed requests, registered agent identity)",
+            "points": 1,
+            "capabilities": [
+              "agent_identity_verification"
+            ]
+          },
+          {
+            "id": "i2-delegated-auth",
+            "label": "A customer can grant an agent scoped, revocable permission (for example OAuth) instead of sharing credentials",
+            "points": 1,
+            "capabilities": [
+              "delegated_authentication"
+            ]
+          }
+        ]
+      },
+      "secure_payment": {
+        "weight": 5,
+        "criteria": [
+          {
+            "id": "y1-agent-payment",
+            "label": "Agent-initiated payment is supported with the customer’s authorisation (agent tokens, network programmes)",
+            "points": 1,
+            "capabilities": [
+              "agent_payments"
+            ]
+          }
+        ]
+      },
+      "post_purchase_support": {
+        "weight": 10,
+        "criteria": [
+          {
+            "id": "s1-order-tracking",
+            "label": "Order or booking status is available to an agent",
+            "points": 1,
+            "capabilities": [
+              "order_tracking"
+            ]
+          },
+          {
+            "id": "s2-returns",
+            "label": "Returns, refunds or cancellations can be started or tracked through an agent-usable channel",
+            "points": 1,
+            "capabilities": [
+              "returns_refunds_support"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "provisional_v0_0": {
+    "note": "Provisional weights set before the evidence review (same for every profile). Kept for comparison; see version-history.md.",
+    "weights": {
+      "discoverability": 15,
+      "machine_readable_information": 15,
+      "authorised_agent_access": 15,
+      "pricing_availability": 10,
+      "transaction_capabilities": 15,
+      "identity_delegated_permissions": 10,
+      "secure_payment": 10,
+      "post_purchase_support": 10
+    }
+  }
+}
