@@ -1,0 +1,814 @@
+{
+  "topic": "ati-proja",
+  "title": "Agent trust infrastructure: named projects (stream projA)",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-ati-proja-groundmark-core-draft",
+      "title": "draft-noss-jeftovic-groundmark-core (Groundmark Core), revision 01, IETF Datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/",
+      "publisher": "IETF Datatracker (individual Internet-Draft)",
+      "author": "E. Noss; M. E. Jeftovic",
+      "published": "2026-11-23",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-groundmark-site",
+      "title": "Groundmark: the open trust layer for personal agents",
+      "url": "https://groundmark.org",
+      "publisher": "Groundmark",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-groundmark-repo",
+      "title": "Groundmark/groundmark-protocol (drafts and proof-of-concept verifier), GitHub",
+      "url": "https://github.com/Groundmark/groundmark-protocol",
+      "publisher": "Groundmark (GitHub organisation)",
+      "author": null,
+      "published": "2026-11-22",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-owasp",
+      "title": "Agent Name Service (ANS) for Secure AI Agent Discovery v1.0",
+      "url": "https://genai.owasp.org/resource/agent-name-service-ans-for-secure-al-agent-discovery/",
+      "publisher": "OWASP GenAI Security Project (Agentic Security Initiative)",
+      "author": null,
+      "published": "2025-05-14",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-v2-draft",
+      "title": "draft-narajala-courtney-ansv2 (ANS v2), revision 02, IETF Datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-narajala-courtney-ansv2/",
+      "publisher": "IETF Datatracker (independent submission Internet-Draft)",
+      "author": "S. Courtney; V. S. Narajala; K. Huang; I. Habler; A. Sheriff",
+      "published": "2026-10-26",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-godaddy-blog",
+      "title": "Building trust at internet scale: GoDaddy's Agent Name Service registry for the agentic AI marketplace",
+      "url": "https://www.godaddy.com/resources/news/building-trust-at-internet-scale-godaddys-agent-name-service-registry-for-the-agentic-ai-marketplace",
+      "publisher": "GoDaddy",
+      "author": null,
+      "published": "2025-10-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-ansinfo",
+      "title": "Agent Name Service project site (ansinfo.ai)",
+      "url": "https://ansinfo.ai",
+      "publisher": "Agent Name Service, a Series of LF Projects, LLC",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-repo",
+      "title": "agentnameservice/ans: reference implementation (registry, transparency log, offline verifier), GitHub",
+      "url": "https://github.com/agentnameservice/ans",
+      "publisher": "Agent Name Service project (GitHub organisation)",
+      "author": null,
+      "published": "2026-05-06",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-spec-repo",
+      "title": "agentnameservice/ans-spec: ANS specifications ANS-0 to ANS-6, API specs, PKI bundles, known registries",
+      "url": "https://github.com/agentnameservice/ans-spec",
+      "publisher": "Agent Name Service project (GitHub organisation)",
+      "author": null,
+      "published": "2025-11-19",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-trust-discovery-repo",
+      "title": "agentnameservice/agent-trust-discovery: Trust Index discovery service (README), GitHub",
+      "url": "https://github.com/agentnameservice/agent-trust-discovery",
+      "publisher": "Agent Name Service project (GitHub organisation)",
+      "author": null,
+      "published": "2026-07-13",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-governance",
+      "title": "agentnameservice/governance: TSC.md (Technical Steering Committee roster) and charter",
+      "url": "https://github.com/agentnameservice/governance/blob/main/TSC.md",
+      "publisher": "Agent Name Service project",
+      "author": null,
+      "published": "2026-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-godaddy-tl",
+      "title": "GoDaddy ANS transparency log checkpoint endpoint",
+      "url": "https://transparency.ans.godaddy.com/checkpoint",
+      "publisher": "GoDaddy",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-ans-ruvnet-repo",
+      "title": "ruvnet/Agent-Name-Service (community implementation of the OWASP ANS paper), GitHub",
+      "url": "https://github.com/ruvnet/Agent-Name-Service",
+      "publisher": "Community (single maintainer)",
+      "author": null,
+      "published": "2025-05-15",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-alien-repo",
+      "title": "alien-id/agent-id: Alien Agent ID plugins (core, auth, git, vault, proxy, browser, MCP), GitHub",
+      "url": "https://github.com/alien-id/agent-id",
+      "publisher": "Alien (GitHub organisation alien-id)",
+      "author": null,
+      "published": "2026-03-12",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-alien-site",
+      "title": "Alien: human network, Alien ID and Agent ID",
+      "url": "https://alien.org",
+      "publisher": "Alien",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-alien-siliconangle",
+      "title": "Alien raises $7.1M to build identity infrastructure for humans and AI agents",
+      "url": "https://siliconangle.com/2026/04/01/alien-raises-7-1m-build-identity-infrastructure-humans-ai-agents/",
+      "publisher": "SiliconANGLE",
+      "author": null,
+      "published": "2026-04-01",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-alien-forgery-poc",
+      "title": "agent-id-forgery-poc: Alien Agent ID binding forgery via reused id_token (README)",
+      "url": "https://github.com/truehazker-eti/agent-id-forgery-poc",
+      "publisher": "Community security researcher (GitHub)",
+      "author": null,
+      "published": "2026-04",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-oba-repo",
+      "title": "OpenBotAuth/openbotauth: registry, verifier, proxy, SDKs, WordPress plugin, GitHub",
+      "url": "https://github.com/OpenBotAuth/openbotauth",
+      "publisher": "OpenBotAuth (GitHub organisation)",
+      "author": null,
+      "published": "2025-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-oba-wporg",
+      "title": "WordPress.org plugin API: OpenBotAuth - AI Crawler Access Control",
+      "url": "https://api.wordpress.org/plugins/info/1.2/?action=plugin_information&request%5Bslug%5D=openbotauth",
+      "publisher": "WordPress.org",
+      "author": null,
+      "published": "2026-01-19",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-oba-npm",
+      "title": "npm downloads API, @openbotauth/verifier-client and @openbotauth/registry-signer (last month)",
+      "url": "https://api.npmjs.org/downloads/point/last-month/@openbotauth/verifier-client",
+      "publisher": "npm, Inc.",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-oba-site-check",
+      "title": "openbotauth.org HTTPS check (certificate did not match hostname)",
+      "url": "https://openbotauth.org",
+      "publisher": "OpenBotAuth",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-creduent-repo",
+      "title": "idevsec/creduent: Creduent Protocol spec, standards CREDUENT-001..009, registry service, GitHub",
+      "url": "https://github.com/idevsec/creduent",
+      "publisher": "IDevSec (GitHub organisation)",
+      "author": null,
+      "published": "2026-05-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-creduent-site",
+      "title": "Creduent - IDevSec",
+      "url": "https://idevsec.com/creduent",
+      "publisher": "IDevSec",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-creduent-pypi",
+      "title": "PyPI JSON API: creduent package",
+      "url": "https://pypi.org/pypi/creduent/json",
+      "publisher": "Python Package Index",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-agentidp-repo",
+      "title": "agentidp/agentidp: AgentIDP protocol spec (AGENTID-RFC v0.1.0), SDK, verifier, MCP server, GitHub",
+      "url": "https://github.com/agentidp/agentidp",
+      "publisher": "AgentIDP (GitHub organisation)",
+      "author": null,
+      "published": "2026-03-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-agentidp-site",
+      "title": "AgentIDP website",
+      "url": "https://agentidp.dev",
+      "publisher": "GudLab (per site footer)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-agentidp-jwks",
+      "title": "AgentIDP hosted registry JWKS",
+      "url": "https://registry.agentidp.dev/.well-known/jwks.json",
+      "publisher": "AgentIDP",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-agentidp-npm",
+      "title": "npm downloads API, @agentidp/verify and @agentidp/sdk (last month)",
+      "url": "https://api.npmjs.org/downloads/point/last-month/@agentidp/verify",
+      "publisher": "npm, Inc.",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-gudlab-draft",
+      "title": "draft-gudlab-agentid-protocol-00 (AgentID: An Identity Protocol for Autonomous AI Agents), IETF Datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-gudlab-agentid-protocol/",
+      "publisher": "IETF Datatracker (individual Internet-Draft, expired)",
+      "author": null,
+      "published": "2026-03-15",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-aip-oaip-repo",
+      "title": "openagentidentityprotocol/agentidentityprotocol: AIP spec, conformance suite, docs, GitHub",
+      "url": "https://github.com/openagentidentityprotocol/agentidentityprotocol",
+      "publisher": "Open Agent Identity Protocol (GitHub organisation)",
+      "author": null,
+      "published": "2026-01-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-aip-oaip-go-repo",
+      "title": "openagentidentityprotocol/aip-go: AIP Go proxy implementation, GitHub",
+      "url": "https://github.com/openagentidentityprotocol/aip-go",
+      "publisher": "Open Agent Identity Protocol (GitHub organisation)",
+      "author": null,
+      "published": "2026-02-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-aip-oaip-draft",
+      "title": "draft-aip-agent-identity-protocol-00, IETF Datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-aip-agent-identity-protocol/",
+      "publisher": "IETF Datatracker (individual Internet-Draft, expired)",
+      "author": "J. Cao; C. E. Arango Gutierrez",
+      "published": "2026-03-16",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-aip-prakash-repo",
+      "title": "sunilp/aip: Agent Identity Protocol (Python and Rust), GitHub",
+      "url": "https://github.com/sunilp/aip",
+      "publisher": "Independent author (GitHub)",
+      "author": null,
+      "published": "2026-03-22",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-aip-prakash-draft",
+      "title": "draft-prakash-aip-02 (AIP: Verifiable Delegation for AI Agent Systems), IETF Datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-prakash-aip/",
+      "publisher": "IETF Datatracker (individual Internet-Draft)",
+      "author": "S. Prakash",
+      "published": "2026-10-10",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-aip-opena2a-repo",
+      "title": "opena2a-standards/agent-identity-protocol (OpenA2A AIP spec), GitHub",
+      "url": "https://github.com/opena2a-standards/agent-identity-protocol",
+      "publisher": "OpenA2A (GitHub organisation)",
+      "author": null,
+      "published": "2026-03-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-aip-opena2a-draft",
+      "title": "draft-fane-opena2a-aip (OpenA2A Agent Identity Protocol), IETF Datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/",
+      "publisher": "IETF Datatracker (individual Internet-Draft)",
+      "author": "A. Fane",
+      "published": "2026-10-06",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-proja-github-metrics",
+      "title": "GitHub REST API measurements (repos, contributors, commits since 2026-09-01, releases) for all projA repositories",
+      "url": "https://api.github.com/",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ati-proja-001",
+      "statement": "Groundmark Core is an individual IETF Internet-Draft (revision 01, 23 Nov 2026) by authors from Groundmark and easyDNS, with no working group, whose authors state development is moving to the Decentralized Identity Foundation.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-proja-groundmark-core-draft",
+        "src-ati-proja-groundmark-site"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-002",
+      "statement": "Groundmark publishes an agent's Ed25519 public key in a DNSSEC-validated _agentid TXT record and authenticates requests with RFC 9421 HTTP Message Signatures.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-proja-groundmark-core-draft",
+        "src-ati-proja-groundmark-repo"
+      ],
+      "notes": "Confirmed in PoC verifier code (verifyRequest.ts); the concrete DNSSEC-validating resolver is still an interface only.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-003",
+      "statement": "Groundmark attestations define four levels, and Level 0 explicitly cannot establish anything about the operator's identity, legal standing or compliance.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-groundmark-repo"
+      ],
+      "notes": "From draft-noss-jeftovic-groundmark-attestation-01 in the repo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-004",
+      "statement": "The Groundmark PoC verifier fails closed on unavailable revocation endpoints for Level 3 attestations but may fail open, with mandatory logging, at Level 1.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-groundmark-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-005",
+      "statement": "No production deployment of Groundmark was found; its site describes the November 2026 status as direction decided, work starting.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-groundmark-site"
+      ],
+      "notes": "Absence of evidence, not proof of absence.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-006",
+      "statement": "Agent Name Service originated as an OWASP GenAI Security Project Agentic Security Initiative paper published on 14 May 2025.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-owasp"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-007",
+      "statement": "The ANS v2 Internet-Draft (draft-narajala-courtney-ansv2-02, 26 Oct 2026) is an individual draft headed Independent Submission, not endorsed by the IETF, and replaces draft-narajala-ans.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-v2-draft"
+      ],
+      "notes": "The draft header labels it Independent Submission; Datatracker shows RFC stream (None), so it has not been accepted into the Independent stream. Verifier re-check 2026-11-30.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-008",
+      "statement": "The ANS project is presented as a Series of LF Projects, LLC (Linux Foundation) with a charter adopted on 9 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-ansinfo",
+        "src-ati-proja-ans-governance"
+      ],
+      "notes": "Fix 2026-11-30 (research review 13): downgraded from verified-multiple; the sources come from the same publisher or organisation, so they are not independent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-009",
+      "statement": "Three of the five initial ANS Technical Steering Committee seats are held by GoDaddy staff.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-governance"
+      ],
+      "notes": "TSC.md itself notes the concentration and caps any one organisation below half after the first election.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-010",
+      "statement": "The ANS reference implementation issues private-CA X.509 identity certificates after ACME DNS-01 domain validation and records lifecycle events in a Merkle transparency log with SCITT COSE receipts.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-proja-ans-repo",
+        "src-ati-proja-ans-godaddy-blog"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-011",
+      "statement": "ANS-6 authenticates agents by mTLS with the identity certificate or RFC 9449 DPoP proofs, and explicitly leaves authorisation and delegation out of scope.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-spec-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-012",
+      "statement": "GoDaddy is the only registry listed in the ANS known-registries file, with production RA api.godaddy.com and transparency log transparency.ans.godaddy.com.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-spec-repo"
+      ],
+      "notes": "File updated 2026-11-18.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-013",
+      "statement": "The GoDaddy ANS transparency log checkpoint reported a tree size of 465,869 on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-godaddy-tl"
+      ],
+      "notes": "Tree size counts log leaves (events), not unique registered agents. Verifier re-fetch later on 2026-11-30 returned 465,870 (live log, grows continuously).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-014",
+      "statement": "GoDaddy's October 2025 announcement described its ANS registry as a proof of concept with a developer preview planned.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-proja-ans-godaddy-blog"
+      ],
+      "notes": "A November 2025 public alpha reported by secondary sources was not verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-015",
+      "statement": "Alien announced a USD 7.1 million pre-seed round on 1 April 2026 to build identity infrastructure for humans and AI agents.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-alien-siliconangle"
+      ],
+      "notes": "News report; no primary press release fetched.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-016",
+      "statement": "Alien Agent ID classifies assurance as self-asserted, anonymous-human or linked from an SSO id_token whose cnf.jkt binds the agent key.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-alien-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-017",
+      "statement": "A public proof of concept in April 2026 showed pre-v3 Alien Agent ID commit bindings could be forged by reusing a published id_token that did not reference the agent key.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-alien-forgery-poc"
+      ],
+      "notes": "Current agent-id-git verify rejects pre-v3 commits and requires cnf.jkt; whether this fully fixes the issue was not independently tested.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-018",
+      "statement": "Alien says Alien ID verifies people with biometrics and without government ID.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-proja-alien-site",
+        "src-ati-proja-alien-siliconangle"
+      ],
+      "notes": "Both sources trace to Alien itself (its site and its CEO quoted by SiliconANGLE); the no-government-ID point is from the SiliconANGLE interview, not alien.org. Status corrected from verified-multiple by verifier.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-019",
+      "statement": "OpenBotAuth implements the IETF Web Bot Auth draft: a GitHub-login registry serves agent JWKS and an origin verifier checks RFC 9421 signatures tagged web-bot-auth.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-oba-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-020",
+      "statement": "The OpenBotAuth WordPress plugin reported zero active installs (fewer than ten) on WordPress.org on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-oba-wporg"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-021",
+      "statement": "On 30 November 2026 openbotauth.org served a TLS certificate for an unrelated hostname.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-oba-site-check"
+      ],
+      "notes": "Could be transient.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-022",
+      "statement": "The Creduent registry assigns level 'unverified' to every open registration; 'verified' and 'trusted' are set through an admin endpoint.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-creduent-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-023",
+      "statement": "The Creduent registry checks the _creduent DNS TXT record with a plain resolver and does not validate DNSSEC.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-creduent-repo"
+      ],
+      "notes": "registry/verifier.py; DNSSEC is only recommended in DID-CREDUENT-METHOD.md.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-024",
+      "statement": "Creduent is stewarded by IDevSec, which describes itself as MSME-registered in India, and makes no funding claims.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-proja-creduent-site",
+        "src-ati-proja-creduent-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-025",
+      "statement": "The openagentidentityprotocol AIP Go implementation encodes identity tokens as unsigned base64url JSON.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-aip-oaip-go-repo"
+      ],
+      "notes": "pkg/identity/token.go; integrity relies on the proxy running locally.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-026",
+      "statement": "draft-aip-agent-identity-protocol-00 is an expired individual Internet-Draft, and its repositories have had no commits since 1 September 2026.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-proja-aip-oaip-draft",
+        "src-ati-proja-github-metrics"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-027",
+      "statement": "At least four unrelated projects use the name Agent Identity Protocol (AIP), including draft-aip-agent-identity-protocol, draft-prakash-aip and OpenA2A AIP.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-proja-aip-oaip-repo",
+        "src-ati-proja-aip-prakash-repo",
+        "src-ati-proja-aip-opena2a-repo",
+        "src-ati-proja-aip-opena2a-draft"
+      ],
+      "notes": "The-Nexus-Guard/aip (PyPI aip-identity) is a fourth; measured but not inspected.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-028",
+      "statement": "The sunilp/aip author discloses that its JWT delegation path does not verify proof of possession and that revocation is not implemented.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-aip-prakash-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-029",
+      "statement": "AgentIDP issues short-lived registry-signed ES256 JWTs bound to the agent key via cnf.jkt, with four owner verification levels from unverified account to organisation KYB.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-agentidp-repo"
+      ],
+      "notes": null,
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-030",
+      "statement": "AgentIDP's verifier checks revocation status only when checkRevocation is enabled, which is off by default, so revoked agents' tokens can be accepted until expiry (at most 24 hours).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-agentidp-repo"
+      ],
+      "notes": "Stated in spec section 4.3.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-031",
+      "statement": "AgentIDP's hosted registry was serving a JWKS on 30 November 2026 and the site credits GudLab and says the service is free while in beta.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-agentidp-jwks",
+        "src-ati-proja-agentidp-site"
+      ],
+      "notes": "Fix 2026-11-30 (research review 13): downgraded from verified-multiple; the sources come from the same publisher or organisation, so they are not independent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-032",
+      "statement": "@agentidp/verify had 638 npm downloads and @openbotauth/verifier-client 33 in the month to 29 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-agentidp-npm",
+        "src-ati-proja-oba-npm"
+      ],
+      "notes": "Downloads include CI and mirrors; not a measure of production use. Fix 2026-11-30 (research review 13): downgraded from verified-multiple; this is a composite claim and each part rests on one source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-033",
+      "statement": "The Creduent registry code signs attestations valid for 365 days, while the IDevSec site advertises attestation with a 30-day TTL.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-proja-creduent-repo",
+        "src-ati-proja-creduent-site"
+      ],
+      "notes": "registry/signer.py timedelta(days=365) at commit f535538 (28 Nov 2026); site text fetched 30 Nov 2026. Added by verifier.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-034",
+      "statement": "In the ANS agent-trust-discovery service, only the integrity and identity trust dimensions carry signals in v1; safety, behaviour and solvency always score 0 until plug-in signals are registered.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-ans-trust-discovery-repo"
+      ],
+      "notes": "README fetched via gh api 2026-11-30. Added by verifier.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-proja-035",
+      "statement": "OpenBotAuth's verifier service (packages/verifier-service) verifies Web Bot Auth signatures and keeps a nonce replay cache in Redis with a time-to-live (nonce-manager.ts), with an end-to-end test covering replay.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-proja-oba-repo"
+      ],
+      "notes": "Read with grep in a shallow clone at commit ef6abd3 (2026-10-23); nothing was installed or run. The nonce check reads then writes, so it is not atomic under concurrency. Added 2026-11-30 (research review 2): an open verifier with a replay cache exists as prior art.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

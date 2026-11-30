@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agent trust research | Agentic Internet Research</title>
-<meta name="description" content="Parallel research on agent identity and trust.">
+<meta name="description" content="Companion study: how a business can decide whether to trust an AI agent it has never seen.">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/agent-trust/">
 <link rel="stylesheet" href="../assets/site.css">
@@ -19,7 +19,208 @@
 <nav class="main wrap" aria-label="Main"><ul><li><a href="../">Home</a></li><li><a href="../paper/">Paper</a></li><li><a href="../methodology/">Methodology</a></li><li><a href="../ari/">Readiness Index</a></li><li><a href="../companies/">Companies</a></li><li><a href="../evidence/">Evidence</a></li><li><a href="../protocols/">Protocols</a></li><li><a href="../scanner/">Scanner</a></li><li><a href="../reference-implementation/">Reference implementation</a></li><li><a href="../experiments/">Experiments</a></li><li><a href="../predictions/">Predictions</a></li><li><a href="../agent-trust/" aria-current="page">Agent trust</a></li><li><a href="../roadmap/">Roadmap</a></li><li><a href="../contribute/">Contribute</a></li><li><a href="../cite/">Cite</a></li><li><a href="../changelog/">Changelog</a></li></ul></nav>
 </header>
 <main id="main" tabindex="-1"><div class="wrap">
-<h1>Agent trust research</h1><div class="prose"><p class="placeholder"><strong>In preparation.</strong> This section is generated from <code>agent-trust-infrastructure/README.md</code>, which does not exist yet.</p></div>
+<div class="prose"><h1 id="agent-trust-infrastructure">Agent trust infrastructure<a class="anchor" href="#agent-trust-infrastructure" aria-label="Link to this section">#</a></h1>
+<p><strong>Status: Draft 0.1 — for discussion. Research in progress, not peer-reviewed.</strong> As of 30 November 2026.</p>
+<p>A research workstream of the <a href="../">agentic-internet-research</a> project, affiliated with
+Codemind Ltd (UK). It asks what open, decentralised infrastructure would let any website or merchant,
+including a small business, decide whether to serve a request from an AI agent it has never seen, and
+on what terms.</p>
+<p>Start with the working paper: <strong><a href="../agent-trust/paper/">research-paper.md</a></strong>, <em>Trust Infrastructure for
+Human-Authorised AI Agents: Lessons from Web PKI, Email Authentication and Payments</em>.</p>
+<h2 id="the-eight-questions">The eight questions<a class="anchor" href="#the-eight-questions" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Q1</td>
+<td>Who is this agent?</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>Who operates it?</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>Is the owner verified?</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>What authority was delegated?</td>
+</tr>
+<tr>
+<td>Q5</td>
+<td>Has it been security-assessed?</td>
+</tr>
+<tr>
+<td>Q6</td>
+<td>Is the request cryptographically genuine?</td>
+</tr>
+<tr>
+<td>Q7</td>
+<td>Are its credentials valid?</td>
+</tr>
+<tr>
+<td>Q8</td>
+<td>Who is accountable?</td>
+</tr>
+</tbody></table>
+<h2 id="headline-findings">Headline findings<a class="anchor" href="#headline-findings" aria-label="Link to this section">#</a></h2>
+<p>Each finding is scoped to what was found with the tools available on 30 November 2026; claim ids are
+in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/sources/registry.json">sources/registry.json</a>.</p>
+<ol>
+<li><strong>75 projects, standards and programmes</strong> were reviewed. No entry answers all eight questions.</li>
+<li><strong>Request signing has largely converged</strong> on RFC 9421 HTTP Message Signatures among the IETF (Web Bot
+Auth), Cloudflare, Visa and Mastercard. ACP, ANS, Forter TACP and x402 use other mechanisms.</li>
+<li><strong>Every live verifier of agent identity found relies on one operator&#39;s registry or review</strong>
+(Cloudflare, each card network, GoDaddy&#39;s ANS registry, OpenA2A).</li>
+<li><strong>Nobody answers Q5.</strong> None of the 75 entries has a security-assessment mechanism; the nearest are
+unfilled schema fields and private network certification.</li>
+<li><strong>Accountability across parties (Q8) is unsolved.</strong> Four entries name an accountable party, each only
+inside its own system.</li>
+<li><strong>Delegation is solved many times, incompatibly</strong>, and several payment mandate formats define no
+revocation.</li>
+<li><strong>No merchant-side acceptance policy</strong> standard was found. Adjacent IETF work (AIPREF, two November
+2026 Web Bot Auth drafts) exists and was not fully reviewed.</li>
+<li><strong>The parts exist; the combination does not.</strong> Open verifiers with replay caches and partial issuance
+logs exist, but nothing joins signatures, owner credentials, mandates, status, issuer lists and a
+merchant policy.</li>
+<li><strong>History</strong> (Web PKI, DNSSEC, DMARC, card tokens, identity frameworks) suggests relying parties set
+the rules, free automation must come before enforcement, report-only modes ease adoption, and
+issuance logs make issuer failure survivable. These are hypotheses.</li>
+<li><strong>In a synthetic prototype</strong>, a merchant answered all eight questions for an unknown platform agent
+using existing standards plus small profiles. A self-hosted agent on the free path could read, quote
+and book but not order or pay without an accountable operator credential.</li>
+</ol>
+<h2 id="recommendation">Recommendation<a class="anchor" href="#recommendation" aria-label="Link to this section">#</a></h2>
+<p>Do not build a new identity or signing protocol. Instead:</p>
+<ol>
+<li>write a <strong>merchant acceptance policy</strong> profile (per action: read, quote, book, order, pay) and test it
+in an open verifier, composed with existing open verifiers rather than replacing them;</li>
+<li>publish an <strong>open security-assessment method</strong> that assesses the operator&#39;s controls, not the model,
+with short-lived, multi-assessor attestations;</li>
+<li><strong>contribute</strong> use cases and profiles to existing venues (IETF Web Bot Auth, WIMSE and OAuth; OpenID
+Foundation; DIF; ANS; AP2 and Verifiable Intent);</li>
+<li>define a minimal <strong>accountability and owner-verification</strong> credential with selective disclosure;</li>
+<li>seed federation with <strong>competing, transparency-logged trust lists</strong>, and operate none of them.</li>
+</ol>
+<p>See <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/research-gap-analysis.md">research-gap-analysis.md</a> section 6 and <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/roadmap.md">roadmap.md</a>,
+including its &quot;We will not&quot; list.</p>
+<h2 id="prototype-tests-and-experiments">Prototype, tests and experiments<a class="anchor" href="#prototype-tests-and-experiments" aria-label="Link to this section">#</a></h2>
+<p>Node.js 20 or later. No dependencies; nothing to install. Everything is synthetic and local: no real
+network, merchant, wallet, payment or third party.</p>
+<pre><code class="language-bash">cd agent-trust-infrastructure/prototype
+npm test             # 102 tests (node --test); output recorded in experiments/results/test-run.txt
+npm run demo         # narrated scenario
+npm run experiments  # latency, policy matrix, revocation, attack suite -&gt; ../experiments/results/
+</code></pre>
+<p>Recorded results (Node v26.12.1, 30 November 2026): 102 of 102 tests pass; a fully credentialed
+payment verifies in a median 1.68 ms with warm caches; 40 attack scenarios, 34 blocked and 6 succeeded
+(all six documented residual risks). Details: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/experiments/README.md">experiments/README.md</a>. The
+prototype has had an internal security review (17 findings, all fixed) but no independent review and no
+fuzzing. It is a test vehicle, not production software.</p>
+<p>Rebuild the merged evidence registry: <code>node agent-trust-infrastructure/sources/build-registry.mjs</code>.</p>
+<h2 id="file-map">File map<a class="anchor" href="#file-map" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../agent-trust/paper/">research-paper.md</a></td>
+<td>Working paper (Draft 0.1)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/competitive-landscape.md">competitive-landscape.md</a></td>
+<td>Landscape of 75 entries, per category, with evidence</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/project-comparison.json">project-comparison.json</a></td>
+<td>Machine-readable comparison: Q1-Q8 scores, GitHub metrics, maturity, sources</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/historical-analysis.md">historical-analysis.md</a></td>
+<td>Web PKI, DNSSEC, email, payments and identity history, and lessons</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/research-gap-analysis.md">research-gap-analysis.md</a></td>
+<td>Coverage matrix, ten gaps, seven options, ranked recommendation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/architecture.md">architecture.md</a></td>
+<td>OATP components, flows and the question-to-standard mapping</td>
+</tr>
+<tr>
+<td><a href="../agent-trust/specification/">specification/</a></td>
+<td>OATP 0.1 normative drafts, JSON Schemas and examples</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/threat-model/README.md">threat-model/</a></td>
+<td>STRIDE plus 15 agent-specific threats; abuse cases</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/prototype/README.md">prototype/</a></td>
+<td>Synthetic test implementation; security-review table</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/tree/main/agent-trust-infrastructure/tests">tests/</a></td>
+<td>12 test suites run by the prototype</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/experiments/README.md">experiments/</a></td>
+<td>Four experiments, scripts and recorded results</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/sources/README.md">sources/</a></td>
+<td>Evidence registry: six stream files, merged <code>registry.json</code>, counts</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/tree/main/agent-trust-infrastructure/notes">notes/</a></td>
+<td>Each research stream&#39;s working notes, kept as the record of what it found (they predate the review&#39;s wording changes)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/roadmap.md">roadmap.md</a></td>
+<td>Phases, milestones, venues, success criteria, &quot;We will not&quot;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/community/request-for-comments.md">community/request-for-comments.md</a></td>
+<td>Public request for comments with questions by audience</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/community/collaborators.md">community/collaborators.md</a></td>
+<td>Possible contributions to existing projects and venues (no one contacted)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/community/outreach-drafts.md">community/outreach-drafts.md</a></td>
+<td>Draft messages, <strong>not sent</strong>, needing owner approval</td>
+</tr>
+</tbody></table>
+<h2 id="relationship-to-the-main-paper">Relationship to the main paper<a class="anchor" href="#relationship-to-the-main-paper" aria-label="Link to this section">#</a></h2>
+<p>The main project paper, <em>The Agentic Internet: Open Your Business to AI Agents or Risk Becoming
+Invisible</em>, looks at business readiness for agents. This workstream covers one question that paper
+depends on: how a business can tell which agents to trust. It is self-contained so it can be reviewed
+on its own. Its registry files here are canonical (ids <code>src-ati-*</code> and <code>clm-ati-*</code>, which cannot collide
+with the main registry); they are copied unchanged to <code>datasets/evidence/ati-*.json</code>, and the main
+paper summarises the study in <a href="../paper/">section 10.1</a>.</p>
+<h2 id="integrity-and-disclosures">Integrity and disclosures<a class="anchor" href="#integrity-and-disclosures" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Every source was fetched and checked as recorded in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/sources/README.md">sources/</a>; 291 of 299 unique
+sources are verified, and the 8 that are not are marked. Claims are classified as fact, company claim,
+reported claim or hypothesis.</li>
+<li>Conflict of interest: the project is affiliated with Codemind Ltd, which sells websites to UK small
+businesses. No project reviewed is a Codemind product; nothing here recommends buying anything.</li>
+<li>Prepared with Claude agents under human direction. Both reviews so far were internal.</li>
+</ul>
+<h2 id="licences">Licences<a class="anchor" href="#licences" aria-label="Link to this section">#</a></h2>
+<p>Following the repository root: written content (Markdown, data and specifications) is licensed under
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/LICENSE-CONTENT">CC BY 4.0</a>; code (the prototype, tests, experiment scripts and
+<code>sources/build-registry.mjs</code>) under <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/LICENSE">Apache 2.0</a>.</p>
+</div>
 </div></main>
 <footer class="site-footer"><div class="wrap">
 <p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>

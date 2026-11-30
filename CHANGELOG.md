@@ -7,18 +7,29 @@ All notable changes to this project are recorded here. The format is based on
 
 ## Unreleased
 
-### Added
-
-- Three accessible SVG diagrams in `diagrams/` (agent-business interaction layers, ARI v0.1
-  categories and weights, delegated-authority flow), each with a title, long description and source,
-  linked from the working paper as Figures 1-3. They restate existing content; no new claims.
+Nothing yet.
 
 ## 0.1.0 - 2026-11-30
 
 First public release of the project: working paper v0.1 (not peer-reviewed), evidence registry, ARI
 v0.1 (draft), Experiments 1-3, adoption scenarios, `ari-scan` 0.1.0 and the reference
-implementation. The Git tag, GitHub release and Zenodo DOI are pending owner action (see
+implementation, plus the companion agent-trust study. Tagged as v0.1.0; the Zenodo DOI is pending owner action (see
 [ROADMAP.md](ROADMAP.md) and `decisions/0005-zenodo-doi-plan.md`).
+
+### Added before tagging
+
+- Three accessible SVG diagrams in `diagrams/` (agent-business interaction layers, ARI v0.1
+  categories and weights, delegated-authority flow), each with a title, long description and source,
+  linked from the working paper as Figures 1-3. They restate existing content; no new claims.
+
+### Changed before tagging
+
+- Working paper, abstract and README wording on the companion agent-trust study narrowed to what it
+  found (scoped "found" qualifiers, the stream hypothesis no longer called the study's central one,
+  three missing pieces including accountability, the bypassed agent check in the £285 attack). Stale
+  registry counts in the methodology, limitations and literature review are scoped to the paper's own
+  21 files. `scripts/build-refs.mjs` now ranks `src-ati-*` ids last when merging by URL, so the
+  paper's References keep their main-topic titles. The PDF is regenerated.
 
 ### Summary
 
@@ -34,6 +45,15 @@ implementation. The Git tag, GitHub release and Zenodo DOI are pending owner act
   robots.txt; 10 of 36 homepages requested refused, challenged or timed out); scripted agents against
   the reference implementation (24 task-agent cells, 240 runs); a language-model agent pilot on ten UK
   retailers (9 of 50 tasks completed).
+- **Agent trust study included.** The companion study *Trust Infrastructure for Human-Authorised AI
+  Agents* (Draft 0.1, `agent-trust-infrastructure/`): a review of 75 projects, standards and
+  programmes against eight trust questions, a historical analysis, a gap analysis, OATP 0.1 draft
+  profiles, a threat model, a synthetic prototype (102 of 102 tests pass) and four experiments. Its six
+  registry files are copied to `datasets/evidence/ati-*.json` (a test keeps the copies equal), bringing
+  the merged registry to 1,317 unique sources (1,508 records) and 1,485 claims in 27 topic files. The
+  working paper summarises it in a new section 10.1, adds an "Agent trust work" recommendation and one
+  abstract sentence, and now cites 301 claims. The site publishes the study's overview, working paper
+  and specification (`agent-trust/`, `agent-trust/paper/`, `agent-trust/specification/`).
 - **Known issues carried into this release.** No independent or human review; no person has checked
   every claim; Experiment 3 was self-graded; the reference implementation's HTML checkout has a
   re-pricing defect (A3) and a sign-out gap (A2); the ARI weights were set after the affiliated scores

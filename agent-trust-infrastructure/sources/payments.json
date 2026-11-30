@@ -1,98 +1,1012 @@
 {
-  "topic": "agent-trust-payments",
+  "topic": "ati-payments",
   "title": "Agent trust infrastructure in payments (card networks, AP2, ACP, x402, KYAPay)",
   "as_of": "2026-11-30",
   "sources": [
-    {"id":"src-ati-payments-ap2-repo","title":"google-agentic-commerce/AP2 repository (GitHub API metadata and v0.2.0 tree)","url":"https://github.com/google-agentic-commerce/AP2","publisher":"Google (google-agentic-commerce organisation)","author":null,"published":"2026-04-28","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-ap2-spec-v02","title":"Agentic Payment Protocol (v0.2) specification, docs/ap2/specification.md","url":"https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md","publisher":"Google (google-agentic-commerce organisation)","author":null,"published":"2026-04-28","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-ap2-agent-authorization","title":"AP2 Agent Authorization, docs/ap2/agent_authorization.md","url":"https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/agent_authorization.md","publisher":"Google (google-agentic-commerce organisation)","author":null,"published":"2026-04-28","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-ap2-security","title":"AP2 Security and Privacy Considerations, docs/ap2/security_and_privacy_considerations.md","url":"https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/security_and_privacy_considerations.md","publisher":"Google (google-agentic-commerce organisation)","author":null,"published":"2026-04-28","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-ap2-spec-v01","title":"AP2 specification at tag v0.1.0, docs/specification.md","url":"https://github.com/google-agentic-commerce/AP2/blob/v0.1.0/docs/specification.md","publisher":"Google (google-agentic-commerce organisation)","author":null,"published":"2025-09-16","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-google-ap2-blog","title":"Announcing Agent Payments Protocol (AP2)","url":"https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol","publisher":"Google Cloud","author":null,"published":"2025-09-16","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-visa-tap-repo","title":"visa/trusted-agent-protocol repository (sample agent, CDN proxy, agent registry, merchant)","url":"https://github.com/visa/trusted-agent-protocol","publisher":"Visa","author":null,"published":"2025-10-28","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-visa-tap-press","title":"Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce","url":"https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx","publisher":"Visa Inc.","author":null,"published":"2025-10-14","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-visa-tap-devpage","title":"Trusted Agent Protocol merchant specifications (Visa Developer Center; publicly readable, use subject to TAP Product Terms)","url":"https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications","publisher":"Visa","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-visa-tap-product-terms","title":"Visa Trusted Agent Protocol Product Terms","url":"https://developer.visa.com/docs/trusted-agent-protocol/product-terms","publisher":"Visa","author":null,"published":"2025-10-10","accessed":"2026-11-30","source_type":"legal-filing","verified":true},
-    {"id":"src-ati-payments-cloudflare-agentic-commerce","title":"Securing agentic commerce: helping AI Agents transact with Visa and Mastercard","url":"https://blog.cloudflare.com/secure-agentic-commerce/","publisher":"Cloudflare","author":null,"published":"2025-10-24","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-visa-vic-devpage","title":"Visa Intelligent Commerce (Visa Developer Center)","url":"https://developer.visa.com/capabilities/visa-intelligent-commerce","publisher":"Visa","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-visa-vic-solutions","title":"Visa Intelligent Commerce solutions page","url":"https://www.visa.com/en-us/solutions/intelligent-commerce","publisher":"Visa","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-visa-ai-repo","title":"visa/ai repository (VIC API and MCP examples, vic-agent demo)","url":"https://github.com/visa/ai","publisher":"Visa","author":null,"published":"2026-09-30","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-mastercard-rails-guide","title":"The Rails for Agentic Commerce (Mastercard Developers, merchant-cloud tutorials)","url":"https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/ai-revolution/14/index.md","publisher":"Mastercard","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-mastercard-level1-guide","title":"Level 1 Agentic Commerce - Enable Agent Support with Minimal Changes (Mastercard Developers)","url":"https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/agentic-commerce-guide/21/index.md","publisher":"Mastercard","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-mastercard-agentpay-press","title":"Mastercard unveils Agent Pay (press release, April 2025)","url":"https://www.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai/","publisher":"Mastercard","author":null,"published":"2025-04","accessed":"2026-11-30","source_type":"primary-official","verified":false},
-    {"id":"src-ati-payments-mastercard-toolkit-repo","title":"Mastercard/developers-agent-toolkit repository","url":"https://github.com/Mastercard/developers-agent-toolkit","publisher":"Mastercard","author":null,"published":"2026-09-30","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-vi-repo","title":"agent-intent/verifiable-intent repository (Verifiable Intent v0.1 draft spec and Python SDK)","url":"https://github.com/agent-intent/verifiable-intent","publisher":"Verifiable Intent contributors (README: maintained by Mastercard)","author":null,"published":"2026-04-20","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-vi-site","title":"Verifiable Intent website","url":"https://verifiableintent.dev/","publisher":"Verifiable Intent contributors","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-acp-repo","title":"agentic-commerce-protocol/agentic-commerce-protocol repository (specs 2025-09-29 to 2026-04-17, RFCs)","url":"https://github.com/agentic-commerce-protocol/agentic-commerce-protocol","publisher":"Agentic Commerce Protocol maintainers (OpenAI, Stripe, Meta)","author":null,"published":"2026-07-17","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-openai-instant-checkout","title":"Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol","url":"https://openai.com/index/buy-it-in-chatgpt/","publisher":"OpenAI","author":null,"published":"2025-09-29","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-stripe-spt-docs","title":"Shared payment tokens (Stripe Docs, sellers variant)","url":"https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens","publisher":"Stripe","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-x402-repo","title":"x402-foundation/x402 repository (specs v1/v2, SDKs, TSC.md, charter, audits)","url":"https://github.com/x402-foundation/x402","publisher":"x402 Foundation","author":null,"published":"2026-11-29","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-x402-advisories","title":"x402 GitHub security advisories (repository security-advisories API)","url":"https://github.com/x402-foundation/x402/security/advisories","publisher":"x402 Foundation","author":null,"published":"2026-11-18","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-x402-site","title":"x402.org","url":"https://www.x402.org/","publisher":"x402 Foundation","author":null,"published":"2026-10-27","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-cloudflare-x402","title":"Launching the x402 Foundation with Coinbase, and support for x402 transactions","url":"https://blog.cloudflare.com/x402/","publisher":"Cloudflare","author":null,"published":"2025-09-23","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-kyapay-repo","title":"skyfire-xyz/kyapay repository (data model, verification examples, Community Specification licence)","url":"https://github.com/skyfire-xyz/kyapay","publisher":"Skyfire Systems","author":null,"published":"2026-09-11","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-kyapay-draft-repo","title":"skyfire-xyz/draft-skyfire-oauth-kyapay-token repository (draft source)","url":"https://github.com/skyfire-xyz/draft-skyfire-oauth-kyapay-token","publisher":"Skyfire Systems","author":null,"published":"2026-11-16","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-kyapay-datatracker","title":"draft-skyfire-oauth-kyapay-token-04: KYAPay Token (IETF Datatracker, individual submission)","url":"https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/","publisher":"IETF Datatracker","author":null,"published":"2026-11-16","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-kyapay-site","title":"kyapay.org","url":"https://kyapay.org/","publisher":"Skyfire Systems","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-skyfire-site","title":"Skyfire home page","url":"https://skyfire.xyz/","publisher":"Skyfire Systems","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-paypal-toolkit-blog","title":"PayPal Agent Toolkit announcement (PayPal Developer community blog)","url":"https://developer.paypal.com/community/blog/paypal-agentic-ai-toolkit/","publisher":"PayPal","author":null,"published":"2025-04-14","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-paypal-toolkit-repo","title":"paypal/agent-toolkit repository","url":"https://github.com/paypal/agent-toolkit","publisher":"PayPal","author":null,"published":"2025-09-15","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-paypal-agent-ready","title":"Agent Ready overview and ACP integration guide (PayPal Developer)","url":"https://developer.paypal.com/agent-ready/overview","publisher":"PayPal","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-paypal-acs","title":"Agentic commerce services overview (PayPal Developer)","url":"https://developer.paypal.com/agentic-commerce-services/about","publisher":"PayPal","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-adyen-agentic","title":"Adyen agentic commerce page","url":"https://www.adyen.com/agentic-commerce","publisher":"Adyen","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"primary-official","verified":true},
-    {"id":"src-ati-payments-forter-tacp-repo","title":"forter/trusted-agentic-commerce-protocol repository (schemas, Python/TS/JS SDKs)","url":"https://github.com/forter/trusted-agentic-commerce-protocol","publisher":"Forter","author":null,"published":"2026-07-08","accessed":"2026-11-30","source_type":"primary-docs","verified":true},
-    {"id":"src-ati-payments-ucp-repo","title":"Universal-Commerce-Protocol/ucp repository (overview, signatures, AP2 mandates extension) and central MAINTAINERS.md","url":"https://github.com/Universal-Commerce-Protocol/ucp","publisher":"UCP Authors","author":null,"published":"2026-08-25","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-webbotauth-datatracker","title":"IETF webbotauth working group and draft-ietf-webbotauth-httpsig-protocol-01 (Datatracker API)","url":"https://datatracker.ietf.org/wg/webbotauth/about/","publisher":"IETF","author":null,"published":"2026-10-29","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-webbotauth-documents","title":"IETF Datatracker: webbotauth working group documents","url":"https://datatracker.ietf.org/wg/webbotauth/documents/","publisher":"IETF","author":null,"published":"unknown","accessed":"2026-11-30","source_type":"standard","verified":true},
-    {"id":"src-ati-payments-web-bot-auth-repo","title":"cloudflare/web-bot-auth repository","url":"https://github.com/cloudflare/web-bot-auth","publisher":"Cloudflare","author":null,"published":"2026-11-28","accessed":"2026-11-30","source_type":"primary-docs","verified":true}
+    {
+      "id": "src-ati-payments-ap2-repo",
+      "title": "google-agentic-commerce/AP2 repository (GitHub API metadata and v0.2.0 tree)",
+      "url": "https://github.com/google-agentic-commerce/AP2",
+      "publisher": "Google (google-agentic-commerce organisation)",
+      "author": null,
+      "published": "2026-04-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-ap2-spec-v02",
+      "title": "Agentic Payment Protocol (v0.2) specification, docs/ap2/specification.md",
+      "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md",
+      "publisher": "Google (google-agentic-commerce organisation)",
+      "author": null,
+      "published": "2026-04-28",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-ap2-agent-authorization",
+      "title": "AP2 Agent Authorization, docs/ap2/agent_authorization.md",
+      "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/agent_authorization.md",
+      "publisher": "Google (google-agentic-commerce organisation)",
+      "author": null,
+      "published": "2026-04-28",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-ap2-security",
+      "title": "AP2 Security and Privacy Considerations, docs/ap2/security_and_privacy_considerations.md",
+      "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/security_and_privacy_considerations.md",
+      "publisher": "Google (google-agentic-commerce organisation)",
+      "author": null,
+      "published": "2026-04-28",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-ap2-spec-v01",
+      "title": "AP2 specification at tag v0.1.0, docs/specification.md",
+      "url": "https://github.com/google-agentic-commerce/AP2/blob/v0.1.0/docs/specification.md",
+      "publisher": "Google (google-agentic-commerce organisation)",
+      "author": null,
+      "published": "2025-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-google-ap2-blog",
+      "title": "Announcing Agent Payments Protocol (AP2)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+      "publisher": "Google Cloud",
+      "author": null,
+      "published": "2025-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-visa-tap-repo",
+      "title": "visa/trusted-agent-protocol repository (sample agent, CDN proxy, agent registry, merchant)",
+      "url": "https://github.com/visa/trusted-agent-protocol",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2025-10-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-visa-tap-press",
+      "title": "Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce",
+      "url": "https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx",
+      "publisher": "Visa Inc.",
+      "author": null,
+      "published": "2025-10-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-visa-tap-devpage",
+      "title": "Trusted Agent Protocol merchant specifications (Visa Developer Center; publicly readable, use subject to TAP Product Terms)",
+      "url": "https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-visa-tap-product-terms",
+      "title": "Visa Trusted Agent Protocol Product Terms",
+      "url": "https://developer.visa.com/docs/trusted-agent-protocol/product-terms",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2025-10-10",
+      "accessed": "2026-11-30",
+      "source_type": "legal-filing",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-cloudflare-agentic-commerce",
+      "title": "Securing agentic commerce: helping AI Agents transact with Visa and Mastercard",
+      "url": "https://blog.cloudflare.com/secure-agentic-commerce/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-10-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-visa-vic-devpage",
+      "title": "Visa Intelligent Commerce (Visa Developer Center)",
+      "url": "https://developer.visa.com/capabilities/visa-intelligent-commerce",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-visa-vic-solutions",
+      "title": "Visa Intelligent Commerce solutions page",
+      "url": "https://www.visa.com/en-us/solutions/intelligent-commerce",
+      "publisher": "Visa",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-visa-ai-repo",
+      "title": "visa/ai repository (VIC API and MCP examples, vic-agent demo)",
+      "url": "https://github.com/visa/ai",
+      "publisher": "Visa",
+      "author": null,
+      "published": "2026-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-mastercard-rails-guide",
+      "title": "The Rails for Agentic Commerce (Mastercard Developers, merchant-cloud tutorials)",
+      "url": "https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/ai-revolution/14/index.md",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-mastercard-level1-guide",
+      "title": "Level 1 Agentic Commerce - Enable Agent Support with Minimal Changes (Mastercard Developers)",
+      "url": "https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/agentic-commerce-guide/21/index.md",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-mastercard-agentpay-press",
+      "title": "Mastercard unveils Agent Pay (press release, April 2025)",
+      "url": "https://www.mastercard.com/news/press/2025/april/mastercard-unveils-agent-pay-pioneering-agentic-payments-technology-to-power-commerce-in-the-age-of-ai/",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2025-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-ati-payments-mastercard-toolkit-repo",
+      "title": "Mastercard/developers-agent-toolkit repository",
+      "url": "https://github.com/Mastercard/developers-agent-toolkit",
+      "publisher": "Mastercard",
+      "author": null,
+      "published": "2026-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-vi-repo",
+      "title": "agent-intent/verifiable-intent repository (Verifiable Intent v0.1 draft spec and Python SDK)",
+      "url": "https://github.com/agent-intent/verifiable-intent",
+      "publisher": "Verifiable Intent contributors (README: maintained by Mastercard)",
+      "author": null,
+      "published": "2026-04-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-vi-site",
+      "title": "Verifiable Intent website",
+      "url": "https://verifiableintent.dev/",
+      "publisher": "Verifiable Intent contributors",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-acp-repo",
+      "title": "agentic-commerce-protocol/agentic-commerce-protocol repository (specs 2025-09-29 to 2026-04-17, RFCs)",
+      "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol",
+      "publisher": "Agentic Commerce Protocol maintainers (OpenAI, Stripe, Meta)",
+      "author": null,
+      "published": "2026-07-17",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-openai-instant-checkout",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt/",
+      "publisher": "OpenAI",
+      "author": null,
+      "published": "2025-09-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-stripe-spt-docs",
+      "title": "Shared payment tokens (Stripe Docs, sellers variant)",
+      "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+      "publisher": "Stripe",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-x402-repo",
+      "title": "x402-foundation/x402 repository (specs v1/v2, SDKs, TSC.md, charter, audits)",
+      "url": "https://github.com/x402-foundation/x402",
+      "publisher": "x402 Foundation",
+      "author": null,
+      "published": "2026-11-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-x402-advisories",
+      "title": "x402 GitHub security advisories (repository security-advisories API)",
+      "url": "https://github.com/x402-foundation/x402/security/advisories",
+      "publisher": "x402 Foundation",
+      "author": null,
+      "published": "2026-11-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-x402-site",
+      "title": "x402.org",
+      "url": "https://www.x402.org/",
+      "publisher": "x402 Foundation",
+      "author": null,
+      "published": "2026-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-cloudflare-x402",
+      "title": "Launching the x402 Foundation with Coinbase, and support for x402 transactions",
+      "url": "https://blog.cloudflare.com/x402/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-09-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-kyapay-repo",
+      "title": "skyfire-xyz/kyapay repository (data model, verification examples, Community Specification licence)",
+      "url": "https://github.com/skyfire-xyz/kyapay",
+      "publisher": "Skyfire Systems",
+      "author": null,
+      "published": "2026-09-11",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-kyapay-draft-repo",
+      "title": "skyfire-xyz/draft-skyfire-oauth-kyapay-token repository (draft source)",
+      "url": "https://github.com/skyfire-xyz/draft-skyfire-oauth-kyapay-token",
+      "publisher": "Skyfire Systems",
+      "author": null,
+      "published": "2026-11-16",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-kyapay-datatracker",
+      "title": "draft-skyfire-oauth-kyapay-token-04: KYAPay Token (IETF Datatracker, individual submission)",
+      "url": "https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "2026-11-16",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-kyapay-site",
+      "title": "kyapay.org",
+      "url": "https://kyapay.org/",
+      "publisher": "Skyfire Systems",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-skyfire-site",
+      "title": "Skyfire home page",
+      "url": "https://skyfire.xyz/",
+      "publisher": "Skyfire Systems",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-paypal-toolkit-blog",
+      "title": "PayPal Agent Toolkit announcement (PayPal Developer community blog)",
+      "url": "https://developer.paypal.com/community/blog/paypal-agentic-ai-toolkit/",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "2025-04-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-paypal-toolkit-repo",
+      "title": "paypal/agent-toolkit repository",
+      "url": "https://github.com/paypal/agent-toolkit",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "2025-09-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-paypal-agent-ready",
+      "title": "Agent Ready overview and ACP integration guide (PayPal Developer)",
+      "url": "https://developer.paypal.com/agent-ready/overview",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-paypal-acs",
+      "title": "Agentic commerce services overview (PayPal Developer)",
+      "url": "https://developer.paypal.com/agentic-commerce-services/about",
+      "publisher": "PayPal",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-adyen-agentic",
+      "title": "Adyen agentic commerce page",
+      "url": "https://www.adyen.com/agentic-commerce",
+      "publisher": "Adyen",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-forter-tacp-repo",
+      "title": "forter/trusted-agentic-commerce-protocol repository (schemas, Python/TS/JS SDKs)",
+      "url": "https://github.com/forter/trusted-agentic-commerce-protocol",
+      "publisher": "Forter",
+      "author": null,
+      "published": "2026-07-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-ucp-repo",
+      "title": "Universal-Commerce-Protocol/ucp repository (overview, signatures, AP2 mandates extension) and central MAINTAINERS.md",
+      "url": "https://github.com/Universal-Commerce-Protocol/ucp",
+      "publisher": "UCP Authors",
+      "author": null,
+      "published": "2026-08-25",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-webbotauth-datatracker",
+      "title": "IETF webbotauth working group and draft-ietf-webbotauth-httpsig-protocol-01 (Datatracker API)",
+      "url": "https://datatracker.ietf.org/wg/webbotauth/about/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "2026-10-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-webbotauth-documents",
+      "title": "IETF Datatracker: webbotauth working group documents",
+      "url": "https://datatracker.ietf.org/wg/webbotauth/documents/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-payments-web-bot-auth-repo",
+      "title": "cloudflare/web-bot-auth repository",
+      "url": "https://github.com/cloudflare/web-bot-auth",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2026-11-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    }
   ],
   "claims": [
-    {"id":"clm-ati-payments-001","statement":"AP2 v0.1.0 (16 September 2025) framed authorisation as a chain of Intent, Cart and Payment Mandates expressed as verifiable credentials.","classification":"fact","status":"verified-multiple","sources":["src-ati-payments-ap2-spec-v01","src-ati-payments-google-ap2-blog"],"notes":"The Google blog names Intent and Cart Mandates; the v0.1.0 specification adds the Payment Mandate.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-002","statement":"AP2 v0.2.0 (28 April 2026) replaces the v0.1 mandate set with Checkout and Payment Mandates encoded as SD-JWT VCs, each existing in an open form (constraints plus the agent key in cnf) and a closed form bound to one transaction by a key-binding JWT.","classification":"fact","status":"verified-single","sources":["src-ati-payments-ap2-spec-v02","src-ati-payments-ap2-agent-authorization","src-ati-payments-ap2-repo"],"notes":"Confirmed in code: code/sdk/python/ap2/sdk/sdjwt/chain.py walks each hop's cnf.jwk and checks aud, nonce and sd_hash. Chain format follows an individual 'Delegate SD-JWT' draft. Anything describing AP2 as 'intent/cart/payment VCs' is out of date.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-003","statement":"AP2 v0.2 offers two ways for a verifier to trust a mandate: a User Credential presented via OpenID4VP (issuer-trusted) or a Trusted Agent Provider signing key (verifier trusts each agent provider directly).","classification":"fact","status":"verified-single","sources":["src-ati-payments-ap2-agent-authorization"],"notes":"The root token key is resolved from an x5c chain against configured trust roots or from a kid lookup (X5cOrKidPublicKeyProvider in chain.py).","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-004","statement":"The AP2 threat model treats every LLM and agent as a potential attacker and assumes prompt injection cannot be prevented.","classification":"fact","status":"verified-single","sources":["src-ati-payments-ap2-security"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-005","statement":"AP2 v0.2 defines no mandate revocation mechanism; mandates rely on expiry, and double spending of an open mandate is mitigated only by the agent not signing overlapping closed mandates and by credential providers or networks optionally rejecting them.","classification":"fact","status":"verified-single","sources":["src-ati-payments-ap2-security","src-ati-payments-ap2-repo"],"notes":"Text search of docs/ and code/sdk for revoc/status list found nothing.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-006","statement":"On 30 November 2026 the AP2 repository had 3,288 stars, 526 forks, 19 contributors, a last push on 17 June 2026 and no default-branch commits since 1 September 2026.","classification":"fact","status":"verified-single","sources":["src-ati-payments-ap2-repo"],"notes":"Measured with gh api on 2026-11-30 and re-measured by the verifier (identical). The last default-branch commit was 29 April 2026; the 17 June 2026 push was to another branch. Indicates the spec is not under active public development in the last quarter.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-007","statement":"Google stated at launch that more than 60 organisations were collaborating on AP2, naming among others Mastercard, American Express, PayPal, Coinbase, Adyen and Worldpay.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-google-ap2-blog"],"notes":"Collaboration is not adoption; no production deployment figures were published.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-008","statement":"Visa's Trusted Agent Protocol (14 October 2025) is built on HTTP Message Signatures and aligned with Web Bot Auth, and was developed with Cloudflare.","classification":"fact","status":"verified-multiple","sources":["src-ati-payments-visa-tap-press","src-ati-payments-cloudflare-agentic-commerce"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-009","statement":"Visa's TAP sample code signs only the @authority and @path components, with created, expires, keyId, alg (rsa-pss-sha256 or ed25519), nonce and tag parameters, and its verifier fetches the public key from an agent registry by keyId and rejects future-dated, expired or replayed (nonce) signatures.","classification":"fact","status":"verified-single","sources":["src-ati-payments-visa-tap-repo"],"notes":"Files: cdn-proxy/server.js, tap-agent/agent_app.py, agent-registry/main.py. Because method and body are not covered, the signature authenticates the agent and target, not the request content.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-010","statement":"The TAP reference CDN proxy parses and logs the tag parameter but does not reject requests whose tag is not agent-browser-auth or agent-payer-auth.","classification":"fact","status":"verified-single","sources":["src-ati-payments-visa-tap-repo"],"notes":"Sample code only; Visa's production verifiers were not inspected. Its comments also use a third value, agent-payment-auth.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-011","statement":"The visa/trusted-agent-protocol code is licensed under the Visa Developer Center Terms of Use and TAP Product Terms rather than an open-source licence, and access to or use of the TAP specification is also subject to those terms (a revocable, non-transferable licence).","classification":"fact","status":"verified-single","sources":["src-ati-payments-visa-tap-repo","src-ati-payments-visa-tap-devpage","src-ati-payments-visa-tap-product-terms"],"notes":"GitHub reports licence NOASSERTION. Verifier correction (2026-11-30): the specification is publicly readable without an account, so it is not gated; it is proprietary-licensed. The public specification itself shows only @authority and @path as signed components, and describes an Agentic Consumer Recognition Object and an Agentic Payment Container in the request body. This weighs against describing TAP as an open standard.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-012","statement":"On 30 November 2026 the TAP repository had 227 stars, 51 forks, 2 contributors, no releases, no test files, and a last push on 28 October 2025.","classification":"fact","status":"verified-single","sources":["src-ati-payments-visa-tap-repo"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-013","statement":"Visa agents use the Web Bot Auth tag agent-browser-auth when browsing and agent-payer-auth when paying.","classification":"fact","status":"verified-multiple","sources":["src-ati-payments-cloudflare-agentic-commerce","src-ati-payments-mastercard-level1-guide","src-ati-payments-visa-tap-repo"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-014","statement":"Mastercard documentation shows Agent Pay agents sending a Signature-Agent header pointing to agentpay-key-directory.mastercard.com and a tag value of Agent-pay-auth, with Ed25519 signatures over @authority and @path.","classification":"fact","status":"verified-single","sources":["src-ati-payments-mastercard-level1-guide"],"notes":"Cloudflare (Oct 2025) also states Agent Pay uses Web Bot Auth but does not give the tag.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-015","statement":"Mastercard states that agents must pass a card-network certification (consumer authentication, tokenised credentials, intent capture, privacy) before being added to network-maintained trusted agent registries that merchants check via Web Bot Auth signatures.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-mastercard-level1-guide","src-ati-payments-mastercard-rails-guide"],"notes":"Certification criteria, the registry and any audit evidence are not public.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-016","statement":"Mastercard states that agents cannot use a consumer's existing card-on-file and must transact with Agentic Tokens so issuers can recognise agentic transactions.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-mastercard-level1-guide"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-017","statement":"American Express offers an agentic commerce kit called ACE that card-network-token flows can use.","classification":"reported-claim","status":"verified-multiple","sources":["src-ati-payments-mastercard-rails-guide","src-ati-payments-stripe-spt-docs"],"notes":"Both sources are third parties (Mastercard, Stripe); no American Express primary page was retrievable (its developer portal is script-rendered). Mastercard adds that ACE (April 2026) includes Agent Registration and an Agent Purchase Protection promise; those details are single-source.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-018","statement":"Cloudflare reported in October 2025 that American Express would use Web Bot Auth as the foundation of its agentic commerce offering.","classification":"reported-claim","status":"verified-single","sources":["src-ati-payments-cloudflare-agentic-commerce"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-019","statement":"Verifiable Intent v0.1 (draft dated 18 February 2026, Apache-2.0) defines a three-layer SD-JWT chain: an issuer-signed L1 binding user identity to a key (about one year), a user-signed L2 mandate, and an agent-signed L3 (about five minutes) for the network and merchant.","classification":"fact","status":"verified-single","sources":["src-ati-payments-vi-repo","src-ati-payments-vi-site"],"notes":"README: 'Maintained by Mastercard'. Repo has 1 contributor, 107 stars, last push 20 April 2026, 28 test files.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-020","statement":"Mastercard states that it and Google open-sourced Verifiable Intent in March 2026, with partners including IBM, Fiserv, Checkout.com, Worldpay and Adyen.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-mastercard-rails-guide"],"notes":"The VI website and repository do not themselves name Google or any partner.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-021","statement":"Verifiable Intent v0.1 defines no credential-layer revocation; it relies on removing issuer keys from JWKS and on existing card controls, and lists Token Status List (RFC 9701) as a future option.","classification":"fact","status":"verified-single","sources":["src-ati-payments-vi-repo"],"notes":"spec/security-model.md section 6.1.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-022","statement":"The Agentic Commerce Protocol repository lists OpenAI, Stripe and Meta as lead maintainers, is Apache-2.0 licensed, and publishes dated spec versions from 2025-09-29 to 2026-04-17.","classification":"fact","status":"verified-single","sources":["src-ati-payments-acp-repo"],"notes":"1,612 stars, 26 contributors, last push 17 July 2026 (measured 30 November 2026).","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-023","statement":"ACP delegated payment tokens carry an allowance limiting them to a reason, maximum amount, currency, checkout session, merchant and expiry time.","classification":"fact","status":"verified-single","sources":["src-ati-payments-acp-repo"],"notes":"Allowance schema ($defs.Allowance, all six fields required) in spec/2026-04-17/json-schema/schema.delegate_payment.json. Verifier correction (2026-11-30): the OpenAI Instant Checkout page was re-fetched and does not describe the allowance, so it was removed as a supporting source and the status lowered from verified-multiple.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-024","statement":"ACP authenticates the agent platform to the merchant with a bearer API key, makes request signing optional, signs webhooks with HMAC-SHA256 plus a timestamp, and does not reference RFC 9421 or Web Bot Auth.","classification":"fact","status":"verified-single","sources":["src-ati-payments-acp-repo"],"notes":"Trust is a bilateral onboarding relationship, not a public agent identity.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-025","statement":"OpenAI launched Instant Checkout in ChatGPT on 29 September 2025 for US users, starting with US Etsy sellers, with Shopify merchants announced as coming soon.","classification":"fact","status":"verified-single","sources":["src-ati-payments-openai-instant-checkout"],"notes":"Contradicting evidence (added 2026-11-30, research review 1): Mastercard's merchant guide reports that OpenAI discontinued Instant Checkout in March 2026 (clm-ati-payments-047, single source, not confirmed by OpenAI); OpenAI's launch page fetched the same day carries no such notice, and PayPal Agent Ready still offers \"instant checkout in ChatGPT Apps\". Current status disputed.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-026","statement":"Stripe Shared Payment Tokens are granted by an agent to a seller's Stripe profile with currency, maximum amount, expiry and optional recurring limits, can be revoked by the agent, and can be resolved only once.","classification":"fact","status":"verified-single","sources":["src-ati-payments-stripe-spt-docs"],"notes":"Deactivation (consumed, resolved, expired or revoked) is signalled by the shared_payment.granted_token.deactivated webhook. API version shown is 2026-09-30.preview; available in the US, Canada and listed European countries including GB.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-027","statement":"Stripe's SPT resolve response can return an agentic_token credential and agent_details (name and network business profile), and Stripe says it may use Mastercard Agent Pay, Visa Intelligent Commerce and American Express ACE Kit tokens on the seller's behalf.","classification":"fact","status":"verified-single","sources":["src-ati-payments-stripe-spt-docs"],"notes":"The agent identity is an attribute asserted by Stripe, not a cryptographic agent credential presented to the merchant.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-028","statement":"x402 is governed by the x402 Foundation, whose technical steering committee members are Coinbase, Cloudflare and Stripe under a charter dated 31 March 2026; Coinbase and Cloudflare announced the foundation in September 2025.","classification":"fact","status":"verified-multiple","sources":["src-ati-payments-x402-repo","src-ati-payments-cloudflare-x402"],"notes":"github.com/coinbase/x402 now redirects to x402-foundation/x402. TSC membership is listed in TSC.md, not in the charter. The charter PDF (foundation/x402 Technical Charter March 31, 2026.pdf) names the project as \"x402 a Series of LF Projects, LLC\", i.e. hosted under the Linux Foundation LF Projects structure. Cloudflare post dated 23 September 2025.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-029","statement":"On 30 November 2026 the x402 repository had 6,844 stars, 2,346 forks, about 399 contributors and 453 default-branch commits since 1 September 2026.","classification":"fact","status":"verified-single","sources":["src-ati-payments-x402-repo"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-030","statement":"The x402 repository contains three Cantina audit reports for its EVM contracts (February, March and May 2026) and has published three GitHub security advisories (high in August 2025 and March 2026, medium in November 2026).","classification":"fact","status":"verified-single","sources":["src-ati-payments-x402-repo","src-ati-payments-x402-advisories"],"notes":"Audit PDFs were not read. The November 2026 advisory concerned batch-settlement voucher signature verification.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-031","statement":"In x402 the payment proof is a signed on-chain transfer authorisation (for example EIP-3009) checked by a facilitator for signature, recipient and validity window; payer identity beyond the wallet is optional, through sign-in-with-x (CAIP-122) and http-message-signatures extensions.","classification":"fact","status":"verified-single","sources":["src-ati-payments-x402-repo","src-ati-payments-cloudflare-x402"],"notes":"typescript/packages/mechanisms/evm/src/exact/facilitator/eip3009.ts; specs/extensions/. Cloudflare's deferred scheme uses Web Bot Auth signatures to attribute payment to an account.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-032","statement":"x402.org states that x402 has processed millions of transactions and has been audited.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-x402-site"],"notes":"No figures, period or auditor named on the page; audit PDFs exist in the repo (clm-ati-payments-030).","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-033","statement":"KYAPay is an IETF individual draft (draft-skyfire-oauth-kyapay-token-04, 16 November 2026) defining kya+jwt, pay+jwt and kya-pay+jwt tokens whose issuer performs KYC/KYB, publishes keys at /.well-known/jwks.json and may sender-constrain tokens with cnf.","classification":"fact","status":"verified-multiple","sources":["src-ati-payments-kyapay-datatracker","src-ati-payments-kyapay-draft-repo","src-ati-payments-kyapay-repo"],"notes":"Individual submission, not adopted by a working group. Authors include Skyfire staff and an independent OAuth/JWT specification author.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-034","statement":"The KYAPay draft-04 text defines no token revocation mechanism and relies on the required exp claim.","classification":"fact","status":"verified-single","sources":["src-ati-payments-kyapay-draft-repo"],"notes":"Based on text search of the draft source for revocation terms; absence in this version only.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-035","statement":"Skyfire claims its KYA token is accepted by the majority of the commercial internet, covering more than 60% of the web.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-skyfire-site"],"notes":"No methodology or independent evidence found. Likely refers to acceptance via bot-management partners, not merchant integrations; unverified. Skyfire funding was not publicly verified in this session.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-036","statement":"PayPal's Agent Ready lets PayPal and Braintree merchants accept ACP delegated tokens from ChatGPT and UCP Google Pay credentials from Google AI Mode and Gemini, while its wider agentic commerce services require an access request.","classification":"fact","status":"verified-single","sources":["src-ati-payments-paypal-agent-ready","src-ati-payments-paypal-acs"],"notes":"PayPal acts as a payment rail for other protocols; no PayPal agent identity scheme was found.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-037","statement":"The PayPal Agent Toolkit (announced 14 April 2025) connects PayPal APIs to agent frameworks and does not provide agent identity or delegated-permission features.","classification":"fact","status":"verified-single","sources":["src-ati-payments-paypal-toolkit-blog","src-ati-payments-paypal-toolkit-repo"],"notes":"Repo: 201 stars, latest release v1.8.0 (15 September 2025).","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-038","statement":"Adyen says Adyen Agentic supports 'all the major agentic protocols' and uses its risk engine to tell legitimate agents from bots, without naming the protocols.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-adyen-agentic"],"notes":"","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-039","statement":"The IETF webbotauth working group has been active since 23 October 2025 and its adopted draft, draft-ietf-webbotauth-httpsig-protocol, reached revision 01 on 29 October 2026.","classification":"fact","status":"verified-single","sources":["src-ati-payments-webbotauth-datatracker","src-ati-payments-webbotauth-documents"],"notes":"The about page shows State Active; the group history records charter approval and group active on 2025-10-23; the documents page lists draft-ietf-webbotauth-httpsig-protocol-01 dated 2026-10-29. All three card networks build their agent authentication on this work.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-040","statement":"Forter's Trusted Agentic Commerce Protocol identifies the agent by its DNS domain in the JWT iss claim, publishes keys at /.well-known/jwks.json, and wraps a signed JWT in per-recipient JWE encryption, returning the jti for the recipient to check replay.","classification":"fact","status":"verified-single","sources":["src-ati-payments-forter-tacp-repo"],"notes":"MIT; sdk/python/src/sender.py and recipient.py; 180 stars, 7 contributors.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-041","statement":"UCP lets businesses and platforms publish JWK sets in profiles at /.well-known/ucp for RFC 9421 message signatures, with ES256 as the mandatory verification baseline, and defines an AP2 mandates extension.","classification":"fact","status":"verified-single","sources":["src-ati-payments-ucp-repo"],"notes":"Its central maintainers file lists council members from Google, Shopify, Etsy, Stripe, PayPal, Adyen, Coinbase, Meta, Microsoft, Amazon and others.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-042","statement":"Visa Intelligent Commerce documentation describes card enrolment through Visa Token Service, device binding with Visa Payment Passkeys, encrypted purchase instructions, and a Sandbox to Certification to Production path gated by Visa approval.","classification":"fact","status":"verified-single","sources":["src-ati-payments-visa-vic-devpage","src-ati-payments-visa-ai-repo"],"notes":"visa/ai code builds mandates with declineThreshold, effectiveUntilTime and merchant category, and has a cancel-purchase-instruction call.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-043","statement":"Visa's Intelligent Commerce page says the product is 'currently in the process of deployment'.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-visa-vic-solutions"],"notes":"Mastercard's documentation reports Visa launching Intelligent Commerce Connect in April 2026 in pilot; not confirmed from a Visa page.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-044","statement":"No public source repository for Mastercard Agent Pay was found; Mastercard's only related public repository is a developer-documentation MCP toolkit.","classification":"fact","status":"verified-single","sources":["src-ati-payments-mastercard-toolkit-repo"],"notes":"Searched GitHub for 'agent pay mastercard' and listed Mastercard org repositories matching agent/pay/token. Not found is not proof of absence.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-045","statement":"Mastercard's merchant guide says consumer-owned agents will not carry scheme credentials (Agent Pay, Visa TAP, Amex ACE), that their absence does not make the traffic malicious, and that merchants should apply their usual card-not-present measures.","classification":"company-claim","status":"company-claim","sources":["src-ati-payments-mastercard-level1-guide"],"notes":"Split 2026-11-30 (research review 14): this was one opinion mixing a checkable statement with an interpretation; the interpretation is now clm-ati-payments-046. Wording re-checked against the guide the same day.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-046","statement":"Payment-network agent trust is centralised in network-run registries and certification, and consumer-run agents fall outside it, which is evidence against any single scheme becoming the gate for all agent traffic.","classification":"hypothesis","status":"unverified","sources":["src-ati-payments-mastercard-level1-guide","src-ati-payments-mastercard-rails-guide"],"notes":"The researchers' interpretation of clm-ati-payments-015 and -045 (split from -045 on 2026-11-30). Each network hosts its own key directory; whether that stays so is not tested.","as_of":"2026-11-30"},
-    {"id":"clm-ati-payments-047","statement":"Mastercard's merchant guide states that OpenAI discontinued ChatGPT Instant Checkout in March 2026 and moved to a discovery-first model in which consumers complete checkout on the merchant's own site or app.","classification":"reported-claim","status":"disputed","sources":["src-ati-payments-mastercard-rails-guide","src-ati-payments-paypal-agent-ready","src-ati-payments-openai-instant-checkout"],"notes":"Single source for the discontinuation (Mastercard, a third party); not confirmed by OpenAI: its launch page, fetched 2026-11-30, has no discontinuation notice. PayPal's Agent Ready page, fetched the same day, still says \"Enable instant checkout in ChatGPT Apps\". The ACP main branch has had no commits since 18 July 2026. Added 2026-11-30 (research review 1).","as_of":"2026-11-30"}
+    {
+      "id": "clm-ati-payments-001",
+      "statement": "AP2 v0.1.0 (16 September 2025) framed authorisation as a chain of Intent, Cart and Payment Mandates expressed as verifiable credentials.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-payments-ap2-spec-v01",
+        "src-ati-payments-google-ap2-blog"
+      ],
+      "notes": "The Google blog names Intent and Cart Mandates; the v0.1.0 specification adds the Payment Mandate.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-002",
+      "statement": "AP2 v0.2.0 (28 April 2026) replaces the v0.1 mandate set with Checkout and Payment Mandates encoded as SD-JWT VCs, each existing in an open form (constraints plus the agent key in cnf) and a closed form bound to one transaction by a key-binding JWT.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-ap2-spec-v02",
+        "src-ati-payments-ap2-agent-authorization",
+        "src-ati-payments-ap2-repo"
+      ],
+      "notes": "Confirmed in code: code/sdk/python/ap2/sdk/sdjwt/chain.py walks each hop's cnf.jwk and checks aud, nonce and sd_hash. Chain format follows an individual 'Delegate SD-JWT' draft. Anything describing AP2 as 'intent/cart/payment VCs' is out of date.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-003",
+      "statement": "AP2 v0.2 offers two ways for a verifier to trust a mandate: a User Credential presented via OpenID4VP (issuer-trusted) or a Trusted Agent Provider signing key (verifier trusts each agent provider directly).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-ap2-agent-authorization"
+      ],
+      "notes": "The root token key is resolved from an x5c chain against configured trust roots or from a kid lookup (X5cOrKidPublicKeyProvider in chain.py).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-004",
+      "statement": "The AP2 threat model treats every LLM and agent as a potential attacker and assumes prompt injection cannot be prevented.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-ap2-security"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-005",
+      "statement": "AP2 v0.2 defines no mandate revocation mechanism; mandates rely on expiry, and double spending of an open mandate is mitigated only by the agent not signing overlapping closed mandates and by credential providers or networks optionally rejecting them.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-ap2-security",
+        "src-ati-payments-ap2-repo"
+      ],
+      "notes": "Text search of docs/ and code/sdk for revoc/status list found nothing.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-006",
+      "statement": "On 30 November 2026 the AP2 repository had 3,288 stars, 526 forks, 19 contributors, a last push on 17 June 2026 and no default-branch commits since 1 September 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-ap2-repo"
+      ],
+      "notes": "Measured with gh api on 2026-11-30 and re-measured by the verifier (identical). The last default-branch commit was 29 April 2026; the 17 June 2026 push was to another branch. Indicates the spec is not under active public development in the last quarter.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-007",
+      "statement": "Google stated at launch that more than 60 organisations were collaborating on AP2, naming among others Mastercard, American Express, PayPal, Coinbase, Adyen and Worldpay.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-google-ap2-blog"
+      ],
+      "notes": "Collaboration is not adoption; no production deployment figures were published.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-008",
+      "statement": "Visa's Trusted Agent Protocol (14 October 2025) is built on HTTP Message Signatures and aligned with Web Bot Auth, and was developed with Cloudflare.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-payments-visa-tap-press",
+        "src-ati-payments-cloudflare-agentic-commerce"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-009",
+      "statement": "Visa's TAP sample code signs only the @authority and @path components, with created, expires, keyId, alg (rsa-pss-sha256 or ed25519), nonce and tag parameters, and its verifier fetches the public key from an agent registry by keyId and rejects future-dated, expired or replayed (nonce) signatures.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-visa-tap-repo"
+      ],
+      "notes": "Files: cdn-proxy/server.js, tap-agent/agent_app.py, agent-registry/main.py. Because method and body are not covered, the signature authenticates the agent and target, not the request content.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-010",
+      "statement": "The TAP reference CDN proxy parses and logs the tag parameter but does not reject requests whose tag is not agent-browser-auth or agent-payer-auth.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-visa-tap-repo"
+      ],
+      "notes": "Sample code only; Visa's production verifiers were not inspected. Its comments also use a third value, agent-payment-auth.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-011",
+      "statement": "The visa/trusted-agent-protocol code is licensed under the Visa Developer Center Terms of Use and TAP Product Terms rather than an open-source licence, and access to or use of the TAP specification is also subject to those terms (a revocable, non-transferable licence).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-visa-tap-repo",
+        "src-ati-payments-visa-tap-devpage",
+        "src-ati-payments-visa-tap-product-terms"
+      ],
+      "notes": "GitHub reports licence NOASSERTION. Verifier correction (2026-11-30): the specification is publicly readable without an account, so it is not gated; it is proprietary-licensed. The public specification itself shows only @authority and @path as signed components, and describes an Agentic Consumer Recognition Object and an Agentic Payment Container in the request body. This weighs against describing TAP as an open standard.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-012",
+      "statement": "On 30 November 2026 the TAP repository had 227 stars, 51 forks, 2 contributors, no releases, no test files, and a last push on 28 October 2025.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-visa-tap-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-013",
+      "statement": "Visa agents use the Web Bot Auth tag agent-browser-auth when browsing and agent-payer-auth when paying.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-payments-cloudflare-agentic-commerce",
+        "src-ati-payments-mastercard-level1-guide",
+        "src-ati-payments-visa-tap-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-014",
+      "statement": "Mastercard documentation shows Agent Pay agents sending a Signature-Agent header pointing to agentpay-key-directory.mastercard.com and a tag value of Agent-pay-auth, with Ed25519 signatures over @authority and @path.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-mastercard-level1-guide"
+      ],
+      "notes": "Cloudflare (Oct 2025) also states Agent Pay uses Web Bot Auth but does not give the tag.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-015",
+      "statement": "Mastercard states that agents must pass a card-network certification (consumer authentication, tokenised credentials, intent capture, privacy) before being added to network-maintained trusted agent registries that merchants check via Web Bot Auth signatures.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-mastercard-level1-guide",
+        "src-ati-payments-mastercard-rails-guide"
+      ],
+      "notes": "Certification criteria, the registry and any audit evidence are not public.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-016",
+      "statement": "Mastercard states that agents cannot use a consumer's existing card-on-file and must transact with Agentic Tokens so issuers can recognise agentic transactions.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-mastercard-level1-guide"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-017",
+      "statement": "American Express offers an agentic commerce kit called ACE that card-network-token flows can use.",
+      "classification": "reported-claim",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-payments-mastercard-rails-guide",
+        "src-ati-payments-stripe-spt-docs"
+      ],
+      "notes": "Both sources are third parties (Mastercard, Stripe); no American Express primary page was retrievable (its developer portal is script-rendered). Mastercard adds that ACE (April 2026) includes Agent Registration and an Agent Purchase Protection promise; those details are single-source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-018",
+      "statement": "Cloudflare reported in October 2025 that American Express would use Web Bot Auth as the foundation of its agentic commerce offering.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-cloudflare-agentic-commerce"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-019",
+      "statement": "Verifiable Intent v0.1 (draft dated 18 February 2026, Apache-2.0) defines a three-layer SD-JWT chain: an issuer-signed L1 binding user identity to a key (about one year), a user-signed L2 mandate, and an agent-signed L3 (about five minutes) for the network and merchant.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-vi-repo",
+        "src-ati-payments-vi-site"
+      ],
+      "notes": "README: 'Maintained by Mastercard'. Repo has 1 contributor, 107 stars, last push 20 April 2026, 28 test files.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-020",
+      "statement": "Mastercard states that it and Google open-sourced Verifiable Intent in March 2026, with partners including IBM, Fiserv, Checkout.com, Worldpay and Adyen.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-mastercard-rails-guide"
+      ],
+      "notes": "The VI website and repository do not themselves name Google or any partner.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-021",
+      "statement": "Verifiable Intent v0.1 defines no credential-layer revocation; it relies on removing issuer keys from JWKS and on existing card controls, and lists Token Status List (RFC 9701) as a future option.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-vi-repo"
+      ],
+      "notes": "spec/security-model.md section 6.1.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-022",
+      "statement": "The Agentic Commerce Protocol repository lists OpenAI, Stripe and Meta as lead maintainers, is Apache-2.0 licensed, and publishes dated spec versions from 2025-09-29 to 2026-04-17.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-acp-repo"
+      ],
+      "notes": "1,612 stars, 26 contributors, last push 17 July 2026 (measured 30 November 2026).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-023",
+      "statement": "ACP delegated payment tokens carry an allowance limiting them to a reason, maximum amount, currency, checkout session, merchant and expiry time.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-acp-repo"
+      ],
+      "notes": "Allowance schema ($defs.Allowance, all six fields required) in spec/2026-04-17/json-schema/schema.delegate_payment.json. Verifier correction (2026-11-30): the OpenAI Instant Checkout page was re-fetched and does not describe the allowance, so it was removed as a supporting source and the status lowered from verified-multiple.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-024",
+      "statement": "ACP authenticates the agent platform to the merchant with a bearer API key, makes request signing optional, signs webhooks with HMAC-SHA256 plus a timestamp, and does not reference RFC 9421 or Web Bot Auth.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-acp-repo"
+      ],
+      "notes": "Trust is a bilateral onboarding relationship, not a public agent identity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-025",
+      "statement": "OpenAI launched Instant Checkout in ChatGPT on 29 September 2025 for US users, starting with US Etsy sellers, with Shopify merchants announced as coming soon.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-openai-instant-checkout"
+      ],
+      "notes": "Contradicting evidence (added 2026-11-30, research review 1): Mastercard's merchant guide reports that OpenAI discontinued Instant Checkout in March 2026 (clm-ati-payments-047, single source, not confirmed by OpenAI); OpenAI's launch page fetched the same day carries no such notice, and PayPal Agent Ready still offers \"instant checkout in ChatGPT Apps\". Current status disputed.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-026",
+      "statement": "Stripe Shared Payment Tokens are granted by an agent to a seller's Stripe profile with currency, maximum amount, expiry and optional recurring limits, can be revoked by the agent, and can be resolved only once.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-stripe-spt-docs"
+      ],
+      "notes": "Deactivation (consumed, resolved, expired or revoked) is signalled by the shared_payment.granted_token.deactivated webhook. API version shown is 2026-09-30.preview; available in the US, Canada and listed European countries including GB.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-027",
+      "statement": "Stripe's SPT resolve response can return an agentic_token credential and agent_details (name and network business profile), and Stripe says it may use Mastercard Agent Pay, Visa Intelligent Commerce and American Express ACE Kit tokens on the seller's behalf.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-stripe-spt-docs"
+      ],
+      "notes": "The agent identity is an attribute asserted by Stripe, not a cryptographic agent credential presented to the merchant.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-028",
+      "statement": "x402 is governed by the x402 Foundation, whose technical steering committee members are Coinbase, Cloudflare and Stripe under a charter dated 31 March 2026; Coinbase and Cloudflare announced the foundation in September 2025.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-payments-x402-repo",
+        "src-ati-payments-cloudflare-x402"
+      ],
+      "notes": "github.com/coinbase/x402 now redirects to x402-foundation/x402. TSC membership is listed in TSC.md, not in the charter. The charter PDF (foundation/x402 Technical Charter March 31, 2026.pdf) names the project as \"x402 a Series of LF Projects, LLC\", i.e. hosted under the Linux Foundation LF Projects structure. Cloudflare post dated 23 September 2025.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-029",
+      "statement": "On 30 November 2026 the x402 repository had 6,844 stars, 2,346 forks, about 399 contributors and 453 default-branch commits since 1 September 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-x402-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-030",
+      "statement": "The x402 repository contains three Cantina audit reports for its EVM contracts (February, March and May 2026) and has published three GitHub security advisories (high in August 2025 and March 2026, medium in November 2026).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-x402-repo",
+        "src-ati-payments-x402-advisories"
+      ],
+      "notes": "Audit PDFs were not read. The November 2026 advisory concerned batch-settlement voucher signature verification.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-031",
+      "statement": "In x402 the payment proof is a signed on-chain transfer authorisation (for example EIP-3009) checked by a facilitator for signature, recipient and validity window; payer identity beyond the wallet is optional, through sign-in-with-x (CAIP-122) and http-message-signatures extensions.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-x402-repo",
+        "src-ati-payments-cloudflare-x402"
+      ],
+      "notes": "typescript/packages/mechanisms/evm/src/exact/facilitator/eip3009.ts; specs/extensions/. Cloudflare's deferred scheme uses Web Bot Auth signatures to attribute payment to an account.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-032",
+      "statement": "x402.org states that x402 has processed millions of transactions and has been audited.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-x402-site"
+      ],
+      "notes": "No figures, period or auditor named on the page; audit PDFs exist in the repo (clm-ati-payments-030).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-033",
+      "statement": "KYAPay is an IETF individual draft (draft-skyfire-oauth-kyapay-token-04, 16 November 2026) defining kya+jwt, pay+jwt and kya-pay+jwt tokens whose issuer performs KYC/KYB, publishes keys at /.well-known/jwks.json and may sender-constrain tokens with cnf.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-payments-kyapay-datatracker",
+        "src-ati-payments-kyapay-draft-repo",
+        "src-ati-payments-kyapay-repo"
+      ],
+      "notes": "Individual submission, not adopted by a working group. Authors include Skyfire staff and an independent OAuth/JWT specification author.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-034",
+      "statement": "The KYAPay draft-04 text defines no token revocation mechanism and relies on the required exp claim.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-kyapay-draft-repo"
+      ],
+      "notes": "Based on text search of the draft source for revocation terms; absence in this version only.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-035",
+      "statement": "Skyfire claims its KYA token is accepted by the majority of the commercial internet, covering more than 60% of the web.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-skyfire-site"
+      ],
+      "notes": "No methodology or independent evidence found. Likely refers to acceptance via bot-management partners, not merchant integrations; unverified. Skyfire funding was not publicly verified in this session.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-036",
+      "statement": "PayPal's Agent Ready lets PayPal and Braintree merchants accept ACP delegated tokens from ChatGPT and UCP Google Pay credentials from Google AI Mode and Gemini, while its wider agentic commerce services require an access request.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-paypal-agent-ready",
+        "src-ati-payments-paypal-acs"
+      ],
+      "notes": "PayPal acts as a payment rail for other protocols; no PayPal agent identity scheme was found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-037",
+      "statement": "The PayPal Agent Toolkit (announced 14 April 2025) connects PayPal APIs to agent frameworks and does not provide agent identity or delegated-permission features.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-paypal-toolkit-blog",
+        "src-ati-payments-paypal-toolkit-repo"
+      ],
+      "notes": "Repo: 201 stars, latest release v1.8.0 (15 September 2025).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-038",
+      "statement": "Adyen says Adyen Agentic supports 'all the major agentic protocols' and uses its risk engine to tell legitimate agents from bots, without naming the protocols.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-adyen-agentic"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-039",
+      "statement": "The IETF webbotauth working group has been active since 23 October 2025 and its adopted draft, draft-ietf-webbotauth-httpsig-protocol, reached revision 01 on 29 October 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-webbotauth-datatracker",
+        "src-ati-payments-webbotauth-documents"
+      ],
+      "notes": "The about page shows State Active; the group history records charter approval and group active on 2025-10-23; the documents page lists draft-ietf-webbotauth-httpsig-protocol-01 dated 2026-10-29. All three card networks build their agent authentication on this work.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-040",
+      "statement": "Forter's Trusted Agentic Commerce Protocol identifies the agent by its DNS domain in the JWT iss claim, publishes keys at /.well-known/jwks.json, and wraps a signed JWT in per-recipient JWE encryption, returning the jti for the recipient to check replay.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-forter-tacp-repo"
+      ],
+      "notes": "MIT; sdk/python/src/sender.py and recipient.py; 180 stars, 7 contributors.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-041",
+      "statement": "UCP lets businesses and platforms publish JWK sets in profiles at /.well-known/ucp for RFC 9421 message signatures, with ES256 as the mandatory verification baseline, and defines an AP2 mandates extension.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-ucp-repo"
+      ],
+      "notes": "Its central maintainers file lists council members from Google, Shopify, Etsy, Stripe, PayPal, Adyen, Coinbase, Meta, Microsoft, Amazon and others.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-042",
+      "statement": "Visa Intelligent Commerce documentation describes card enrolment through Visa Token Service, device binding with Visa Payment Passkeys, encrypted purchase instructions, and a Sandbox to Certification to Production path gated by Visa approval.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-visa-vic-devpage",
+        "src-ati-payments-visa-ai-repo"
+      ],
+      "notes": "visa/ai code builds mandates with declineThreshold, effectiveUntilTime and merchant category, and has a cancel-purchase-instruction call.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-043",
+      "statement": "Visa's Intelligent Commerce page says the product is 'currently in the process of deployment'.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-visa-vic-solutions"
+      ],
+      "notes": "Mastercard's documentation reports Visa launching Intelligent Commerce Connect in April 2026 in pilot; not confirmed from a Visa page.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-044",
+      "statement": "No public source repository for Mastercard Agent Pay was found; Mastercard's only related public repository is a developer-documentation MCP toolkit.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-payments-mastercard-toolkit-repo"
+      ],
+      "notes": "Searched GitHub for 'agent pay mastercard' and listed Mastercard org repositories matching agent/pay/token. Not found is not proof of absence.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-045",
+      "statement": "Mastercard's merchant guide says consumer-owned agents will not carry scheme credentials (Agent Pay, Visa TAP, Amex ACE), that their absence does not make the traffic malicious, and that merchants should apply their usual card-not-present measures.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-payments-mastercard-level1-guide"
+      ],
+      "notes": "Split 2026-11-30 (research review 14): this was one opinion mixing a checkable statement with an interpretation; the interpretation is now clm-ati-payments-046. Wording re-checked against the guide the same day.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-046",
+      "statement": "Payment-network agent trust is centralised in network-run registries and certification, and consumer-run agents fall outside it, which is evidence against any single scheme becoming the gate for all agent traffic.",
+      "classification": "hypothesis",
+      "status": "unverified",
+      "sources": [
+        "src-ati-payments-mastercard-level1-guide",
+        "src-ati-payments-mastercard-rails-guide"
+      ],
+      "notes": "The researchers' interpretation of clm-ati-payments-015 and -045 (split from -045 on 2026-11-30). Each network hosts its own key directory; whether that stays so is not tested.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-payments-047",
+      "statement": "Mastercard's merchant guide states that OpenAI discontinued ChatGPT Instant Checkout in March 2026 and moved to a discovery-first model in which consumers complete checkout on the merchant's own site or app.",
+      "classification": "reported-claim",
+      "status": "disputed",
+      "sources": [
+        "src-ati-payments-mastercard-rails-guide",
+        "src-ati-payments-paypal-agent-ready",
+        "src-ati-payments-openai-instant-checkout"
+      ],
+      "notes": "Single source for the discontinuation (Mastercard, a third party); not confirmed by OpenAI: its launch page, fetched 2026-11-30, has no discontinuation notice. PayPal's Agent Ready page, fetched the same day, still says \"Enable instant checkout in ChatGPT Apps\". The ACP main branch has had no commits since 18 July 2026. Added 2026-11-30 (research review 1).",
+      "as_of": "2026-11-30"
+    }
   ]
 }

@@ -1,0 +1,1496 @@
+{
+  "topic": "ati-standards",
+  "title": "Agent trust infrastructure: standards and research (IETF, W3C, OpenID, NIST, SPIFFE, MCP, A2A, CDN agent verification)",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-ati-standards-dt-webbotauth-charter",
+      "title": "Web Bot Auth (webbotauth) working group charter and milestones",
+      "url": "https://datatracker.ietf.org/wg/webbotauth/about/",
+      "publisher": "IETF",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-webbotauth-protocol-01",
+      "title": "HTTP Message Signatures for automated traffic (draft-ietf-webbotauth-httpsig-protocol-01)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.txt",
+      "publisher": "IETF Web Bot Auth WG",
+      "author": "T. Meunier; S. Major",
+      "published": "2026-10-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-meunier-arch-05",
+      "title": "HTTP Message Signatures for automated traffic Architecture (draft-meunier-web-bot-auth-architecture-05)",
+      "url": "https://www.ietf.org/archive/id/draft-meunier-web-bot-auth-architecture-05.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "T. Meunier; S. Major",
+      "published": "2026-03-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-meunier-directory-05",
+      "title": "HTTP Message Signatures Directory (draft-meunier-http-message-signatures-directory-05)",
+      "url": "https://www.ietf.org/archive/id/draft-meunier-http-message-signatures-directory-05.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "T. Meunier; S. Major",
+      "published": "2026-03-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-meunier-wba-directory-00",
+      "title": "HTTP Message Signatures Directory (draft-meunier-webbotauth-httpsig-directory-00)",
+      "url": "https://www.ietf.org/archive/id/draft-meunier-webbotauth-httpsig-directory-00.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "T. Meunier; S. Major",
+      "published": "2026-06-26",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-meunier-wba-registry-04",
+      "title": "Registry and Signature Agent card for Web bot auth (draft-meunier-webbotauth-registry-04)",
+      "url": "https://www.ietf.org/archive/id/draft-meunier-webbotauth-registry-04.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "M. Guerreiro; U. Kirazci; T. Meunier",
+      "published": "2026-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-rescorla-anon-wba-01",
+      "title": "Anonymous Bot Authentication (draft-rescorla-anonymous-webbotauth-01)",
+      "url": "https://www.ietf.org/archive/id/draft-rescorla-anonymous-webbotauth-01.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "E. Rescorla; R. Barnes",
+      "published": "2026-07-19",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-nottingham-wba-use-cases-02",
+      "title": "Use Cases for Authentication of Web Bots (draft-nottingham-webbotauth-use-cases-02)",
+      "url": "https://www.ietf.org/archive/id/draft-nottingham-webbotauth-use-cases-02.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "M. Nottingham",
+      "published": "2026-04-01",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-api-webbotauth-drafts",
+      "title": "IETF Datatracker API: Internet-Drafts whose names contain 'webbotauth' or 'bot-auth'",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/?name__contains=webbotauth&type=draft",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-api-agent-drafts",
+      "title": "IETF Datatracker API: Internet-Drafts whose names contain 'ai-agent', 'aiagent' or 'agent-auth'",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/?name__contains=ai-agent&type=draft",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-api-wimse-drafts",
+      "title": "IETF Datatracker API: Internet-Drafts of the WIMSE working group (group id 2404)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/?group=2404&type=draft",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-api-states",
+      "title": "IETF Datatracker API: document record for draft-ietf-oauth-v2-1 (revision -17, 31 Oct 2026; WG Document)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-v2-1/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-webbotauth-httpsig-protocol",
+      "title": "IETF Datatracker API: document record for draft-ietf-webbotauth-httpsig-protocol (revision -01, 29 Oct 2026; states Active, I-D Exists, WG Document)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-webbotauth-httpsig-protocol/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-wimse-http-signature",
+      "title": "IETF Datatracker API: document record for draft-ietf-wimse-http-signature (revision -09, 20 Nov 2026; IESG state AD Evaluation)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-wimse-http-signature/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-wimse-arch",
+      "title": "IETF Datatracker API: document record for draft-ietf-wimse-arch (revision -09, 17 Nov 2026; WG Document)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-wimse-arch/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-wimse-aims",
+      "title": "IETF Datatracker API: document record for draft-ietf-wimse-aims (revision -01, 2 Nov 2026; WG Document)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-wimse-aims/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-txn-tokens",
+      "title": "IETF Datatracker API: document record for draft-ietf-oauth-transaction-tokens (revision -11, 21 Aug 2026; WG state 'WG Consensus: Waiting for Write-Up')",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-transaction-tokens/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-status-list",
+      "title": "IETF Datatracker API: document record for draft-ietf-oauth-status-list (revision -21, 19 Nov 2026; RFC Ed Queue)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-status-list/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-sd-jwt-vc",
+      "title": "IETF Datatracker API: document record for draft-ietf-oauth-sd-jwt-vc (revision -27, 16 Nov 2026; IESG Evaluation)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-sd-jwt-vc/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-identity-chaining",
+      "title": "IETF Datatracker API: document record for draft-ietf-oauth-identity-chaining (revision -17, 12 Nov 2026; RFC Ed Queue)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-identity-chaining/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-id-jag",
+      "title": "IETF Datatracker API: document record for draft-ietf-oauth-identity-assertion-authz-grant (revision -06, 31 Oct 2026; WG Document)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-identity-assertion-authz-grant/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-doc-sd-jwt",
+      "title": "IETF Datatracker API: document record for draft-ietf-oauth-selective-disclosure-jwt (revision -22; RFC Published (RFC 9901))",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-selective-disclosure-jwt/?format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-rfc9421",
+      "title": "RFC 9421: HTTP Message Signatures",
+      "url": "https://www.rfc-editor.org/rfc/rfc9421.txt",
+      "publisher": "RFC Editor / IETF",
+      "author": "A. Backman; J. Richer; M. Sporny",
+      "published": "2024-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-rfc8693",
+      "title": "RFC 8693: OAuth 2.0 Token Exchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc8693.txt",
+      "publisher": "RFC Editor / IETF",
+      "author": "M. Jones et al.",
+      "published": "2020-01",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-rfc9396",
+      "title": "RFC 9396: OAuth 2.0 Rich Authorization Requests",
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.txt",
+      "publisher": "RFC Editor / IETF",
+      "author": "T. Lodderstedt; J. Richer; B. Campbell",
+      "published": "2023-05",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-rfc9635",
+      "title": "RFC 9635: Grant Negotiation and Authorization Protocol (GNAP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9635.txt",
+      "publisher": "RFC Editor / IETF",
+      "author": "J. Richer; F. Imbault",
+      "published": "2024-10",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-rfc9901",
+      "title": "RFC 9901: Selective Disclosure for JSON Web Tokens",
+      "url": "https://www.rfc-editor.org/rfc/rfc9901.txt",
+      "publisher": "RFC Editor / IETF",
+      "author": "D. Fett; K. Yasuda; B. Campbell",
+      "published": "2025-11",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-web-bot-auth-code",
+      "title": "cloudflare/web-bot-auth source code (packages/web-bot-auth/src/index.ts, registry.ts; crates/web-bot-auth; crates/http-signature-directory; .github/workflows) at commit 6f5d2e5",
+      "url": "https://github.com/cloudflare/web-bot-auth",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2026-11-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-npm-web-bot-auth",
+      "title": "npm registry and downloads API for the web-bot-auth package",
+      "url": "https://api.npmjs.org/downloads/point/last-month/web-bot-auth",
+      "publisher": "npm, Inc.",
+      "author": null,
+      "published": "2026-11-29",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-crates-web-bot-auth",
+      "title": "crates.io API record for the web-bot-auth crate",
+      "url": "https://crates.io/api/v1/crates/web-bot-auth",
+      "publisher": "crates.io",
+      "author": null,
+      "published": "2026-11-10",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-cf-signed-agents-blog",
+      "title": "The age of agents: cryptographically recognizing agent traffic (Cloudflare blog, signed agents)",
+      "url": "https://blog.cloudflare.com/signed-agents/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2025-08-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-cf-signed-agents-docs",
+      "title": "Cloudflare Bots docs: Verified bots (the former 'Signed agents' URL redirects here)",
+      "url": "https://developers.cloudflare.com/bots/concepts/bot/verified-bots/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2026-11-12",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-cf-wba-docs",
+      "title": "Cloudflare Bots docs: Web Bot Auth (bot verification reference)",
+      "url": "https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/",
+      "publisher": "Cloudflare",
+      "author": null,
+      "published": "2026-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-akamai-techdocs-wba",
+      "title": "Akamai TechDocs path /bot-manager/docs/web-bot-auth (redirects to customer login; content not retrieved)",
+      "url": "https://techdocs.akamai.com/bot-manager/docs/web-bot-auth",
+      "publisher": "Akamai",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": false
+    },
+    {
+      "id": "src-ati-standards-fastly-bot-mgmt",
+      "title": "Fastly Bot Management product page",
+      "url": "https://www.fastly.com/products/bot-management",
+      "publisher": "Fastly",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-wimse-arch-09",
+      "title": "Workload Identity in a Multi System Environment (WIMSE) Architecture (draft-ietf-wimse-arch-09)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-wimse-arch-09.txt",
+      "publisher": "IETF WIMSE WG",
+      "author": "J. Salowey; Y. Rosomakho; H. Tschofenig",
+      "published": "2026-11-17",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-wimse-aims-01",
+      "title": "AI Identity Management System (draft-ietf-wimse-aims-01)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-wimse-aims-01.txt",
+      "publisher": "IETF WIMSE WG",
+      "author": "P. Kasselman; J. Lombardo; Y. Rosomakho; B. Campbell; N. Steele; A. Parecki",
+      "published": "2026-11-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-klrc-aiagent-auth-03",
+      "title": "AI Agent Authentication and Authorization (draft-klrc-aiagent-auth-03)",
+      "url": "https://www.ietf.org/archive/id/draft-klrc-aiagent-auth-03.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "P. Kasselman et al.",
+      "published": "2026-07-06",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-ni-wimse-ai-agent-04",
+      "title": "WIMSE Applicability for AI Agents (draft-ni-wimse-ai-agent-identity-04)",
+      "url": "https://www.ietf.org/archive/id/draft-ni-wimse-ai-agent-identity-04.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "Y. Ni; C. P. Liu; M. Richardson; B. Wang",
+      "published": "2026-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-oauth-v2-1-17",
+      "title": "The OAuth 2.1 Authorization Framework (draft-ietf-oauth-v2-1-17)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-v2-1-17.txt",
+      "publisher": "IETF OAuth WG",
+      "author": "D. Hardt; A. Parecki; T. Lodderstedt",
+      "published": "2026-10-31",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-txn-tokens-11",
+      "title": "Transaction Tokens (draft-ietf-oauth-transaction-tokens-11)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-transaction-tokens-11.txt",
+      "publisher": "IETF OAuth WG",
+      "author": "A. Tulshibagwale; G. Fletcher; P. Kasselman",
+      "published": "2026-07-30",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-araut-txn-agents-03",
+      "title": "Transaction Tokens For Agents (draft-araut-oauth-transaction-tokens-for-agents-03)",
+      "url": "https://www.ietf.org/archive/id/draft-araut-oauth-transaction-tokens-for-agents-03.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "A. Raut",
+      "published": "2026-10-31",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-obo-ai-agents-02",
+      "title": "OAuth 2.0 Extension: On-Behalf-Of User Authorization for AI Agents (draft-oauth-ai-agents-on-behalf-of-user-02)",
+      "url": "https://www.ietf.org/archive/id/draft-oauth-ai-agents-on-behalf-of-user-02.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "T. S. Senarath; A. Dissanayaka",
+      "published": "2025-08-26",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-mcguinness-agent-instance-00",
+      "title": "OAuth 2.0 AI Agent Instance Profile (draft-mcguinness-oauth-ai-agent-instance-00)",
+      "url": "https://www.ietf.org/archive/id/draft-mcguinness-oauth-ai-agent-instance-00.txt",
+      "publisher": "IETF (individual submission)",
+      "author": "K. McGuinness",
+      "published": "2026-07-04",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-id-jag-06",
+      "title": "Identity Assertion JWT Authorization Grant (draft-ietf-oauth-identity-assertion-authz-grant-06)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-assertion-authz-grant-06.txt",
+      "publisher": "IETF OAuth WG",
+      "author": "A. Parecki; K. McGuinness; B. Campbell",
+      "published": "2026-10-31",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-draft-identity-chaining-17",
+      "title": "OAuth Identity and Authorization Chaining Across Domains (draft-ietf-oauth-identity-chaining-17)",
+      "url": "https://www.ietf.org/archive/id/draft-ietf-oauth-identity-chaining-17.txt",
+      "publisher": "IETF OAuth WG",
+      "author": null,
+      "published": "2026-11-12",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-nist-si-agent-initiative",
+      "title": "SI Agent Standards Initiative (NIST page; formerly AI Agent Standards Initiative)",
+      "url": "https://www.nist.gov/caisi/ai-agent-standards-initiative",
+      "publisher": "NIST",
+      "author": null,
+      "published": "2026-11-09",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-nist-agent-initiative-press",
+      "title": "Announcing the 'AI Agent Standards Initiative' for Interoperable and Secure Innovation",
+      "url": "https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+      "publisher": "NIST",
+      "author": null,
+      "published": "2026-02-17",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-nccoe-agent-idauth",
+      "title": "NCCoE project: Software and AI Agent Identity and Authorization (page returned HTTP 403 bot challenge; not retrieved)",
+      "url": "https://www.nccoe.nist.gov/projects/software-and-ai-agent-identity-and-authorization",
+      "publisher": "NIST NCCoE",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": false
+    },
+    {
+      "id": "src-ati-standards-nist-sp800-63-4",
+      "title": "NIST SP 800-63-4 Digital Identity Guidelines (CSRC publication page)",
+      "url": "https://csrc.nist.gov/pubs/sp/800/63/4/final",
+      "publisher": "NIST",
+      "author": null,
+      "published": "2025-07",
+      "accessed": "2026-11-30",
+      "source_type": "regulatory",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-oidf-wp-news",
+      "title": "New whitepaper tackles AI agent identity challenges (OpenID Foundation)",
+      "url": "https://openid.net/new-whitepaper-tackles-ai-agent-identity-challenges/",
+      "publisher": "OpenID Foundation",
+      "author": null,
+      "published": "2025-10-07",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-oidf-wp-pdf",
+      "title": "Identity Management for Agentic AI (whitepaper PDF; downloaded, text not parsed in this session)",
+      "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
+      "publisher": "OpenID Foundation AIIM Community Group",
+      "author": null,
+      "published": "2025-10",
+      "accessed": "2026-11-30",
+      "source_type": "industry-report",
+      "verified": false
+    },
+    {
+      "id": "src-ati-standards-oidf-aiim-cg",
+      "title": "Artificial Intelligence Identity Management Community Group page",
+      "url": "https://openid.net/cg/artificial-intelligence-identity-management-community-group/",
+      "publisher": "OpenID Foundation",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-oid4vp-1-0",
+      "title": "OpenID for Verifiable Presentations 1.0 (Final)",
+      "url": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+      "publisher": "OpenID Foundation",
+      "author": null,
+      "published": "2025-07-09",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-oid4vci-1-0",
+      "title": "OpenID for Verifiable Credential Issuance 1.0 (Final)",
+      "url": "https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html",
+      "publisher": "OpenID Foundation",
+      "author": null,
+      "published": "2025-09-16",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-ssf-1-0",
+      "title": "OpenID Shared Signals Framework Specification 1.0 (Final)",
+      "url": "https://openid.net/specs/openid-sharedsignals-framework-1_0.html",
+      "publisher": "OpenID Foundation",
+      "author": null,
+      "published": "2025-08-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-caep-1-0",
+      "title": "OpenID Continuous Access Evaluation Profile 1.0 (Final)",
+      "url": "https://openid.net/specs/openid-caep-1_0.html",
+      "publisher": "OpenID Foundation",
+      "author": null,
+      "published": "2025-08-29",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-spiffe-specs",
+      "title": "SPIFFE specifications index",
+      "url": "https://spiffe.io/docs/latest/spiffe-specs/",
+      "publisher": "SPIFFE project (CNCF)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-cncf-spire",
+      "title": "CNCF project page: SPIRE",
+      "url": "https://www.cncf.io/projects/spire/",
+      "publisher": "CNCF",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-spire-code",
+      "title": "spiffe/spire source code (pkg/server/ca/ca.go, pkg/server/credtemplate/builder.go, pkg/server/plugin/nodeattestor, pkg/agent/plugin/workloadattestor, CHANGELOG.md, README.md) at commit edb569b",
+      "url": "https://github.com/spiffe/spire",
+      "publisher": "SPIFFE project",
+      "author": null,
+      "published": "2026-11-29",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-spire-advisories",
+      "title": "spiffe/spire GitHub security advisories (API)",
+      "url": "https://github.com/spiffe/spire/security/advisories",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-w3c-vc2",
+      "title": "Verifiable Credentials Data Model v2.0 (W3C Recommendation)",
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "publisher": "W3C",
+      "author": null,
+      "published": "2025-05-15",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-w3c-bsl",
+      "title": "Bitstring Status List v1.0 (W3C Recommendation)",
+      "url": "https://www.w3.org/TR/vc-bitstring-status-list/",
+      "publisher": "W3C",
+      "author": null,
+      "published": "2025-05-15",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-w3c-did-core",
+      "title": "Decentralized Identifiers (DIDs) v1.0 (W3C Recommendation)",
+      "url": "https://www.w3.org/TR/did-core/",
+      "publisher": "W3C",
+      "author": null,
+      "published": "2022-07-19",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-w3c-did-1-1",
+      "title": "Decentralized Identifiers (DIDs) v1.1 (W3C Candidate Recommendation Snapshot)",
+      "url": "https://www.w3.org/TR/did-1.1/",
+      "publisher": "W3C",
+      "author": null,
+      "published": "2026-03-05",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-ccg-did-web",
+      "title": "did:web Method Specification (W3C CCG, unofficial draft)",
+      "url": "https://w3c-ccg.github.io/did-method-web/",
+      "publisher": "W3C Credentials Community Group",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-iso-18013-5",
+      "title": "ISO/IEC 18013-5:2021 Mobile driving licence (mDL) application (ISO catalogue page returned HTTP 403; not retrieved)",
+      "url": "https://www.iso.org/standard/69084.html",
+      "publisher": "ISO/IEC JTC 1/SC 17",
+      "author": null,
+      "published": "2021",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": false
+    },
+    {
+      "id": "src-ati-standards-c2pa-2-3",
+      "title": "C2PA Technical Specification 2.3",
+      "url": "https://spec.c2pa.org/specifications/specifications/2.3/specs/C2PA_Specification.html",
+      "publisher": "Coalition for Content Provenance and Authenticity",
+      "author": null,
+      "published": "2025-12",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-mcp-auth-2026-07-28",
+      "title": "Model Context Protocol specification 2026-07-28, Basic > Authorization (docs/specification/2026-07-28/basic/authorization/*.mdx at commit 1f91d49)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/tree/main/docs/specification/2026-07-28/basic/authorization",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "2026-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-mcp-ext-auth",
+      "title": "MCP authorization extensions overview and Enterprise-Managed Authorization (docs/extensions/auth/*.mdx)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/tree/main/docs/extensions/auth",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-a2a-spec",
+      "title": "A2A Protocol specification (docs/specification.md section 8.4 Agent Card Signing; specification/a2a.proto) at commit 34a8c6a",
+      "url": "https://github.com/a2aproject/A2A/blob/main/docs/specification.md",
+      "publisher": "A2A Project (Linux Foundation)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-a2a-governance",
+      "title": "A2A GOVERNANCE.md and README.md (Technical Steering Committee; Linux Foundation)",
+      "url": "https://github.com/a2aproject/A2A/blob/main/GOVERNANCE.md",
+      "publisher": "A2A Project (Linux Foundation)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-spire",
+      "title": "GitHub REST API repository metadata for spiffe/spire (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/spiffe/spire",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-spiffe",
+      "title": "GitHub REST API repository metadata for spiffe/spiffe (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/spiffe/spiffe",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-web-bot-auth",
+      "title": "GitHub REST API repository metadata for cloudflare/web-bot-auth (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/cloudflare/web-bot-auth",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-wba-protocol",
+      "title": "GitHub REST API repository metadata for webbotauth/draft-ietf-webbotauth-httpsig-protocol (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-mcp",
+      "title": "GitHub REST API repository metadata for modelcontextprotocol/modelcontextprotocol (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-mcp-ext-auth",
+      "title": "GitHub REST API repository metadata for modelcontextprotocol/ext-auth (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/modelcontextprotocol/ext-auth",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-a2a",
+      "title": "GitHub REST API repository metadata for a2aproject/A2A (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/a2aproject/A2A",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-vc-data-model",
+      "title": "GitHub REST API repository metadata for w3c/vc-data-model (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/w3c/vc-data-model",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-vc-bsl",
+      "title": "GitHub REST API repository metadata for w3c/vc-bitstring-status-list (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/w3c/vc-bitstring-status-list",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-did",
+      "title": "GitHub REST API repository metadata for w3c/did (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/w3c/did",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-did-web",
+      "title": "GitHub REST API repository metadata for w3c-ccg/did-method-web (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/w3c-ccg/did-method-web",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-oid4vp",
+      "title": "GitHub REST API repository metadata for openid/OpenID4VP (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/openid/OpenID4VP",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-oid4vci",
+      "title": "GitHub REST API repository metadata for openid/OpenID4VCI (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/openid/OpenID4VCI",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-sharedsignals",
+      "title": "GitHub REST API repository metadata for openid/sharedsignals (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/openid/sharedsignals",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-wimse-aims",
+      "title": "GitHub REST API repository metadata for ietf-wg-wimse/draft-ietf-wimse-aims (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/ietf-wg-wimse/draft-ietf-wimse-aims",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-wimse-arch",
+      "title": "GitHub REST API repository metadata for ietf-wg-wimse/draft-ietf-wimse-arch (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/ietf-wg-wimse/draft-ietf-wimse-arch",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-oauth-v2-1",
+      "title": "GitHub REST API repository metadata for oauth-wg/oauth-v2-1 (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/oauth-wg/oauth-v2-1",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-txn-tokens",
+      "title": "GitHub REST API repository metadata for oauth-wg/oauth-transaction-tokens (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/oauth-wg/oauth-transaction-tokens",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-sd-jwt",
+      "title": "GitHub REST API repository metadata for oauth-wg/oauth-selective-disclosure-jwt (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/oauth-wg/oauth-selective-disclosure-jwt",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-gnap",
+      "title": "GitHub REST API repository metadata for ietf-wg-gnap/gnap-core-protocol (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/ietf-wg-gnap/gnap-core-protocol",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-gh-c2pa-rs",
+      "title": "GitHub REST API repository metadata for contentauth/c2pa-rs (stars, forks, contributors incl. anonymous, commits since 2026-09-01, latest release)",
+      "url": "https://github.com/contentauth/c2pa-rs",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-aipref-group",
+      "title": "IETF Datatracker API: group record for aipref (AI Preferences), state active",
+      "url": "https://datatracker.ietf.org/api/v1/group/group/?acronym=aipref&format=json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-meunier-capacity",
+      "title": "IETF Datatracker: draft-meunier-webbotauth-capacity-management-00 (individual submission, 15 Nov 2026)",
+      "url": "https://datatracker.ietf.org/doc/draft-meunier-webbotauth-capacity-management/doc.json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-standards-dt-suresh-outcome",
+      "title": "IETF Datatracker: draft-suresh-webbotauth-verification-outcome-00 (individual submission, 21 Nov 2026)",
+      "url": "https://datatracker.ietf.org/doc/draft-suresh-webbotauth-verification-outcome/doc.json",
+      "publisher": "IETF Datatracker",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ati-standards-001",
+      "statement": "The IETF Web Bot Auth working group charter places authentication of the end user of a client or agent out of scope, along with bot intent vocabularies and bot reputation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-dt-webbotauth-charter"
+      ],
+      "notes": "Contradicting evidence for any claim that Web Bot Auth alone answers 'who is the human behind this agent'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-002",
+      "statement": "The Web Bot Auth charter milestones set 30 April 2026 for sending the authentication specification to the IESG, but on 30 November 2026 the WG protocol draft was only at revision -01 (29 October 2026) with state 'WG Document'.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-standards-dt-webbotauth-charter",
+        "src-ati-standards-draft-webbotauth-protocol-01",
+        "src-ati-standards-dt-doc-webbotauth-httpsig-protocol"
+      ],
+      "notes": "Milestone slippage; standardisation is slower than deployment. Fix 2026-11-30 (research review 12): the document state is now cited to its own Datatracker record; the earlier citation pointed at the OAuth 2.1 record, which cannot support it. State re-checked the same day.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-003",
+      "statement": "draft-ietf-webbotauth-httpsig-protocol-01 defines the Signature-Agent header for in-band key discovery, a JWKS-based key directory and a well-known URI for that directory, and requires tag 'web-bot-auth'.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-draft-webbotauth-protocol-01"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-004",
+      "statement": "draft-ietf-webbotauth-httpsig-protocol-01 leaves replay protection, including the nonce parameter, to RFC 9421 and adds no nonce requirements of its own; it recommends that expires be no more than 24 hours after created.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-draft-webbotauth-protocol-01"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-005",
+      "statement": "Cloudflare's Web Bot Auth documentation lists Ed25519 as the supported key algorithm, states that Cloudflare does not validate nonces or guard against replay, and recommends short expiry instead, saying a minute is often sufficient.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-standards-cf-wba-docs"
+      ],
+      "notes": "Verifier correction 2026-11-30: earlier wording 'accept only Ed25519' overstated the page, which says Cloudflare 'supports Ed25519 key algorithm' without stating that other algorithms are rejected.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-006",
+      "statement": "A Signature Agent Card draft (draft-meunier-webbotauth-registry-04, Cloudflare and Amazon authors) reuses the OAuth Dynamic Client Registration metadata namespace, the same namespace as OAuth Client ID Metadata Documents used by MCP, adding a single web_bot_auth object.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-standards-draft-meunier-wba-registry-04",
+        "src-ati-standards-mcp-auth-2026-07-28"
+      ],
+      "notes": "Concrete convergence point between bot authentication and MCP client identity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-007",
+      "statement": "At least 15 Internet-Drafts with 'webbotauth' in their names were listed in the IETF Datatracker on 30 November 2026, including anonymous bot authentication, signed agent metadata, hosted key directories and verification outcome reporting proposals.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-dt-api-webbotauth-drafts",
+        "src-ati-standards-draft-rescorla-anon-wba-01"
+      ],
+      "notes": "Count from the Datatracker API name search; 15 names returned, including the WG draft.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-008",
+      "statement": "Cloudflare announced 'signed agents' on 28 August 2025, naming ChatGPT agent, Goose (Block), Browserbase and Anchor Browser as the first agents classified as signed via Web Bot Auth.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-standards-cf-signed-agents-blog"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-009",
+      "statement": "According to Cloudflare documentation, as of 1 July 2026 the distinction between a Verified bot and a signed agent is expressed by a BotBase metadata field recording Direct or Intermediary access.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-standards-cf-signed-agents-docs"
+      ],
+      "notes": "Verifier 2026-11-30: the former signed-agents docs URL now redirects to the Verified bots page, which carries this text; 'only' removed from the earlier wording.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-010",
+      "statement": "Verified status on Cloudflare is granted through a dashboard submission and manual review by Cloudflare and can be revoked by Cloudflare for policy breaches, making the most widely deployed agent verification a single-provider allowlist.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-standards-cf-signed-agents-docs",
+        "src-ati-standards-cf-wba-docs"
+      ],
+      "notes": "The interpretation 'single-provider allowlist' is the researcher's characterisation of the documented process. Verifier 2026-11-30: reclassified from fact/verified-single to company-claim, because the review and revocation process is described only by Cloudflare's own documentation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-011",
+      "statement": "The cloudflare/web-bot-auth npm package recorded 1,016,891 downloads between 31 October and 29 November 2026, and the Rust crate had 989,196 all-time downloads on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-npm-web-bot-auth",
+        "src-ati-standards-crates-web-bot-auth"
+      ],
+      "notes": "Downloads include CI and mirrors; they are not a measure of production deployments. Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-012",
+      "statement": "The cloudflare/web-bot-auth TypeScript verifier enforces tag 'web-bot-auth', requires created, expires, keyid and tag, defaults maxAge to 86,400 seconds and leaves replay detection to an optional caller-supplied validate hook.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-gh-web-bot-auth-code"
+      ],
+      "notes": "Read from packages/web-bot-auth/src/index.ts at commit 6f5d2e5.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-013",
+      "statement": "No public Akamai or Fastly documentation of Web Bot Auth support could be retrieved on 30 November 2026: Akamai's candidate TechDocs page requires a customer login and Fastly's Bot Management page does not mention Web Bot Auth.",
+      "classification": "fact",
+      "status": "unverified",
+      "sources": [
+        "src-ati-standards-akamai-techdocs-wba",
+        "src-ati-standards-fastly-bot-mgmt"
+      ],
+      "notes": "Not found is not proof of absence; web search was unavailable in this session because the shared search budget was exhausted.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-014",
+      "statement": "The WIMSE working group adopted an AI agent authentication and authorisation best-practice document as draft-ietf-wimse-aims (revision -01, 2 November 2026), whose abstract and author list match the earlier individual draft-klrc-aiagent-auth.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-standards-draft-wimse-aims-01",
+        "src-ati-standards-draft-klrc-aiagent-auth-03",
+        "src-ati-standards-dt-api-wimse-drafts",
+        "src-ati-standards-gh-wimse-aims"
+      ],
+      "notes": "GitHub redirects PieterKas/agent2agent-auth-framework to ietf-wg-wimse/draft-ietf-wimse-aims.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-015",
+      "statement": "draft-ietf-wimse-aims-01 requires each agent to have exactly one WIMSE identifier, which may be a SPIFFE ID, and short-lived credentials cryptographically bound to that identifier.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-draft-wimse-aims-01"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-016",
+      "statement": "draft-ietf-wimse-aims-01 states that it does not define new protocols and instead applies existing WIMSE and OAuth 2.0 standards to agent authentication and authorisation, identifying gaps.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-draft-wimse-aims-01"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-017",
+      "statement": "draft-ietf-wimse-http-signature (workload-to-workload authentication with HTTP signatures) was in IESG 'AD Evaluation' on 30 November 2026, the most advanced WIMSE protocol document.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-dt-doc-wimse-http-signature"
+      ],
+      "notes": "Fix 2026-11-30 (research review 12): the document state is now cited to its own Datatracker record; the earlier citation pointed at the OAuth 2.1 record, which cannot support it. State re-checked the same day.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-018",
+      "statement": "SPIRE 1.16.0, released 5 November 2026, added experimental WIT-SVID support, a SPIFFE profile of the IETF WIMSE Workload Identity Token, signed with JOSE type 'wit+jwt' and binding a public key via the cnf claim.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-standards-gh-spire-code",
+        "src-ati-standards-gh-spire",
+        "src-ati-standards-spiffe-specs"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-019",
+      "statement": "SPIRE's default lifetimes are one hour for X.509-SVIDs and five minutes for JWT-SVIDs, and it relies on short lifetimes and authority tainting rather than CRL or OCSP revocation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-gh-spire-code"
+      ],
+      "notes": "Defaults from pkg/server/credtemplate/builder.go; taint commands from doc/spire_server.md.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-020",
+      "statement": "SPIRE graduated in the CNCF on 22 August 2022, was audited by Cure53 in February 2021, and has three published GitHub security advisories (CVE-2021-27098, CVE-2021-27099, CVE-2021-44716).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-cncf-spire",
+        "src-ati-standards-gh-spire-code",
+        "src-ati-standards-gh-spire-advisories"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-021",
+      "statement": "The OAuth Transaction Tokens draft (revision -11) carries user identity, workload identity and authorisation context through a call chain within one trust domain and was at 'WG Consensus: Waiting for Write-Up' on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-draft-txn-tokens-11",
+        "src-ati-standards-dt-doc-txn-tokens"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources. Fix 2026-11-30 (research review 12): the document state is now cited to its own Datatracker record; the earlier citation pointed at the OAuth 2.1 record, which cannot support it. State re-checked the same day.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-022",
+      "statement": "OAuth 2.1 remained an Internet-Draft (draft-ietf-oauth-v2-1-17, 31 October 2026), while the MCP 2026-07-28 authorisation specification is based on draft-ietf-oauth-v2-1-13.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-draft-oauth-v2-1-17",
+        "src-ati-standards-mcp-auth-2026-07-28"
+      ],
+      "notes": "MCP thus normatively depends on a moving draft. Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-023",
+      "statement": "Authorisation is optional in MCP (2026-07-28); HTTP transports should use OAuth with RFC 9728 protected resource metadata, RFC 8707 resource indicators and Client ID Metadata Documents, while STDIO transports should take credentials from the environment.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-mcp-auth-2026-07-28"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-024",
+      "statement": "MCP's Enterprise-Managed Authorization extension uses the IETF Identity Assertion JWT Authorization Grant (ID-JAG), which builds on RFC 8693 token exchange and the RFC 7523 JWT grant.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-mcp-ext-auth",
+        "src-ati-standards-draft-id-jag-06"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-025",
+      "statement": "A2A Agent Card signatures are optional JWS (RFC 7515) signatures over the card canonicalised with JCS (RFC 8785); the specification does not define which signers are trusted or any revocation of cards or keys.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-a2a-spec"
+      ],
+      "notes": "Absence of trust-anchor and revocation rules is based on reading section 8.4 and the proto definitions.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-026",
+      "statement": "Several individual IETF drafts propose OAuth extensions for AI agents (e.g. on-behalf-of user authorisation, an AI agent instance profile, transaction tokens for agents), none of them adopted by the OAuth WG as of 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-standards-draft-obo-ai-agents-02",
+        "src-ati-standards-draft-mcguinness-agent-instance-00",
+        "src-ati-standards-draft-araut-txn-agents-03",
+        "src-ati-standards-dt-api-agent-drafts"
+      ],
+      "notes": "Adoption status inferred from the drafts' individual (non draft-ietf-) names in Datatracker.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-027",
+      "statement": "NIST's CAISI announced the AI Agent Standards Initiative on 17 February 2026 with three pillars, including research on AI agent security and identity, and invited comments on an AI Agent Identity and Authorization concept paper due 2 April 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-nist-agent-initiative-press"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-028",
+      "statement": "By 9 November 2026 NIST's initiative page had been retitled 'SI Agent Standards Initiative' and describes it as the 'Super Intelligence (SI) Agent Standards Initiative'.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-nist-si-agent-initiative"
+      ],
+      "notes": "The page gives no reason for the renaming; the February press release still uses 'AI Agent Standards Initiative'.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-029",
+      "statement": "NIST SP 800-63-4 Digital Identity Guidelines were published in July 2025, superseding SP 800-63-3.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-nist-sp800-63-4"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-030",
+      "statement": "The OpenID Foundation published the whitepaper 'Identity Management for Agentic AI' on 7 October 2025, produced by its AI Identity Management Community Group, which by its own scope cannot develop protocols itself.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-oidf-wp-news",
+        "src-ati-standards-oidf-aiim-cg"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-031",
+      "statement": "OpenID for Verifiable Presentations 1.0 (9 July 2025), OpenID for Verifiable Credential Issuance 1.0 (16 September 2025), and the Shared Signals Framework 1.0 and CAEP 1.0 (29 August 2025) are Final OpenID Foundation specifications.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-oid4vp-1-0",
+        "src-ati-standards-oid4vci-1-0",
+        "src-ati-standards-ssf-1-0",
+        "src-ati-standards-caep-1-0"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-032",
+      "statement": "W3C Verifiable Credentials Data Model v2.0 and Bitstring Status List v1.0 became W3C Recommendations on 15 May 2025; Bitstring Status List uses a minimum list length of 131,072 entries for group privacy.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-w3c-vc2",
+        "src-ati-standards-w3c-bsl"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-033",
+      "statement": "DID Core 1.0 has been a W3C Recommendation since 19 July 2022 and DID 1.1 was a Candidate Recommendation Snapshot dated 5 March 2026, while did:web remains an unofficial W3C CCG draft whose deactivation is simply removal of the did.json file.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-w3c-did-core",
+        "src-ati-standards-w3c-did-1-1",
+        "src-ati-standards-ccg-did-web"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-034",
+      "statement": "Selective Disclosure for JWTs was published as RFC 9901 in November 2025; the related Token Status List draft was in the RFC Editor queue and SD-JWT VC in IESG Evaluation on 30 November 2026.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-rfc9901",
+        "src-ati-standards-dt-doc-status-list",
+        "src-ati-standards-dt-doc-sd-jwt-vc"
+      ],
+      "notes": "Verifier 2026-11-30: downgraded from verified-multiple; each part of this composite claim is supported by one source, not corroborated by two independent sources. Fix 2026-11-30 (research review 12): the document state is now cited to its own Datatracker record; the earlier citation pointed at the OAuth 2.1 record, which cannot support it. State re-checked the same day.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-035",
+      "statement": "None of the standards reviewed in this stream provides, on its own, a cryptographically verifiable link from an agent's request to a verified human or legal owner, a delegated mandate and a security assessment together; each covers one or two of these questions.",
+      "classification": "hypothesis",
+      "status": "unverified",
+      "sources": [
+        "src-ati-standards-dt-webbotauth-charter",
+        "src-ati-standards-draft-wimse-aims-01",
+        "src-ati-standards-a2a-spec",
+        "src-ati-standards-mcp-auth-2026-07-28",
+        "src-ati-standards-w3c-vc2"
+      ],
+      "notes": "Synthesis by the researcher from the project table; to be tested by other streams.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-standards-036",
+      "statement": "On 30 November 2026 the IETF Datatracker listed an active AI Preferences (aipref) working group and two individual drafts filed in November 2026 next to Web Bot Auth: draft-meunier-webbotauth-capacity-management-00 and draft-suresh-webbotauth-verification-outcome-00.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-standards-dt-aipref-group",
+        "src-ati-standards-dt-meunier-capacity",
+        "src-ati-standards-dt-suresh-outcome"
+      ],
+      "notes": "Existence and status only, from Datatracker records fetched 2026-11-30. The documents' content was NOT reviewed, so whether any of them lets a site state which agent signals it requires (research-gap-analysis gap 1) is open. Added after research review 16.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

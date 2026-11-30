@@ -66,8 +66,8 @@ The project is a mixed-methods study with four components, all built on one evid
 4. **Scenarios**: adoption ranges for three defined metrics, derived from registry inputs with the
    arithmetic shown (section 8).
 
-Everything was collected or run on **30 November 2026**. All 1,202 source records in the registry
-carry that access date. The study is therefore a cross-section at one date, not a time series.
+Everything was collected or run on **30 November 2026**. All 1,508 source records in the registry,
+including the paper's own 1,202, carry that access date. The study is therefore a cross-section at one date, not a time series.
 
 ## 4. Evidence collection
 
@@ -105,9 +105,11 @@ twelve left: thin UK evidence, weakly covered companies, and claims that rested 
 A 21st file, `paper-additions.json` (6 sources, 9 claims), holds evidence added while writing the
 paper itself: two academic papers on small-firm digital adoption for the literature review,
 discovery-start and voice-commerce evidence for the scenarios, and the fieldwork periods of the UK
-Business Data Surveys, added after internal review. The registry therefore stands at
+Business Data Surveys, added after internal review. The paper's own files therefore hold
 **1,202 source records and 1,249 claims** in 21 files. Because several streams cite the same page,
-the 1,202 records point to 1,045 distinct URLs.
+the 1,202 records point to 1,045 distinct URLs. The six `ati-*` files of the companion agent-trust
+study bring the merged registry to 1,317 unique sources by URL and 1,485 claims; the counts below
+are for the paper's own 21 files.
 
 ### 4.2 Collection rules
 
@@ -166,10 +168,11 @@ on, notes and a date. The paper cites claims by id, for example [clm-academic-04
 `node tests/validate-datasets.mjs` checks every file against the JSON Schemas in `datasets/schema/`
 and runs cross-file checks: globally unique ids, every cited source exists, access dates are real
 and not in the future, a `verified-multiple` claim cites at least two verified sources with distinct
-URLs, and a verified claim cites enough verified sources. On 30 November 2026 it passed for 21
-evidence files, 1,202 sources, 1,249 claims, 37 company files, 3 experiments and 355 trials.
+URLs, and a verified claim cites enough verified sources. On 30 November 2026 it passed for 27
+evidence files (the paper's own 21 plus the six `ati-*` files of the companion agent-trust study),
+1,508 sources, 1,485 claims, 37 company files, 3 experiments and 355 trials.
 
-**Claim status taxonomy** (strength of the evidence), with counts across all 1,249 claims:
+**Claim status taxonomy** (strength of the evidence), with counts across the paper's own 1,249 claims:
 
 | Status | Meaning | Claims |
 |---|---|---:|

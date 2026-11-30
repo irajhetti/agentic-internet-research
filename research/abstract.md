@@ -2,8 +2,9 @@
 
 Personal AI agents that search, compare and buy for people are moving from demonstrations into
 products. This working paper tests the hypothesis in its title: that businesses which do not open
-themselves to such agents risk becoming invisible. It draws on an evidence registry of 1,202 source
-records and 1,249 classified claims collected on 30 November 2026, capability files for 37 companies
+themselves to such agents risk becoming invisible. It draws on an evidence registry of 1,317 unique
+sources and 1,485 classified claims collected on 30 November 2026, including a companion study of
+agent trust, capability files for 37 companies
 scored with a draft Agent Readiness Index, three experiments and adoption scenarios. The descriptive
 half of the hypothesis is supported: assistants are changing where people look, AI summaries cut
 clicks to websites, platforms connect businesses to agents by default, and large retailers treat agent
@@ -18,7 +19,9 @@ challenged or timed out at 10 of the 36 homepages it requested; a language-model
 checkout was scaled back once and is largely closed to UK-only sellers. In a sandbox built to
 demonstrate an agent API, scripted agents read products and prices equally well through HTML and the
 API; delegated OAuth with server-side checks enforced limits and revocation, which a shared-session
-agent did not. Our scenarios, which rest on judgement-based baselines and unsourced growth rates, put
+agent did not. Of 75 agent-trust projects and standards reviewed in the companion study, none answers
+whether an unknown agent has been security-assessed, and every live verifier of agent identity it
+found relies on one operator's list or review. Our scenarios, which rest on judgement-based baselines and unsourced growth rates, put
 agent-placed orders at 0-8% of UK online retail value in 2030 in the conservative and moderate cases,
 against 9-35% for AI-influenced purchases (5-35% with a lower 2026 baseline); today about 0.3-1.7% of
 orders arrive by a click from an AI assistant. For UK small businesses the practical risk is wrong or

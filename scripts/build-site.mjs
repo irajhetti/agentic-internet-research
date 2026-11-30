@@ -53,6 +53,9 @@ const PAGES = [
   { path: 'experiments/', nav: 'Experiments', title: 'Experiments', src: 'benchmarks/README.md' },
   { path: 'predictions/', nav: 'Predictions', title: 'Predictions', dir: 'predictions' },
   { path: 'agent-trust/', nav: 'Agent trust', title: 'Agent trust research', src: 'agent-trust-infrastructure/README.md' },
+  // Sub-pages (sub: true) are linked from their parent page, not from the nav or the home cards.
+  { path: 'agent-trust/paper/', nav: 'Agent trust paper', title: 'Agent trust working paper', src: 'agent-trust-infrastructure/research-paper.md', sub: true },
+  { path: 'agent-trust/specification/', nav: 'OATP specification', title: 'Open Agent Trust Profiles 0.1', src: 'agent-trust-infrastructure/specification/README.md', dir: 'agent-trust-infrastructure/specification', sub: true },
   { path: 'roadmap/', nav: 'Roadmap', title: 'Roadmap', src: 'ROADMAP.md' },
   { path: 'contribute/', nav: 'Contribute', title: 'Contribute', src: 'CONTRIBUTING.md' },
   { path: 'cite/', nav: 'Cite', title: 'Cite this work', src: 'CITATION.cff' },
@@ -69,7 +72,9 @@ const DESCRIPTIONS = {
   'reference-implementation/': 'An example agent-ready small business.',
   'experiments/': 'Benchmark protocols and results.',
   'predictions/': 'Adoption scenarios with stated assumptions.',
-  'agent-trust/': 'Parallel research on agent identity and trust.',
+  'agent-trust/': 'Companion study: how a business can decide whether to trust an AI agent it has never seen.',
+  'agent-trust/paper/': 'Working paper: trust infrastructure for human-authorised AI agents (Draft 0.1).',
+  'agent-trust/specification/': 'Draft profiles for agent acceptance policy, credentials, assessment and trust lists (OATP 0.1).',
   'roadmap/': 'What comes next.',
   'contribute/': 'How to submit evidence, corrections and replications.',
   'cite/': 'Citation metadata and BibTeX.',
@@ -332,7 +337,7 @@ export function buildSite(root, outDir = join(root, 'docs')) {
     const depth = path.split('/').filter(Boolean).length;
     const p = '../'.repeat(depth);
     const url = SITE_URL + path;
-    const nav = PAGES.map((n) => `<li><a href="${p}${n.path}"${(n.path ? path.startsWith(n.path) : path === '') ? ' aria-current="page"' : ''}>${esc(n.nav)}</a></li>`).join('');
+    const nav = PAGES.filter((n) => !n.sub).map((n) => `<li><a href="${p}${n.path}"${(n.path ? path.startsWith(n.path) : path === '') ? ' aria-current="page"' : ''}>${esc(n.nav)}</a></li>`).join('');
     const graph = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, inLanguage: 'en-GB', license: CC_BY,
       isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL } }, ...ld];
     const html = `<!doctype html>
@@ -394,12 +399,13 @@ ${scripts.map((s) => `<script src="${p}assets/${s}" defer></script>`).join('\n')
       body: `<h1>${esc(PAPER_TITLE)}</h1>
 <p class="notice"><strong>Status:</strong> ${esc(STATUS)}. Findings may change as evidence is added or corrected; see the <a href="changelog/">changelog</a>.</p>
 <div class="prose"><p class="lede">An open research project on how personal AI agents discover, compare and transact with businesses on a person's behalf, and what a business needs in place for that to work safely.</p>
+<p>A companion study asks how a business can decide whether to trust an agent it has never seen: <a href="agent-trust/">agent trust research</a>.</p>
 <p>Every claim is tied to sources in a public <a href="evidence/">evidence registry</a> and classified as fact, company claim, opinion, hypothesis or prediction. Text and data are licensed CC BY 4.0 and code Apache-2.0.</p></div>
 <ul class="stats" aria-label="Registry size">${stats.map(([n, l]) => `<li><strong>${n}</strong> ${l}</li>`).join('')}</ul>
 <h2 id="key-findings">Key findings</h2>
 <div class="prose">${abstract === null ? placeholder('research/abstract.md') : site.render(abstract, 'research/abstract.md', '', { shift: 2 })}</div>
 <h2 id="sections">Sections</h2>
-<ul class="cards">${PAGES.slice(1).map((n) => `<li><a href="${n.path}">${esc(n.title)}</a><p>${esc(DESCRIPTIONS[n.path])}</p></li>`).join('')}</ul>`,
+<ul class="cards">${PAGES.slice(1).filter((n) => !n.sub).map((n) => `<li><a href="${n.path}">${esc(n.title)}</a><p>${esc(DESCRIPTIONS[n.path])}</p></li>`).join('')}</ul>`,
       ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: SITE_URL, inLanguage: 'en-GB', license: CC_BY, author: AUTHOR }],
     });
   }
@@ -536,6 +542,8 @@ ${tableWrap('Sources', `<table id="source-table"><thead><tr><th scope="col">Id</
 
   mdPage(def('predictions/'));
   mdPage(def('agent-trust/'));
+  mdPage(def('agent-trust/paper/'));
+  mdPage(def('agent-trust/specification/'));
   mdPage(def('roadmap/'));
   mdPage(def('contribute/'));
 

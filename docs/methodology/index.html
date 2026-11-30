@@ -133,8 +133,8 @@ live UK retail sites (section 7).</li>
 <li><strong>Scenarios</strong>: adoption ranges for three defined metrics, derived from registry inputs with the
 arithmetic shown (section 8).</li>
 </ol>
-<p>Everything was collected or run on <strong>30 November 2026</strong>. All 1,202 source records in the registry
-carry that access date. The study is therefore a cross-section at one date, not a time series.</p>
+<p>Everything was collected or run on <strong>30 November 2026</strong>. All 1,508 source records in the registry,
+including the paper&#39;s own 1,202, carry that access date. The study is therefore a cross-section at one date, not a time series.</p>
 <h2 id="4-evidence-collection">4. Evidence collection<a class="anchor" href="#4-evidence-collection" aria-label="Link to this section">#</a></h2>
 <h3 id="4-1-the-20-research-streams">4.1 The 20 research streams<a class="anchor" href="#4-1-the-20-research-streams" aria-label="Link to this section">#</a></h3>
 <p>The evidence base was built in 20 streams, each producing one registry file in
@@ -280,9 +280,11 @@ twelve left: thin UK evidence, weakly covered companies, and claims that rested 
 <p>A 21st file, <code>paper-additions.json</code> (6 sources, 9 claims), holds evidence added while writing the
 paper itself: two academic papers on small-firm digital adoption for the literature review,
 discovery-start and voice-commerce evidence for the scenarios, and the fieldwork periods of the UK
-Business Data Surveys, added after internal review. The registry therefore stands at
+Business Data Surveys, added after internal review. The paper&#39;s own files therefore hold
 <strong>1,202 source records and 1,249 claims</strong> in 21 files. Because several streams cite the same page,
-the 1,202 records point to 1,045 distinct URLs.</p>
+the 1,202 records point to 1,045 distinct URLs. The six <code>ati-*</code> files of the companion agent-trust
+study bring the merged registry to 1,317 unique sources by URL and 1,485 claims; the counts below
+are for the paper&#39;s own 21 files.</p>
 <h3 id="4-2-collection-rules">4.2 Collection rules<a class="anchor" href="#4-2-collection-rules" aria-label="Link to this section">#</a></h3>
 <p>Every stream followed the rules in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/AGENTS.md"><code>AGENTS.md</code></a>, which bind human and AI contributors
 alike:</p>
@@ -335,9 +337,10 @@ on, notes and a date. The paper cites claims by id, for example [clm-academic-04
 <p><code>node tests/validate-datasets.mjs</code> checks every file against the JSON Schemas in <code>datasets/schema/</code>
 and runs cross-file checks: globally unique ids, every cited source exists, access dates are real
 and not in the future, a <code>verified-multiple</code> claim cites at least two verified sources with distinct
-URLs, and a verified claim cites enough verified sources. On 30 November 2026 it passed for 21
-evidence files, 1,202 sources, 1,249 claims, 37 company files, 3 experiments and 355 trials.</p>
-<p><strong>Claim status taxonomy</strong> (strength of the evidence), with counts across all 1,249 claims:</p>
+URLs, and a verified claim cites enough verified sources. On 30 November 2026 it passed for 27
+evidence files (the paper&#39;s own 21 plus the six <code>ati-*</code> files of the companion agent-trust study),
+1,508 sources, 1,485 claims, 37 company files, 3 experiments and 355 trials.</p>
+<p><strong>Claim status taxonomy</strong> (strength of the evidence), with counts across the paper&#39;s own 1,249 claims:</p>
 <table>
 <thead>
 <tr>

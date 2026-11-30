@@ -305,11 +305,11 @@ each verifier configures its own list of trusted root issuers.
 
 HTTP Message Signatures (RFC 9421) underlie IETF Web Bot Auth, Cloudflare's verification, Visa's
 Trusted Agent Protocol, Mastercard Agent Pay, UCP, Beltic's verifier and several open projects
-[clm-ati-payments-008; clm-ati-payments-014; clm-ati-projA-002; clm-ati-payments-041;
-clm-ati-projB-026]. Web Bot Auth defines a `Signature-Agent` header and a key directory at a
+[clm-ati-payments-008; clm-ati-payments-014; clm-ati-proja-002; clm-ati-payments-041;
+clm-ati-projb-026]. Web Bot Auth defines a `Signature-Agent` header and a key directory at a
 well-known URI [clm-ati-standards-003]. Convergence is not universal: ACP authenticates the agent
 platform with a bearer API key, ANS uses mutual TLS or DPoP, and x402 authorises payment with wallet
-signatures [clm-ati-payments-024; clm-ati-projA-011; clm-ati-payments-031].
+signatures [clm-ati-payments-024; clm-ati-proja-011; clm-ati-payments-031].
 
 Web Bot Auth's charter places end-user authentication, intent vocabularies and reputation out of
 scope [clm-ati-standards-001]. By design, it identifies the operator's key, not the principal or the
@@ -324,8 +324,8 @@ method and body unprotected [clm-ati-payments-009].
 Cloudflare grants verified status by dashboard submission and manual review, and can withdraw it
 [clm-ati-standards-010]. Visa and Mastercard keep their own key directories and certify agents
 under criteria that are not public [clm-ati-payments-015]. GoDaddy runs the only registry listed for
-the Agent Name Service [clm-ati-projA-012]. OpenA2A states that it operates the only trust authority
-under its specifications [clm-ati-projB-015]. There are counter-examples outside agent identity
+the Agent Name Service [clm-ati-proja-012]. OpenA2A states that it operates the only trust authority
+under its specifications [clm-ati-projb-015]. There are counter-examples outside agent identity
 verification as such: ERC-8004 registration on public blockchains is permissionless
 [clm-ati-discover-015], and ID-JAGs are issued and accepted by several independent identity providers
 [clm-ati-discover-007].
@@ -345,8 +345,8 @@ Intent's last push was on 20 April 2026 (GitHub API, recorded in `project-compar
 
 No entry of 75 scores Y on Q5. The nearest hooks are unfilled schema fields: Beltic's safety-score
 fields, ERC-8004's Validation Registry (no mainnet deployment listed), and the "safety" dimension of
-ANS trust discovery, which scores 0 in its first version [clm-ati-projB-027; clm-ati-discover-014;
-clm-ati-projA-034]. Payment-network certification exists but its criteria are not public
+ANS trust discovery, which scores 0 in its first version [clm-ati-projb-027; clm-ati-discover-014;
+clm-ati-proja-034]. Payment-network certification exists but its criteria are not public
 [clm-ati-payments-015].
 
 ### 5.6 Owner verification exists, mostly outside the agent world
@@ -359,7 +359,7 @@ owner, a mandate and an assessment together [clm-ati-standards-035, a hypothesis
 a non-standard counter-example: an individual draft that puts claims about a KYC-verified human into
 an issuer-signed token that may be bound to the presenter's key [clm-ati-payments-033]. The agent
 projects that bind an owner mostly do so through one operator, such as Alien's single sign-on or a
-World ID proof [clm-ati-projA-016; clm-ati-discover-027].
+World ID proof [clm-ati-proja-016; clm-ati-discover-027].
 
 ### 5.7 Two camps rarely meet
 
@@ -373,13 +373,13 @@ network-run trust.
 
 Many of the open projects are young or depend on one person. Groundmark, which on paper is the closest
 match to an open, DNS-anchored trust layer, is an individual draft with no deployment found
-[clm-ati-projA-001; clm-ati-projA-005], and its repository was created on 22 November 2026 and had one
+[clm-ati-proja-001; clm-ati-proja-005], and its repository was created on 22 November 2026 and had one
 star when measured (GitHub API, recorded in `project-comparison.json`). Of the default-branch commits in the 90 days to
 30 November 2026, one account made 610 of 625 for KYA-OS, 792 of 935 for OpenA2A AIM and 372 of 406
-for Agent Passport System [clm-ati-discover-038; clm-ati-projB-030]. World's AgentKit, which bound
+for Agent Passport System [clm-ati-discover-038; clm-ati-projb-030]. World's AgentKit, which bound
 agents to proof of personhood, was deprecated and archived seven months after its beta
 [clm-ati-discover-025; clm-ati-discover-026]. At least four unrelated projects call themselves "Agent
-Identity Protocol" [clm-ati-projA-027].
+Identity Protocol" [clm-ati-proja-027].
 
 Production status is often a company claim. x402's production status rests on its own statement that
 it has processed millions of transactions [clm-ati-payments-032]. The status of ChatGPT Instant
@@ -430,13 +430,13 @@ clm-ati-discover-012].
    with no one accountable.
 6. **Inclusion of self-hosted agents**: no free, automated path comparable to ACME.
 7. **Revocation and freshness**: most agent credentials have no status mechanism, and few projects say
-   when to fail closed; Groundmark does [clm-ati-projA-004].
+   when to fail closed; Groundmark does [clm-ati-proja-004].
 8. **Replay and signed-component policy.** Open verifiers with replay caches exist
-   [clm-ati-projA-035; clm-ati-standards-012], but none defines which components must be signed and
+   [clm-ati-proja-035; clm-ati-standards-012], but none defines which components must be signed and
    when a nonce is required.
 9. **Mandate interoperability** between AP2, Verifiable Intent, ACP, Stripe and RAR vocabularies.
 10. **Issuance transparency and issuer failure.** ANS is the only agent project found with a
-    CT-style log of issuance [clm-ati-projA-010]. ERC-8004 registrations sit on public append-only
+    CT-style log of issuance [clm-ati-proja-010]. ERC-8004 registrations sit on public append-only
     blockchains, though the contracts are upgradeable by their owner [clm-ati-discover-015], and KYA-OS
     has a local audit module with Merkle checkpoints. Neither is a staged-distrust procedure.
 
@@ -444,7 +444,7 @@ clm-ati-discover-012].
 
 The first draft of the gap analysis said that no open verifier with a replay cache existed and that
 no agent project logged issuance. The internal research review found both statements too strong:
-OpenBotAuth's verifier service keeps a nonce replay cache [clm-ati-projA-035], and ERC-8004 and KYA-OS
+OpenBotAuth's verifier service keeps a nonce replay cache [clm-ati-proja-035], and ERC-8004 and KYA-OS
 provide partial transparency. The gaps were narrowed accordingly. What is missing is **the
 combination**: an open verifier that joins signature verification, replay protection, owner
 credentials, mandates, status checks, issuer lists and a merchant policy. The parts exist.
@@ -873,7 +873,7 @@ every agent request attributable to a person.
 ### 11.5 Fragmentation, and adding to it
 
 There are already hundreds of agent drafts and at least four projects with the same name
-[clm-ati-discover-001; clm-ati-projA-027]. The only defence against becoming one more is to keep OATP
+[clm-ati-discover-001; clm-ati-proja-027]. The only defence against becoming one more is to keep OATP
 small, defer to existing venues, and measure success by what is absorbed elsewhere.
 
 ### 11.6 Assessment theatre
@@ -923,7 +923,7 @@ For the research project:
    status lists.
 2. **Develop the acceptance policy profile and an open reference verifier**, and before claiming a gap,
    compare the policy format with AIPREF and the new Web Bot Auth drafts, and offer replay and policy
-   work to existing open verifiers such as OpenBotAuth [src-ati-projA-oba-repo].
+   work to existing open verifiers such as OpenBotAuth [src-ati-proja-oba-repo].
 3. **Publish the security-assessment method** as a scoped, short-lived, multi-assessor attestation, and
    write the level 3 injection suite before claiming level 3 is meaningful.
 4. **Contribute rather than compete**: small-business and open-web use cases to Web Bot Auth and WIMSE;
@@ -1007,11 +1007,11 @@ could not retrieve or check.
 
 <!-- references:start -->
 - A2A Project (Linux Foundation). *A2A Protocol specification (docs/specification.md section 8.4 Agent Card Signing; specification/a2a.proto) at commit 34a8c6a*. date unknown. <https://github.com/a2aproject/A2A/blob/main/docs/specification.md>. Accessed 2026-11-30. `src-ati-standards-a2a-spec`.
-- Agent Name Service project (GitHub organisation). *agentnameservice/agent-trust-discovery: Trust Index discovery service (README), GitHub*. 2026-07-13. <https://github.com/agentnameservice/agent-trust-discovery>. Accessed 2026-11-30. `src-ati-projA-ans-trust-discovery-repo`.
-- Agent Name Service project (GitHub organisation). *agentnameservice/ans-spec: ANS specifications ANS-0 to ANS-6, API specs, PKI bundles, known registries*. 2025-11-19. <https://github.com/agentnameservice/ans-spec>. Accessed 2026-11-30. `src-ati-projA-ans-spec-repo`.
-- Agent Name Service project (GitHub organisation). *agentnameservice/ans: reference implementation (registry, transparency log, offline verifier), GitHub*. 2026-05-06. <https://github.com/agentnameservice/ans>. Accessed 2026-11-30. `src-ati-projA-ans-repo`.
+- Agent Name Service project (GitHub organisation). *agentnameservice/agent-trust-discovery: Trust Index discovery service (README), GitHub*. 2026-07-13. <https://github.com/agentnameservice/agent-trust-discovery>. Accessed 2026-11-30. `src-ati-proja-ans-trust-discovery-repo`.
+- Agent Name Service project (GitHub organisation). *agentnameservice/ans-spec: ANS specifications ANS-0 to ANS-6, API specs, PKI bundles, known registries*. 2025-11-19. <https://github.com/agentnameservice/ans-spec>. Accessed 2026-11-30. `src-ati-proja-ans-spec-repo`.
+- Agent Name Service project (GitHub organisation). *agentnameservice/ans: reference implementation (registry, transparency log, offline verifier), GitHub*. 2026-05-06. <https://github.com/agentnameservice/ans>. Accessed 2026-11-30. `src-ati-proja-ans-repo`.
 - Agentic Commerce Protocol maintainers (OpenAI, Stripe, Meta). *agentic-commerce-protocol/agentic-commerce-protocol repository (specs 2025-09-29 to 2026-04-17, RFCs)*. 2026-07-17. <https://github.com/agentic-commerce-protocol/agentic-commerce-protocol>. Accessed 2026-11-30. `src-ati-payments-acp-repo`.
-- Alien (GitHub organisation alien-id). *alien-id/agent-id: Alien Agent ID plugins (core, auth, git, vault, proxy, browser, MCP), GitHub*. 2026-03-12. <https://github.com/alien-id/agent-id>. Accessed 2026-11-30. `src-ati-projA-alien-repo`.
+- Alien (GitHub organisation alien-id). *alien-id/agent-id: Alien Agent ID plugins (core, auth, git, vault, proxy, browser, MCP), GitHub*. 2026-03-12. <https://github.com/alien-id/agent-id>. Accessed 2026-11-30. `src-ati-proja-alien-repo`.
 - APNIC Blog. *Rolling the root key: What happened?*. 2026-10-21. <https://blog.apnic.net/2026/10/21/rolling-the-root-key-what-happened/>. Accessed 2026-11-30. `src-ati-history-apnic-ksk-2026`.
 - Apple. *Apple's Certificate Transparency policy*. 2025-04-21. <https://support.apple.com/en-us/103214>. Accessed 2026-11-30. `src-ati-history-apple-ct`.
 - AuthIndicators Working Group (BIMI Group). *BIMI FAQs for Senders and ESPs*. date unknown. <https://bimigroup.org/faqs-for-senders-esps/>. Accessed 2026-11-30. `src-ati-history-bimi-faq`.
@@ -1039,9 +1039,9 @@ could not retrieve or check.
 - Financial Conduct Authority. *Deadline extension for Strong Customer Authentication*. 2021-05-20. <https://www.fca.org.uk/news/statements/deadline-extension-strong-customer-authentication>. Accessed 2026-11-30. `src-ati-history-fca-sca-2021`.
 - Fox-IT via US SEC EDGAR. *Fox-IT interim report on the DigiNotar intrusion (filed as Exhibit 99.2 by VASCO Data Security)*. 2011-09-05. <https://www.sec.gov/Archives/edgar/data/1044777/000119312511241796/dex992.htm>. Accessed 2026-11-30. `src-ati-history-foxit-interim`.
 - GitHub. *GitHub API: default-branch commits of decentralized-identity/kya-os-mcp since 2026-09-01, grouped by author account*. date unknown. <https://api.github.com/repos/decentralized-identity/kya-os-mcp/commits?since=2026-09-01T00:00:00Z&per_page=100>. Accessed 2026-11-30. `src-ati-discover-gh-kya-os-commits`.
-- GitHub. *GitHub API: default-branch commits since 2026-09-01 of opena2a-org/agent-identity-management and agent-passport-system/agent-passport-system, grouped by author account*. date unknown. <https://api.github.com/repos/opena2a-org/agent-identity-management/commits?since=2026-09-01T00:00:00Z&per_page=100>. Accessed 2026-11-30. `src-ati-projB-gh-commit-authors`.
+- GitHub. *GitHub API: default-branch commits since 2026-09-01 of opena2a-org/agent-identity-management and agent-passport-system/agent-passport-system, grouped by author account*. date unknown. <https://api.github.com/repos/opena2a-org/agent-identity-management/commits?since=2026-09-01T00:00:00Z&per_page=100>. Accessed 2026-11-30. `src-ati-projb-gh-commit-authors`.
 - GitHub. *GitHub repository search results (gh search repos) for agent identity terms*. 2026-11-30. <https://github.com/search?q=agent+identity&type=repositories>. Accessed 2026-11-30. `src-ati-discover-github-search`.
-- GoDaddy. *Building trust at internet scale: GoDaddy's Agent Name Service registry for the agentic AI marketplace*. 2025-10-02. <https://www.godaddy.com/resources/news/building-trust-at-internet-scale-godaddys-agent-name-service-registry-for-the-agentic-ai-marketplace>. Accessed 2026-11-30. `src-ati-projA-ans-godaddy-blog`.
+- GoDaddy. *Building trust at internet scale: GoDaddy's Agent Name Service registry for the agentic AI marketplace*. 2025-10-02. <https://www.godaddy.com/resources/news/building-trust-at-internet-scale-godaddys-agent-name-service-registry-for-the-agentic-ai-marketplace>. Accessed 2026-11-30. `src-ati-proja-ans-godaddy-blog`.
 - Google (google-agentic-commerce organisation). *Agentic Payment Protocol (v0.2) specification, docs/ap2/specification.md*. 2026-04-28. <https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md>. Accessed 2026-11-30. `src-ati-payments-ap2-spec-v02`.
 - Google (google-agentic-commerce organisation). *AP2 Agent Authorization, docs/ap2/agent_authorization.md*. 2026-04-28. <https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/agent_authorization.md>. Accessed 2026-11-30. `src-ati-payments-ap2-agent-authorization`.
 - Google (google-agentic-commerce organisation). *AP2 Security and Privacy Considerations, docs/ap2/security_and_privacy_considerations.md*. 2026-04-28. <https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/security_and_privacy_considerations.md>. Accessed 2026-11-30. `src-ati-payments-ap2-security`.
@@ -1052,12 +1052,12 @@ could not retrieve or check.
 - Google Security Blog. *Chrome's Plan to Distrust Symantec Certificates*. 2017-09-11. <https://security.googleblog.com/2017/09/chromes-plan-to-distrust-symantec.html>. Accessed 2026-11-30. `src-ati-history-chrome-symantec`.
 - Google. *Email sender guidelines (Google Workspace Admin Help)*. date unknown. <https://support.google.com/a/answer/81126?hl=en>. Accessed 2026-11-30. `src-ati-history-google-sender-guidelines`.
 - Google. *New Gmail protections for a safer, less spammy inbox*. 2023-10-03. <https://blog.google/products/gmail/gmail-security-authentication-spam-protection/>. Accessed 2026-11-30. `src-ati-history-gmail-2023`.
-- Groundmark (GitHub organisation). *Groundmark/groundmark-protocol (drafts and proof-of-concept verifier), GitHub*. 2026-11-22. <https://github.com/Groundmark/groundmark-protocol>. Accessed 2026-11-30. `src-ati-projA-groundmark-repo`.
-- Groundmark. *Groundmark: the open trust layer for personal agents*. date unknown. <https://groundmark.org>. Accessed 2026-11-30. `src-ati-projA-groundmark-site`.
+- Groundmark (GitHub organisation). *Groundmark/groundmark-protocol (drafts and proof-of-concept verifier), GitHub*. 2026-11-22. <https://github.com/Groundmark/groundmark-protocol>. Accessed 2026-11-30. `src-ati-proja-groundmark-repo`.
+- Groundmark. *Groundmark: the open trust layer for personal agents*. date unknown. <https://groundmark.org>. Accessed 2026-11-30. `src-ati-proja-groundmark-site`.
 - IANA / PTI. *IANA DNSSEC Information (Root Zone KSK operations)*. date unknown. <https://www.iana.org/dnssec>. Accessed 2026-11-30. `src-ati-history-iana-dnssec`.
 - IETF (Independent Submission, Informational). *RFC 7489: Domain-based Message Authentication, Reporting, and Conformance (DMARC)*. 2015-03. <https://datatracker.ietf.org/doc/rfc7489/>. Accessed 2026-11-30. `src-ati-history-rfc7489`.
-- IETF Datatracker (individual Internet-Draft). *draft-fane-opena2a-aip (OpenA2A Agent Identity Protocol), IETF Datatracker*. 2026-10-06. <https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/>. Accessed 2026-11-30. `src-ati-projA-aip-opena2a-draft`.
-- IETF Datatracker (individual Internet-Draft). *draft-noss-jeftovic-groundmark-core (Groundmark Core), revision 01, IETF Datatracker*. 2026-11-23. <https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/>. Accessed 2026-11-30. `src-ati-projA-groundmark-core-draft`.
+- IETF Datatracker (individual Internet-Draft). *draft-fane-opena2a-aip (OpenA2A Agent Identity Protocol), IETF Datatracker*. 2026-10-06. <https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/>. Accessed 2026-11-30. `src-ati-proja-aip-opena2a-draft`.
+- IETF Datatracker (individual Internet-Draft). *draft-noss-jeftovic-groundmark-core (Groundmark Core), revision 01, IETF Datatracker*. 2026-11-23. <https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/>. Accessed 2026-11-30. `src-ati-proja-groundmark-core-draft`.
 - IETF Datatracker. *draft-brand-indicators-for-message-identification (IETF Datatracker record)*. 2026-10-31. <https://datatracker.ietf.org/doc/draft-brand-indicators-for-message-identification/>. Accessed 2026-11-30. `src-ati-history-bimi-draft`.
 - IETF Datatracker. *draft-ietf-oauth-v2-1: The OAuth 2.1 Authorization Framework (Datatracker record, revision 17)*. 2026-10-31. <https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/>. Accessed 2026-11-30. `src-ati-history-oauth21-draft`.
 - IETF Datatracker. *draft-skyfire-oauth-kyapay-token-04: KYAPay Token (IETF Datatracker, individual submission)*. 2026-11-16. <https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/>. Accessed 2026-11-30. `src-ati-payments-kyapay-datatracker`.
@@ -1086,7 +1086,7 @@ could not retrieve or check.
 - IETF. *RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)*. 2023-09. <https://datatracker.ietf.org/doc/rfc9449/>. Accessed 2026-11-30. `src-ati-history-rfc9449`.
 - IETF. *RFC 9700: Best Current Practice for OAuth 2.0 Security*. 2025-01. <https://datatracker.ietf.org/doc/rfc9700/>. Accessed 2026-11-30. `src-ati-history-rfc9700`.
 - IETF. *RFC 9989: Domain-Based Message Authentication, Reporting, and Conformance (DMARC) [DMARCbis], with RFC 9990 and RFC 9991*. 2026-05. <https://datatracker.ietf.org/doc/rfc9989/>. Accessed 2026-11-30. `src-ati-history-rfc9989`.
-- Independent author (GitHub). *sunilp/aip: Agent Identity Protocol (Python and Rust), GitHub*. 2026-03-22. <https://github.com/sunilp/aip>. Accessed 2026-11-30. `src-ati-projA-aip-prakash-repo`.
+- Independent author (GitHub). *sunilp/aip: Agent Identity Protocol (Python and Rust), GitHub*. 2026-03-22. <https://github.com/sunilp/aip>. Accessed 2026-11-30. `src-ati-proja-aip-prakash-repo`.
 - legislation.gov.uk (The National Archives). *Data (Use and Access) Act 2025 (c. 18)*. 2025-06-19. <https://www.legislation.gov.uk/ukpga/2025/18/contents>. Accessed 2026-11-30. `src-ati-history-duaa-2025`.
 - legislation.gov.uk (The National Archives). *Data (Use and Access) Act 2025 (c. 18), introductory text*. 2025-06-19. <https://www.legislation.gov.uk/ukpga/2025/18/introduction>. Accessed 2026-11-30. `src-ati-history-duaa-2025-intro`.
 - Let's Encrypt / ISRG. *10 years (of Let's Encrypt certificates)*. 2025-12-09. <https://letsencrypt.org/2025/12/09/10-years>. Accessed 2026-11-30. `src-ati-history-le-10-years`.
@@ -1098,17 +1098,17 @@ could not retrieve or check.
 - Mozilla Security Blog. *Fraudulent *.google.com certificate*. 2011-08-29. <https://blog.mozilla.org/security/2011/08/29/fraudulent-google-com-certificate/>. Accessed 2026-11-30. `src-ati-history-mozilla-diginotar`.
 - Mozilla. *Mozilla Root Store Policy, Version 3.1 (effective 1 July 2026)*. 2026-07-01. <https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/>. Accessed 2026-11-30. `src-ati-history-mozilla-root-policy`.
 - NIST. *NIST SP 800-63-4 Digital Identity Guidelines (CSRC publication page)*. 2025-07. <https://csrc.nist.gov/pubs/sp/800/63/4/final>. Accessed 2026-11-30. `src-ati-standards-nist-sp800-63-4`.
-- npm registry / Beltic. *@belticlabs npm packages (kya, kya-core, verifier, agent-signer, agent-risk-sdk, wizard): registry metadata and kya/kya-core/verifier 1.3.3 tarballs*. 2026-09-15. <https://www.npmjs.com/org/belticlabs>. Accessed 2026-11-30. `src-ati-projB-beltic-npm`.
+- npm registry / Beltic. *@belticlabs npm packages (kya, kya-core, verifier, agent-signer, agent-risk-sdk, wizard): registry metadata and kya/kya-core/verifier 1.3.3 tarballs*. 2026-09-15. <https://www.npmjs.com/org/belticlabs>. Accessed 2026-11-30. `src-ati-projb-beltic-npm`.
 - npm. *npm registry download counts API (last month, 2026-10-31 to 2026-11-29)*. 2026-11-29. <https://api.npmjs.org/downloads/point/last-month/>. Accessed 2026-11-30. `src-ati-discover-npm-downloads`.
 - Office for Digital Identities and Attributes (GOV.UK blog). *Final release of the 1.0 trust framework: what does it mean for you?*. 2026-06-10. <https://enablingdigitalidentity.blog.gov.uk/2026/06/10/final-release-of-the-1-0-trust-framework-what-does-it-mean-for-you/>. Accessed 2026-11-30. `src-ati-history-ofdia-tf10`.
 - Office for Digital Identities and Attributes / DSIT. *Find registered digital verification services*. 2025-12-01. <https://www.gov.uk/guidance/find-registered-digital-verification-services>. Accessed 2026-11-30. `src-ati-history-uk-dvs-register`.
 - Office for Digital Identities and Attributes / DSIT. *UK digital verification services trust framework (GOV.UK collection)*. 2024-09-13. <https://www.gov.uk/government/collections/uk-digital-identity-and-attributes-trust-framework>. Accessed 2026-11-30. `src-ati-history-uk-dvs-tf`.
 - Okta. *Cross App Access (XAA) concept page*. date unknown. <https://developer.okta.com/docs/concepts/xaa>. Accessed 2026-11-30. `src-ati-discover-okta-xaa-docs`.
-- Open Agent Identity Protocol (GitHub organisation). *openagentidentityprotocol/agentidentityprotocol: AIP spec, conformance suite, docs, GitHub*. 2026-01-20. <https://github.com/openagentidentityprotocol/agentidentityprotocol>. Accessed 2026-11-30. `src-ati-projA-aip-oaip-repo`.
-- OpenA2A (GitHub organisation). *opena2a-standards/agent-identity-protocol (OpenA2A AIP spec), GitHub*. 2026-03-23. <https://github.com/opena2a-standards/agent-identity-protocol>. Accessed 2026-11-30. `src-ati-projA-aip-opena2a-repo`.
-- OpenA2A. *OpenA2A homepage*. date unknown. <https://opena2a.org>. Accessed 2026-11-30. `src-ati-projB-opena2a-site`.
+- Open Agent Identity Protocol (GitHub organisation). *openagentidentityprotocol/agentidentityprotocol: AIP spec, conformance suite, docs, GitHub*. 2026-01-20. <https://github.com/openagentidentityprotocol/agentidentityprotocol>. Accessed 2026-11-30. `src-ati-proja-aip-oaip-repo`.
+- OpenA2A (GitHub organisation). *opena2a-standards/agent-identity-protocol (OpenA2A AIP spec), GitHub*. 2026-03-23. <https://github.com/opena2a-standards/agent-identity-protocol>. Accessed 2026-11-30. `src-ati-proja-aip-opena2a-repo`.
+- OpenA2A. *OpenA2A homepage*. date unknown. <https://opena2a.org>. Accessed 2026-11-30. `src-ati-projb-opena2a-site`.
 - OpenAI. *Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol*. 2025-09-29. <https://openai.com/index/buy-it-in-chatgpt/>. Accessed 2026-11-30. `src-ati-payments-openai-instant-checkout`.
-- OpenBotAuth (GitHub organisation). *OpenBotAuth/openbotauth: registry, verifier, proxy, SDKs, WordPress plugin, GitHub*. 2025-11-17. <https://github.com/OpenBotAuth/openbotauth>. Accessed 2026-11-30. `src-ati-projA-oba-repo`.
+- OpenBotAuth (GitHub organisation). *OpenBotAuth/openbotauth: registry, verifier, proxy, SDKs, WordPress plugin, GitHub*. 2025-11-17. <https://github.com/OpenBotAuth/openbotauth>. Accessed 2026-11-30. `src-ati-proja-oba-repo`.
 - OpenID Foundation. *Artificial Intelligence Identity Management Community Group page*. date unknown. <https://openid.net/cg/artificial-intelligence-identity-management-community-group/>. Accessed 2026-11-30. `src-ati-standards-oidf-aiim-cg`.
 - OpenID Foundation. *OpenID Continuous Access Evaluation Profile 1.0 (Final)*. 2025-08-29. <https://openid.net/specs/openid-caep-1_0.html>. Accessed 2026-11-30. `src-ati-standards-caep-1-0`.
 - OpenID Foundation. *OpenID for Verifiable Credential Issuance 1.0 (Final)*. 2025-09-16. <https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html>. Accessed 2026-11-30. `src-ati-standards-oid4vci-1-0`.
@@ -1136,5 +1136,5 @@ could not retrieve or check.
 - x402 Foundation. *x402.org*. 2026-10-27. <https://www.x402.org/>. Accessed 2026-11-30. `src-ati-payments-x402-site`.
 - Yahoo. *Sender Best Practices (Yahoo Sender Hub)*. date unknown. <https://senders.yahooinc.com/best-practices/>. Accessed 2026-11-30. `src-ati-history-yahoo-sender`.
 
-Claims cited (112): clm-ati-discover-001, clm-ati-discover-002, clm-ati-discover-007, clm-ati-discover-008, clm-ati-discover-012, clm-ati-discover-014, clm-ati-discover-015, clm-ati-discover-022, clm-ati-discover-025, clm-ati-discover-026, clm-ati-discover-027, clm-ati-discover-029, clm-ati-discover-037, clm-ati-discover-038, clm-ati-history-003, clm-ati-history-004, clm-ati-history-005, clm-ati-history-006, clm-ati-history-007, clm-ati-history-008, clm-ati-history-009, clm-ati-history-010, clm-ati-history-011, clm-ati-history-012, clm-ati-history-013, clm-ati-history-014, clm-ati-history-015, clm-ati-history-016, clm-ati-history-017, clm-ati-history-018, clm-ati-history-019, clm-ati-history-020, clm-ati-history-021, clm-ati-history-022, clm-ati-history-023, clm-ati-history-024, clm-ati-history-025, clm-ati-history-026, clm-ati-history-027, clm-ati-history-028, clm-ati-history-029, clm-ati-history-030, clm-ati-history-031, clm-ati-history-032, clm-ati-history-034, clm-ati-history-035, clm-ati-history-036, clm-ati-history-037, clm-ati-history-039, clm-ati-history-040, clm-ati-history-042, clm-ati-history-043, clm-ati-history-044, clm-ati-history-045, clm-ati-history-046, clm-ati-history-048, clm-ati-history-049, clm-ati-history-050, clm-ati-payments-002, clm-ati-payments-004, clm-ati-payments-005, clm-ati-payments-006, clm-ati-payments-008, clm-ati-payments-009, clm-ati-payments-014, clm-ati-payments-015, clm-ati-payments-016, clm-ati-payments-019, clm-ati-payments-021, clm-ati-payments-022, clm-ati-payments-023, clm-ati-payments-024, clm-ati-payments-025, clm-ati-payments-026, clm-ati-payments-031, clm-ati-payments-032, clm-ati-payments-033, clm-ati-payments-034, clm-ati-payments-041, clm-ati-payments-045, clm-ati-payments-046, clm-ati-payments-047, clm-ati-projA-001, clm-ati-projA-002, clm-ati-projA-004, clm-ati-projA-005, clm-ati-projA-010, clm-ati-projA-011, clm-ati-projA-012, clm-ati-projA-016, clm-ati-projA-027, clm-ati-projA-034, clm-ati-projA-035, clm-ati-projB-015, clm-ati-projB-026, clm-ati-projB-027, clm-ati-projB-030, clm-ati-standards-001, clm-ati-standards-002, clm-ati-standards-003, clm-ati-standards-004, clm-ati-standards-005, clm-ati-standards-008, clm-ati-standards-010, clm-ati-standards-012, clm-ati-standards-015, clm-ati-standards-029, clm-ati-standards-031, clm-ati-standards-032, clm-ati-standards-034, clm-ati-standards-035, clm-ati-standards-036.
+Claims cited (112): clm-ati-discover-001, clm-ati-discover-002, clm-ati-discover-007, clm-ati-discover-008, clm-ati-discover-012, clm-ati-discover-014, clm-ati-discover-015, clm-ati-discover-022, clm-ati-discover-025, clm-ati-discover-026, clm-ati-discover-027, clm-ati-discover-029, clm-ati-discover-037, clm-ati-discover-038, clm-ati-history-003, clm-ati-history-004, clm-ati-history-005, clm-ati-history-006, clm-ati-history-007, clm-ati-history-008, clm-ati-history-009, clm-ati-history-010, clm-ati-history-011, clm-ati-history-012, clm-ati-history-013, clm-ati-history-014, clm-ati-history-015, clm-ati-history-016, clm-ati-history-017, clm-ati-history-018, clm-ati-history-019, clm-ati-history-020, clm-ati-history-021, clm-ati-history-022, clm-ati-history-023, clm-ati-history-024, clm-ati-history-025, clm-ati-history-026, clm-ati-history-027, clm-ati-history-028, clm-ati-history-029, clm-ati-history-030, clm-ati-history-031, clm-ati-history-032, clm-ati-history-034, clm-ati-history-035, clm-ati-history-036, clm-ati-history-037, clm-ati-history-039, clm-ati-history-040, clm-ati-history-042, clm-ati-history-043, clm-ati-history-044, clm-ati-history-045, clm-ati-history-046, clm-ati-history-048, clm-ati-history-049, clm-ati-history-050, clm-ati-payments-002, clm-ati-payments-004, clm-ati-payments-005, clm-ati-payments-006, clm-ati-payments-008, clm-ati-payments-009, clm-ati-payments-014, clm-ati-payments-015, clm-ati-payments-016, clm-ati-payments-019, clm-ati-payments-021, clm-ati-payments-022, clm-ati-payments-023, clm-ati-payments-024, clm-ati-payments-025, clm-ati-payments-026, clm-ati-payments-031, clm-ati-payments-032, clm-ati-payments-033, clm-ati-payments-034, clm-ati-payments-041, clm-ati-payments-045, clm-ati-payments-046, clm-ati-payments-047, clm-ati-proja-001, clm-ati-proja-002, clm-ati-proja-004, clm-ati-proja-005, clm-ati-proja-010, clm-ati-proja-011, clm-ati-proja-012, clm-ati-proja-016, clm-ati-proja-027, clm-ati-proja-034, clm-ati-proja-035, clm-ati-projb-015, clm-ati-projb-026, clm-ati-projb-027, clm-ati-projb-030, clm-ati-standards-001, clm-ati-standards-002, clm-ati-standards-003, clm-ati-standards-004, clm-ati-standards-005, clm-ati-standards-008, clm-ati-standards-010, clm-ati-standards-012, clm-ati-standards-015, clm-ati-standards-029, clm-ati-standards-031, clm-ati-standards-032, clm-ati-standards-034, clm-ati-standards-035, clm-ati-standards-036.
 <!-- references:end -->

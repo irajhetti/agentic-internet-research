@@ -46,7 +46,7 @@
       },
       "collaboration_opportunities": "Natural discovery layer for an open trust stack: an _agent record could point to a key directory or credential endpoint. Its pka handshake test vectors and DNSSEC/downgrade policies are reusable. Alignment with DNS-AID and Web Bot Auth key directories is an open gap.",
       "status_of_evidence": "verified",
-      "sources": ["src-ati-projB-aid-github", "src-ati-projB-aid-draft-00", "src-ati-projB-aid-dawn-draft-00", "src-ati-projB-aid-site"]
+      "sources": ["src-ati-projb-aid-github", "src-ati-projb-aid-draft-00", "src-ati-projb-aid-dawn-draft-00", "src-ati-projb-aid-site"]
     },
     {
       "id": "highflame-zeroid",
@@ -91,7 +91,7 @@
       },
       "collaboration_opportunities": "Reference point for RFC 8693 delegation semantics and cascade revocation; candidate issuer behind an open discovery layer (AID or Web Bot Auth directory); interop testing of WIMSE identifiers with other projects.",
       "status_of_evidence": "verified",
-      "sources": ["src-ati-projB-zeroid-github", "src-ati-projB-zeroid-helpnet", "src-ati-projB-highflame-site", "src-ati-projB-zeroid-businesswire"]
+      "sources": ["src-ati-projb-zeroid-github", "src-ati-projb-zeroid-helpnet", "src-ati-projb-highflame-site", "src-ati-projb-zeroid-businesswire"]
     },
     {
       "id": "opena2a-aim",
@@ -136,7 +136,7 @@
       },
       "collaboration_opportunities": "Its revocation list and registration proof-of-possession rules are comparable test cases; trust-score factors are a concrete (if opinionated) input to any security-assessment field; the AIP draft could be mapped against AID and Web Bot Auth for a common key-directory format.",
       "status_of_evidence": "verified",
-      "sources": ["src-ati-projB-aim-github", "src-ati-projB-aim-ghsa", "src-ati-projB-aip-draft", "src-ati-projB-opena2a-site"]
+      "sources": ["src-ati-projb-aim-github", "src-ati-projb-aim-ghsa", "src-ati-projb-aip-draft", "src-ati-projb-opena2a-site"]
     },
     {
       "id": "agent-passport-system",
@@ -181,7 +181,7 @@
       },
       "collaboration_opportunities": "Conformance vectors and the Lean model are reusable for testing delegation semantics; aps.txt overlaps with other site-level agent policy files and could be harmonised; bus-factor risk suggests collaboration rather than dependency.",
       "status_of_evidence": "verified",
-      "sources": ["src-ati-projB-aps-github", "src-ati-projB-aps-ghsa", "src-ati-projB-aps-draft", "src-ati-projB-aps-site"]
+      "sources": ["src-ati-projb-aps-github", "src-ati-projb-aps-ghsa", "src-ati-projb-aps-draft", "src-ati-projb-aps-site"]
     },
     {
       "id": "zalando-agentic-identity-broker",
@@ -226,7 +226,7 @@
       },
       "collaboration_opportunities": "Strong example of the enterprise consent/delegation layer; could consume an open agent identity (e.g. key-based) as the client identity instead of static OAuth clients; RFC 8693 interop tests with ZeroID.",
       "status_of_evidence": "verified",
-      "sources": ["src-ati-projB-aib-github", "src-ati-projB-aib-ghsa", "src-ati-projB-aib-talk", "src-ati-projB-aib-site"]
+      "sources": ["src-ati-projb-aib-github", "src-ati-projb-aib-ghsa", "src-ati-projb-aib-talk", "src-ati-projb-aib-site"]
     },
     {
       "id": "beltic",
@@ -262,7 +262,7 @@
       },
       "collaboration_opportunities": "Its credential schema (KYB tier, assurance level per field, safety scores) is the most complete field list seen for 'is the owner verified / has it been assessed'; aligning it with an open, multi-issuer format would reduce single-issuer dependence. Uses the same Web Bot Auth key-directory pattern other projects can share.",
       "status_of_evidence": "partially-verified",
-      "sources": ["src-ati-projB-beltic-prn", "src-ati-projB-beltic-site", "src-ati-projB-beltic-npm", "src-ati-projB-beltic-github", "src-ati-projB-beltic-cli-mirror"]
+      "sources": ["src-ati-projb-beltic-prn", "src-ati-projb-beltic-site", "src-ati-projb-beltic-npm", "src-ati-projb-beltic-github", "src-ati-projb-beltic-cli-mirror"]
     }
   ]
 }

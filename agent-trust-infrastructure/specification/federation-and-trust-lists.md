@@ -7,7 +7,7 @@
 
 Every agent verifier operating today trusts one operator's list: Cloudflare's review, each card
 network's directory, GoDaddy's ANS registry, OpenA2A's authority, Beltic's keys
-(clm-ati-standards-010, clm-ati-payments-015, clm-ati-projA-012, clm-ati-projB-015). No format for a
+(clm-ati-standards-010, clm-ati-payments-015, clm-ati-proja-012, clm-ati-projb-015). No format for a
 public list of agent-credential issuers, and no way to distrust one, was found (research-gap-analysis.md
 gaps 2 and 10).
 
@@ -113,7 +113,7 @@ A list's `inclusion_policy_uri` MUST state, per role and level:
 
 ## 6. Issuance transparency
 
-ANS is the only agent project found with a CT-style log of issuance (clm-ati-projA-010, -013).
+ANS is the only agent project found with a CT-style log of issuance (clm-ati-proja-010, -013).
 ERC-8004 registrations sit on public append-only blockchains, and KYA-OS has a local audit module
 that builds Merkle checkpoints; both are partial analogues rather than issuance logs (see
 [../research-gap-analysis.md](../research-gap-analysis.md) gap 10). OATP asks

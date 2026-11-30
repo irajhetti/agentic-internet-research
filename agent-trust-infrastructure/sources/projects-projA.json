@@ -74,10 +74,10 @@
       "collaboration_opportunities": "Strong fit for a DNS-anchored, decentralised design: could act as the identity-discovery layer, with our work contributing a claim type for security assessment and a delegation profile; DIF working group is forming and open meetings are being convened.",
       "status_of_evidence": "verified",
       "sources": [
-        "src-ati-projA-groundmark-core-draft",
-        "src-ati-projA-groundmark-site",
-        "src-ati-projA-groundmark-repo",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-groundmark-core-draft",
+        "src-ati-proja-groundmark-site",
+        "src-ati-proja-groundmark-repo",
+        "src-ati-proja-github-metrics"
       ]
     },
     {
@@ -156,17 +156,17 @@
       "collaboration_opportunities": "Most mature open codebase in this stream with LF neutral governance and an open TSC; contribute a delegation profile (explicit gap), a security-assessment attestation type, and a non-GoDaddy registry to test multi-registry federation.",
       "status_of_evidence": "verified",
       "sources": [
-        "src-ati-projA-ans-owasp",
-        "src-ati-projA-ans-v2-draft",
-        "src-ati-projA-ans-godaddy-blog",
-        "src-ati-projA-ans-ansinfo",
-        "src-ati-projA-ans-repo",
-        "src-ati-projA-ans-spec-repo",
-        "src-ati-projA-ans-governance",
-        "src-ati-projA-ans-godaddy-tl",
-        "src-ati-projA-ans-ruvnet-repo",
-        "src-ati-projA-github-metrics",
-        "src-ati-projA-ans-trust-discovery-repo"
+        "src-ati-proja-ans-owasp",
+        "src-ati-proja-ans-v2-draft",
+        "src-ati-proja-ans-godaddy-blog",
+        "src-ati-proja-ans-ansinfo",
+        "src-ati-proja-ans-repo",
+        "src-ati-proja-ans-spec-repo",
+        "src-ati-proja-ans-governance",
+        "src-ati-proja-ans-godaddy-tl",
+        "src-ati-proja-ans-ruvnet-repo",
+        "src-ati-proja-github-metrics",
+        "src-ati-proja-ans-trust-discovery-repo"
       ]
     },
     {
@@ -240,11 +240,11 @@
       "collaboration_opportunities": "Example of human-binding via proof-of-personhood with privacy levels; useful as one 'owner verification' provider behind a neutral attestation format, but centralised on Alien SSO and a token-linked network.",
       "status_of_evidence": "partially-verified",
       "sources": [
-        "src-ati-projA-alien-repo",
-        "src-ati-projA-alien-site",
-        "src-ati-projA-alien-siliconangle",
-        "src-ati-projA-alien-forgery-poc",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-alien-repo",
+        "src-ati-proja-alien-site",
+        "src-ati-proja-alien-siliconangle",
+        "src-ati-proja-alien-forgery-poc",
+        "src-ati-proja-github-metrics"
       ]
     },
     {
@@ -319,11 +319,11 @@
       "collaboration_opportunities": "Small open-source Web Bot Auth reference for origins (WordPress, proxy, Python/Node middleware); activity is low and the website was not serving correctly, so treat as a code reference rather than a partner.",
       "status_of_evidence": "verified",
       "sources": [
-        "src-ati-projA-oba-repo",
-        "src-ati-projA-oba-wporg",
-        "src-ati-projA-oba-npm",
-        "src-ati-projA-oba-site-check",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-oba-repo",
+        "src-ati-proja-oba-wporg",
+        "src-ati-proja-oba-npm",
+        "src-ati-proja-oba-site-check",
+        "src-ati-proja-github-metrics"
       ]
     },
     {
@@ -400,10 +400,10 @@
       "collaboration_opportunities": "Illustrates a DNS + signed-manifest pattern similar to Groundmark but with a central registry and admin-set trust; little independent adoption, so low priority beyond comparison.",
       "status_of_evidence": "company-claim-only",
       "sources": [
-        "src-ati-projA-creduent-repo",
-        "src-ati-projA-creduent-site",
-        "src-ati-projA-creduent-pypi",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-creduent-repo",
+        "src-ati-proja-creduent-site",
+        "src-ati-proja-creduent-pypi",
+        "src-ati-proja-github-metrics"
       ]
     },
     {
@@ -479,10 +479,10 @@
       "collaboration_opportunities": "Policy/enforcement ideas (tool-level allow-lists, DLP, approval prompts) are reusable at the relying-party side; not an identity infrastructure.",
       "status_of_evidence": "verified",
       "sources": [
-        "src-ati-projA-aip-oaip-repo",
-        "src-ati-projA-aip-oaip-go-repo",
-        "src-ati-projA-aip-oaip-draft",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-aip-oaip-repo",
+        "src-ati-proja-aip-oaip-go-repo",
+        "src-ati-proja-aip-oaip-draft",
+        "src-ati-proja-github-metrics"
       ]
     },
     {
@@ -555,9 +555,9 @@
       "collaboration_opportunities": "Delegation-chain design (Biscuit attenuation) is a candidate building block for the 'what authority was delegated' question.",
       "status_of_evidence": "partially-verified",
       "sources": [
-        "src-ati-projA-aip-prakash-repo",
-        "src-ati-projA-aip-prakash-draft",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-aip-prakash-repo",
+        "src-ati-proja-aip-prakash-draft",
+        "src-ati-proja-github-metrics"
       ]
     },
     {
@@ -630,9 +630,9 @@
       "collaboration_opportunities": "Follow up in a separate stream (AIM implementation).",
       "status_of_evidence": "partially-verified",
       "sources": [
-        "src-ati-projA-aip-opena2a-repo",
-        "src-ati-projA-aip-opena2a-draft",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-aip-opena2a-repo",
+        "src-ati-proja-aip-opena2a-draft",
+        "src-ati-proja-github-metrics"
       ]
     },
     {
@@ -705,12 +705,12 @@
       "collaboration_opportunities": "Clean, well-documented OAuth-like model with explicit owner verification levels; centralised hosted registry, but spec is Apache-2.0 so a federated multi-issuer profile could be proposed.",
       "status_of_evidence": "partially-verified",
       "sources": [
-        "src-ati-projA-agentidp-repo",
-        "src-ati-projA-agentidp-site",
-        "src-ati-projA-agentidp-jwks",
-        "src-ati-projA-agentidp-npm",
-        "src-ati-projA-gudlab-draft",
-        "src-ati-projA-github-metrics"
+        "src-ati-proja-agentidp-repo",
+        "src-ati-proja-agentidp-site",
+        "src-ati-proja-agentidp-jwks",
+        "src-ati-proja-agentidp-npm",
+        "src-ati-proja-gudlab-draft",
+        "src-ati-proja-github-metrics"
       ]
     }
   ]

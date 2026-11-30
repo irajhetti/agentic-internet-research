@@ -9,8 +9,8 @@
       "path": "evidence-registry.json",
       "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence-registry.json",
       "media_type": "application/json",
-      "bytes": 1320907,
-      "sha256": "778a34837cb3fa4dca75d85bc52f3f773aab1e0068319d3ae8113d6b0207f5d5"
+      "bytes": 1590326,
+      "sha256": "c9c5b54eca4f0fbf2ba938dfff12ba448c985cff6ff47eaf6554d2612f8e9dc5"
     },
     {
       "path": "ari-scores.json",
@@ -291,6 +291,48 @@
       "media_type": "application/json",
       "bytes": 70957,
       "sha256": "bf63b920bb182384d7d9d268d9da098868f138f9d1da30d479f503d2da159852"
+    },
+    {
+      "path": "evidence/ati-discover.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-discover.json",
+      "media_type": "application/json",
+      "bytes": 35906,
+      "sha256": "f99fbb870378eb56859759ad97a4bd582c6842bc82c086147a041cb2dc956bb7"
+    },
+    {
+      "path": "evidence/ati-history.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-history.json",
+      "media_type": "application/json",
+      "bytes": 50580,
+      "sha256": "5ae86e56491094f3b1105a0cc167c141a6c6cc6e0d7f46b3a728c9052cf59ec0"
+    },
+    {
+      "path": "evidence/ati-payments.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-payments.json",
+      "media_type": "application/json",
+      "bytes": 45965,
+      "sha256": "9fd1d7d50add78826f3e67e151aca03f6199fc1855427a1fcd0fed17672c249c"
+    },
+    {
+      "path": "evidence/ati-proja.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-proja.json",
+      "media_type": "application/json",
+      "bytes": 32326,
+      "sha256": "4d51cd4f281b90252bd9e2ba748c583ed31a489f4da2cf64e6c25282e7f52ba7"
+    },
+    {
+      "path": "evidence/ati-projb.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-projb.json",
+      "media_type": "application/json",
+      "bytes": 27522,
+      "sha256": "1ec8683c68f1e40843619c349206eb931c6b4f119be8060853b57ffac2ab877b"
+    },
+    {
+      "path": "evidence/ati-standards.json",
+      "url": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-standards.json",
+      "media_type": "application/json",
+      "bytes": 66307,
+      "sha256": "655a6b4c528eaca93f5096fa639886fbc41edd3628d8def3818984c23d95c1cf"
     },
     {
       "path": "evidence/bot-access.json",

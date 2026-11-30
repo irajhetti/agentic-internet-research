@@ -1,0 +1,1331 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent trust working paper | Agentic Internet Research</title>
+<meta name="description" content="Working paper: trust infrastructure for human-authorised AI agents (Draft 0.1).">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/agent-trust/paper/">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agent trust working paper","url":"https://irajhetti.github.io/agentic-internet-research/agent-trust/paper/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../../">Home</a></li><li><a href="../../paper/">Paper</a></li><li><a href="../../methodology/">Methodology</a></li><li><a href="../../ari/">Readiness Index</a></li><li><a href="../../companies/">Companies</a></li><li><a href="../../evidence/">Evidence</a></li><li><a href="../../protocols/">Protocols</a></li><li><a href="../../scanner/">Scanner</a></li><li><a href="../../reference-implementation/">Reference implementation</a></li><li><a href="../../experiments/">Experiments</a></li><li><a href="../../predictions/">Predictions</a></li><li><a href="../../agent-trust/" aria-current="page">Agent trust</a></li><li><a href="../../roadmap/">Roadmap</a></li><li><a href="../../contribute/">Contribute</a></li><li><a href="../../cite/">Cite</a></li><li><a href="../../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<div class="prose"><h1 id="trust-infrastructure-for-human-authorised-ai-agents-lessons-from-web-pki-email-authentication-and-payments">Trust Infrastructure for Human-Authorised AI Agents: Lessons from Web PKI, Email Authentication and Payments<a class="anchor" href="#trust-infrastructure-for-human-authorised-ai-agents-lessons-from-web-pki-email-authentication-and-payments" aria-label="Link to this section">#</a></h1>
+<p><strong>Working paper. Draft 0.1. Not peer-reviewed.</strong> As of 30 November 2026.</p>
+<p><strong>Author:</strong> Iraj Hettiarachchige (Codemind Ltd, UK)</p>
+<p><strong>Status of this document.</strong> This is a research draft for discussion. It describes a landscape review,
+a historical analysis, a draft profile suite (Open Agent Trust Profiles, OATP 0.1) and a synthetic
+prototype. Nothing here is a standard, a product or a recommendation to buy anything. Claim
+identifiers in square brackets (for example [clm-ati-history-012]) refer to the evidence registry in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/sources/registry.json"><code>sources/registry.json</code></a>; each claim records its classification (fact,
+company claim, reported claim, hypothesis) and its verification status. The conflict-of-interest and
+AI-assistance disclosures are in sections 16 and 17. Licence: text CC BY 4.0; code Apache 2.0.</p>
+<hr>
+<h2 id="abstract">Abstract<a class="anchor" href="#abstract" aria-label="Link to this section">#</a></h2>
+<p>Autonomous AI agents now browse, compare, book and pay on behalf of people and businesses. A website
+or merchant receiving a request from an agent it has never seen needs answers to eight questions:
+who is this agent, who operates it, is the owner verified, what authority was delegated, has it been
+security-assessed, is the request cryptographically genuine, are its credentials still valid, and who
+is accountable if it goes wrong. We reviewed 75 projects, standards and programmes against these
+questions, traced how the Web PKI, email authentication, card payments and digital identity
+frameworks answered similar questions over thirty years, and built a synthetic prototype to test
+whether the parts that already exist can be composed into a complete answer.</p>
+<p>Three findings stand out. First, request signing has largely converged on RFC 9421 HTTP Message
+Signatures among card networks, Cloudflare and the IETF, but every live verifier of agent identity we
+found relies on one operator&#39;s registry or review. Second, none of the 75 entries provides a
+mechanism that answers &quot;has this agent been security-assessed?&quot;, and none publishes accountability
+terms a merchant could rely on across parties. Third, no published standard or open project we found
+lets a merchant state which agent signals it requires for which action. In a synthetic prototype, a
+merchant with no prior relationship to an agent answered all eight questions using existing
+standards plus four small credential profiles, a merchant acceptance policy and multi-operator trust
+lists. The prototype passes 102 of 102 tests; an attack suite of 40 scenarios blocked 34, and the six
+that succeeded are documented residual risks. We argue against a new identity protocol and for a
+relying-party acceptance policy, an open security-assessment method, and contributions to existing
+standards venues, under governance designed so that no single party, including this project, becomes
+the root of trust.</p>
+<hr>
+<h2 id="1-introduction">1. Introduction<a class="anchor" href="#1-introduction" aria-label="Link to this section">#</a></h2>
+<p>When a person visits a shop&#39;s website, the shop relies on a stack of trust mechanisms that took
+decades to build: TLS and certificate authorities to secure the connection, payment card networks
+and strong customer authentication to authorise payment, and fraud tools tuned to human behaviour.
+When an AI agent arrives instead, most of that stack still works for the connection and the payment,
+but it says little about the agent itself. The shop cannot easily tell whether the request comes from
+a well-run platform acting on a verified customer&#39;s instruction, a hobbyist&#39;s self-hosted assistant,
+a scraper that has borrowed a well-known name, or an agent that has been manipulated by a malicious
+web page into buying something its owner never asked for.</p>
+<p>The question this paper asks is practical: <strong>what open, decentralised infrastructure would let any
+website or merchant, including a small business, decide whether to serve a request from an agent it
+has never seen, and on what terms?</strong> &quot;Open&quot; means anyone can implement it without a licence or
+membership. &quot;Decentralised&quot; means no single company, network or registry decides who is trusted for
+everyone.</p>
+<p>The question is timely because the parts are being built in parallel by groups that rarely meet. The
+IETF has chartered a working group on authenticating automated web traffic and adopted a best-practice
+document for agent identity inside organisations [clm-ati-standards-001; clm-ati-discover-002]. Visa
+and Mastercard have launched agent programmes built on HTTP Message Signatures
+[clm-ati-payments-008; clm-ati-payments-014]. Google, OpenAI, Stripe and others have published payment
+mandate protocols [clm-ati-payments-002; clm-ati-payments-022]. On 30 November 2026 the IETF
+Datatracker alone listed 402 Internet-Drafts with &quot;agent&quot; in their names [clm-ati-discover-001].</p>
+<p>The paper defines eight trust questions (section 3), summarises what earlier internet trust systems
+teach (section 4), reviews 75 projects, standards and programmes question by question (section 5),
+separates what is solved from what is not (section 6), proposes a draft composition of existing
+standards, OATP 0.1 (section 7), and tests it in a synthetic prototype with four experiments (section
+8). It then covers security and privacy, governance, the strongest arguments against the approach,
+limitations and recommendations (sections 9 to 13).</p>
+<hr>
+<h2 id="2-method-and-evidence-base">2. Method and evidence base<a class="anchor" href="#2-method-and-evidence-base" aria-label="Link to this section">#</a></h2>
+<h3 id="2-1-research-streams">2.1 Research streams<a class="anchor" href="#2-1-research-streams" aria-label="Link to this section">#</a></h3>
+<p>The evidence was gathered on 30 November 2026 by six research streams, each recording its sources and
+claims in a registry with a fixed format (AGENTS.md section 3.1):</p>
+<table>
+<thead>
+<tr>
+<th>Stream</th>
+<th>Scope</th>
+<th>Source records</th>
+<th>Claims</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>history</td>
+<td>Web PKI, DNSSEC, email authentication, payments, identity frameworks</td>
+<td>60</td>
+<td>50</td>
+</tr>
+<tr>
+<td>standards</td>
+<td>IETF, W3C, OpenID Foundation, NIST and related specifications</td>
+<td>96</td>
+<td>36</td>
+</tr>
+<tr>
+<td>payments</td>
+<td>Card-network, wallet and payment-protocol agent programmes</td>
+<td>42</td>
+<td>47</td>
+</tr>
+<tr>
+<td>discover</td>
+<td>Broad discovery of agent identity projects and programmes</td>
+<td>45</td>
+<td>38</td>
+</tr>
+<tr>
+<td>projA, projB</td>
+<td>Detailed review of named early-stage projects</td>
+<td>37 and 26</td>
+<td>35 and 30</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>306 (299 unique URLs)</strong></td>
+<td><strong>236</strong></td>
+</tr>
+</tbody></table>
+<p>Of the 299 unique sources, 291 are marked verified, meaning an agent retrieved the page during the
+session and checked that it supports the claim. The eight unverified sources are pages that returned
+HTTP 403, required a login, or were downloaded but not parsed; claims resting on them are labelled
+accordingly. Of the 236 claims, 177 are verified by one source, 22 by two or more independent sources,
+31 are company claims (only the company itself says so), 5 are unverified (four of them hypotheses)
+and 1 is disputed.</p>
+<h3 id="2-2-measurements">2.2 Measurements<a class="anchor" href="#2-2-measurements" aria-label="Link to this section">#</a></h3>
+<p>GitHub figures (stars, forks, contributors, commits in the 90 days to 30 November 2026, releases,
+licences) were measured with the authenticated GitHub API and re-measured by a second agent; the
+figures matched. Repositories were cloned shallowly and read as untrusted data: no code from them was
+installed, built or run. Stars are not treated as evidence of adoption; several &quot;agent identity&quot;
+repositories have star or fork counts far out of line with their activity
+[clm-ati-discover-037; clm-ati-discover-029].</p>
+<h3 id="2-3-scoring">2.3 Scoring<a class="anchor" href="#2-3-scoring" aria-label="Link to this section">#</a></h3>
+<p>Each of the 75 entries was scored on each question as Y (a mechanism exists), P (partial), N (not
+addressed) or ? (unknown). Scores describe what the specification or code provides, not what
+deployments do. Where two streams disagreed, the lower score was kept. Maturity labels (published
+standard, working-group draft, production, limited production, early open source, prototype,
+announced, not found) are syntheses; where a &quot;production&quot; label rests only on the vendor&#39;s own
+statement it is marked as a company claim.</p>
+<h3 id="2-4-review">2.4 Review<a class="anchor" href="#2-4-review" aria-label="Link to this section">#</a></h3>
+<p>Two internal reviews were carried out on 30 November 2026 by separate agents in the same research
+team, not by independent auditors: a research review of the landscape and gap analysis (19 findings)
+and a security review of the prototype (17 findings). Both led to changes (sections 6.3 and 9.2).</p>
+<h3 id="2-5-limits-of-method">2.5 Limits of method<a class="anchor" href="#2-5-limits-of-method" aria-label="Link to this section">#</a></h3>
+<p>A shared web-search budget ran out in several streams. Some vendor pages returned HTTP 403 and were
+not bypassed. Some named products (for example a Mastercard &quot;Agent Pay Acceptance Framework&quot;) could
+not be found under that name. Absence from this review means &quot;not found with the tools available on
+30 November 2026&quot;, not &quot;does not exist&quot;. Section 12 lists further limits.</p>
+<hr>
+<h2 id="3-the-eight-trust-questions">3. The eight trust questions<a class="anchor" href="#3-the-eight-trust-questions" aria-label="Link to this section">#</a></h2>
+<p>The questions are written from the relying party&#39;s side: a website, API or merchant deciding whether
+to act on a request.</p>
+<p><strong>Q1. Who is this agent?</strong> A stable identifier for the agent software and, where relevant, the
+running instance, bound to a key the request was signed with. An agent name in a User-Agent header
+is not an answer, because anyone can copy it.</p>
+<p><strong>Q2. Who operates it?</strong> The organisation or person that runs the agent and controls its keys. A
+weak answer is &quot;whoever controls this domain&quot;; a stronger answer is an operator credential issued
+by a party that checked the operator&#39;s legal identity.</p>
+<p><strong>Q3. Is the owner verified?</strong> Whether the human or business on whose behalf the agent acts (the
+principal) has been identity-proofed, and to what assurance level. This is distinct from Q2: a
+platform operator can run agents for millions of principals, and a hobbyist can be both operator
+and principal.</p>
+<p><strong>Q4. What authority was delegated?</strong> What the principal allowed the agent to do: which actions, at
+which merchants, up to what amount, until when. A good answer is machine-readable, signed by someone
+the merchant can trust, and bound to the agent&#39;s key so it cannot be used by another agent.</p>
+<p><strong>Q5. Has it been security-assessed?</strong> Whether someone has checked the controls around the agent:
+key custody, enforcement of the mandate outside the language model, abuse contacts, revocation
+readiness. This is not a question about model alignment; it is about whether the damage a
+manipulated agent can do is bounded by something other than the model.</p>
+<p><strong>Q6. Is the request genuine?</strong> Whether this exact request (method, target, body) was signed by the
+key it claims, recently, and has not been replayed at this site or another.</p>
+<p><strong>Q7. Are its credentials valid?</strong> Whether every credential presented is unexpired, unrevoked, from
+an issuer the relying party trusts, and from an issuer that has not since been distrusted.</p>
+<p><strong>Q8. Who is accountable?</strong> Who answers for the agent&#39;s actions, how to reach them, and under which
+terms, in a form a merchant can rely on before a dispute arises.</p>
+<p>The questions are not independent. Q6 is the foundation: without a genuine request, every other
+answer can be replayed. Q8 makes Q2 and Q3 useful, since a verified party is worth little to a
+merchant without a route to them. Q5 has the least precedent: browsers never asked whether a web
+server was well run, only whether it held the key for its name.</p>
+<hr>
+<h2 id="4-what-earlier-internet-trust-systems-teach">4. What earlier internet trust systems teach<a class="anchor" href="#4-what-earlier-internet-trust-systems-teach" aria-label="Link to this section">#</a></h2>
+<p>None of the eight questions is new. The Web PKI answers a version of Q1, Q2 and Q7 for servers; email
+authentication answers Q2 and Q6 for senders; card payments answer Q3, Q4 and Q8 for cardholders and
+merchants; identity frameworks answer Q3. The full historical analysis is in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/historical-analysis.md"><code>historical-analysis.md</code></a>. This section summarises what transfers. The
+lessons are hypotheses drawn from history [clm-ati-history-048; clm-ati-history-049], not evidence
+that agents will follow the same path.</p>
+<h3 id="4-1-the-web-pki-competing-issuers-few-relying-parties">4.1 The Web PKI: competing issuers, few relying parties<a class="anchor" href="#4-1-the-web-pki-competing-issuers-few-relying-parties" aria-label="Link to this section">#</a></h3>
+<p>The CA/Browser Forum is a voluntary association of certificate issuers and consumers whose ballots
+need two-thirds of issuer votes and a majority of consumer votes [clm-ati-history-003;
+clm-ati-history-004]. It looks federated, but decisive power sits with the browser and operating
+system root programmes, each of which decides alone which issuers its users trust
+[clm-ati-history-050]. When ballot SC-081v3 scheduled a cut in maximum certificate lifetime from
+398 days to 47 days by 2029, all four large consumers voted for it [clm-ati-history-005].</p>
+<p>The failures are as instructive. DigiNotar was fully compromised in 2011 through mundane weaknesses,
+with 531 fraudulent certificates found in the interim investigation; Mozilla revoked trust in its
+root because the extent of mis-issuance was unclear [clm-ati-history-012; clm-ati-history-013; clm-ati-history-014]. Symantec and Entrust were
+distrusted in stages, with certificates issued before a cut-off date allowed to run out
+[clm-ati-history-015; clm-ati-history-016]. Staged distrust of Entrust depended on Certificate
+Transparency timestamps, which gave relying parties an issuance date the issuer could not rewrite
+[clm-ati-history-016; clm-ati-history-017].</p>
+<p>Certificate Transparency itself is perhaps the most transferable mechanism. It changed governance
+without changing who issues: since 2018 Chrome has required every publicly trusted certificate to be
+logged, and Chrome and Apple now require timestamps from several independent logs
+[clm-ati-history-018; clm-ati-history-019]. Anyone can now see every certificate issued for any name.</p>
+<h3 id="4-2-positive-indicators-and-free-automation">4.2 Positive indicators and free automation<a class="anchor" href="#4-2-positive-indicators-and-free-automation" aria-label="Link to this section">#</a></h3>
+<p>Extended Validation certificates showed a company name in the address bar for years. Chrome removed
+the indicator in 2019 after its own field experiment found no change in user behaviour
+[clm-ati-history-006]. Browsers then reversed the model: HTTP pages were labelled &quot;Not secure&quot; and
+the &quot;Secure&quot; label disappeared, making the safe state the unmarked default [clm-ati-history-007;
+clm-ati-history-008].</p>
+<p>HTTPS adoption followed from two forces together. Let&#39;s Encrypt made certificates free and automatic
+(its protocol became ACME, RFC 8555), and browsers made the old way visibly worse. By Let&#39;s Encrypt&#39;s
+own figures, encrypted page loads in Firefox rose from below 30% to about 80% over roughly five years
+[clm-ati-history-009; clm-ati-history-010; clm-ati-history-011]. The figures are the operator&#39;s own;
+the inference that warnings without free issuance would have pushed small sites off the web is ours.</p>
+<h3 id="4-3-dnssec-a-sound-design-without-a-forcing-function">4.3 DNSSEC: a sound design without a forcing function<a class="anchor" href="#4-3-dnssec-a-sound-design-without-a-forcing-function" aria-label="Link to this section">#</a></h3>
+<p>DNSSEC has one carefully governed root, with public key ceremonies and independent audits
+[clm-ati-history-022]. Two decades after RFC 4033, APNIC measured about 40% of users behind
+validating resolvers [clm-ati-history-020; clm-ati-history-021]. Email built a parallel path, MTA-STS,
+on the Web PKI instead [clm-ati-history-023]. A technically strong open design can stall when no large
+relying party requires it and the cost falls on many small operators.</p>
+<h3 id="4-4-email-relying-parties-thresholds-and-report-only-modes">4.4 Email: relying parties, thresholds and report-only modes<a class="anchor" href="#4-4-email-relying-parties-thresholds-and-report-only-modes" aria-label="Link to this section">#</a></h3>
+<p>SPF, DKIM and DMARC existed for a decade before large senders adopted them universally
+[clm-ati-history-024; clm-ati-history-025]. What moved adoption was two mailbox providers. Google
+announced in October 2023 that from February 2024 senders of more than 5,000 messages a day to Gmail
+must authenticate, with Yahoo backing the same changes [clm-ati-history-026]. The rules required a
+DMARC policy of only <code>p=none</code>, a monitoring mode, so senders had to publish an accountable identity
+and accept reports but did not risk losing their own mail [clm-ati-history-027]. Google states that
+an earlier, lighter requirement had already cut unauthenticated mail reaching Gmail users by 75%, a
+company claim [clm-ati-history-028]. BIMI, which shows a brand logo for authenticated mail, is still an
+Internet-Draft [clm-ati-history-029; clm-ati-history-030].</p>
+<h3 id="4-5-payments-scoped-tokens-and-slipping-deadlines">4.5 Payments: scoped tokens and slipping deadlines<a class="anchor" href="#4-5-payments-scoped-tokens-and-slipping-deadlines" aria-label="Link to this section">#</a></h3>
+<p>EMVCo, owned by six card networks, manages chip, 3-D Secure and tokenisation specifications
+[clm-ati-history-031]. A network token replaces the card number and can be constrained to one
+merchant, device or payment scenario, and token service providers are registered so each is
+identifiable [clm-ati-history-032]. That is already a scoped, revocable, delegated credential, close to
+what &quot;this agent may spend up to £50 at this shop this week&quot; requires. The history of strong customer
+authentication adds a warning on timing: in the UK the deadline for e-commerce slipped to 14 March
+2022, about two and a half years after the law applied, because merchants had to change
+[clm-ati-history-034; clm-ati-history-035].</p>
+<h3 id="4-6-identity-and-delegation-frameworks">4.6 Identity and delegation frameworks<a class="anchor" href="#4-6-identity-and-delegation-frameworks" aria-label="Link to this section">#</a></h3>
+<p>OAuth 2.0 (2012) became the standard for delegated access, but its security best practice was only
+consolidated in January 2025, and OAuth 2.1 was still a draft in late 2026 [clm-ati-history-036]. Token
+Exchange and DPoP, which matter for agents, are standardised [clm-ati-history-037]. Apple, Google and
+Microsoft committed jointly to passkey support in 2022; that uptake followed mainly from this platform
+support is our reading, not a measured result [clm-ati-history-039; clm-ati-history-040]. The EU chose a
+state-led route, with wallets due by the end of 2026 [clm-ati-history-042; clm-ati-history-043]. The UK
+chose a certified market: the Data (Use and Access) Act 2025 created a statutory trust framework and a
+public register of certified digital verification services, which anyone can query
+[clm-ati-history-044; clm-ati-history-045; clm-ati-history-046].</p>
+<h3 id="4-7-lessons-carried-forward">4.7 Lessons carried forward<a class="anchor" href="#4-7-lessons-carried-forward" aria-label="Link to this section">#</a></h3>
+<p>From these histories we carry forward eight working hypotheses: (1) relying parties, not issuers, set
+the rules, by refusing or degrading what does not comply; (2) make compliance free and automatic before
+making it mandatory; (3) report before enforcing; (4) tier requirements by volume; (5) log what is
+issued, so mis-issuance is visible and staged distrust has trustworthy dates; (6) plan for issuer
+failure, not only credential revocation; (7) prefer short-lived, scoped, key-bound credentials; and
+(8) build signals for machines, not badges for people.</p>
+<p>The same history also cuts the other way. Browser power that ended EV and distrusted Symantec also
+means a few companies decide who is trusted on the web; a design that copies the model copies that
+concentration. Section 11 returns to this.</p>
+<hr>
+<h2 id="5-the-landscape-in-november-2026">5. The landscape in November 2026<a class="anchor" href="#5-the-landscape-in-november-2026" aria-label="Link to this section">#</a></h2>
+<p>The full review, with evidence for each entry, is in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/competitive-landscape.md"><code>competitive-landscape.md</code></a> and
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/project-comparison.json"><code>project-comparison.json</code></a>. This section summarises it.</p>
+<h3 id="5-1-coverage-across-75-entries">5.1 Coverage across 75 entries<a class="anchor" href="#5-1-coverage-across-75-entries" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Yes</th>
+<th>Partial</th>
+<th>No</th>
+<th>Unknown</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Q1 who is the agent</td>
+<td>24</td>
+<td>30</td>
+<td>9</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Q2 who operates it</td>
+<td>8</td>
+<td>40</td>
+<td>13</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Q3 owner verified</td>
+<td>9</td>
+<td>26</td>
+<td>28</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Q4 delegated authority</td>
+<td>24</td>
+<td>15</td>
+<td>25</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Q5 security assessed</td>
+<td><strong>0</strong></td>
+<td>12</td>
+<td>44</td>
+<td>19</td>
+</tr>
+<tr>
+<td>Q6 request genuine</td>
+<td>19</td>
+<td>25</td>
+<td>16</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Q7 credentials valid</td>
+<td>23</td>
+<td>35</td>
+<td>4</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Q8 accountability</td>
+<td>4</td>
+<td>50</td>
+<td>9</td>
+<td>12</td>
+</tr>
+</tbody></table>
+<p>Among the 31 entries scored in detail in the gap analysis, no row is Y in all eight columns. The
+best-covered rows are closed or single-operator services (Microsoft Entra Agent ID, Visa Intelligent
+Commerce, Mastercard Agent Pay, Beltic), projects whose trust anchor is one issuer, or KYA-OS, where
+each verifier configures its own list of trusted root issuers.</p>
+<h3 id="5-2-web-request-signing-has-largely-converged">5.2 Web request signing has largely converged<a class="anchor" href="#5-2-web-request-signing-has-largely-converged" aria-label="Link to this section">#</a></h3>
+<p>HTTP Message Signatures (RFC 9421) underlie IETF Web Bot Auth, Cloudflare&#39;s verification, Visa&#39;s
+Trusted Agent Protocol, Mastercard Agent Pay, UCP, Beltic&#39;s verifier and several open projects
+[clm-ati-payments-008; clm-ati-payments-014; clm-ati-proja-002; clm-ati-payments-041;
+clm-ati-projb-026]. Web Bot Auth defines a <code>Signature-Agent</code> header and a key directory at a
+well-known URI [clm-ati-standards-003]. Convergence is not universal: ACP authenticates the agent
+platform with a bearer API key, ANS uses mutual TLS or DPoP, and x402 authorises payment with wallet
+signatures [clm-ati-payments-024; clm-ati-proja-011; clm-ati-payments-031].</p>
+<p>Web Bot Auth&#39;s charter places end-user authentication, intent vocabularies and reputation out of
+scope [clm-ati-standards-001]. By design, it identifies the operator&#39;s key, not the principal or the
+mandate. Its protocol draft adds no nonce rules of its own and was at revision -01 on 29 October 2026,
+past a milestone of 30 April 2026 [clm-ati-standards-002; clm-ati-standards-004]. Cloudflare&#39;s
+documentation states that Cloudflare does not validate nonces and recommends short expiry instead
+[clm-ati-standards-005]. Visa&#39;s public TAP sample signs only <code>@authority</code> and <code>@path</code>, leaving the
+method and body unprotected [clm-ati-payments-009].</p>
+<h3 id="5-3-every-live-identity-verifier-relies-on-one-operators-list">5.3 Every live identity verifier relies on one operator&#39;s list<a class="anchor" href="#5-3-every-live-identity-verifier-relies-on-one-operators-list" aria-label="Link to this section">#</a></h3>
+<p>Cloudflare grants verified status by dashboard submission and manual review, and can withdraw it
+[clm-ati-standards-010]. Visa and Mastercard keep their own key directories and certify agents
+under criteria that are not public [clm-ati-payments-015]. GoDaddy runs the only registry listed for
+the Agent Name Service [clm-ati-proja-012]. OpenA2A states that it operates the only trust authority
+under its specifications [clm-ati-projb-015]. There are counter-examples outside agent identity
+verification as such: ERC-8004 registration on public blockchains is permissionless
+[clm-ati-discover-015], and ID-JAGs are issued and accepted by several independent identity providers
+[clm-ati-discover-007].</p>
+<h3 id="5-4-delegation-is-solved-many-times-incompatibly">5.4 Delegation is solved many times, incompatibly<a class="anchor" href="#5-4-delegation-is-solved-many-times-incompatibly" aria-label="Link to this section">#</a></h3>
+<p>RFC 8693 token exchange, Rich Authorization Requests (RFC 9396), ID-JAG, AP2 and Verifiable Intent
+mandates, ACP allowances, Stripe Shared Payment Token limits, and the delegation chains of Agent
+Passport System and ZeroID each carry scope, with no shared vocabulary [clm-ati-payments-002;
+clm-ati-payments-019; clm-ati-payments-023; clm-ati-payments-026]. Several of the payment mandate
+formats define no revocation: AP2 v0.2, Verifiable Intent v0.1 and the KYAPay draft rely on expiry
+[clm-ati-payments-005; clm-ati-payments-021; clm-ati-payments-034]. AP2 had no
+default-branch commits from 1 September to 30 November 2026 [clm-ati-payments-006], and Verifiable
+Intent&#39;s last push was on 20 April 2026 (GitHub API, recorded in <code>project-comparison.json</code>).</p>
+<h3 id="5-5-nobody-answers-has-it-been-security-assessed">5.5 Nobody answers &quot;has it been security-assessed?&quot;<a class="anchor" href="#5-5-nobody-answers-has-it-been-security-assessed" aria-label="Link to this section">#</a></h3>
+<p>No entry of 75 scores Y on Q5. The nearest hooks are unfilled schema fields: Beltic&#39;s safety-score
+fields, ERC-8004&#39;s Validation Registry (no mainnet deployment listed), and the &quot;safety&quot; dimension of
+ANS trust discovery, which scores 0 in its first version [clm-ati-projb-027; clm-ati-discover-014;
+clm-ati-proja-034]. Payment-network certification exists but its criteria are not public
+[clm-ati-payments-015].</p>
+<h3 id="5-6-owner-verification-exists-mostly-outside-the-agent-world">5.6 Owner verification exists, mostly outside the agent world<a class="anchor" href="#5-6-owner-verification-exists-mostly-outside-the-agent-world" aria-label="Link to this section">#</a></h3>
+<p>OpenID4VP and OpenID4VCI 1.0, W3C Verifiable Credentials 2.0, Bitstring Status List, SD-JWT (RFC
+9901) and NIST SP 800-63-4 assurance levels can prove a person or business and its attributes
+[clm-ati-standards-029; clm-ati-standards-031; clm-ati-standards-032; clm-ati-standards-034]. The
+standards stream found no reviewed standard that, on its own, links an agent&#39;s request to a verified
+owner, a mandate and an assessment together [clm-ati-standards-035, a hypothesis]. Skyfire&#39;s KYAPay is
+a non-standard counter-example: an individual draft that puts claims about a KYC-verified human into
+an issuer-signed token that may be bound to the presenter&#39;s key [clm-ati-payments-033]. The agent
+projects that bind an owner mostly do so through one operator, such as Alien&#39;s single sign-on or a
+World ID proof [clm-ati-proja-016; clm-ati-discover-027].</p>
+<h3 id="5-7-two-camps-rarely-meet">5.7 Two camps rarely meet<a class="anchor" href="#5-7-two-camps-rarely-meet" aria-label="Link to this section">#</a></h3>
+<p>Enterprise work (WIMSE AIMS, ID-JAG, Entra Agent ID, ZeroID, Zalando&#39;s broker) treats agents as
+workloads acting for a logged-in employee inside one organisation [clm-ati-standards-015;
+clm-ati-discover-008; clm-ati-discover-012]. Open-web and decentralised work (KYA-OS, AGNTCY,
+ERC-8004, Groundmark, ANS) addresses strangers meeting strangers. Payments sits between the two, with
+network-run trust.</p>
+<h3 id="5-8-maturity-and-fragility">5.8 Maturity and fragility<a class="anchor" href="#5-8-maturity-and-fragility" aria-label="Link to this section">#</a></h3>
+<p>Many of the open projects are young or depend on one person. Groundmark, which on paper is the closest
+match to an open, DNS-anchored trust layer, is an individual draft with no deployment found
+[clm-ati-proja-001; clm-ati-proja-005], and its repository was created on 22 November 2026 and had one
+star when measured (GitHub API, recorded in <code>project-comparison.json</code>). Of the default-branch commits in the 90 days to
+30 November 2026, one account made 610 of 625 for KYA-OS, 792 of 935 for OpenA2A AIM and 372 of 406
+for Agent Passport System [clm-ati-discover-038; clm-ati-projb-030]. World&#39;s AgentKit, which bound
+agents to proof of personhood, was deprecated and archived seven months after its beta
+[clm-ati-discover-025; clm-ati-discover-026]. At least four unrelated projects call themselves &quot;Agent
+Identity Protocol&quot; [clm-ati-proja-027].</p>
+<p>Production status is often a company claim. x402&#39;s production status rests on its own statement that
+it has processed millions of transactions [clm-ati-payments-032]. The status of ChatGPT Instant
+Checkout, built on ACP, is disputed: OpenAI launched it in the US on 29 September 2025
+[clm-ati-payments-025], and Mastercard&#39;s merchant guide states that it was discontinued in March 2026
+in favour of checkout on the merchant&#39;s own site [clm-ati-payments-047], a single third-party source
+not confirmed by OpenAI&#39;s own pages when they were fetched.</p>
+<hr>
+<h2 id="6-gap-analysis">6. Gap analysis<a class="anchor" href="#6-gap-analysis" aria-label="Link to this section">#</a></h2>
+<p>The full analysis is in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/research-gap-analysis.md"><code>research-gap-analysis.md</code></a>.</p>
+<h3 id="6-1-solved-solved-in-parts-not-solved">6.1 Solved, solved in parts, not solved<a class="anchor" href="#6-1-solved-solved-in-parts-not-solved" aria-label="Link to this section">#</a></h3>
+<p><strong>Solved individually.</strong> Q6 (request genuine) is solved by RFC 9421 and the specifications that apply
+it, although replay protection is left to each verifier [clm-ati-standards-004; clm-ati-standards-012].
+Q4 (delegated authority) is solved inside each trust domain. Q1 (who is the agent) is solved inside
+each namespace (SPIFFE IDs, Web Bot Auth directories, ANS certificates, DIDs, ERC-8004 tokens), but no
+namespace recognises the others.</p>
+<p><strong>Solved collectively.</strong> For Q3 (owner verified) and Q7 (credentials valid), the parts exist and are
+final or nearly so (OpenID4VP, SD-JWT, VC 2.0, status lists), but agent projects largely do not use
+them. For Q2 (who operates it), Web Bot Auth proves which operator key signed; legal identity of the
+operator comes only from allowlists or network certification.</p>
+<p><strong>Not solved.</strong> Q5 (security assessed) has no issuer and no method in any of the 75 entries. Q8
+(accountability across parties) is named in four entries (KYA-OS&#39;s Responsible Party, Entra&#39;s
+sponsor, AP2&#39;s mandates as dispute evidence, and the audit chain of Transaction Tokens), each within
+its own system, and none publishes liability terms a merchant could rely on [clm-ati-discover-022;
+clm-ati-discover-012].</p>
+<h3 id="6-2-ten-specific-gaps">6.2 Ten specific gaps<a class="anchor" href="#6-2-ten-specific-gaps" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><strong>Merchant-side acceptance policy.</strong> No standard was found that lets a website state which agent
+signals it requires for which action (read, quote, book, order, pay). Adjacent work exists and was
+not fully reviewed: the IETF AI Preferences working group, which concerns usage preferences rather
+than identity signals, and two individual Web Bot Auth drafts filed in November 2026 on capacity
+management and verification outcomes [clm-ati-standards-036]. Mastercard tells merchants not to
+block agents merely because they lack scheme credentials and to apply their usual card-not-present
+measures [clm-ati-payments-045], which leaves each merchant to decide alone.</li>
+<li><strong>Cross-issuer federation</strong>: no format for a public list of agent-credential issuers, or for
+distrusting one.</li>
+<li><strong>Security-assessment attestations</strong>: no claim vocabulary, method, accreditation or expiry rule.</li>
+<li><strong>Accountability binding</strong>: no signed statement of who answers for an agent.</li>
+<li><strong>Privacy-preserving owner verification</strong>: projects reveal the owner to one vendor or give anonymity
+with no one accountable.</li>
+<li><strong>Inclusion of self-hosted agents</strong>: no free, automated path comparable to ACME.</li>
+<li><strong>Revocation and freshness</strong>: most agent credentials have no status mechanism, and few projects say
+when to fail closed; Groundmark does [clm-ati-proja-004].</li>
+<li><strong>Replay and signed-component policy.</strong> Open verifiers with replay caches exist
+[clm-ati-proja-035; clm-ati-standards-012], but none defines which components must be signed and
+when a nonce is required.</li>
+<li><strong>Mandate interoperability</strong> between AP2, Verifiable Intent, ACP, Stripe and RAR vocabularies.</li>
+<li><strong>Issuance transparency and issuer failure.</strong> ANS is the only agent project found with a
+CT-style log of issuance [clm-ati-proja-010]. ERC-8004 registrations sit on public append-only
+blockchains, though the contracts are upgradeable by their owner [clm-ati-discover-015], and KYA-OS
+has a local audit module with Merkle checkpoints. Neither is a staged-distrust procedure.</li>
+</ol>
+<h3 id="6-3-what-the-review-changed">6.3 What the review changed<a class="anchor" href="#6-3-what-the-review-changed" aria-label="Link to this section">#</a></h3>
+<p>The first draft of the gap analysis said that no open verifier with a replay cache existed and that
+no agent project logged issuance. The internal research review found both statements too strong:
+OpenBotAuth&#39;s verifier service keeps a nonce replay cache [clm-ati-proja-035], and ERC-8004 and KYA-OS
+provide partial transparency. The gaps were narrowed accordingly. What is missing is <strong>the
+combination</strong>: an open verifier that joins signature verification, replay protection, owner
+credentials, mandates, status checks, issuer lists and a merchant policy. The parts exist.</p>
+<h3 id="6-4-seven-contribution-options">6.4 Seven contribution options<a class="anchor" href="#6-4-seven-contribution-options" aria-label="Link to this section">#</a></h3>
+<p>The gap analysis weighed seven options: a new protocol; an interoperability mapping; a federated
+trust framework; an open certification method; a merchant acceptance policy standard; a reference
+implementation composing existing technology; and contributions to existing projects. A new protocol
+was rejected, because fragmentation is the dominant failure and the evidence does not demand one. A
+full trust framework was judged premature, because it needs relying parties committed to enforce it
+and none has committed, and because a framework run by a small project would become one more central
+authority. The recommended combination is the acceptance policy, the open assessment method and a
+reference verifier to test them, delivered through contributions to existing venues.</p>
+<hr>
+<h2 id="7-proposed-approach-composing-existing-standards">7. Proposed approach: composing existing standards<a class="anchor" href="#7-proposed-approach-composing-existing-standards" aria-label="Link to this section">#</a></h2>
+<p>OATP 0.1 (Open Agent Trust Profiles) is the draft that results. Its normative text is in
+<a href="../../agent-trust/specification/"><code>specification/</code></a> and its design rationale in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/architecture.md"><code>architecture.md</code></a>. The central hypothesis it was built to test is:</p>
+<blockquote>
+<p>A site can answer all eight trust questions for an agent it has never seen, using only existing
+standards plus one policy profile and a small set of credential profiles.</p>
+</blockquote>
+<h3 id="7-1-compose-do-not-invent">7.1 Compose, do not invent<a class="anchor" href="#7-1-compose-do-not-invent" aria-label="Link to this section">#</a></h3>
+<p>Everything cryptographic is reused. Requests are signed with RFC 9421 in the Web Bot Auth style,
+with keys at the operator&#39;s key directory [src-ati-standards-rfc9421;
+src-ati-standards-draft-webbotauth-protocol-01]. Credentials are SD-JWT VCs [src-ati-standards-rfc9901;
+src-ati-standards-dt-doc-sd-jwt-vc]. Mandates use Rich Authorization Requests [src-ati-standards-rfc9396].
+Revocation uses the Token Status List draft or W3C Bitstring Status List
+[src-ati-standards-dt-doc-status-list; src-ati-standards-w3c-bsl]. Trust lists are JWS documents. The
+genuinely new material is limited to:</p>
+<ol>
+<li>an acceptance policy document, a DNS pointer to it and a baseline profile;</li>
+<li>four credential claim sets, one RAR type and one header (<code>Agent-Credential</code>);</li>
+<li>a trust-list payload and the rules for combining lists;</li>
+<li>a security-assessment method with ten controls and three levels;</li>
+<li>error codes and an aggregate report format.</li>
+</ol>
+<h3 id="7-2-how-each-question-is-answered">7.2 How each question is answered<a class="anchor" href="#7-2-how-each-question-is-answered" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>OATP mechanism</th>
+<th>Reused standard</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Q1 agent</td>
+<td><code>agent_id</code> and software version in an Agent Instance Credential (AIC, at most 24 hours)</td>
+<td>SD-JWT VC; Web Bot Auth directory</td>
+</tr>
+<tr>
+<td>Q2 operator</td>
+<td>Domain control of the <code>Signature-Agent</code> origin (operator assurance level OAL 1); Agent Operator Credential (AOC) for OAL 2-3</td>
+<td>Web Bot Auth, did:web, SD-JWT VC</td>
+</tr>
+<tr>
+<td>Q3 owner</td>
+<td>Delegation Credential (ADC): issuer-attested (Mode A) or principal-signed with an existing identity credential (Mode B); level capped by trust lists</td>
+<td>SD-JWT VC, OpenID4VCI credentials, NIST IAL names</td>
+</tr>
+<tr>
+<td>Q4 authority</td>
+<td><code>authorization_details</code> of type <code>oatp_commerce</code>: actions, origins, per-transaction and total caps, bound to the agent key</td>
+<td>RFC 9396</td>
+</tr>
+<tr>
+<td>Q5 assessed</td>
+<td>Security Assessment Attestation (SAA), levels 1-3, scoped to operator, agent and major version</td>
+<td>SD-JWT VC, status lists</td>
+</tr>
+<tr>
+<td>Q6 genuine</td>
+<td>RFC 9421 with mandatory components, body digest, nonce for actions beyond read and quote, replay cache</td>
+<td>RFC 9421, RFC 9530</td>
+</tr>
+<tr>
+<td>Q7 valid</td>
+<td>Verifier-enforced maximum lifetimes, status lists, per-action fail-closed rules, staged distrust</td>
+<td>Token Status List, JWS</td>
+</tr>
+<tr>
+<td>Q8 accountable</td>
+<td><code>accountable_party</code> in the AOC (contacts, terms, dispute route); identity escrow for private principals</td>
+<td>SD-JWT selective disclosure</td>
+</tr>
+</tbody></table>
+<p>Mode B matters for inclusion. A person who already holds an identity credential in a wallet can sign
+a short-lived delegation to their own agent&#39;s key, without any platform in between. Whether real
+wallets, including EU Digital Identity Wallets, will let a holder key sign an arbitrary delegation has
+not been verified (open issue OI-4).</p>
+<h3 id="7-3-the-acceptance-policy">7.3 The acceptance policy<a class="anchor" href="#7-3-the-acceptance-policy" aria-label="Link to this section">#</a></h3>
+<p>The policy is the merchant&#39;s statement of what each action requires. It is published at a
+well-known URL, optionally pointed to by a DNS TXT record that can carry a digest pin. It has two
+modes, <code>report</code> (the recommended start) and <code>enforce</code>, so a merchant can begin by recording what would
+have been refused, as DMARC <code>p=none</code> did. A missing or unreadable policy is never treated as <code>enforce</code>. Actions are classified by the merchant&#39;s own routes, never by a label the agent
+supplies. The baseline profile, applied to any field a policy leaves out, is:</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Signature</th>
+<th>Operator assurance</th>
+<th>Owner assurance</th>
+<th>Delegation</th>
+<th>Assessment</th>
+<th>Accountability</th>
+<th>If status unavailable</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>read</td>
+<td>optional</td>
+<td>0</td>
+<td>none</td>
+<td>none</td>
+<td>0</td>
+<td>no</td>
+<td>accept and report</td>
+</tr>
+<tr>
+<td>quote</td>
+<td>optional</td>
+<td>0</td>
+<td>none</td>
+<td>none</td>
+<td>0</td>
+<td>no</td>
+<td>accept and report</td>
+</tr>
+<tr>
+<td>book</td>
+<td>required</td>
+<td>1</td>
+<td>IAL1</td>
+<td>required</td>
+<td>0</td>
+<td>no</td>
+<td>accept and report</td>
+</tr>
+<tr>
+<td>order</td>
+<td>required</td>
+<td>1</td>
+<td>IAL1</td>
+<td>required</td>
+<td>1</td>
+<td>yes</td>
+<td>reject</td>
+</tr>
+<tr>
+<td>pay</td>
+<td>required</td>
+<td>1</td>
+<td>IAL2</td>
+<td>required</td>
+<td>1</td>
+<td>yes</td>
+<td>reject</td>
+</tr>
+</tbody></table>
+<p>The baseline deliberately needs nothing that costs the operator money: OAL 1 comes from controlling a
+domain, assessment level 1 is a self-assessment, and a principal can delegate with a credential they
+already hold. Unsigned reads stay allowed, so agents and browsers that do not sign are not shut out.
+Merchants may raise any value. Volume tiers can only raise requirements, counted per registrable
+domain of the operator over 24 hours, in the manner of Gmail&#39;s threshold. A disclosure ceiling lists
+the most an agent may reveal to the site, so a hostile or planted policy cannot harvest more.</p>
+<h3 id="7-4-federation-without-a-root">7.4 Federation without a root<a class="anchor" href="#7-4-federation-without-a-root" aria-label="Link to this section">#</a></h3>
+<p>OATP defines no root key, root list or registry, and this project operates none. A trust list is a
+signed JWS listing issuers by role (operator verifier, delegation issuer, identity issuer, assessor),
+each with a maximum level and a status (active, suspended, distrusted). Lists carry an increasing
+sequence number and the hash of the previous version, and every past version stays published, so the
+list history is itself a transparency log of listing decisions. A relying party pins the lists it
+chooses by key. It can require an issuer to appear on more than one list (<code>min_lists</code>), and by
+default any chosen list can veto an issuer it has distrusted.</p>
+<p>Staged distrust follows the Symantec and Entrust precedent: a list can stop new issuance from a date
+while earlier credentials run out. Because an issuer writes its own issue date, a compromised issuer
+key could backdate. The security review (finding S-8) therefore changed the rule: an earlier
+credential survives staged distrust only if it appears in the issuer&#39;s issuance log before the
+cut-off, and delegation and identity issuers, which must not log individual credentials for privacy
+reasons, are fully distrusted instead. The log plays the part that Certificate Transparency played for
+browsers; its weakness, a log the issuer itself could backfill unless others have already seen signed
+checkpoints, is recorded in the threat model.</p>
+<p>Who might operate lists is unknown. Plausible candidates are bodies that already curate issuers, such
+as national trust-framework registers, industry associations, platforms acting for their own
+customers, or research groups. If none does, merchants fall back to pinning issuers directly, which is
+no worse than today&#39;s single-operator allowlists but no better.</p>
+<h3 id="7-5-assessment-levels">7.5 Assessment levels<a class="anchor" href="#7-5-assessment-levels" aria-label="Link to this section">#</a></h3>
+<p>The assessment method answers Q5 narrowly. It assesses the operator&#39;s controls around the agent, not
+model safety. Ten controls are defined, including key custody (C1), mandate enforcement by a
+deterministic component the model cannot modify (C2), human confirmation above a threshold (C3),
+working abuse and security contacts (C5), revocation readiness with a drill in the last 180 days
+(C6), and containment of untrusted content (C8). The method adopts AP2&#39;s assumption that prompt
+injection cannot be prevented [clm-ati-payments-004]; it asks whether the damage an injected agent can
+do is bounded by controls outside the model.</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Issued by</th>
+<th>Requirement</th>
+<th>Maximum validity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1, self-assessed</td>
+<td>the operator or any assessor</td>
+<td>C1, C2, C5, C6 declared met; all ten answered publicly</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>2, independently reviewed</td>
+<td>an assessor listed at level 2 or above</td>
+<td>all ten reviewed and met</td>
+<td>180 days</td>
+</tr>
+<tr>
+<td>3, independently tested</td>
+<td>an assessor listed at level 3</td>
+<td>as level 2, plus tests of C1, C2, C6 and C8</td>
+<td>180 days</td>
+</tr>
+</tbody></table>
+<p>Attestations are scoped to one agent and one major version and must be revoked on a new major
+version, a change of model family, a new money-spending tool, a key compromise or a change of control.
+They are for verifiers to read, not badges for consumers; operators should not display them as trust
+marks, given the EV evidence [clm-ati-history-006]. Level 1 keeps a free path open for self-hosted
+agents. The injection test suite for level 3 is not yet written (open issue OI-6).</p>
+<h3 id="7-6-reporting">7.6 Reporting<a class="anchor" href="#7-6-reporting" aria-label="Link to this section">#</a></h3>
+<p>Verifiers in report or enforce mode can send aggregate reports, signed with RFC 9421, to the merchant
+and to each operator. Reports contain counts by operator, action, decision and error code, with rows
+below five folded together, and no URLs, IP addresses, nonces, credential identifiers or pairwise
+identifiers. An operator thus learns that its agents are failing a particular check, or that someone
+is impersonating them, as DMARC reports tell domain owners about spoofed mail.</p>
+<hr>
+<h2 id="8-prototype-and-experiments">8. Prototype and experiments<a class="anchor" href="#8-prototype-and-experiments" aria-label="Link to this section">#</a></h2>
+<h3 id="8-1-the-prototype">8.1 The prototype<a class="anchor" href="#8-1-the-prototype" aria-label="Link to this section">#</a></h3>
+<p>The prototype (<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/prototype/README.md"><code>prototype/</code></a>) is a test vehicle, not a product, and is not safe
+for production. It is written for Node.js with no runtime or development dependencies, using only
+<code>node:crypto</code>, <code>node:zlib</code>, <code>node:http</code> and <code>node:test</code>. Every key, issuer, operator, principal, trust
+list, shop and payment is synthetic and generated at run time; DNS and HTTPS fetches are served by an
+in-memory stub and a loopback server; nothing is sent to any third party. The synthetic world has two
+competing operator verifiers, a distrusted issuer, an unlisted issuer, an assessor, a wallet identity
+issuer, a platform operator, a self-hosted operator and two shops.</p>
+<p>The implementation reproduces the RFC 9421 Ed25519 test vector byte for byte, and implements SD-JWT
+issuance and presentation, the four credential profiles, both delegation modes, the merchant spend
+ledger, hash-chained trust lists with anti-rollback, staged distrust and aggregate reports.</p>
+<h3 id="8-2-tests-and-the-central-hypothesis">8.2 Tests and the central hypothesis<a class="anchor" href="#8-2-tests-and-the-central-hypothesis" aria-label="Link to this section">#</a></h3>
+<p>All 102 tests pass on Node v26.12.1: one test for each of the 75 behaviours named in the
+specification, 12 additional tests, and 15 regression tests for the security review. The test that
+carries the hypothesis, <code>e2e_unknown_platform_agent_answers_eight_questions</code>, has a platform agent pay
+at a shop that has no configuration about it beyond two trust-list key pins, over real loopback HTTP.
+The verifier returns a verified, non-null answer for each of Q1 to Q8 using only mechanisms in the
+specification. <strong>For that path, no new mechanism was needed.</strong></p>
+<p>The self-hosted path is less complete. An agent run by a hobbyist, with a domain-controlled key
+directory, a self-assessment and a Mode B mandate from the principal&#39;s wallet, can read, quote and
+book under the baseline, but <code>order</code> and <code>pay</code> fail with exactly one missing requirement:
+accountability (<code>OATP-ACCT-MISSING</code>). An operator credential from a low-cost verifier that holds the
+principal&#39;s identity in escrow closes the gap (finding F-1, open issue OI-3). Whether the free path
+should reach payment without any issuer is an open design question, not a solved one.</p>
+<p>Passing tests are not a security claim. Before the security review, all 87 tests then present passed
+while seven of the findings below were exploitable; none of those tests exercised them.</p>
+<h3 id="8-3-experiment-1-verification-cost">8.3 Experiment 1: verification cost<a class="anchor" href="#8-3-experiment-1-verification-cost" aria-label="Link to this section">#</a></h3>
+<p>Requests were prepared by the agent and verified one after another; 2,000 were measured after 200
+warm-up requests were discarded, on an Intel Xeon E5-2630 v3 (2.40 GHz) under WSL2, single-threaded,
+with warm caches unless stated.</p>
+<table>
+<thead>
+<tr>
+<th>Request</th>
+<th>Signature verifications</th>
+<th>OATP header bytes</th>
+<th>p50 (µs)</th>
+<th>p95 (µs)</th>
+<th>p99 (µs)</th>
+<th>Single-thread requests/s</th>
+<th>Cold p50 (µs)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Unsigned read</td>
+<td>0</td>
+<td>0</td>
+<td>5.1</td>
+<td>12.8</td>
+<td>43.4</td>
+<td>127,863</td>
+<td>5.2</td>
+</tr>
+<tr>
+<td>Signed read (instance key and AIC)</td>
+<td>2</td>
+<td>920</td>
+<td>484.2</td>
+<td>655.3</td>
+<td>814.6</td>
+<td>1,887</td>
+<td>558.1</td>
+</tr>
+<tr>
+<td>Platform pay (AIC, AOC, ADC, SAA)</td>
+<td>5</td>
+<td>4,321</td>
+<td>1,681.3</td>
+<td>1,905.5</td>
+<td>2,126.8</td>
+<td>584</td>
+<td>3,336.3</td>
+</tr>
+<tr>
+<td>Self-hosted book (Mode B chain)</td>
+<td>4</td>
+<td>2,736</td>
+<td>1,108.0</td>
+<td>1,334.5</td>
+<td>1,469.3</td>
+<td>852</td>
+<td>1,642.8</td>
+</tr>
+</tbody></table>
+<p>A raw Ed25519 verification took 132 µs at the median on this CPU, so signature verification is most
+of the cost. Over loopback HTTP, 1,200 sequential platform payments, each with its own basket, all
+returned HTTP 200, with a median end-to-end time of 2,967.9 µs (p95 3,277.7 µs). Cold caches cost seven local fetches
+for a payment (a directory, three issuer key sets, three status lists); in a real deployment each would
+be a network round trip, cached for up to 900 seconds.</p>
+<p><strong>Reading.</strong> A fully credentialed payment costs about 2 ms of CPU to verify on an old server core, so
+verification is unlikely to be a bottleneck for a small shop. The credentials add about 4.3 KB of
+headers to a payment request. These are single runs on one shared machine.</p>
+<h3 id="8-4-experiment-2-policy-decisions">8.4 Experiment 2: policy decisions<a class="anchor" href="#8-4-experiment-2-policy-decisions" aria-label="Link to this section">#</a></h3>
+<p>Fourteen named agent profiles and a seeded random population of 300 synthetic agents sent <code>read</code>,
+<code>quote</code>, <code>book</code>, <code>order</code> and <code>pay</code> (an £80 basket) to a shop under five policies, with the agents&#39; own
+mandate checks bypassed so that the merchant&#39;s decision was measured.</p>
+<table>
+<thead>
+<tr>
+<th>Policy (random population, share accepted)</th>
+<th>read</th>
+<th>quote</th>
+<th>book</th>
+<th>order</th>
+<th>pay</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Baseline (enforce)</td>
+<td>100%</td>
+<td>100%</td>
+<td>70.3%</td>
+<td>16.7%</td>
+<td>13.0%</td>
+</tr>
+<tr>
+<td>Small-shop example (enforce)</td>
+<td>100%</td>
+<td>100%</td>
+<td>70.3%</td>
+<td>16.7%</td>
+<td>13.0%</td>
+</tr>
+<tr>
+<td>Strict: OAL 2 and assessment level 2 for order and pay</td>
+<td>100%</td>
+<td>100%</td>
+<td>70.3%</td>
+<td>6.7%</td>
+<td>5.3%</td>
+</tr>
+<tr>
+<td>Strict plus <code>min_lists: 2</code></td>
+<td>100%</td>
+<td>100%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Small-shop example (report)</td>
+<td>100%</td>
+<td>100%</td>
+<td>70.3%</td>
+<td>16.7%</td>
+<td>13.0%</td>
+</tr>
+</tbody></table>
+<p>The percentages follow from an invented attribute mix and say nothing about real agent populations.
+What the experiment does show is structural: report mode records exactly the decisions enforce mode
+would make while letting traffic through; accountability is the requirement most often unmet for
+<code>pay</code> (194 of 300 agents); and requiring two lists to agree stops every delegation and assessment when,
+as here, only one issuer appears on both lists (finding F-6). A federation rule that sounds prudent can
+silently close a shop to agents if lists do not overlap.</p>
+<h3 id="8-5-experiment-3-revocation-versus-lifetime">8.5 Experiment 3: revocation versus lifetime<a class="anchor" href="#8-5-experiment-3-revocation-versus-lifetime" aria-label="Link to this section">#</a></h3>
+<p>A seven-day mandate with a status entry was revoked at a random point in the verifier&#39;s cache period,
+and the agent kept paying every five seconds until refused (20 trials per cache bound).</p>
+<table>
+<thead>
+<tr>
+<th>Status cache bound</th>
+<th>Exposure p50</th>
+<th>Exposure max</th>
+<th>Status-list fetches per hour (3 lists, one pay per 10 s)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>60 s</td>
+<td>30 s</td>
+<td>60 s</td>
+<td>180</td>
+</tr>
+<tr>
+<td>300 s</td>
+<td>195 s</td>
+<td>295 s</td>
+<td>36</td>
+</tr>
+<tr>
+<td>900 s</td>
+<td>315 s</td>
+<td>895 s</td>
+<td>12</td>
+</tr>
+</tbody></table>
+<p>With a cache bound of 0 seconds, every first refusal was a key-directory failure rather than a
+revocation, and only 59 of 360 steady-load payments were accepted, because the directory cache expired
+at once while directory fetches are limited to one per registrable domain per minute (finding F-3).
+The directory cache needs its own floor.</p>
+<p>Mandates without status were measured for comparison. A one-hour mandate &quot;revoked&quot; at a random moment
+stayed usable for a median of 1,494 seconds; a 24-hour mandate for a median of 45,360 seconds. A model
+with 100,000 samples, assuming revocation at a uniformly random point in the credential&#39;s life, put
+the median exposure at 446 seconds for a status list with a 900-second cache (about 96 small fetches
+per issuer per verifier per day under continuous traffic) and at 43,043 seconds for a 24-hour mandate
+without status. A status token for
+131,072 entries was 379 bytes with nothing revoked and 4,095 bytes at 1% revoked.</p>
+<p><strong>Reading.</strong> With a status list and the default 15-minute cache, a revoked mandate stays usable at one
+verifier for at most 15 minutes. Without status, exposure is the remaining lifetime, so short-lived
+credentials match status lists only when lifetimes are a few minutes, which multiplies issuance. The
+model assumes revocations are published at once; a real publication delay adds to every figure.</p>
+<h3 id="8-6-experiment-4-attack-scenarios">8.6 Experiment 4: attack scenarios<a class="anchor" href="#8-6-experiment-4-attack-scenarios" aria-label="Link to this section">#</a></h3>
+<p>Forty scenarios were run, each in a fresh world, mostly against the small-shop policy in enforce mode.
+<strong>34 were blocked and 6 succeeded; all 40 matched their expected outcome.</strong> Blocked attacks included a
+forged request, same-site and cross-site replay, a swapped basket, a stolen mandate, a borrowed
+operator credential, unlisted and distrusted issuers, an injected over-mandate purchase, a payment
+labelled as a read, repeated small purchases exceeding a total, server-side request forgery through the
+<code>Signature-Agent</code> header, trust-list rollback, and a self-assessment claiming level 3. Scenarios A33 to
+A40 reproduce the security-review findings; before the fixes, A33 crashed the verifier and A34 to A40
+all succeeded.</p>
+<p>The six successes are the design&#39;s honest limits:</p>
+<table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A11 revoked mandate inside the cache window</td>
+<td>accepted 60 seconds after revocation</td>
+</tr>
+<tr>
+<td>A17 cross-merchant spending, agent check bypassed</td>
+<td>£285 spent across two shops against a £200 total</td>
+</tr>
+<tr>
+<td>A18 domain hijack, operator credential without key pin</td>
+<td>attacker&#39;s key inherited OAL 2</td>
+</tr>
+<tr>
+<td>A22 DNS and web both compromised</td>
+<td>agent disclosed the operator&#39;s legal name, bounded by the disclosure ceiling</td>
+</tr>
+<tr>
+<td>A30 status host offline during a booking</td>
+<td>booking proceeded and was reported, by design</td>
+</tr>
+<tr>
+<td>A31 volume tier evaded by 6,000 reads over 3 domains</td>
+<td>no request reached the 5,000-a-day tier</td>
+</tr>
+</tbody></table>
+<p>The suite is not a penetration test and cannot find attacks nobody wrote down.</p>
+<h3 id="8-7-what-the-prototype-does-not-show">8.7 What the prototype does not show<a class="anchor" href="#8-7-what-the-prototype-does-not-show" aria-label="Link to this section">#</a></h3>
+<p>It shows nothing about the real world: there is no real network, DNSSEC, wallet, identity check,
+payment service, language model or user, and the &quot;injected instruction&quot; test uses a scripted plan.
+Synthetic success says nothing about whether issuers, list operators or merchants would take these
+roles. W3C VC 2.0 encoding, signed report delivery, the assessment method itself and the level 3
+injection suite are not implemented.</p>
+<hr>
+<h2 id="9-security-and-privacy">9. Security and privacy<a class="anchor" href="#9-security-and-privacy" aria-label="Link to this section">#</a></h2>
+<h3 id="9-1-threat-model">9.1 Threat model<a class="anchor" href="#9-1-threat-model" aria-label="Link to this section">#</a></h3>
+<p>The threat model (<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/threat-model/README.md"><code>threat-model/README.md</code></a>) covers STRIDE categories plus 15
+agent-specific threats. The most important design positions are:</p>
+<ul>
+<li><strong>Assume the model is compromised.</strong> Prompt injection is treated as something that will succeed.
+The defence is that the signer refuses anything outside the mandate (control C2) and that the
+merchant independently rejects out-of-mandate requests, using an amount computed from its own basket,
+never from the agent&#39;s claim. An injected agent can still act wrongly inside its mandate.</li>
+<li><strong>Keys are short-lived and bound.</strong> Instance keys last at most 24 hours; delegations are bound to one
+key, so a stolen instance key without its delegation reaches only <code>read</code> and <code>quote</code>. An operator
+credential can pin the operator&#39;s better-guarded key, which defeated a domain hijack in the attack
+suite (A18 succeeded only without the pin).</li>
+<li><strong>Issuers will fail.</strong> Trust lists can suspend, distrust or stage distrust, and any chosen list can
+raise the alarm for all.</li>
+<li><strong>Verifiers are attack surface.</strong> Fetching rules refuse private and special-purpose addresses,
+directory fetches are rate-limited per registrable domain and globally, and any exception ends in a
+rejection rather than a crash.</li>
+</ul>
+<h3 id="9-2-the-security-review">9.2 The security review<a class="anchor" href="#9-2-the-security-review" aria-label="Link to this section">#</a></h3>
+<p>The internal security review found two high, eight medium and seven low findings, all accepted and
+fixed. Two illustrate why review matters more than passing tests. In S-1, a credential whose JWS header
+decoded to <code>null</code> threw an exception before any signature check, so one unauthenticated request could
+stop the verifier. In S-2, the same basket could be paid repeatedly, and four £120 payments passed a
+£200 total because the ledger counted the transaction once. Others concerned a policy that could drop
+<code>@authority</code> from the signed components and so permit cross-site replay (S-4), random paths that
+turned 50 requests into 50 fetches to a victim (S-5), and a holder withholding a selectively
+disclosable spending limit (S-7). Each fix is in the code and, where the finding concerned the design,
+in the specification. The structured-field parser has still not been fuzzed, and no independent review
+has taken place.</p>
+<h3 id="9-3-privacy">9.3 Privacy<a class="anchor" href="#9-3-privacy" aria-label="Link to this section">#</a></h3>
+<p>The aim is that a merchant learns a verified, accountable party stands behind a request, at a stated
+assurance level, without learning who the principal is unless a dispute justifies it. Instance keys are
+used per principal and per session; issuers of delegations should issue batches of single-use
+credentials; status lists are fetched whole and have at least 131,072 entries, following Bitstring
+Status List&#39;s group-privacy minimum [clm-ati-standards-032], so a status check does not reveal which
+credential was checked, a lesson from DigiNotar, where status queries revealed users&#39; locations
+[clm-ati-history-012]; pairwise identifiers differ per merchant; and operators that are natural
+persons can withhold their legal name. Delegation and identity issuers must not log individual
+credentials.</p>
+<p>Identity escrow is organisational, not cryptographic. The issuer that verified the principal holds
+the identity and releases it only to an authenticated merchant with dispute evidence, under published
+terms, logging every release and publishing yearly counts. SD-JWT gives no unlinkability when the same
+credential is shown twice, so issuer and merchant collusion can still link a principal to a
+transaction. Network metadata, small-population re-identification and the operator&#39;s complete view of
+its own agent&#39;s activity are outside what OATP can protect.</p>
+<hr>
+<h2 id="10-governance-avoiding-a-new-central-authority">10. Governance: avoiding a new central authority<a class="anchor" href="#10-governance-avoiding-a-new-central-authority" aria-label="Link to this section">#</a></h2>
+<p>The landscape shows the trap clearly. Each live verifier trusts one operator&#39;s list (section 5.3).
+A project proposing &quot;open trust infrastructure&quot; could easily become one more such operator, with its
+own registry, badge and fee. History suggests it would not even be a good one: the CA/Browser Forum
+works because relying parties can eject issuers without consensus, and DNSSEC shows that a single,
+well-run root does not guarantee adoption [clm-ati-history-004; clm-ati-history-050;
+clm-ati-history-021].</p>
+<p>OATP&#39;s governance positions follow from this.</p>
+<ol>
+<li><strong>No root.</strong> No OATP root key, root list or registry exists, and the reference verifier ships with
+no trust list enabled. The repository&#39;s two lists are test-only, signed by throwaway keys.</li>
+<li><strong>Relying parties choose.</strong> Each merchant&#39;s policy names the lists it uses, pinned by key; pins can
+override lists; denials always win.</li>
+<li><strong>Lists compete, in public.</strong> Anyone may publish a list. Every list must publish its inclusion
+policy, its own conflicts of interest and funding, its appeal route, and its full history; entries
+that were ever active can change status but never disappear.</li>
+<li><strong>Several roles, several issuers.</strong> Operator verification, delegation, identity and assessment are
+separate roles. Assessors may not assess agents they built or operate, must disclose commercial
+relationships beyond the fee, and should rotate lead assessors.</li>
+<li><strong>A free path.</strong> Domain control, self-assessment and a principal&#39;s existing wallet credential reach
+<code>read</code>, <code>quote</code> and <code>book</code> under the baseline without paying anyone.</li>
+<li><strong>Specifications belong in standards venues.</strong> Every new element (policy document, header name,
+claim sets, error codes) is provisional and unregistered (open issue OI-1). If the Web Bot Auth,
+OAuth or WIMSE working groups, the OpenID Foundation or DIF take up equivalent work, OATP should
+defer to it.</li>
+<li><strong>This project operates no trust list, assessor or registry</strong>, and Codemind Ltd will not sell
+assessments, listings or verification under OATP (see the roadmap&#39;s &quot;we will not&quot; list).</li>
+</ol>
+<p>These commitments limit only this project. They do not stop a large platform or network adopting a
+similar format and running the only list that matters. The design can make that visible (public list
+history, inclusion policies, aggregate reports) but cannot prevent it. Whether a decentralised outcome
+emerges depends on relying parties choosing several lists, which is a market outcome no specification
+controls.</p>
+<hr>
+<h2 id="11-counterarguments-and-risks">11. Counterarguments and risks<a class="anchor" href="#11-counterarguments-and-risks" aria-label="Link to this section">#</a></h2>
+<h3 id="11-1-a-new-layer-may-be-unnecessary">11.1 A new layer may be unnecessary<a class="anchor" href="#11-1-a-new-layer-may-be-unnecessary" aria-label="Link to this section">#</a></h3>
+<p>The strongest objection is that the existing system already works well enough. Cloudflare&#39;s verified
+bots and signed agents give most sites behind it a working, single-provider answer to Q1, Q2 and Q6
+[clm-ati-standards-008; clm-ati-standards-010]. Card networks certify agents and extend network
+tokens, which already answer Q3, Q4 and Q8 for card payments [clm-ati-payments-015;
+clm-ati-payments-016]. Mastercard tells merchants that agents without scheme credentials are not
+malicious for that reason and should be handled with ordinary card-not-present measures
+[clm-ati-payments-045], which suggests merchants may never need an agent-specific policy at all. Small
+merchants may simply accept their CDN&#39;s and payment provider&#39;s defaults.</p>
+<p>Our answer is partial: those defaults are decided by one provider each, are
+not portable between providers, and do not reach agents outside the programmes. If the defaults prove
+sufficient in practice, the right outcome of this work is a set of contributions to those providers&#39;
+open specifications, not a separate layer.</p>
+<h3 id="11-2-centralisation-by-payment-networks-and-large-platforms">11.2 Centralisation by payment networks and large platforms<a class="anchor" href="#11-2-centralisation-by-payment-networks-and-large-platforms" aria-label="Link to this section">#</a></h3>
+<p>Payment networks may keep their own registries and criteria regardless of any open profile; the
+network-centred model is already in production [clm-ati-payments-015]. A large platform could adopt a
+format like OATP and run the only list most merchants pin, turning a federation format into a new
+gatekeeper. The Web PKI shows both sides: root programmes keep issuers honest, and a few browser makers
+decide who is trusted. Mastercard&#39;s own guidance that consumer-owned agents fall outside scheme
+credentials is, in our reading, evidence against any single scheme becoming the gate for all agent
+traffic [clm-ati-payments-046, a hypothesis], but it is not evidence that an open alternative will be
+used.</p>
+<h3 id="11-3-exclusion-of-open-source-and-self-hosted-agents">11.3 Exclusion of open-source and self-hosted agents<a class="anchor" href="#11-3-exclusion-of-open-source-and-self-hosted-agents" aria-label="Link to this section">#</a></h3>
+<p>Any verification requirement excludes whoever cannot meet it. Network certification criteria are
+private, and manual review does not scale to hobbyists. OATP&#39;s free path is meant to answer this, but
+the prototype shows its limit: under the baseline, a self-hosted agent without an operator credential
+cannot place an order or pay (finding F-1). Merchants that raise requirements, as the strict policies
+in experiment 2 did, exclude more. A security-assessment scheme could become a gatekeeper that
+open-source agents cannot afford at levels 2 and 3. Level 1 self-assessment and the inclusion
+requirements on list operators mitigate this, but only if merchants accept level 1 for the actions that
+matter to them.</p>
+<h3 id="11-4-surveillance">11.4 Surveillance<a class="anchor" href="#11-4-surveillance" aria-label="Link to this section">#</a></h3>
+<p>Signed, credentialed agent traffic is more identifiable than anonymous browsing. A design meant to
+give merchants accountability could, in other hands, give governments or platforms a record of what
+each person&#39;s agent did and where. Key reuse, credential signatures, status indexes and report rows are
+all correlation handles. OATP mitigates each (section 9.3), but SD-JWT is linkable, escrow is
+organisational rather than cryptographic, and an operator sees everything its agent does. A future
+regulation could make owner disclosure mandatory and turn the escrow route into a routine one. The
+design should keep unsigned and anonymous reads possible by default and resist requirements that make
+every agent request attributable to a person.</p>
+<h3 id="11-5-fragmentation-and-adding-to-it">11.5 Fragmentation, and adding to it<a class="anchor" href="#11-5-fragmentation-and-adding-to-it" aria-label="Link to this section">#</a></h3>
+<p>There are already hundreds of agent drafts and at least four projects with the same name
+[clm-ati-discover-001; clm-ati-proja-027]. The only defence against becoming one more is to keep OATP
+small, defer to existing venues, and measure success by what is absorbed elsewhere.</p>
+<h3 id="11-6-assessment-theatre">11.6 Assessment theatre<a class="anchor" href="#11-6-assessment-theatre" aria-label="Link to this section">#</a></h3>
+<p>An attestation can create false confidence. Agents depend on models that change monthly, and
+self-assessment is cheap to lie in. Short validity, revocation on a change of model family and narrow
+scope help, but an assessment can never mean more than the competence and independence of whoever
+performed it.</p>
+<h3 id="11-7-no-forcing-function">11.7 No forcing function<a class="anchor" href="#11-7-no-forcing-function" aria-label="Link to this section">#</a></h3>
+<p>DNSSEC shows that a sound open design can stall for twenty years without a party that requires it
+[clm-ati-history-021]. Nothing in OATP creates demand. Adoption depends on relying parties or platforms
+choosing to enforce. If none does, the specification remains a research artefact.</p>
+<hr>
+<h2 id="12-limitations">12. Limitations<a class="anchor" href="#12-limitations" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><strong>Snapshot.</strong> All evidence was gathered on one day, 30 November 2026, in a field that changes weekly.</li>
+<li><strong>Search limits.</strong> A web-search budget ran out in several streams; some vendor pages refused automated
+access; Persona, Dock, Spruce, Natoma, Incode and others were not researched. Absence is not
+evidence of absence.</li>
+<li><strong>Scoring is judgement.</strong> Y, P and N scores and maturity labels are syntheses by the research team.
+Superlatives in supporting documents are the authors&#39; judgement against named alternatives.</li>
+<li><strong>Company claims.</strong> Production status, funding and adoption figures often rest on the company&#39;s own
+statement and are labelled as such. Funding was recorded only where publicly verified; Skyfire&#39;s and
+Highflame&#39;s remain &quot;not publicly verified&quot;.</li>
+<li><strong>Analogies are hypotheses.</strong> The Web PKI, email and payments may not predict agent ecosystems.</li>
+<li><strong>Synthetic prototype.</strong> No real network, wallet, identity check, payment or model; single-run
+latency measurements on one shared machine; an invented agent population.</li>
+<li><strong>Internal reviews only.</strong> No independent security audit, fuzzing, peer review or user research
+has taken place.</li>
+<li><strong>Adjacent work not fully examined.</strong> The IETF AIPREF working group and two November 2026 Web Bot
+Auth individual drafts were confirmed to exist but their content was not reviewed
+[clm-ati-standards-036].</li>
+<li><strong>No legal analysis.</strong> Liability, consumer protection and data protection questions are noted, not
+analysed.</li>
+</ul>
+<hr>
+<h2 id="13-recommendations">13. Recommendations<a class="anchor" href="#13-recommendations" aria-label="Link to this section">#</a></h2>
+<p>For the research project:</p>
+<ol>
+<li><strong>Do not design a new identity or signing protocol.</strong> Use RFC 9421, Web Bot Auth, SD-JWT VC, RAR and
+status lists.</li>
+<li><strong>Develop the acceptance policy profile and an open reference verifier</strong>, and before claiming a gap,
+compare the policy format with AIPREF and the new Web Bot Auth drafts, and offer replay and policy
+work to existing open verifiers such as OpenBotAuth [src-ati-proja-oba-repo].</li>
+<li><strong>Publish the security-assessment method</strong> as a scoped, short-lived, multi-assessor attestation, and
+write the level 3 injection suite before claiming level 3 is meaningful.</li>
+<li><strong>Contribute rather than compete</strong>: small-business and open-web use cases to Web Bot Auth and WIMSE;
+status-list profiles to AP2 and Verifiable Intent; assessment and delegation claim types to
+Groundmark at DIF and to ANS; open-web use cases to the OpenID Foundation&#39;s AI identity community
+group [src-ati-standards-oidf-aiim-cg]. Groundmark is very young, and AP2 and Verifiable Intent had no
+recent commits, so contributions there may find no reviewer.</li>
+<li><strong>Fix the prototype findings in the specification</strong>: a floor for directory caches (F-3), a rule for
+per-origin mandate batches and cross-merchant totals (F-5, OI-8), a check that <code>min_lists</code> lists
+overlap (F-6), and a decision on the free path to payment (OI-3).</li>
+<li><strong>Commission an independent security review and fuzzing</strong> before any wider use of the code.</li>
+<li><strong>Run report-only measurements with real partners</strong> only under the repository&#39;s safety rules, with
+no real orders or payments.</li>
+</ol>
+<p>For relying parties: start in report mode; require signatures and nonces before requiring identity;
+compute amounts from your own basket; prefer two independent trust lists that overlap; do not display
+agent badges to customers. For standards bodies: define which components must be signed and when a
+nonce is required for agent payments; give issuance logs and staged distrust a standard form; keep
+unsigned reads possible.</p>
+<hr>
+<h2 id="14-conclusion">14. Conclusion<a class="anchor" href="#14-conclusion" aria-label="Link to this section">#</a></h2>
+<p>The building blocks for trustworthy agent traffic largely exist. Request signing has converged among
+the largest players; credentials, selective disclosure and status lists are standardised; delegation is
+expressible in several formats. What is missing is the combination, and three pieces in particular: a
+way for a merchant to say what it requires for each action, a way to say whether an agent&#39;s controls
+were assessed, and a way to know who is accountable. In a synthetic setting, composing existing
+standards with small profiles for these three answered all eight questions for an unknown platform
+agent without any new cryptography. The self-hosted path stopped one requirement short of payment, and
+that gap, together with revocation lag, cross-merchant totals and cheap domain identities, is where the
+remaining design work lies.</p>
+<p>History suggests that technical design is the easier half. HTTPS, email authentication and card
+security spread when a few relying parties required them, when compliance was free and automatic, and
+when issuers could be held to account in public. The same relying-party power can also concentrate
+control. The task for an open effort is therefore to make the right thing cheap, keep every trust
+decision with the relying party, publish every listing decision, and avoid becoming the authority it
+was meant to replace.</p>
+<hr>
+<h2 id="15-data-and-code-availability">15. Data and code availability<a class="anchor" href="#15-data-and-code-availability" aria-label="Link to this section">#</a></h2>
+<p>All material is in the <code>agent-trust-infrastructure/</code> directory of the repository
+irajhetti/agentic-internet-research: the evidence registry (<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/sources/registry.json"><code>sources/registry.json</code></a>), the project
+comparison dataset, the specification, the threat model, the prototype, the experiment scripts and
+their recorded results (<a href="https://github.com/irajhetti/agentic-internet-research/tree/main/agent-trust-infrastructure/experiments/results"><code>experiments/results/</code></a>). The prototype runs with
+<code>npm test</code> and the experiments with <code>npm run experiments</code> in <code>prototype/</code>, with no dependencies to
+install.</p>
+<h2 id="16-conflict-of-interest-disclosure">16. Conflict-of-interest disclosure<a class="anchor" href="#16-conflict-of-interest-disclosure" aria-label="Link to this section">#</a></h2>
+<p>This project is affiliated with Codemind Ltd, a UK company that sells websites (under the InstaWebsite
+brand) to UK small businesses. Small businesses are among the relying parties this paper discusses, and
+Codemind could in future benefit commercially if agent traffic to small business websites becomes
+easier to trust or to serve. No project reviewed here is a Codemind product. The paper recommends that this
+project operate no trust list, assessor or registry, and that Codemind not sell assessments, listings
+or verification under OATP.</p>
+<h2 id="17-ai-assisted-research-disclosure">17. AI-assisted research disclosure<a class="anchor" href="#17-ai-assisted-research-disclosure" aria-label="Link to this section">#</a></h2>
+<p>This paper was prepared with Claude agents (Anthropic) working under human direction. Agents searched
+for and fetched sources, recorded claims in the evidence registry, measured repository metadata, read
+cloned repositories as untrusted data, wrote the specification, prototype and experiments, ran the
+tests and experiments, carried out the two internal reviews, and drafted this text. Every source cited
+was fetched and checked as recorded in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/sources/README.md"><code>sources/</code></a>; sources that could not be
+verified are marked <code>verified: false</code>, and claims are classified by type and status. The human author
+set the questions and scope, directed the work and is responsible for the content. Readers should treat
+the internal reviews as self-review by the same team, not independent review.</p>
+<hr>
+<h2 id="references-2">References<a class="anchor" href="#references-2" aria-label="Link to this section">#</a></h2>
+<p>Generated from the evidence registry: each entry is a source cited directly in this paper or
+supporting a claim cited in it. Full metadata for all 299 sources is in
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/sources/registry.json"><code>sources/registry.json</code></a>. &quot;Unverified&quot; marks a source the research agents
+could not retrieve or check.</p>
+<ul>
+<li>A2A Project (Linux Foundation). <em>A2A Protocol specification (docs/specification.md section 8.4 Agent Card Signing; specification/a2a.proto) at commit 34a8c6a</em>. date unknown. <a href="https://github.com/a2aproject/A2A/blob/main/docs/specification.md">https://github.com/a2aproject/A2A/blob/main/docs/specification.md</a>. Accessed 2026-11-30. <code>src-ati-standards-a2a-spec</code>.</li>
+<li>Agent Name Service project (GitHub organisation). <em>agentnameservice/agent-trust-discovery: Trust Index discovery service (README), GitHub</em>. 2026-07-13. <a href="https://github.com/agentnameservice/agent-trust-discovery">https://github.com/agentnameservice/agent-trust-discovery</a>. Accessed 2026-11-30. <code>src-ati-proja-ans-trust-discovery-repo</code>.</li>
+<li>Agent Name Service project (GitHub organisation). <em>agentnameservice/ans-spec: ANS specifications ANS-0 to ANS-6, API specs, PKI bundles, known registries</em>. 2025-11-19. <a href="https://github.com/agentnameservice/ans-spec">https://github.com/agentnameservice/ans-spec</a>. Accessed 2026-11-30. <code>src-ati-proja-ans-spec-repo</code>.</li>
+<li>Agent Name Service project (GitHub organisation). <em>agentnameservice/ans: reference implementation (registry, transparency log, offline verifier), GitHub</em>. 2026-05-06. <a href="https://github.com/agentnameservice/ans">https://github.com/agentnameservice/ans</a>. Accessed 2026-11-30. <code>src-ati-proja-ans-repo</code>.</li>
+<li>Agentic Commerce Protocol maintainers (OpenAI, Stripe, Meta). <em>agentic-commerce-protocol/agentic-commerce-protocol repository (specs 2025-09-29 to 2026-04-17, RFCs)</em>. 2026-07-17. <a href="https://github.com/agentic-commerce-protocol/agentic-commerce-protocol">https://github.com/agentic-commerce-protocol/agentic-commerce-protocol</a>. Accessed 2026-11-30. <code>src-ati-payments-acp-repo</code>.</li>
+<li>Alien (GitHub organisation alien-id). <em>alien-id/agent-id: Alien Agent ID plugins (core, auth, git, vault, proxy, browser, MCP), GitHub</em>. 2026-03-12. <a href="https://github.com/alien-id/agent-id">https://github.com/alien-id/agent-id</a>. Accessed 2026-11-30. <code>src-ati-proja-alien-repo</code>.</li>
+<li>APNIC Blog. <em>Rolling the root key: What happened?</em>. 2026-10-21. <a href="https://blog.apnic.net/2026/10/21/rolling-the-root-key-what-happened/">https://blog.apnic.net/2026/10/21/rolling-the-root-key-what-happened/</a>. Accessed 2026-11-30. <code>src-ati-history-apnic-ksk-2026</code>.</li>
+<li>Apple. <em>Apple&#39;s Certificate Transparency policy</em>. 2025-04-21. <a href="https://support.apple.com/en-us/103214">https://support.apple.com/en-us/103214</a>. Accessed 2026-11-30. <code>src-ati-history-apple-ct</code>.</li>
+<li>AuthIndicators Working Group (BIMI Group). <em>BIMI FAQs for Senders and ESPs</em>. date unknown. <a href="https://bimigroup.org/faqs-for-senders-esps/">https://bimigroup.org/faqs-for-senders-esps/</a>. Accessed 2026-11-30. <code>src-ati-history-bimi-faq</code>.</li>
+<li>Billions Network. <em>BillionsNetwork/verified-agent-identity (agent skill and scripts)</em>. 2026-02-20. <a href="https://github.com/BillionsNetwork/verified-agent-identity">https://github.com/BillionsNetwork/verified-agent-identity</a>. Accessed 2026-11-30. <code>src-ati-discover-billions-repo</code>.</li>
+<li>CA/Browser Forum. <em>About the CA/Browser Forum</em>. date unknown. <a href="https://cabforum.org/about/">https://cabforum.org/about/</a>. Accessed 2026-11-30. <code>src-ati-history-cabf-about</code>.</li>
+<li>CA/Browser Forum. <em>Ballot SC081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods</em>. 2025-04-11. <a href="https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/">https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/</a>. Accessed 2026-11-30. <code>src-ati-history-cabf-sc081</code>.</li>
+<li>Chromium Blog (Google). <em>A secure web is here to stay</em>. 2018-02-08. <a href="https://blog.chromium.org/2018/02/a-secure-web-is-here-to-stay.html">https://blog.chromium.org/2018/02/a-secure-web-is-here-to-stay.html</a>. Accessed 2026-11-30. <code>src-ati-history-chromium-not-secure</code>.</li>
+<li>Chromium Blog (Google). <em>Evolving Chrome&#39;s security indicators</em>. 2018-05-17. <a href="https://blog.chromium.org/2018/05/evolving-chromes-security-indicators.html">https://blog.chromium.org/2018/05/evolving-chromes-security-indicators.html</a>. Accessed 2026-11-30. <code>src-ati-history-chromium-indicators</code>.</li>
+<li>Chromium project. <em>EV UI Moving to Page Info (Chromium security docs)</em>. 2019. <a href="https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md">https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md</a>. Accessed 2026-11-30. <code>src-ati-history-chromium-ev-page-info</code>.</li>
+<li>Cloudflare. <em>Cloudflare Bots docs: Verified bots (the former &#39;Signed agents&#39; URL redirects here)</em>. 2026-11-12. <a href="https://developers.cloudflare.com/bots/concepts/bot/verified-bots/">https://developers.cloudflare.com/bots/concepts/bot/verified-bots/</a>. Accessed 2026-11-30. <code>src-ati-standards-cf-signed-agents-docs</code>.</li>
+<li>Cloudflare. <em>Cloudflare Bots docs: Web Bot Auth (bot verification reference)</em>. 2026-10-08. <a href="https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/">https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/</a>. Accessed 2026-11-30. <code>src-ati-standards-cf-wba-docs</code>.</li>
+<li>Cloudflare. <em>cloudflare/web-bot-auth repository</em>. 2026-11-28. <a href="https://github.com/cloudflare/web-bot-auth">https://github.com/cloudflare/web-bot-auth</a>. Accessed 2026-11-30. <code>src-ati-payments-web-bot-auth-repo</code>.</li>
+<li>Cloudflare. <em>Launching the x402 Foundation with Coinbase, and support for x402 transactions</em>. 2025-09-23. <a href="https://blog.cloudflare.com/x402/">https://blog.cloudflare.com/x402/</a>. Accessed 2026-11-30. <code>src-ati-payments-cloudflare-x402</code>.</li>
+<li>Cloudflare. <em>Securing agentic commerce: helping AI Agents transact with Visa and Mastercard</em>. 2025-10-24. <a href="https://blog.cloudflare.com/secure-agentic-commerce/">https://blog.cloudflare.com/secure-agentic-commerce/</a>. Accessed 2026-11-30. <code>src-ati-payments-cloudflare-agentic-commerce</code>.</li>
+<li>Cloudflare. <em>The age of agents: cryptographically recognizing agent traffic (Cloudflare blog, signed agents)</em>. 2025-08-28. <a href="https://blog.cloudflare.com/signed-agents/">https://blog.cloudflare.com/signed-agents/</a>. Accessed 2026-11-30. <code>src-ati-standards-cf-signed-agents-blog</code>.</li>
+<li>Decentralized Identity Foundation. <em>decentralized-identity/kya-os-mcp (KYA-OS reference implementation and SPEC.md)</em>. 2026-03-10. <a href="https://github.com/decentralized-identity/kya-os-mcp">https://github.com/decentralized-identity/kya-os-mcp</a>. Accessed 2026-11-30. <code>src-ati-discover-kya-os-repo</code>.</li>
+<li>EMVCo. <em>EMV 3-D Secure</em>. date unknown. <a href="https://www.emvco.com/emv-technologies/3-d-secure/">https://www.emvco.com/emv-technologies/3-d-secure/</a>. Accessed 2026-11-30. <code>src-ati-history-emvco-3ds</code>.</li>
+<li>EMVCo. <em>EMV Payment Tokenisation</em>. date unknown. <a href="https://www.emvco.com/emv-technologies/payment-tokenisation/">https://www.emvco.com/emv-technologies/payment-tokenisation/</a>. Accessed 2026-11-30. <code>src-ati-history-emvco-tokenisation</code>.</li>
+<li>EMVCo. <em>Overview of EMVCo</em>. date unknown. <a href="https://www.emvco.com/about-us/overview-of-emvco/">https://www.emvco.com/about-us/overview-of-emvco/</a>. Accessed 2026-11-30. <code>src-ati-history-emvco-overview</code>.</li>
+<li>ERC-8004 team. <em>erc-8004/erc-8004-contracts (registry contracts and deployment addresses)</em>. 2025-10-08. <a href="https://github.com/erc-8004/erc-8004-contracts">https://github.com/erc-8004/erc-8004-contracts</a>. Accessed 2026-11-30. <code>src-ati-discover-erc8004-contracts-repo</code>.</li>
+<li>European Banking Authority. <em>EBA publishes Opinion on the deadline and process for completing the migration to SCA for e-commerce card-based payment transactions</em>. 2019-10-16. <a href="https://eba.europa.eu/publications-and-media/press-releases/eba-publishes-opinion-deadline-and-process-completing">https://eba.europa.eu/publications-and-media/press-releases/eba-publishes-opinion-deadline-and-process-completing</a>. Accessed 2026-11-30. <code>src-ati-history-eba-sca-2019</code>.</li>
+<li>European Commission. <em>EU Digital Identity Wallet implementing regulations (Digital Building Blocks news page)</em>. date unknown. <a href="https://ec.europa.eu/digital-building-blocks/sites/x/jQB4Kg">https://ec.europa.eu/digital-building-blocks/sites/x/jQB4Kg</a>. Accessed 2026-11-30. <code>src-ati-history-ec-eudi-implementing</code>.</li>
+<li>European Commission. <em>European Digital Identity (EUDI) Regulation</em>. 2026-11-24. <a href="https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation">https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation</a>. Accessed 2026-11-30. <code>src-ati-history-ec-eudi</code>.</li>
+<li>FIDO Alliance. <em>Apple, Google and Microsoft Commit to Expanded Support for FIDO Standard to Accelerate Availability of Passwordless Sign-Ins</em>. 2022-05-05. <a href="https://fidoalliance.org/apple-google-and-microsoft-commit-to-expanded-support-for-fido-standard-to-accelerate-availability-of-passwordless-sign-ins/">https://fidoalliance.org/apple-google-and-microsoft-commit-to-expanded-support-for-fido-standard-to-accelerate-availability-of-passwordless-sign-ins/</a>. Accessed 2026-11-30. <code>src-ati-history-fido-2022</code>.</li>
+<li>Financial Conduct Authority. <em>Deadline extension for Strong Customer Authentication</em>. 2021-05-20. <a href="https://www.fca.org.uk/news/statements/deadline-extension-strong-customer-authentication">https://www.fca.org.uk/news/statements/deadline-extension-strong-customer-authentication</a>. Accessed 2026-11-30. <code>src-ati-history-fca-sca-2021</code>.</li>
+<li>Fox-IT via US SEC EDGAR. <em>Fox-IT interim report on the DigiNotar intrusion (filed as Exhibit 99.2 by VASCO Data Security)</em>. 2011-09-05. <a href="https://www.sec.gov/Archives/edgar/data/1044777/000119312511241796/dex992.htm">https://www.sec.gov/Archives/edgar/data/1044777/000119312511241796/dex992.htm</a>. Accessed 2026-11-30. <code>src-ati-history-foxit-interim</code>.</li>
+<li>GitHub. <em>GitHub API: default-branch commits of decentralized-identity/kya-os-mcp since 2026-09-01, grouped by author account</em>. date unknown. <a href="https://api.github.com/repos/decentralized-identity/kya-os-mcp/commits?since=2026-09-01T00:00:00Z&amp;per_page=100">https://api.github.com/repos/decentralized-identity/kya-os-mcp/commits?since=2026-09-01T00:00:00Z&amp;per_page=100</a>. Accessed 2026-11-30. <code>src-ati-discover-gh-kya-os-commits</code>.</li>
+<li>GitHub. <em>GitHub API: default-branch commits since 2026-09-01 of opena2a-org/agent-identity-management and agent-passport-system/agent-passport-system, grouped by author account</em>. date unknown. <a href="https://api.github.com/repos/opena2a-org/agent-identity-management/commits?since=2026-09-01T00:00:00Z&amp;per_page=100">https://api.github.com/repos/opena2a-org/agent-identity-management/commits?since=2026-09-01T00:00:00Z&amp;per_page=100</a>. Accessed 2026-11-30. <code>src-ati-projb-gh-commit-authors</code>.</li>
+<li>GitHub. <em>GitHub repository search results (gh search repos) for agent identity terms</em>. 2026-11-30. <a href="https://github.com/search?q=agent+identity&amp;type=repositories">https://github.com/search?q=agent+identity&amp;type=repositories</a>. Accessed 2026-11-30. <code>src-ati-discover-github-search</code>.</li>
+<li>GoDaddy. <em>Building trust at internet scale: GoDaddy&#39;s Agent Name Service registry for the agentic AI marketplace</em>. 2025-10-02. <a href="https://www.godaddy.com/resources/news/building-trust-at-internet-scale-godaddys-agent-name-service-registry-for-the-agentic-ai-marketplace">https://www.godaddy.com/resources/news/building-trust-at-internet-scale-godaddys-agent-name-service-registry-for-the-agentic-ai-marketplace</a>. Accessed 2026-11-30. <code>src-ati-proja-ans-godaddy-blog</code>.</li>
+<li>Google (google-agentic-commerce organisation). <em>Agentic Payment Protocol (v0.2) specification, docs/ap2/specification.md</em>. 2026-04-28. <a href="https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md">https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md</a>. Accessed 2026-11-30. <code>src-ati-payments-ap2-spec-v02</code>.</li>
+<li>Google (google-agentic-commerce organisation). <em>AP2 Agent Authorization, docs/ap2/agent_authorization.md</em>. 2026-04-28. <a href="https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/agent_authorization.md">https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/agent_authorization.md</a>. Accessed 2026-11-30. <code>src-ati-payments-ap2-agent-authorization</code>.</li>
+<li>Google (google-agentic-commerce organisation). <em>AP2 Security and Privacy Considerations, docs/ap2/security_and_privacy_considerations.md</em>. 2026-04-28. <a href="https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/security_and_privacy_considerations.md">https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/security_and_privacy_considerations.md</a>. Accessed 2026-11-30. <code>src-ati-payments-ap2-security</code>.</li>
+<li>Google (google-agentic-commerce organisation). <em>google-agentic-commerce/AP2 repository (GitHub API metadata and v0.2.0 tree)</em>. 2026-04-28. <a href="https://github.com/google-agentic-commerce/AP2">https://github.com/google-agentic-commerce/AP2</a>. Accessed 2026-11-30. <code>src-ati-payments-ap2-repo</code>.</li>
+<li>Google Chrome (ct-policy mailing list). <em>Certificate Transparency Enforcement in Google Chrome (ct-policy group notice)</em>. 2018-02. <a href="https://groups.google.com/a/chromium.org/g/ct-policy/c/wHILiYf31DE">https://groups.google.com/a/chromium.org/g/ct-policy/c/wHILiYf31DE</a>. Accessed 2026-11-30. <code>src-ati-history-chrome-ct-2018</code>.</li>
+<li>Google Chrome. <em>Chrome Certificate Transparency Policy</em>. date unknown. <a href="https://googlechrome.github.io/CertificateTransparency/ct_policy.html">https://googlechrome.github.io/CertificateTransparency/ct_policy.html</a>. Accessed 2026-11-30. <code>src-ati-history-chrome-ct-policy</code>.</li>
+<li>Google Security Blog (Chrome Root Program). <em>Sustaining Digital Certificate Security - Entrust Certificate Distrust</em>. 2024-06-27. <a href="https://security.googleblog.com/2024/06/sustaining-digital-certificate-security.html">https://security.googleblog.com/2024/06/sustaining-digital-certificate-security.html</a>. Accessed 2026-11-30. <code>src-ati-history-chrome-entrust</code>.</li>
+<li>Google Security Blog. <em>Chrome&#39;s Plan to Distrust Symantec Certificates</em>. 2017-09-11. <a href="https://security.googleblog.com/2017/09/chromes-plan-to-distrust-symantec.html">https://security.googleblog.com/2017/09/chromes-plan-to-distrust-symantec.html</a>. Accessed 2026-11-30. <code>src-ati-history-chrome-symantec</code>.</li>
+<li>Google. <em>Email sender guidelines (Google Workspace Admin Help)</em>. date unknown. <a href="https://support.google.com/a/answer/81126?hl=en">https://support.google.com/a/answer/81126?hl=en</a>. Accessed 2026-11-30. <code>src-ati-history-google-sender-guidelines</code>.</li>
+<li>Google. <em>New Gmail protections for a safer, less spammy inbox</em>. 2023-10-03. <a href="https://blog.google/products/gmail/gmail-security-authentication-spam-protection/">https://blog.google/products/gmail/gmail-security-authentication-spam-protection/</a>. Accessed 2026-11-30. <code>src-ati-history-gmail-2023</code>.</li>
+<li>Groundmark (GitHub organisation). <em>Groundmark/groundmark-protocol (drafts and proof-of-concept verifier), GitHub</em>. 2026-11-22. <a href="https://github.com/Groundmark/groundmark-protocol">https://github.com/Groundmark/groundmark-protocol</a>. Accessed 2026-11-30. <code>src-ati-proja-groundmark-repo</code>.</li>
+<li>Groundmark. <em>Groundmark: the open trust layer for personal agents</em>. date unknown. <a href="https://groundmark.org">https://groundmark.org</a>. Accessed 2026-11-30. <code>src-ati-proja-groundmark-site</code>.</li>
+<li>IANA / PTI. <em>IANA DNSSEC Information (Root Zone KSK operations)</em>. date unknown. <a href="https://www.iana.org/dnssec">https://www.iana.org/dnssec</a>. Accessed 2026-11-30. <code>src-ati-history-iana-dnssec</code>.</li>
+<li>IETF (Independent Submission, Informational). <em>RFC 7489: Domain-based Message Authentication, Reporting, and Conformance (DMARC)</em>. 2015-03. <a href="https://datatracker.ietf.org/doc/rfc7489/">https://datatracker.ietf.org/doc/rfc7489/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc7489</code>.</li>
+<li>IETF Datatracker (individual Internet-Draft). <em>draft-fane-opena2a-aip (OpenA2A Agent Identity Protocol), IETF Datatracker</em>. 2026-10-06. <a href="https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/">https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/</a>. Accessed 2026-11-30. <code>src-ati-proja-aip-opena2a-draft</code>.</li>
+<li>IETF Datatracker (individual Internet-Draft). <em>draft-noss-jeftovic-groundmark-core (Groundmark Core), revision 01, IETF Datatracker</em>. 2026-11-23. <a href="https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/">https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/</a>. Accessed 2026-11-30. <code>src-ati-proja-groundmark-core-draft</code>.</li>
+<li>IETF Datatracker. <em>draft-brand-indicators-for-message-identification (IETF Datatracker record)</em>. 2026-10-31. <a href="https://datatracker.ietf.org/doc/draft-brand-indicators-for-message-identification/">https://datatracker.ietf.org/doc/draft-brand-indicators-for-message-identification/</a>. Accessed 2026-11-30. <code>src-ati-history-bimi-draft</code>.</li>
+<li>IETF Datatracker. <em>draft-ietf-oauth-v2-1: The OAuth 2.1 Authorization Framework (Datatracker record, revision 17)</em>. 2026-10-31. <a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/">https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/</a>. Accessed 2026-11-30. <code>src-ati-history-oauth21-draft</code>.</li>
+<li>IETF Datatracker. <em>draft-skyfire-oauth-kyapay-token-04: KYAPay Token (IETF Datatracker, individual submission)</em>. 2026-11-16. <a href="https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/">https://datatracker.ietf.org/doc/draft-skyfire-oauth-kyapay-token/</a>. Accessed 2026-11-30. <code>src-ati-payments-kyapay-datatracker</code>.</li>
+<li>IETF Datatracker. <em>IETF Datatracker API: document record for draft-ietf-oauth-sd-jwt-vc (revision -27, 16 Nov 2026; IESG Evaluation)</em>. date unknown. <a href="https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-sd-jwt-vc/?format=json">https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-sd-jwt-vc/?format=json</a>. Accessed 2026-11-30. <code>src-ati-standards-dt-doc-sd-jwt-vc</code>.</li>
+<li>IETF Datatracker. <em>IETF Datatracker API: document record for draft-ietf-oauth-status-list (revision -21, 19 Nov 2026; RFC Ed Queue)</em>. date unknown. <a href="https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-status-list/?format=json">https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-status-list/?format=json</a>. Accessed 2026-11-30. <code>src-ati-standards-dt-doc-status-list</code>.</li>
+<li>IETF Datatracker. <em>IETF Datatracker API: document record for draft-ietf-webbotauth-httpsig-protocol (revision -01, 29 Oct 2026; states Active, I-D Exists, WG Document)</em>. date unknown. <a href="https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-webbotauth-httpsig-protocol/?format=json">https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-webbotauth-httpsig-protocol/?format=json</a>. Accessed 2026-11-30. <code>src-ati-standards-dt-doc-webbotauth-httpsig-protocol</code>.</li>
+<li>IETF Datatracker. <em>IETF Datatracker API: group record for aipref (AI Preferences), state active</em>. date unknown. <a href="https://datatracker.ietf.org/api/v1/group/group/?acronym=aipref&amp;format=json">https://datatracker.ietf.org/api/v1/group/group/?acronym=aipref&amp;format=json</a>. Accessed 2026-11-30. <code>src-ati-standards-dt-aipref-group</code>.</li>
+<li>IETF Datatracker. <em>IETF Datatracker: draft-meunier-webbotauth-capacity-management-00 (individual submission, 15 Nov 2026)</em>. date unknown. <a href="https://datatracker.ietf.org/doc/draft-meunier-webbotauth-capacity-management/doc.json">https://datatracker.ietf.org/doc/draft-meunier-webbotauth-capacity-management/doc.json</a>. Accessed 2026-11-30. <code>src-ati-standards-dt-meunier-capacity</code>.</li>
+<li>IETF Datatracker. <em>IETF Datatracker: draft-suresh-webbotauth-verification-outcome-00 (individual submission, 21 Nov 2026)</em>. date unknown. <a href="https://datatracker.ietf.org/doc/draft-suresh-webbotauth-verification-outcome/doc.json">https://datatracker.ietf.org/doc/draft-suresh-webbotauth-verification-outcome/doc.json</a>. Accessed 2026-11-30. <code>src-ati-standards-dt-suresh-outcome</code>.</li>
+<li>IETF Web Bot Auth WG. <em>HTTP Message Signatures for automated traffic (draft-ietf-webbotauth-httpsig-protocol-01)</em>. 2026-10-29. <a href="https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.txt">https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.txt</a>. Accessed 2026-11-30. <code>src-ati-standards-draft-webbotauth-protocol-01</code>.</li>
+<li>IETF WIMSE WG. <em>AI Identity Management System (draft-ietf-wimse-aims-01)</em>. 2026-11-02. <a href="https://www.ietf.org/archive/id/draft-ietf-wimse-aims-01.txt">https://www.ietf.org/archive/id/draft-ietf-wimse-aims-01.txt</a>. Accessed 2026-11-30. <code>src-ati-standards-draft-wimse-aims-01</code>.</li>
+<li>IETF WIMSE WG. <em>draft-ietf-wimse-aims: AI Identity Management System (Datatracker)</em>. 2026-11-02. <a href="https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/">https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/</a>. Accessed 2026-11-30. <code>src-ati-discover-wimse-aims-datatracker</code>.</li>
+<li>IETF. <em>IETF Datatracker API: Internet-Drafts whose name contains &#39;agent&#39; (402 results)</em>. date unknown. <a href="https://datatracker.ietf.org/api/v1/doc/document/?name__contains=agent&amp;type=draft&amp;limit=200&amp;format=json">https://datatracker.ietf.org/api/v1/doc/document/?name__contains=agent&amp;type=draft&amp;limit=200&amp;format=json</a>. Accessed 2026-11-30. <code>src-ati-discover-ietf-agent-drafts-api</code>.</li>
+<li>IETF. <em>IETF webbotauth working group and draft-ietf-webbotauth-httpsig-protocol-01 (Datatracker API)</em>. 2026-10-29. <a href="https://datatracker.ietf.org/wg/webbotauth/about/">https://datatracker.ietf.org/wg/webbotauth/about/</a>. Accessed 2026-11-30. <code>src-ati-payments-webbotauth-datatracker</code>.</li>
+<li>IETF. <em>RFC 4033: DNS Security Introduction and Requirements</em>. 2005-03. <a href="https://datatracker.ietf.org/doc/rfc4033/">https://datatracker.ietf.org/doc/rfc4033/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc4033</code>.</li>
+<li>IETF. <em>RFC 6376: DomainKeys Identified Mail (DKIM) Signatures</em>. 2011-09. <a href="https://datatracker.ietf.org/doc/rfc6376/">https://datatracker.ietf.org/doc/rfc6376/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc6376</code>.</li>
+<li>IETF. <em>RFC 6698: The DNS-Based Authentication of Named Entities (DANE) TLS Protocol: TLSA</em>. 2012-08. <a href="https://datatracker.ietf.org/doc/rfc6698/">https://datatracker.ietf.org/doc/rfc6698/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc6698</code>.</li>
+<li>IETF. <em>RFC 6749: The OAuth 2.0 Authorization Framework</em>. 2012-10. <a href="https://datatracker.ietf.org/doc/rfc6749/">https://datatracker.ietf.org/doc/rfc6749/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc6749</code>.</li>
+<li>IETF. <em>RFC 6962: Certificate Transparency</em>. 2013-06. <a href="https://datatracker.ietf.org/doc/rfc6962/">https://datatracker.ietf.org/doc/rfc6962/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc6962</code>.</li>
+<li>IETF. <em>RFC 7208: Sender Policy Framework (SPF), Version 1</em>. 2014-04. <a href="https://datatracker.ietf.org/doc/rfc7208/">https://datatracker.ietf.org/doc/rfc7208/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc7208</code>.</li>
+<li>IETF. <em>RFC 7672: SMTP Security via Opportunistic DANE TLS</em>. 2015-10. <a href="https://datatracker.ietf.org/doc/rfc7672/">https://datatracker.ietf.org/doc/rfc7672/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc7672</code>.</li>
+<li>IETF. <em>RFC 8461: SMTP MTA Strict Transport Security (MTA-STS)</em>. 2018-09. <a href="https://datatracker.ietf.org/doc/rfc8461/">https://datatracker.ietf.org/doc/rfc8461/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc8461</code>.</li>
+<li>IETF. <em>RFC 8555: Automatic Certificate Management Environment (ACME)</em>. 2019-03. <a href="https://datatracker.ietf.org/doc/rfc8555/">https://datatracker.ietf.org/doc/rfc8555/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc8555</code>.</li>
+<li>IETF. <em>RFC 8693: OAuth 2.0 Token Exchange</em>. 2020-01. <a href="https://datatracker.ietf.org/doc/rfc8693/">https://datatracker.ietf.org/doc/rfc8693/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc8693</code>.</li>
+<li>IETF. <em>RFC 9162: Certificate Transparency Version 2.0</em>. 2021-12. <a href="https://datatracker.ietf.org/doc/rfc9162/">https://datatracker.ietf.org/doc/rfc9162/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc9162</code>.</li>
+<li>IETF. <em>RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)</em>. 2023-09. <a href="https://datatracker.ietf.org/doc/rfc9449/">https://datatracker.ietf.org/doc/rfc9449/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc9449</code>.</li>
+<li>IETF. <em>RFC 9700: Best Current Practice for OAuth 2.0 Security</em>. 2025-01. <a href="https://datatracker.ietf.org/doc/rfc9700/">https://datatracker.ietf.org/doc/rfc9700/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc9700</code>.</li>
+<li>IETF. <em>RFC 9989: Domain-Based Message Authentication, Reporting, and Conformance (DMARC) [DMARCbis], with RFC 9990 and RFC 9991</em>. 2026-05. <a href="https://datatracker.ietf.org/doc/rfc9989/">https://datatracker.ietf.org/doc/rfc9989/</a>. Accessed 2026-11-30. <code>src-ati-history-rfc9989</code>.</li>
+<li>Independent author (GitHub). <em>sunilp/aip: Agent Identity Protocol (Python and Rust), GitHub</em>. 2026-03-22. <a href="https://github.com/sunilp/aip">https://github.com/sunilp/aip</a>. Accessed 2026-11-30. <code>src-ati-proja-aip-prakash-repo</code>.</li>
+<li>legislation.gov.uk (The National Archives). <em>Data (Use and Access) Act 2025 (c. 18)</em>. 2025-06-19. <a href="https://www.legislation.gov.uk/ukpga/2025/18/contents">https://www.legislation.gov.uk/ukpga/2025/18/contents</a>. Accessed 2026-11-30. <code>src-ati-history-duaa-2025</code>.</li>
+<li>legislation.gov.uk (The National Archives). <em>Data (Use and Access) Act 2025 (c. 18), introductory text</em>. 2025-06-19. <a href="https://www.legislation.gov.uk/ukpga/2025/18/introduction">https://www.legislation.gov.uk/ukpga/2025/18/introduction</a>. Accessed 2026-11-30. <code>src-ati-history-duaa-2025-intro</code>.</li>
+<li>Let&#39;s Encrypt / ISRG. <em>10 years (of Let&#39;s Encrypt certificates)</em>. 2025-12-09. <a href="https://letsencrypt.org/2025/12/09/10-years">https://letsencrypt.org/2025/12/09/10-years</a>. Accessed 2026-11-30. <code>src-ati-history-le-10-years</code>.</li>
+<li>Mastercard. <em>Level 1 Agentic Commerce - Enable Agent Support with Minimal Changes (Mastercard Developers)</em>. date unknown. <a href="https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/agentic-commerce-guide/21/index.md">https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/agentic-commerce-guide/21/index.md</a>. Accessed 2026-11-30. <code>src-ati-payments-mastercard-level1-guide</code>.</li>
+<li>Mastercard. <em>The Rails for Agentic Commerce (Mastercard Developers, merchant-cloud tutorials)</em>. date unknown. <a href="https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/ai-revolution/14/index.md">https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/ai-revolution/14/index.md</a>. Accessed 2026-11-30. <code>src-ati-payments-mastercard-rails-guide</code>.</li>
+<li>Microsoft. <em>What are agent identities? (Microsoft Entra Agent ID)</em>. 2026-11-05. <a href="https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities">https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities</a>. Accessed 2026-11-30. <code>src-ati-discover-entra-agent-identities</code>.</li>
+<li>Model Context Protocol project. <em>Enterprise-Managed Authorization extension (MCP documentation)</em>. 2026-07-28. <a href="https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization">https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization</a>. Accessed 2026-11-30. <code>src-ati-discover-mcp-ema</code>.</li>
+<li>Model Context Protocol project. <em>Model Context Protocol specification 2026-07-28, Basic &gt; Authorization (docs/specification/2026-07-28/basic/authorization/</em>.mdx at commit 1f91d49)*. 2026-07-28. <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/tree/main/docs/specification/2026-07-28/basic/authorization">https://github.com/modelcontextprotocol/modelcontextprotocol/tree/main/docs/specification/2026-07-28/basic/authorization</a>. Accessed 2026-11-30. <code>src-ati-standards-mcp-auth-2026-07-28</code>.</li>
+<li>Mozilla Security Blog. *Fraudulent <em>.google.com certificate</em>. 2011-08-29. <a href="https://blog.mozilla.org/security/2011/08/29/fraudulent-google-com-certificate/">https://blog.mozilla.org/security/2011/08/29/fraudulent-google-com-certificate/</a>. Accessed 2026-11-30. <code>src-ati-history-mozilla-diginotar</code>.</li>
+<li>Mozilla. <em>Mozilla Root Store Policy, Version 3.1 (effective 1 July 2026)</em>. 2026-07-01. <a href="https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/">https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/</a>. Accessed 2026-11-30. <code>src-ati-history-mozilla-root-policy</code>.</li>
+<li>NIST. <em>NIST SP 800-63-4 Digital Identity Guidelines (CSRC publication page)</em>. 2025-07. <a href="https://csrc.nist.gov/pubs/sp/800/63/4/final">https://csrc.nist.gov/pubs/sp/800/63/4/final</a>. Accessed 2026-11-30. <code>src-ati-standards-nist-sp800-63-4</code>.</li>
+<li>npm registry / Beltic. <em>@belticlabs npm packages (kya, kya-core, verifier, agent-signer, agent-risk-sdk, wizard): registry metadata and kya/kya-core/verifier 1.3.3 tarballs</em>. 2026-09-15. <a href="https://www.npmjs.com/org/belticlabs">https://www.npmjs.com/org/belticlabs</a>. Accessed 2026-11-30. <code>src-ati-projb-beltic-npm</code>.</li>
+<li>npm. <em>npm registry download counts API (last month, 2026-10-31 to 2026-11-29)</em>. 2026-11-29. <a href="https://api.npmjs.org/downloads/point/last-month/">https://api.npmjs.org/downloads/point/last-month/</a>. Accessed 2026-11-30. <code>src-ati-discover-npm-downloads</code>.</li>
+<li>Office for Digital Identities and Attributes (GOV.UK blog). <em>Final release of the 1.0 trust framework: what does it mean for you?</em>. 2026-06-10. <a href="https://enablingdigitalidentity.blog.gov.uk/2026/06/10/final-release-of-the-1-0-trust-framework-what-does-it-mean-for-you/">https://enablingdigitalidentity.blog.gov.uk/2026/06/10/final-release-of-the-1-0-trust-framework-what-does-it-mean-for-you/</a>. Accessed 2026-11-30. <code>src-ati-history-ofdia-tf10</code>.</li>
+<li>Office for Digital Identities and Attributes / DSIT. <em>Find registered digital verification services</em>. 2025-12-01. <a href="https://www.gov.uk/guidance/find-registered-digital-verification-services">https://www.gov.uk/guidance/find-registered-digital-verification-services</a>. Accessed 2026-11-30. <code>src-ati-history-uk-dvs-register</code>.</li>
+<li>Office for Digital Identities and Attributes / DSIT. <em>UK digital verification services trust framework (GOV.UK collection)</em>. 2024-09-13. <a href="https://www.gov.uk/government/collections/uk-digital-identity-and-attributes-trust-framework">https://www.gov.uk/government/collections/uk-digital-identity-and-attributes-trust-framework</a>. Accessed 2026-11-30. <code>src-ati-history-uk-dvs-tf</code>.</li>
+<li>Okta. <em>Cross App Access (XAA) concept page</em>. date unknown. <a href="https://developer.okta.com/docs/concepts/xaa">https://developer.okta.com/docs/concepts/xaa</a>. Accessed 2026-11-30. <code>src-ati-discover-okta-xaa-docs</code>.</li>
+<li>Open Agent Identity Protocol (GitHub organisation). <em>openagentidentityprotocol/agentidentityprotocol: AIP spec, conformance suite, docs, GitHub</em>. 2026-01-20. <a href="https://github.com/openagentidentityprotocol/agentidentityprotocol">https://github.com/openagentidentityprotocol/agentidentityprotocol</a>. Accessed 2026-11-30. <code>src-ati-proja-aip-oaip-repo</code>.</li>
+<li>OpenA2A (GitHub organisation). <em>opena2a-standards/agent-identity-protocol (OpenA2A AIP spec), GitHub</em>. 2026-03-23. <a href="https://github.com/opena2a-standards/agent-identity-protocol">https://github.com/opena2a-standards/agent-identity-protocol</a>. Accessed 2026-11-30. <code>src-ati-proja-aip-opena2a-repo</code>.</li>
+<li>OpenA2A. <em>OpenA2A homepage</em>. date unknown. <a href="https://opena2a.org">https://opena2a.org</a>. Accessed 2026-11-30. <code>src-ati-projb-opena2a-site</code>.</li>
+<li>OpenAI. <em>Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol</em>. 2025-09-29. <a href="https://openai.com/index/buy-it-in-chatgpt/">https://openai.com/index/buy-it-in-chatgpt/</a>. Accessed 2026-11-30. <code>src-ati-payments-openai-instant-checkout</code>.</li>
+<li>OpenBotAuth (GitHub organisation). <em>OpenBotAuth/openbotauth: registry, verifier, proxy, SDKs, WordPress plugin, GitHub</em>. 2025-11-17. <a href="https://github.com/OpenBotAuth/openbotauth">https://github.com/OpenBotAuth/openbotauth</a>. Accessed 2026-11-30. <code>src-ati-proja-oba-repo</code>.</li>
+<li>OpenID Foundation. <em>Artificial Intelligence Identity Management Community Group page</em>. date unknown. <a href="https://openid.net/cg/artificial-intelligence-identity-management-community-group/">https://openid.net/cg/artificial-intelligence-identity-management-community-group/</a>. Accessed 2026-11-30. <code>src-ati-standards-oidf-aiim-cg</code>.</li>
+<li>OpenID Foundation. <em>OpenID Continuous Access Evaluation Profile 1.0 (Final)</em>. 2025-08-29. <a href="https://openid.net/specs/openid-caep-1_0.html">https://openid.net/specs/openid-caep-1_0.html</a>. Accessed 2026-11-30. <code>src-ati-standards-caep-1-0</code>.</li>
+<li>OpenID Foundation. <em>OpenID for Verifiable Credential Issuance 1.0 (Final)</em>. 2025-09-16. <a href="https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html">https://openid.net/specs/openid-4-verifiable-credential-issuance-1_0.html</a>. Accessed 2026-11-30. <code>src-ati-standards-oid4vci-1-0</code>.</li>
+<li>OpenID Foundation. <em>OpenID for Verifiable Presentations 1.0 (Final)</em>. 2025-07-09. <a href="https://openid.net/specs/openid-4-verifiable-presentations-1_0.html">https://openid.net/specs/openid-4-verifiable-presentations-1_0.html</a>. Accessed 2026-11-30. <code>src-ati-standards-oid4vp-1-0</code>.</li>
+<li>OpenID Foundation. <em>OpenID Shared Signals Framework Specification 1.0 (Final)</em>. 2025-08-29. <a href="https://openid.net/specs/openid-sharedsignals-framework-1_0.html">https://openid.net/specs/openid-sharedsignals-framework-1_0.html</a>. Accessed 2026-11-30. <code>src-ati-standards-ssf-1-0</code>.</li>
+<li>PayPal. <em>Agent Ready overview and ACP integration guide (PayPal Developer)</em>. date unknown. <a href="https://developer.paypal.com/agent-ready/overview">https://developer.paypal.com/agent-ready/overview</a>. Accessed 2026-11-30. <code>src-ati-payments-paypal-agent-ready</code>.</li>
+<li>RFC Editor / IETF. <em>RFC 9396: OAuth 2.0 Rich Authorization Requests</em>. 2023-05. <a href="https://www.rfc-editor.org/rfc/rfc9396.txt">https://www.rfc-editor.org/rfc/rfc9396.txt</a>. Accessed 2026-11-30. <code>src-ati-standards-rfc9396</code>.</li>
+<li>RFC Editor / IETF. <em>RFC 9421: HTTP Message Signatures</em>. 2024-02. <a href="https://www.rfc-editor.org/rfc/rfc9421.txt">https://www.rfc-editor.org/rfc/rfc9421.txt</a>. Accessed 2026-11-30. <code>src-ati-standards-rfc9421</code>.</li>
+<li>RFC Editor / IETF. <em>RFC 9901: Selective Disclosure for JSON Web Tokens</em>. 2025-11. <a href="https://www.rfc-editor.org/rfc/rfc9901.txt">https://www.rfc-editor.org/rfc/rfc9901.txt</a>. Accessed 2026-11-30. <code>src-ati-standards-rfc9901</code>.</li>
+<li>Skyfire Systems. <em>skyfire-xyz/draft-skyfire-oauth-kyapay-token repository (draft source)</em>. 2026-11-16. <a href="https://github.com/skyfire-xyz/draft-skyfire-oauth-kyapay-token">https://github.com/skyfire-xyz/draft-skyfire-oauth-kyapay-token</a>. Accessed 2026-11-30. <code>src-ati-payments-kyapay-draft-repo</code>.</li>
+<li>Skyfire Systems. <em>skyfire-xyz/kyapay repository (data model, verification examples, Community Specification licence)</em>. 2026-09-11. <a href="https://github.com/skyfire-xyz/kyapay">https://github.com/skyfire-xyz/kyapay</a>. Accessed 2026-11-30. <code>src-ati-payments-kyapay-repo</code>.</li>
+<li>Stripe. <em>Shared payment tokens (Stripe Docs, sellers variant)</em>. date unknown. <a href="https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens">https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens</a>. Accessed 2026-11-30. <code>src-ati-payments-stripe-spt-docs</code>.</li>
+<li>TechCrunch. <em>World launches tool to verify humans behind AI shopping agents</em>. 2026-03-17. <a href="https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/">https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/</a>. Accessed 2026-11-30. <code>src-ati-discover-techcrunch-agentkit</code>.</li>
+<li>UCP Authors. <em>Universal-Commerce-Protocol/ucp repository (overview, signatures, AP2 mandates extension) and central MAINTAINERS.md</em>. 2026-08-25. <a href="https://github.com/Universal-Commerce-Protocol/ucp">https://github.com/Universal-Commerce-Protocol/ucp</a>. Accessed 2026-11-30. <code>src-ati-payments-ucp-repo</code>.</li>
+<li>Verifiable Intent contributors (README: maintained by Mastercard). <em>agent-intent/verifiable-intent repository (Verifiable Intent v0.1 draft spec and Python SDK)</em>. 2026-04-20. <a href="https://github.com/agent-intent/verifiable-intent">https://github.com/agent-intent/verifiable-intent</a>. Accessed 2026-11-30. <code>src-ati-payments-vi-repo</code>.</li>
+<li>Verifiable Intent contributors. <em>Verifiable Intent website</em>. date unknown. <a href="https://verifiableintent.dev/">https://verifiableintent.dev/</a>. Accessed 2026-11-30. <code>src-ati-payments-vi-site</code>.</li>
+<li>Visa Inc.. <em>Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce</em>. 2025-10-14. <a href="https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx">https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx</a>. Accessed 2026-11-30. <code>src-ati-payments-visa-tap-press</code>.</li>
+<li>Visa. <em>visa/trusted-agent-protocol repository (sample agent, CDN proxy, agent registry, merchant)</em>. 2025-10-28. <a href="https://github.com/visa/trusted-agent-protocol">https://github.com/visa/trusted-agent-protocol</a>. Accessed 2026-11-30. <code>src-ati-payments-visa-tap-repo</code>.</li>
+<li>W3C. <em>Bitstring Status List v1.0 (W3C Recommendation)</em>. 2025-05-15. <a href="https://www.w3.org/TR/vc-bitstring-status-list/">https://www.w3.org/TR/vc-bitstring-status-list/</a>. Accessed 2026-11-30. <code>src-ati-standards-w3c-bsl</code>.</li>
+<li>W3C. <em>Verifiable Credentials Data Model v2.0 (W3C Recommendation)</em>. 2025-05-15. <a href="https://www.w3.org/TR/vc-data-model-2.0/">https://www.w3.org/TR/vc-data-model-2.0/</a>. Accessed 2026-11-30. <code>src-ati-standards-w3c-vc2</code>.</li>
+<li>W3C. <em>Web Authentication: An API for accessing Public Key Credentials Level 1 (W3C Recommendation)</em>. 2019-03-04. <a href="https://www.w3.org/TR/2019/REC-webauthn-1-20190304/">https://www.w3.org/TR/2019/REC-webauthn-1-20190304/</a>. Accessed 2026-11-30. <code>src-ati-history-webauthn1</code>.</li>
+<li>W3C. <em>Web Authentication: An API for accessing Public Key Credentials Level 3 (W3C Recommendation)</em>. 2026-08-25. <a href="https://www.w3.org/TR/webauthn-3/">https://www.w3.org/TR/webauthn-3/</a>. Accessed 2026-11-30. <code>src-ati-history-webauthn3</code>.</li>
+<li>World / Tools for Humanity. <em>worldcoin/agentkit (archived; AgentBook contract, x402 integration)</em>. 2026-02-23. <a href="https://github.com/worldcoin/agentkit">https://github.com/worldcoin/agentkit</a>. Accessed 2026-11-30. <code>src-ati-discover-agentkit-repo</code>.</li>
+<li>x402 Foundation. <em>x402-foundation/x402 repository (specs v1/v2, SDKs, TSC.md, charter, audits)</em>. 2026-11-29. <a href="https://github.com/x402-foundation/x402">https://github.com/x402-foundation/x402</a>. Accessed 2026-11-30. <code>src-ati-payments-x402-repo</code>.</li>
+<li>x402 Foundation. <em>x402.org</em>. 2026-10-27. <a href="https://www.x402.org/">https://www.x402.org/</a>. Accessed 2026-11-30. <code>src-ati-payments-x402-site</code>.</li>
+<li>Yahoo. <em>Sender Best Practices (Yahoo Sender Hub)</em>. date unknown. <a href="https://senders.yahooinc.com/best-practices/">https://senders.yahooinc.com/best-practices/</a>. Accessed 2026-11-30. <code>src-ati-history-yahoo-sender</code>.</li>
+</ul>
+<p>Claims cited (112): clm-ati-discover-001, clm-ati-discover-002, clm-ati-discover-007, clm-ati-discover-008, clm-ati-discover-012, clm-ati-discover-014, clm-ati-discover-015, clm-ati-discover-022, clm-ati-discover-025, clm-ati-discover-026, clm-ati-discover-027, clm-ati-discover-029, clm-ati-discover-037, clm-ati-discover-038, clm-ati-history-003, clm-ati-history-004, clm-ati-history-005, clm-ati-history-006, clm-ati-history-007, clm-ati-history-008, clm-ati-history-009, clm-ati-history-010, clm-ati-history-011, clm-ati-history-012, clm-ati-history-013, clm-ati-history-014, clm-ati-history-015, clm-ati-history-016, clm-ati-history-017, clm-ati-history-018, clm-ati-history-019, clm-ati-history-020, clm-ati-history-021, clm-ati-history-022, clm-ati-history-023, clm-ati-history-024, clm-ati-history-025, clm-ati-history-026, clm-ati-history-027, clm-ati-history-028, clm-ati-history-029, clm-ati-history-030, clm-ati-history-031, clm-ati-history-032, clm-ati-history-034, clm-ati-history-035, clm-ati-history-036, clm-ati-history-037, clm-ati-history-039, clm-ati-history-040, clm-ati-history-042, clm-ati-history-043, clm-ati-history-044, clm-ati-history-045, clm-ati-history-046, clm-ati-history-048, clm-ati-history-049, clm-ati-history-050, clm-ati-payments-002, clm-ati-payments-004, clm-ati-payments-005, clm-ati-payments-006, clm-ati-payments-008, clm-ati-payments-009, clm-ati-payments-014, clm-ati-payments-015, clm-ati-payments-016, clm-ati-payments-019, clm-ati-payments-021, clm-ati-payments-022, clm-ati-payments-023, clm-ati-payments-024, clm-ati-payments-025, clm-ati-payments-026, clm-ati-payments-031, clm-ati-payments-032, clm-ati-payments-033, clm-ati-payments-034, clm-ati-payments-041, clm-ati-payments-045, clm-ati-payments-046, clm-ati-payments-047, clm-ati-proja-001, clm-ati-proja-002, clm-ati-proja-004, clm-ati-proja-005, clm-ati-proja-010, clm-ati-proja-011, clm-ati-proja-012, clm-ati-proja-016, clm-ati-proja-027, clm-ati-proja-034, clm-ati-proja-035, clm-ati-projb-015, clm-ati-projb-026, clm-ati-projb-027, clm-ati-projb-030, clm-ati-standards-001, clm-ati-standards-002, clm-ati-standards-003, clm-ati-standards-004, clm-ati-standards-005, clm-ati-standards-008, clm-ati-standards-010, clm-ati-standards-012, clm-ati-standards-015, clm-ati-standards-029, clm-ati-standards-031, clm-ati-standards-032, clm-ati-standards-034, clm-ati-standards-035, clm-ati-standards-036.</p>
+</div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../../data/index.json">Data (JSON)</a></li><li><a href="../../llms.txt">llms.txt</a></li><li><a href="../../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

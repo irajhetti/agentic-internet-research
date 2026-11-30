@@ -121,8 +121,8 @@
     ]
   },
   {
-    "title": "Integrate the agent trust infrastructure study",
-    "body": "A parallel study on agent identity and trust is on the branch `research/agent-trust-infrastructure`, under review, and is not used in the working paper. The site's Agent trust page shows a placeholder on main.\n\nTasks: review the branch against AGENTS.md (registry format, verification, validator), merge it as a separate research output with its own version, and decide how, if at all, the main paper should refer to it.\n\nSee ROADMAP.md and the working paper v0.1 (research/working-paper.md).",
+    "title": "Independent review of the agent trust study",
+    "body": "The agent trust study (`agent-trust-infrastructure/`) is merged into main, its evidence is in the main registry as `datasets/evidence/ati-*.json`, and the working paper summarises it in section 10.1. It has had internal reviews only.\n\nTasks: an independent review of the study, its OATP 0.1 draft profiles and its prototype, including fuzzing of the parsers (Phase 1 of agent-trust-infrastructure/roadmap.md); and the Phase 0 prior-art check against the IETF AIPREF work and the two November 2026 Web Bot Auth individual drafts.\n\nSee agent-trust-infrastructure/roadmap.md and the working paper v0.1 (research/working-paper.md).",
     "labels": [
       "agent-trust",
       "review"

@@ -99,7 +99,7 @@ ISO 18245. Drafts are cited at their state on 30 November 2026 (clm-ati-standard
 | Id | Issue |
 |---|---|
 | OI-1 | `Agent-Credential` header name, `vct` strings, `_agent-policy` DNS label (RFC 8552 underscore registry) and the well-known suffix are provisional and unregistered. Align with the Web Bot Auth WG before 1.0. |
-| OI-2 | Operators on shared key-directory hosts (path-scoped `Signature-Agent`, for example OpenBotAuth's registry, clm-ati-projA-019) get OAL 0 for the operator. A safe rule for path-scoped operators is needed. |
+| OI-2 | Operators on shared key-directory hosts (path-scoped `Signature-Agent`, for example OpenBotAuth's registry, clm-ati-proja-019) get OAL 0 for the operator. A safe rule for path-scoped operators is needed. |
 | OI-3 | A self-hosting principal who is also the operator cannot meet `accountability: true` without an Operator Credential. Should a Mode B chain with an escrow-capable identity issuer satisfy it? The prototype will show the gap (test `e2e_self_hosted_agent_free_path_reads_and_quotes_and_learns_pay_requirements`). |
 | OI-4 | Whether EU Digital Identity Wallets and other wallets will let a holder key sign an arbitrary Delegation Credential (Mode B). Not verified. |
 | OI-5 | W3C VC 2.0 + Bitstring Status List adapter (credential-profiles.md section 7). |

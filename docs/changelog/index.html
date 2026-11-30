@@ -25,17 +25,27 @@
 <a href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>; research outputs use vMAJOR.MINOR
 (see <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">GOVERNANCE.md</a>).</p>
 <h2 id="unreleased">Unreleased<a class="anchor" href="#unreleased" aria-label="Link to this section">#</a></h2>
-<h3 id="added">Added<a class="anchor" href="#added" aria-label="Link to this section">#</a></h3>
+<p>Nothing yet.</p>
+<h2 id="0-1-0-2026-11-30">0.1.0 - 2026-11-30<a class="anchor" href="#0-1-0-2026-11-30" aria-label="Link to this section">#</a></h2>
+<p>First public release of the project: working paper v0.1 (not peer-reviewed), evidence registry, ARI
+v0.1 (draft), Experiments 1-3, adoption scenarios, <code>ari-scan</code> 0.1.0 and the reference
+implementation, plus the companion agent-trust study. Tagged as v0.1.0; the Zenodo DOI is pending owner action (see
+<a href="../roadmap/">ROADMAP.md</a> and <code>decisions/0005-zenodo-doi-plan.md</code>).</p>
+<h3 id="added-before-tagging">Added before tagging<a class="anchor" href="#added-before-tagging" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>Three accessible SVG diagrams in <code>diagrams/</code> (agent-business interaction layers, ARI v0.1
 categories and weights, delegated-authority flow), each with a title, long description and source,
 linked from the working paper as Figures 1-3. They restate existing content; no new claims.</li>
 </ul>
-<h2 id="0-1-0-2026-11-30">0.1.0 - 2026-11-30<a class="anchor" href="#0-1-0-2026-11-30" aria-label="Link to this section">#</a></h2>
-<p>First public release of the project: working paper v0.1 (not peer-reviewed), evidence registry, ARI
-v0.1 (draft), Experiments 1-3, adoption scenarios, <code>ari-scan</code> 0.1.0 and the reference
-implementation. The Git tag, GitHub release and Zenodo DOI are pending owner action (see
-<a href="../roadmap/">ROADMAP.md</a> and <code>decisions/0005-zenodo-doi-plan.md</code>).</p>
+<h3 id="changed-before-tagging">Changed before tagging<a class="anchor" href="#changed-before-tagging" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Working paper, abstract and README wording on the companion agent-trust study narrowed to what it
+found (scoped &quot;found&quot; qualifiers, the stream hypothesis no longer called the study&#39;s central one,
+three missing pieces including accountability, the bypassed agent check in the £285 attack). Stale
+registry counts in the methodology, limitations and literature review are scoped to the paper&#39;s own
+21 files. <code>scripts/build-refs.mjs</code> now ranks <code>src-ati-*</code> ids last when merging by URL, so the
+paper&#39;s References keep their main-topic titles. The PDF is regenerated.</li>
+</ul>
 <h3 id="summary">Summary<a class="anchor" href="#summary" aria-label="Link to this section">#</a></h3>
 <ul>
 <li><strong>Verdict on the title hypothesis.</strong> As worded, &quot;Open Your Business to AI Agents or Risk Becoming
@@ -50,6 +60,15 @@ marketplaces with enough coverage, affiliated self-assessments kept unranked.</l
 robots.txt; 10 of 36 homepages requested refused, challenged or timed out); scripted agents against
 the reference implementation (24 task-agent cells, 240 runs); a language-model agent pilot on ten UK
 retailers (9 of 50 tasks completed).</li>
+<li><strong>Agent trust study included.</strong> The companion study <em>Trust Infrastructure for Human-Authorised AI
+Agents</em> (Draft 0.1, <code>agent-trust-infrastructure/</code>): a review of 75 projects, standards and
+programmes against eight trust questions, a historical analysis, a gap analysis, OATP 0.1 draft
+profiles, a threat model, a synthetic prototype (102 of 102 tests pass) and four experiments. Its six
+registry files are copied to <code>datasets/evidence/ati-*.json</code> (a test keeps the copies equal), bringing
+the merged registry to 1,317 unique sources (1,508 records) and 1,485 claims in 27 topic files. The
+working paper summarises it in a new section 10.1, adds an &quot;Agent trust work&quot; recommendation and one
+abstract sentence, and now cites 301 claims. The site publishes the study&#39;s overview, working paper
+and specification (<code>agent-trust/</code>, <code>agent-trust/paper/</code>, <code>agent-trust/specification/</code>).</li>
 <li><strong>Known issues carried into this release.</strong> No independent or human review; no person has checked
 every claim; Experiment 3 was self-graded; the reference implementation&#39;s HTML checkout has a
 re-pricing defect (A3) and a sign-out gap (A2); the ARI weights were set after the affiliated scores

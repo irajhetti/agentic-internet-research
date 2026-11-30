@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DIRS = ['scanner/test', 'reference-implementation/test', 'agent-readiness-index', 'tests'];
+const DIRS = ['scanner/test', 'reference-implementation/test', 'agent-readiness-index', 'agent-trust-infrastructure/tests', 'tests'];
 const TEST_FILE = /(\.test|[-_]test)\.[cm]?js$|^test-.+\.[cm]?js$/;
 
 function find(dir) {

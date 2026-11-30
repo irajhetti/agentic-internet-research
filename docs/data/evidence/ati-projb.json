@@ -1,0 +1,630 @@
+{
+  "topic": "ati-projb",
+  "title": "Agent trust infrastructure: named projects B (AID, ZeroID, OpenA2A AIM, Agent Passport System, Zalando Agentic Identity Broker, Beltic)",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-ati-projb-aid-github",
+      "title": "agentcommunity/agent-identity-discovery (GitHub repository, API metadata and shallow clone at d7a6de1)",
+      "url": "https://github.com/agentcommunity/agent-identity-discovery",
+      "publisher": "Agent Community",
+      "author": null,
+      "published": "2025-07-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aid-draft-00",
+      "title": "Agent Identity and Discovery (AID), draft-nemethi-aid-agent-identity-discovery-00",
+      "url": "https://datatracker.ietf.org/doc/draft-nemethi-aid-agent-identity-discovery/",
+      "publisher": "IETF Datatracker (individual Internet-Draft)",
+      "author": "Balazs Nemethi",
+      "published": "2026-03-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aid-dawn-draft-00",
+      "title": "Agent Identity and Discovery (AID), draft-nemethi-dawn-aid-00",
+      "url": "https://datatracker.ietf.org/doc/draft-nemethi-dawn-aid/",
+      "publisher": "IETF Datatracker (individual Internet-Draft)",
+      "author": "Balazs Nemethi",
+      "published": "2026-09-02",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aid-site",
+      "title": "AID: Agent Identity & Discovery (project website, v2.1.1)",
+      "url": "https://aid.agentcommunity.org/",
+      "publisher": "Open Agent Registry, Inc.",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-zeroid-github",
+      "title": "highflame-ai/zeroid (GitHub repository, API metadata and shallow clone at e1c1a69)",
+      "url": "https://github.com/highflame-ai/zeroid",
+      "publisher": "Highflame",
+      "author": null,
+      "published": "2026-03-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-zeroid-helpnet",
+      "title": "ZeroID: Open-source identity platform for autonomous AI agents",
+      "url": "https://www.helpnetsecurity.com/2026/04/13/zeroid-open-source-identity-platform-autonomous-ai-agents",
+      "publisher": "Help Net Security",
+      "author": null,
+      "published": "2026-04-13",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-highflame-site",
+      "title": "Highflame homepage",
+      "url": "https://highflame.com/",
+      "publisher": "Highflame",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-zeroid-businesswire",
+      "title": "Highflame ZeroID launch press release (Business Wire)",
+      "url": "https://www.businesswire.com/news/home/20260408397044/en",
+      "publisher": "Business Wire",
+      "author": null,
+      "published": "2026-04-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-ati-projb-aim-github",
+      "title": "opena2a-org/agent-identity-management (GitHub repository, API metadata and shallow clone at e6d1686)",
+      "url": "https://github.com/opena2a-org/agent-identity-management",
+      "publisher": "OpenA2A",
+      "author": null,
+      "published": "2025-10-06",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aim-ghsa",
+      "title": "Published security advisories for opena2a-org/agent-identity-management (GitHub API)",
+      "url": "https://github.com/opena2a-org/agent-identity-management/security/advisories",
+      "publisher": "GitHub / OpenA2A",
+      "author": null,
+      "published": "2026-09-24",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aip-draft",
+      "title": "OpenA2A Agent Identity Protocol, draft-fane-opena2a-aip (latest -04)",
+      "url": "https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/",
+      "publisher": "IETF Datatracker (individual Internet-Draft)",
+      "author": "Abdel Fane",
+      "published": "2026-10-06",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-opena2a-site",
+      "title": "OpenA2A homepage",
+      "url": "https://opena2a.org",
+      "publisher": "OpenA2A",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aps-github",
+      "title": "agent-passport-system/agent-passport-system (GitHub repository, API metadata and shallow clone at d182475)",
+      "url": "https://github.com/agent-passport-system/agent-passport-system",
+      "publisher": "Agent Passport System project",
+      "author": null,
+      "published": "2026-02-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aps-ghsa",
+      "title": "Published security advisories for agent-passport-system/agent-passport-system (GitHub API)",
+      "url": "https://github.com/agent-passport-system/agent-passport-system/security/advisories",
+      "publisher": "GitHub / Agent Passport System project",
+      "author": null,
+      "published": "2026-11-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aps-draft",
+      "title": "Agent Passport System, draft-pidlisnyi-aps (latest -04)",
+      "url": "https://datatracker.ietf.org/doc/draft-pidlisnyi-aps/",
+      "publisher": "IETF Datatracker (individual Internet-Draft)",
+      "author": "Tymofii Pidlisnyi",
+      "published": "2026-09-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aps-site",
+      "title": "Agent Passport System homepage",
+      "url": "https://agent-passport.org/",
+      "publisher": "Agent Passport System project",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aib-github",
+      "title": "zalando-incubator/agentic-identity-broker (GitHub repository, API metadata and shallow clone at 68de24f)",
+      "url": "https://github.com/zalando-incubator/agentic-identity-broker",
+      "publisher": "Zalando SE",
+      "author": null,
+      "published": "2026-07-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aib-ghsa",
+      "title": "Published security advisories for zalando-incubator/agentic-identity-broker (GitHub API)",
+      "url": "https://github.com/zalando-incubator/agentic-identity-broker/security/advisories",
+      "publisher": "GitHub / Zalando SE",
+      "author": null,
+      "published": "2026-09-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aib-talk",
+      "title": "Economies of Scale for MCP and Agents: Why You Need an Identity Broker (AGNTCon + MCPCon Europe 2026)",
+      "url": "https://agntconmcpconeu26.sched.com/event/2RBAI",
+      "publisher": "AGNTCon + MCPCon Europe 2026 (Sched)",
+      "author": null,
+      "published": "2026-09-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-aib-site",
+      "title": "Agentic Identity Broker documentation site",
+      "url": "https://agenticidentitybroker.dev",
+      "publisher": "Agentic Identity Broker contributors (Zalando SE)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-beltic-prn",
+      "title": "Beltic Emerges from Stealth to Secure Autonomous Agent Transactions at Scale",
+      "url": "https://www.prnewswire.com/news-releases/beltic-emerges-from-stealth-to-secure-autonomous-agent-transactions-at-scale-302893772.html",
+      "publisher": "Beltic, Inc. via PR Newswire",
+      "author": null,
+      "published": "2026-09-30",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-beltic-site",
+      "title": "Beltic homepage",
+      "url": "https://www.beltic.com/",
+      "publisher": "Beltic, Inc.",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-beltic-npm",
+      "title": "@belticlabs npm packages (kya, kya-core, verifier, agent-signer, agent-risk-sdk, wizard): registry metadata and kya/kya-core/verifier 1.3.3 tarballs",
+      "url": "https://www.npmjs.com/org/belticlabs",
+      "publisher": "npm registry / Beltic",
+      "author": null,
+      "published": "2026-09-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-beltic-github",
+      "title": "Beltic GitHub organisations beltichq and belticlabs (GitHub API)",
+      "url": "https://github.com/beltichq",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2025-06-04",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-beltic-cli-mirror",
+      "title": "paritoshk/beltic-cli: CLI for signing and verifying Beltic credentials (personal repository, affiliation unverified)",
+      "url": "https://github.com/paritoshk/beltic-cli",
+      "publisher": "GitHub (personal account)",
+      "author": null,
+      "published": "2025-12-05",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "id": "src-ati-projb-gh-commit-authors",
+      "title": "GitHub API: default-branch commits since 2026-09-01 of opena2a-org/agent-identity-management and agent-passport-system/agent-passport-system, grouped by author account",
+      "url": "https://api.github.com/repos/opena2a-org/agent-identity-management/commits?since=2026-09-01T00:00:00Z&per_page=100",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ati-projb-001",
+      "statement": "AID discovery publishes a single DNS TXT record at _agent.<domain> whose required keys are v, uri and proto, with an optional Ed25519 public key (pka) for endpoint proof.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aid-github",
+        "src-ati-projb-aid-dawn-draft-00"
+      ],
+      "notes": "From protocol/constants.yml (schemaVersion 2.1.1, specVersion aid2) and the -dawn- draft. Fix 2026-11-30 (research review 13): downgraded from verified-multiple; the sources come from the same publisher or organisation, so they are not independent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-002",
+      "statement": "Both AID Internet-Drafts are individual submissions with no IETF working-group adoption; draft-nemethi-aid-agent-identity-discovery-00 has expired and draft-nemethi-dawn-aid-00 expires on 6 March 2027.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aid-draft-00",
+        "src-ati-projb-aid-dawn-draft-00"
+      ],
+      "notes": "AID should not be described as an IETF standard. Fix 2026-11-30 (research review 13): downgraded from verified-multiple; this is a composite claim and each part rests on one source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-003",
+      "statement": "The AID -dawn- draft states that endpoint proof shows only key control, and that any domain can publish another operator's endpoint and key unless domain binding is required.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aid-dawn-draft-00"
+      ],
+      "notes": "Contradicting evidence for treating AID alone as an identity system. Domain binding is implemented in packages/aid/src/pka.ts (aid-domain covered component).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-004",
+      "statement": "On 2026-11-30 the AID repository had 48 stars, 7 forks, 3 contributors, 5 default-branch commits since 2026-09-01 and no GitHub release.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aid-github"
+      ],
+      "notes": "Releases are published as tags per package (e.g. packages/aid-go/v2.1.1).",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-005",
+      "statement": "The AID website names no adopting organisations.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aid-site"
+      ],
+      "notes": "Absence on one page, not proof of no adoption.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-006",
+      "statement": "ZeroID stores each identity with a WIMSE URI, an identity type (agent, application, mcp_server, service), a trust level (first_party, verified_third_party, unverified) and an owner_user_id.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-zeroid-github"
+      ],
+      "notes": "migrations/001_init_schema.up.sql. owner_user_id is a tenant-supplied string, not a verified person.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-007",
+      "statement": "ZeroID revokes an identity's credentials and cascades revocation to every descendant credential in the RFC 8693 delegation chain through a recursive PostgreSQL function.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-zeroid-github"
+      ],
+      "notes": "migrations/007_cascade_revocation.up.sql. Help Net Security notes local JWKS verification does not see real-time revocation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-008",
+      "statement": "ZeroID's attestation framework fails closed and treats TPM and image-hash verifiers as opt-in development stubs; OIDC workload attestation is the production verifier.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-zeroid-github"
+      ],
+      "notes": "internal/attestation/doc.go.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-009",
+      "statement": "On 2026-11-30 ZeroID had 215 stars, 24 forks, 15 contributors, 181 commits since 2026-09-01 and latest release v1.35.1 published that day, under Apache-2.0.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-zeroid-github"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-010",
+      "statement": "No adopters or funding for ZeroID or Highflame were found on the Highflame homepage or in Help Net Security's launch coverage.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-projb-highflame-site",
+        "src-ati-projb-zeroid-helpnet"
+      ],
+      "notes": "The Business Wire release returned HTTP 403 and was not read; web search budget was exhausted before a dedicated funding search.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-011",
+      "statement": "OpenA2A AIM verifies an agent at registration only on a signature by the agent's private key over a server-issued, single-use, time-bounded challenge.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aim-github"
+      ],
+      "notes": "apps/backend/internal/application/agent_registration_verification.go.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-012",
+      "statement": "AIM computes a trust score from nine weighted factors, with verification status weighted at 25% and user feedback at 2%.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aim-github",
+        "src-ati-projb-aip-draft"
+      ],
+      "notes": "Weights from trust_score_docs_test.go; the AIP draft describes nine factors and five tiers. Fix 2026-11-30 (research review 13): downgraded from verified-multiple; the sources come from the same publisher or organisation, so they are not independent.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-013",
+      "statement": "The AIM repository has eight published GitHub security advisories, including CVE-2026-82400, in which delegation verification did not enforce the signed expiry window.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aim-ghsa"
+      ],
+      "notes": "Also a policy cache that allowed every capability (medium) and container images with vulnerable dependencies (critical). Shows an active disclosure process as well as real defects.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-014",
+      "statement": "AIM's STATUS.md says a paid third-party security review was removed from its 1.0 criteria and rescoped to a post-1.0 investment.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aim-github"
+      ],
+      "notes": "STATUS.md, change dated 2026-05-28.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-015",
+      "statement": "The OpenA2A website states that OpenA2A currently operates the only trust authority under its specifications and names no adopters.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-projb-opena2a-site"
+      ],
+      "notes": "Centralisation risk for a nominally open standard.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-016",
+      "statement": "The OpenA2A AIP Internet-Draft (latest revision -04, 6 October 2026) is an individual submission defining aim_ identifiers made from the first eight hexadecimal characters of the SHA-256 digest of the agent public key, plus did:web identifiers.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aip-draft"
+      ],
+      "notes": "The draft header states intended status Standards Track, but Datatracker shows no stream or working group. An eight-hex-character (32-bit) identifier is short enough that collisions are plausible at scale; the full key, not the aim_ id, is what verification relies on.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-017",
+      "statement": "Agent Passport System delegations are signed and carry a scope array, an expiry (default 24 hours), a maximum depth (default 1) and an optional non-negative spend limit.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aps-github"
+      ],
+      "notes": "src/core/delegation.ts createDelegation.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-018",
+      "statement": "In the Agent Passport System, a principal identity is created with its own Ed25519 key from self-supplied attributes such as display name and jurisdiction, without identity proofing in the code.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aps-github"
+      ],
+      "notes": "src/core/principal.ts createPrincipalIdentity.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-019",
+      "statement": "Commits to the Agent Passport System repository are concentrated in one maintainer: one account has 1,190 commits and an email-only author entry under the IETF draft author's name has 220; apart from dependabot (55) and one other email-only author (26 and 11), every contributor has seven or fewer.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aps-github"
+      ],
+      "notes": "GitHub contributors API (anon=1) re-measured 2026-11-30 by the verifier; 14 entries. The account and the 220-commit email-only entry are probably the same person (the repository moved from that account's namespace), but this is not proven. Corrected from an earlier statement that every other contributor had seven or fewer commits. Bus-factor risk.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-020",
+      "statement": "The Agent Passport System repository has seven published GitHub security advisories, including one where verification could succeed with untrusted authority or replayable context.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aps-ghsa"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-021",
+      "statement": "The Agent Passport System website lists participation in IETF, W3C, OWASP, CoSAI and LF Decentralized Trust activities as work in progress, without claiming endorsement by those bodies.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-projb-aps-site"
+      ],
+      "notes": "The IETF draft draft-pidlisnyi-aps-04 is an individual Informational submission.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-022",
+      "statement": "Zalando's Agentic Identity Broker is MIT-licensed; after a user consents to an agent for a permission set, a gateway uses RFC 8693 token exchange per request to swap the agent's broker token for the third-party token held in the broker's encrypted vault.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aib-github",
+        "src-ati-projb-aib-site"
+      ],
+      "notes": "Third-party coverage that said Apache-2.0 is contradicted by the repository LICENSE. Exchange flow per ARCHITECTURE.md and the project documentation site (agents never hold long-lived provider credentials). Wording corrected by the verifier on 2026-11-30.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-023",
+      "statement": "The Agentic Identity Broker README states that Zalando uses it in production internally for several MCP servers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-projb-aib-github"
+      ],
+      "notes": "The AGNTCon talk abstract does not mention production status.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-024",
+      "statement": "The Agentic Identity Broker takes the human principal's identity from an upstream trusted authentication proxy or pre-authenticated JWT rather than verifying users itself.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-aib-github"
+      ],
+      "notes": "ARCHITECTURE.md diagram and internal/domain/jwtauth/authenticator.go.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-025",
+      "statement": "Beltic announced a USD 7.3m seed round led by Norwest on 30 September 2026, bringing total funding to about USD 8.8m with an earlier pre-seed.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-projb-beltic-prn"
+      ],
+      "notes": "Company press release; no independent filing checked.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-026",
+      "statement": "Beltic's MIT-licensed verifier SDK verifies an RFC 9421 HTTP message signature, fetches the agent's key directory, verifies a Beltic-signed agent credential, checks key binding and then checks an optional scoped delegation credential.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-beltic-npm"
+      ],
+      "notes": "@belticlabs/verifier 1.3.3 dist/verifier.js, which labels itself a POC. The request verifier performs no revocation or status check; @belticlabs/kya-core offers only an optional caller-supplied checkStatus hook (types/trust.d.ts). Corrected by the verifier on 2026-11-30.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-027",
+      "statement": "Beltic's credential schemas include a developer KYB tier, a verification level (self_attested, beltic_verified, third_party_verified), safety scores with an assurance source, a credential status and a revocation list URL.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-beltic-npm"
+      ],
+      "notes": "@belticlabs/kya-core 1.3.3 type declarations and JSON schemas. How Beltic performs KYB or safety evaluation is not public.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-028",
+      "statement": "Beltic has no public source repository: its beltichq GitHub organisation holds only a .github repository and belticlabs has no public repositories.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-beltic-github"
+      ],
+      "notes": "The npm packages point to belticlabs/beltic-sdk, which returns 404.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-029",
+      "statement": "Beltic's launch release says it is partnering with a select group of companies as design partners and names no customers.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-projb-beltic-prn"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-projb-030",
+      "statement": "Between 2026-09-01 and 2026-11-30, 792 of 935 default-branch commits to opena2a-org/agent-identity-management came from one account and the other 143 from two bot accounts; 372 of 406 commits to agent-passport-system came from one account, 31 from dependabot and 3 from two other accounts.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-projb-gh-commit-authors"
+      ],
+      "notes": "Measured with the authenticated GitHub API on 2026-11-30 (research review 10); the Agent Passport System figures come from the same endpoint for that repository. Account names are not recorded.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

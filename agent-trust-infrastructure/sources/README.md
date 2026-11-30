@@ -4,11 +4,12 @@ As of 30 November 2026. This directory holds the evidence behind every factual s
 [`../research-paper.md`](../research-paper.md), [`../competitive-landscape.md`](../competitive-landscape.md),
 [`../historical-analysis.md`](../historical-analysis.md) and [`../research-gap-analysis.md`](../research-gap-analysis.md).
 
-## Independent of the main registry
+## Relationship to the main registry
 
-The registry follows the format in the repository's `AGENTS.md` section 3.1, but it is kept here, not
-in `datasets/evidence/`, so it can be reviewed on its own before the coordinating agent integrates it
-with the main project. Every id is namespaced so the two can never collide:
+The registry follows the format in the repository's `AGENTS.md` section 3.1. The stream files here are
+canonical; each is copied unchanged to `datasets/evidence/ati-<stream>.json` (lower case), and
+`tests/ati-registry-sync.test.mjs` fails if a copy differs. Edit here, re-copy, then rebuild
+`registry.json`. Every id is namespaced so the two can never collide:
 
 - source ids start `src-ati-<stream>-`;
 - claim ids are `clm-ati-<stream>-NNN`.
@@ -57,7 +58,7 @@ verified if any stream verified it. Claims are copied unchanged. The extra top-l
 - **Verified:** **291 of 299** unique sources are `verified: true` (298 of the 306 records). The eight
   unverified sources returned HTTP 403, needed a customer login, or were downloaded but not parsed:
   `src-ati-discover-vouched-donation-pr`, `src-ati-discover-prove-pr`,
-  `src-ati-payments-mastercard-agentpay-press`, `src-ati-projB-zeroid-businesswire`,
+  `src-ati-payments-mastercard-agentpay-press`, `src-ati-projb-zeroid-businesswire`,
   `src-ati-standards-akamai-techdocs-wba`, `src-ati-standards-nccoe-agent-idauth`,
   `src-ati-standards-oidf-wp-pdf`, `src-ati-standards-iso-18013-5`. None of them is cited in the
   paper's reference list.

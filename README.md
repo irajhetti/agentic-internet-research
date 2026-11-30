@@ -6,7 +6,8 @@ hypothesis under test, and as worded the evidence does not support it.
 Personal AI agents that search, compare and buy for people are moving from demonstrations into
 products. This open research project tests one claim often made about them: that businesses which do
 not open themselves to such agents risk becoming invisible. It combines a public evidence registry
-(1,202 source records, 1,249 classified claims), capability files for 37 companies scored with a
+(1,317 unique sources and 1,485 classified claims, including a companion study of agent trust),
+capability files for 37 companies scored with a
 draft Agent Readiness Index (ARI), three experiments, a passive readiness scanner, a reference
 implementation of an agent-ready small business, and adoption scenarios to 2035. Everything was
 collected or run on 30 November 2026, with a UK focus. Evidence against the hypothesis gets the same
@@ -58,6 +59,14 @@ space as evidence for it, and the author's commercial interest is disclosed belo
    judgements.
 10. **For UK small businesses** the practical risk is wrong or missing information in listings and
     platforms, not missing agent checkout, and most of the response is free (paper, section 12).
+11. **No open, cross-operator way yet tells a business who stands behind an unknown agent.** A companion study reviewed
+    75 agent-trust projects, standards and programmes: none answers all eight of its trust questions,
+    none has a mechanism for saying an agent has been security-assessed, and every live verifier of
+    agent identity it found relies on one operator's list or review. It recommends a merchant acceptance policy
+    profile, an open security-assessment method and contributions to existing standards, not a new
+    protocol. In a synthetic prototype, 102 of 102 tests pass and 34 of 40 attack scenarios were
+    blocked, the other six being documented residual risks (paper, section 10.1;
+    [agent-trust-infrastructure/](agent-trust-infrastructure/README.md)).
 
 ## What is in the repository
 
@@ -72,13 +81,16 @@ space as evidence for it, and the author's commercial interest is disclosed belo
 | [benchmarks/](benchmarks/) | Experiments 1-3: protocols, raw results, summaries |
 | [predictions/](predictions/) | Adoption scenarios for 2027, 2030 and 2035, and an annual tracking guide |
 | [protocols/](protocols/) | Comparison of agent protocols and standards |
+| [agent-trust-infrastructure/](agent-trust-infrastructure/README.md) | Companion study of agent identity and trust: [working paper](agent-trust-infrastructure/research-paper.md), landscape of 75 entries, OATP 0.1 draft profiles, synthetic prototype and experiments, [roadmap](agent-trust-infrastructure/roadmap.md) |
 | [diagrams/](diagrams/) | Accessible SVG figures used by the working paper (Figures 1-3) |
 | [decisions/](decisions/) | Decision records |
 | [publications/](publications/) | Drafts for other channels (not published without the owner's approval) |
 | [ROADMAP.md](ROADMAP.md) | What comes next, and where help is wanted |
 
-A parallel study of agent trust infrastructure (agent identity and trust) is under review on the
-branch `research/agent-trust-infrastructure` and is not used in this paper.
+The companion study of agent trust infrastructure, *Trust Infrastructure for Human-Authorised AI
+Agents* (Draft 0.1), is summarised in section 10.1 of the working paper. Its evidence is in the main
+registry as `datasets/evidence/ati-*.json` (ids `clm-ati-*`, `src-ati-*`), copied from its canonical
+files in `agent-trust-infrastructure/sources/`.
 
 ## Quick start
 

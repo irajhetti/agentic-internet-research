@@ -7,7 +7,7 @@ OATP suite; see [README](README.md). Key words as in BCP 14 (RFC 2119, RFC 8174)
 
 None of the 75 projects reviewed answers "has this agent been security-assessed?"; the nearest are
 unfilled fields and private network certifications (research-gap-analysis.md, Q5;
-clm-ati-projB-027, clm-ati-projA-034, clm-ati-payments-015). This method fills that gap narrowly.
+clm-ati-projb-027, clm-ati-proja-034, clm-ati-payments-015). This method fills that gap narrowly.
 
 **Assessed: the operator's controls around the agent.** Whether keys are guarded, whether the
 mandate is enforced by code rather than by the model, whether there is a working abuse contact,

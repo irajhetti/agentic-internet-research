@@ -84,6 +84,20 @@ test('build-refs merges by URL, rewrites aliases and is deterministic', () => {
   assert.equal(bibEscape('50% of $x_1 {a} #1 & ~^'), '50\\% of \\$x\\_1 \\{a\\} \\#1 \\& \\textasciitilde{}\\textasciicircum{}');
 });
 
+test('build-refs keeps a main-topic id canonical over a src-ati-* id for the same URL', () => {
+  const root = mkdtempSync(join(tmpdir(), 'refs-ati-'));
+  try {
+    const dir = join(root, 'datasets', 'evidence');
+    cpSync(join(valid, 'datasets', 'evidence'), dir, { recursive: true });
+    const src = { id: 'src-ati-x', title: 'ATI copy', url: 'https://example.org/paper', publisher: 'X', author: null,
+      published: 'unknown', accessed: '2026-11-30', source_type: 'news', verified: false };
+    writeFileSync(join(dir, 'ati-x.json'), JSON.stringify({ topic: 'ati-x', title: 'ATI', as_of: '2026-11-30', sources: [src], claims: [] }));
+    const reg = mergeRegistry(root);
+    const hit = reg.sources.find((s) => s.aliases?.includes('src-ati-x'));
+    assert.ok(hit && !hit.id.startsWith('src-ati-'));
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
 test('ARI weights: capability-keyed, category-keyed and unrecognised shapes', () => {
   const a = normaliseWeights({ profiles: { retailer: { public_api: 2, automated_checkout: 1 } } });
   assert.deepEqual(a.profiles, ['retailer']);
@@ -134,6 +148,27 @@ test('site builds from fixtures: placeholders, escaping, citations, agent files'
       assert.match(html, /application\/ld\+json/);
       assert.doesNotMatch(html, /(src|href)="https?:\/\/[^"]+\.(js|css)"/, 'no external scripts or styles');
     }
+  } finally {
+    rmSync(out, { recursive: true, force: true });
+  }
+});
+
+test('agent-trust sub-pages: rendered, escaped, cross-linked, kept out of the nav', () => {
+  const out = mkdtempSync(join(tmpdir(), 'site-test-'));
+  try {
+    buildSite(valid, out);
+    const read = (p) => readFileSync(join(out, p), 'utf8');
+    const paper = read('agent-trust/paper/index.html');
+    assert.match(paper, /Fixture trust paper/);
+    assert.doesNotMatch(paper, /<script>alert/);
+    assert.match(paper, /href="\.\.\/\.\.\/agent-trust\/specification\/"/);
+    assert.match(paper, /<a href="\.\.\/\.\.\/agent-trust\/" aria-current="page">/);
+    const spec = read('agent-trust/specification/index.html');
+    assert.match(spec, /Fixture policy/);
+    assert.match(spec, /href="\.\.\/\.\.\/agent-trust\/paper\/"/);
+    assert.doesNotMatch(spec, /href="javascript:/i);
+    assert.doesNotMatch(read('index.html'), /Agent trust paper|Agent trust working paper|OATP specification|Open Agent Trust Profiles/, 'sub-pages stay out of the nav and home cards');
+    assert.match(read('sitemap.xml'), /agent-trust\/paper\//);
   } finally {
     rmSync(out, { recursive: true, force: true });
   }

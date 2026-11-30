@@ -10,7 +10,7 @@ Claims are classified (fact, company claim, reported claim, opinion, hypothesis,
 
 ## Data
 - [Data index](https://irajhetti.github.io/agentic-internet-research/data/index.json): every dataset file with size and SHA-256
-- [Evidence registry](https://irajhetti.github.io/agentic-internet-research/data/evidence-registry.json): 1041 sources, 1249 claims
+- [Evidence registry](https://irajhetti.github.io/agentic-internet-research/data/evidence-registry.json): 1317 sources, 1485 claims
 - [API catalogue](https://irajhetti.github.io/agentic-internet-research/.well-known/api-catalog): RFC 9727 linkset of the data endpoints
 
 ## Pages
@@ -24,7 +24,9 @@ Claims are classified (fact, company claim, reported claim, opinion, hypothesis,
 - [Reference implementation](https://irajhetti.github.io/agentic-internet-research/reference-implementation/): An example agent-ready small business.
 - [Experiments](https://irajhetti.github.io/agentic-internet-research/experiments/): Benchmark protocols and results.
 - [Predictions](https://irajhetti.github.io/agentic-internet-research/predictions/): Adoption scenarios with stated assumptions.
-- [Agent trust research](https://irajhetti.github.io/agentic-internet-research/agent-trust/): Parallel research on agent identity and trust.
+- [Agent trust research](https://irajhetti.github.io/agentic-internet-research/agent-trust/): Companion study: how a business can decide whether to trust an AI agent it has never seen.
+- [Agent trust working paper](https://irajhetti.github.io/agentic-internet-research/agent-trust/paper/): Working paper: trust infrastructure for human-authorised AI agents (Draft 0.1).
+- [Open Agent Trust Profiles 0.1](https://irajhetti.github.io/agentic-internet-research/agent-trust/specification/): Draft profiles for agent acceptance policy, credentials, assessment and trust lists (OATP 0.1).
 - [Roadmap](https://irajhetti.github.io/agentic-internet-research/roadmap/): What comes next.
 - [Contribute](https://irajhetti.github.io/agentic-internet-research/contribute/): How to submit evidence, corrections and replications.
 - [Cite this work](https://irajhetti.github.io/agentic-internet-research/cite/): Citation metadata and BibTeX.

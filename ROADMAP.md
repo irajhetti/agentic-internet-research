@@ -15,6 +15,8 @@ review and of anything beyond a one-day, English-language cross-section.
 
 - Working paper, evidence registry (1,202 source records, 1,249 claims), 37 company files, ARI v0.1
   (draft), Experiments 1-3, scenarios and tracking guide, scanner and reference implementation.
+- The companion agent trust study (Draft 0.1), merged and summarised in section 10.1 of the paper;
+  with it the merged registry holds 1,317 unique sources and 1,485 claims.
 - Internal AI-assisted review only. Not peer-reviewed.
 - Open owner actions: tag the release, switch on Zenodo archiving, and state the open items in the
   conflict-of-interest disclosure (role and shareholding in Codemind Ltd, who paid for the work,
@@ -27,7 +29,7 @@ The aim is that a reader can trust what v0.1 already says before more is added.
 - **Independent review.** At least one non-affiliated human reviewer for the paper, the ARI weights
   and the two affiliated self-assessments; reviews and responses published in full.
 - **Human claim checks.** A sampled, documented human check of registry claims against their sources,
-  starting with every claim the paper cites (272), with error rates reported by stream.
+  starting with every claim the paper cites (301), with error rates reported by stream.
 - **Adversarial pass for the eight gap streams**, which v0.1 lacks.
 - **Reference implementation fixes.** Fix the sign-out gap (A2) and the HTML re-pricing defect (A3)
   before the sandbox is offered as a model; add a browser-agent arm with delegated authorisation to
@@ -37,8 +39,9 @@ The aim is that a reader can trust what v0.1 already says before more is added.
 - **Decision on the title.** Whether to retitle the project (for example as a question), recorded as a
   decision record.
 - **Zenodo DOI** for v0.1 and v0.2, once the owner has switched archiving on.
-- **Agent trust study.** Review and merge the parallel study on agent identity and trust (branch
-  `research/agent-trust-infrastructure`), reported separately from this paper.
+- **Agent trust study.** Its own phases (publication for comment, independent security review, a
+  second implementation, contributions to existing standards venues) are in
+  [agent-trust-infrastructure/roadmap.md](agent-trust-infrastructure/roadmap.md).
 
 ### v0.3: wider and repeated (target: mid-2027)
 

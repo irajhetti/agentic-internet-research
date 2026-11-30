@@ -34,16 +34,16 @@ History: [`historical-analysis.md`](historical-analysis.md).
 1. **Card networks, Cloudflare and the IETF have converged on RFC 9421 for request signing.** HTTP
    Message Signatures underlie IETF Web Bot Auth, Cloudflare's verification, Visa's Trusted Agent
    Protocol, Mastercard Agent Pay, Groundmark, OpenBotAuth, UCP and Beltic's verifier
-   (clm-ati-payments-008, clm-ati-payments-014, clm-ati-projA-002, clm-ati-payments-041,
-   clm-ati-projB-026). It is not universal: ACP identifies the platform with a bearer API key and HMAC
-   webhooks (clm-ati-payments-024), ANS uses mTLS or DPoP (clm-ati-projA-011), Forter TACP uses JWS and
+   (clm-ati-payments-008, clm-ati-payments-014, clm-ati-proja-002, clm-ati-payments-041,
+   clm-ati-projb-026). It is not universal: ACP identifies the platform with a bearer API key and HMAC
+   webhooks (clm-ati-payments-024), ANS uses mTLS or DPoP (clm-ati-proja-011), Forter TACP uses JWS and
    JWE (clm-ati-payments-040), and x402 authorises payment with EIP-3009 wallet signatures
    (clm-ati-payments-031).
 2. **Every live verifier of agent *identity* found relies on one operator's registry or review.**
    Cloudflare grants Verified status by manual review (clm-ati-standards-010); Visa and Mastercard
    keep their own key directories and certification with unpublished criteria (clm-ati-payments-015);
-   GoDaddy is the only ANS registry (clm-ati-projA-012); OpenA2A says it runs the only trust authority
-   under its specs (clm-ati-projB-015). Counter-examples exist outside identity verification as such:
+   GoDaddy is the only ANS registry (clm-ati-proja-012); OpenA2A says it runs the only trust authority
+   under its specs (clm-ati-projb-015). Counter-examples exist outside identity verification as such:
    ERC-8004 registration is permissionless (clm-ati-discover-015), ID-JAGs are issued and accepted by
    several independent identity providers (clm-ati-discover-007). (Whether x402 has several
    independent facilitators was raised in review but is not in the evidence registry, so it is not
@@ -54,7 +54,7 @@ History: [`historical-analysis.md`](historical-analysis.md).
 4. **Nobody answers "has it been security-assessed?".** No entry of 75 scores Y on Q5. The nearest
    hooks are unfilled schema fields (Beltic safety scores, NANDA AgentFacts, ERC-8004's undeployed
    Validation Registry, ANS's trust-discovery "safety" dimension, which scores 0 in v1)
-   (clm-ati-projB-027, clm-ati-discover-014, clm-ati-projA-034).
+   (clm-ati-projb-027, clm-ati-discover-014, clm-ati-proja-034).
 5. **Owner verification exists outside the agent world.** OpenID4VP, SD-JWT, W3C VC 2.0, ISO mDL and
    NIST SP 800-63-4 can prove a person or business (clm-ati-standards-031 to -034). *Hypothesis, not
    verified:* no published standard binds such a proof to an agent's signed request
@@ -67,7 +67,7 @@ History: [`historical-analysis.md`](historical-analysis.md).
    network-run trust (notes/discover.md, finding 1).
 7. **Fragmentation is extreme.** The IETF Datatracker listed 402 drafts with "agent" in the name on
    30 November 2026 (clm-ati-discover-001), and at least four unrelated projects call themselves
-   "Agent Identity Protocol" (clm-ati-projA-027).
+   "Agent Identity Protocol" (clm-ati-proja-027).
 
 ## Summary table
 
@@ -195,7 +195,7 @@ expiry instead (clm-ati-standards-005).
 verifier service checks signatures and keeps a nonce replay cache (`nonce-manager.ts`, with a replay
 test; read in a shallow clone, nothing run), so an open verifier for small sites does exist as prior
 art. Owner identity is a GitHub login; the WordPress plugin reported fewer than ten active installs, and the
-project domain served a certificate for an unrelated host on 30 November 2026 (clm-ati-projA-019 to
+project domain served a certificate for an unrelated host on 30 November 2026 (clm-ati-proja-019 to
 -021).
 
 **AAuth** (145 stars) gives each agent an `aauth:local@domain` identifier bound to a key and signs every
@@ -297,13 +297,13 @@ available to all Entra customers, though Microsoft pages disagree on preview sta
 -012, company claims). **Keycard** (US$38m, clm-ati-discover-032) ships MIT SDKs implementing RFC 8693
 with separate subject and actor tokens (clm-ati-discover-033). **Highflame ZeroID** (215 stars,
 Apache-2.0) is an OAuth server for non-human identities with WIMSE URIs and cascading revocation down
-delegation chains (clm-ati-projB-006, -007); no adopters or funding were found (clm-ati-projB-010).
+delegation chains (clm-ati-projb-006, -007); no adopters or funding were found (clm-ati-projb-010).
 **Zalando's Agentic Identity Broker** (82 stars, MIT) vaults third-party tokens behind per-agent user
-consent and is used internally in production, per its README (clm-ati-projB-022, -023): one
+consent and is used internally in production, per its README (clm-ati-projb-022, -023): one
 operator's own statement, so it is labelled limited production. **Beltic**
-(USD 7.3m seed, company claim, clm-ati-projB-025) has the fullest "owner verified / assessed" schema
+(USD 7.3m seed, company claim, clm-ati-projb-025) has the fullest "owner verified / assessed" schema
 seen (KYB tier, per-field assurance, safety scores) but no public source, a single issuer, and a request
-verifier with no revocation check (clm-ati-projB-026 to -028). **Trulioo** and **Prove** have
+verifier with no revocation check (clm-ati-projb-026 to -028). **Trulioo** and **Prove** have
 announcements only (clm-ati-discover-030, -031).
 
 ### Naming and discovery
@@ -311,10 +311,10 @@ announcements only (clm-ati-discover-030, -031).
 **Agent Name Service**, in the authors' judgement, covers the most of the issuance lifecycle of the
 open codebases read (compared with KYA-OS, AGNTCY and OpenA2A AIM): ACME-validated private-CA
 certificates, a Merkle transparency log with SCITT receipts, mTLS or DPoP authentication, and an LF Projects charter
-(clm-ati-projA-008, -010, -011). GoDaddy holds three of five TSC seats and runs the only registry; its
-log held 465,869 leaves (events, not agents) on 30 November 2026 (clm-ati-projA-009, -012, -013).
+(clm-ati-proja-008, -010, -011). GoDaddy holds three of five TSC seats and runs the only registry; its
+log held 465,869 leaves (events, not agents) on 30 November 2026 (clm-ati-proja-009, -012, -013).
 Delegation is out of scope. **AID** publishes a `_agent.<domain>` TXT record with an optional key for
-endpoint proof; its own draft says this is not authorisation (clm-ati-projB-001, -003). **ERC-8004**
+endpoint proof; its own draft says this is not authorisation (clm-ati-projb-001, -003). **ERC-8004**
 registries are deployed on 25 mainnets with 2.2m registrations reported by a third-party explorer; the
 contract is owner-upgradeable and registration is permissionless (clm-ati-discover-014 to -016).
 **Project NANDA** proves domain ownership by DNS TXT; signed resolution pointers are only proposed
@@ -328,22 +328,22 @@ open, DNS-anchored trust layer, but it is very young: its repository was created
 eight days before measurement, with 17 commits since 1 September (38 in total, the oldest dated May
 2026, so some history predates the repository). Nothing about its durability can be inferred yet. Its
 design: a DNSSEC `_agentid` key, RFC 9421 requests, and attestations from many independent
-identity service providers with levels 0 to 3 and mandatory method disclosure (clm-ati-projA-001 to
+identity service providers with levels 0 to 3 and mandatory method disclosure (clm-ati-proja-001 to
 -005). It has no delegation model and no live DNSSEC validator yet.
-**Alien Agent ID** (MIT, USD 7.1m pre-seed, clm-ati-projA-015) binds agent keys to proof of a unique
-human through Alien's own SSO; a public PoC forged pre-v3 bindings (clm-ati-projA-016, -017).
+**Alien Agent ID** (MIT, USD 7.1m pre-seed, clm-ati-proja-015) binds agent keys to proof of a unique
+human through Alien's own SSO; a public PoC forged pre-v3 bindings (clm-ati-proja-016, -017).
 **Creduent** pairs a signed `agent.json` with a DNS TXT record, but checks DNS without DNSSEC and sets
-trust levels through a single admin key (clm-ati-projA-022, -023). **AgentIDP** issues 24-hour
-key-bound JWTs with owner levels 0 to 3; revocation checks are off by default (clm-ati-projA-029,
+trust levels through a single admin key (clm-ati-proja-022, -023). **AgentIDP** issues 24-hour
+key-bound JWTs with owner levels 0 to 3; revocation checks are off by default (clm-ati-proja-029,
 -030). **OpenA2A AIM** (70 stars) verifies registration by proof of possession and keeps a nine-factor
 trust score, with eight advisories including CVE-2026-82400 on unenforced delegation expiry
-(clm-ati-projB-011 to -014); 792 of its 935 commits in 90 days came from one account and the rest from
-bots (clm-ati-projB-030). **Agent Passport System** (154 stars) has, among the early-stage projects,
+(clm-ati-projb-011 to -014); 792 of its 935 commits in 90 days came from one account and the rest from
+bots (clm-ati-projb-030). **Agent Passport System** (154 stars) has, among the early-stage projects,
 the delegation model with the most constraint types (scope, depth, expiry, spend; authors' judgement),
 but a self-asserted principal and one dominant maintainer: 372 of 406 commits in 90 days from one
-account (clm-ati-projB-017 to -019, -030). The three other **"Agent Identity Protocol"** projects range from an
+account (clm-ati-projb-017 to -019, -030). The three other **"Agent Identity Protocol"** projects range from an
 unsigned-token MCP proxy (inactive) to a single-author draft that discloses missing proof-of-possession
-checks (clm-ati-projA-025, -026, -028).
+checks (clm-ati-proja-025, -026, -028).
 
 ### Government and research programmes
 

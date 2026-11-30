@@ -173,6 +173,30 @@
           "type": "application/json"
         },
         {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-discover.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-history.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-payments.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-proja.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-projb.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/ati-standards.json",
+          "type": "application/json"
+        },
+        {
           "href": "https://irajhetti.github.io/agentic-internet-research/data/evidence/bot-access.json",
           "type": "application/json"
         },

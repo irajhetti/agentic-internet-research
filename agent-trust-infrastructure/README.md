@@ -114,9 +114,9 @@ Rebuild the merged evidence registry: `node agent-trust-infrastructure/sources/b
 The main project paper, *The Agentic Internet: Open Your Business to AI Agents or Risk Becoming
 Invisible*, looks at business readiness for agents. This workstream covers one question that paper
 depends on: how a business can tell which agents to trust. It is self-contained so it can be reviewed
-on its own. Its evidence registry is independent (ids `src-ati-*` and `clm-ati-*`, which cannot collide
-with the main registry) and is to be integrated into `datasets/evidence/` and the main paper by the
-coordinating agent. Nothing outside this directory has been changed.
+on its own. Its registry files here are canonical (ids `src-ati-*` and `clm-ati-*`, which cannot collide
+with the main registry); they are copied unchanged to `datasets/evidence/ati-*.json`, and the main
+paper summarises the study in [section 10.1](../research/working-paper.md).
 
 ## Integrity and disclosures
 

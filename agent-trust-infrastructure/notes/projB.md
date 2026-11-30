@@ -1,8 +1,8 @@
 # Stream projB: six named agent-trust projects
 
 Accessed and measured on 2026-11-30. Structured data is in `../sources/projects-projB.json`. The
-evidence registry is in `../sources/projB.json` (sources `src-ati-projB-*`, claims
-`clm-ati-projB-001` to `029`).
+evidence registry is in `../sources/projB.json` (sources `src-ati-projb-*`, claims
+`clm-ati-projb-001` to `029`).
 
 ## Method
 
@@ -125,7 +125,7 @@ advisories, re-read the cloned code and re-fetched the web sources.
 - All GitHub numbers matched the original measurement. Funding, licence, IETF status and
   company-claim labels were confirmed.
 - Corrections:
-  - clm-ati-projB-019 and the APS maintainer text: an email-only author entry has 220 commits,
+  - clm-ati-projb-019 and the APS maintainer text: an email-only author entry has 220 commits,
     dependabot 55 and another email-only author 26 and 11; the earlier "every other contributor
     has seven or fewer" was wrong. Single-maintainer conclusion kept, with the caveat.
   - APS test-file count: about 310 files named `*.test.*`, not 181 (181 was the number of entries
@@ -133,12 +133,12 @@ advisories, re-read the cloned code and re-fetched the web sources.
   - Beltic revocation: the `@belticlabs/verifier` request verifier has no revocation or status
     check; the optional `checkStatus` hook is in `kya-core`. Claim 026 notes and the project's
     revocation, security and answer fields updated.
-  - clm-ati-projB-016: the `aim_` identifier uses only the first eight hex characters of the key
+  - clm-ati-projb-016: the `aim_` identifier uses only the first eight hex characters of the key
     hash; the draft header says Standards Track although it has no stream.
-  - clm-ati-projB-022 and the broker architecture: RFC 8693 is used by the gateway to swap the
+  - clm-ati-projb-022 and the broker architecture: RFC 8693 is used by the gateway to swap the
     agent's broker token for the provider token, not to issue broker tokens to agents.
-  - clm-ati-projB-029 reworded to match the press release wording.
-  - Added source `src-ati-projB-aib-site` (the broker's documentation site, fetched).
+  - clm-ati-projb-029 reworded to match the press release wording.
+  - Added source `src-ati-projb-aib-site` (the broker's documentation site, fetched).
 - Deletions: none. No invented project, repository, funding figure or adoption claim was found.
 - Residual doubts: Highflame funding is still unsearched (the shared web-search budget was used up
   again) and the Business Wire release still returns 403; the APS IETF/W3C/OWASP/CoSAI/LF logos

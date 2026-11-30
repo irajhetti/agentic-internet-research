@@ -101,7 +101,7 @@ rather than single.
 - **Q7 credentials valid.** Bitstring Status List, Token Status List and CAEP are final or nearly so.
   Agent projects largely do not use them: AP2, Verifiable Intent and KYAPay define no revocation
   (clm-ati-payments-005, -021, -034), and AgentIDP checks revocation only when a verifier opts in
-  (clm-ati-projA-030).
+  (clm-ati-proja-030).
 - **Q2 who operates it.** Web Bot Auth proves which operator key signed a request. Legal identity of
   the operator comes only from allowlists (Cloudflare) or network certification (Visa, Mastercard), or
   from Level 1+ attestations in designs that are not yet deployed (Groundmark).
@@ -111,7 +111,7 @@ rather than single.
 - **Q5 security assessed.** Zero of 75 entries. The partial answers are hooks with no issuer: Beltic
   safety-score fields, NANDA certification fields, ERC-8004's undeployed Validation Registry, ANS's
   zero-scoring safety dimension, and payment-network certification whose criteria are not public
-  (clm-ati-projB-027, clm-ati-discover-014, clm-ati-projA-034, clm-ati-payments-015).
+  (clm-ati-projb-027, clm-ati-discover-014, clm-ati-proja-034, clm-ati-payments-015).
 - **Q8 accountability, across parties.** Four entries name an accountable party: KYA-OS (Responsible
   Party), Entra (sponsor), AP2 (mandates as dispute evidence) and Transaction Tokens (an audit
   chain). Each does so within its own system, and none publishes liability terms a merchant could rely
@@ -130,7 +130,7 @@ rather than single.
    relying parties, not issuers, end up setting the rules (clm-ati-history-048, *hypothesis*).
 2. **Cross-issuer federation and trust lists.** Every operating verifier trusts one list: Cloudflare's
    review, each card network's directory, GoDaddy's ANS registry, OpenA2A's authority, Beltic's JWKS
-   (clm-ati-standards-010, clm-ati-payments-015, clm-ati-projA-012, clm-ati-projB-015). No format for
+   (clm-ati-standards-010, clm-ati-payments-015, clm-ati-proja-012, clm-ati-projb-015). No format for
    a public list of agent-credential issuers, and no way to distrust one, was found. The Web PKI's root
    programmes and CA/Browser Forum are the precedent (clm-ati-history-004, -050).
 3. **Security-assessment attestations.** There is no claim vocabulary, assessment method, assessor
@@ -148,18 +148,18 @@ rather than single.
    (clm-ati-history-009 to -011, company claims for figures).
 7. **Revocation and freshness at web scale.** Most agent credentials have no status mechanism, and
    short expiry is the fallback. No project defines when a verifier must fail closed. Groundmark does,
-   by level (clm-ati-projA-004).
+   by level (clm-ati-proja-004).
 8. **Replay protection and signed-component policy.** Web Bot Auth adds no nonce rules and Cloudflare
    does not check nonces, so the protocol leaves both to each verifier. Open verifiers exist:
-   OpenBotAuth's verifier service keeps a nonce replay cache (clm-ati-projA-035),
+   OpenBotAuth's verifier service keeps a nonce replay cache (clm-ati-proja-035),
    cloudflare/web-bot-auth exposes a replay hook (clm-ati-standards-012), and @agentidp/verify is
-   published on npm (clm-ati-projA-032). What none of these defines is a shared policy for which
+   published on npm (clm-ati-proja-032). What none of these defines is a shared policy for which
    components must be signed and when a nonce is required.
 9. **Mandate interoperability.** AP2 and Verifiable Intent are close enough for one profile
    (notes/payments.md), but ACP allowances, SPT limits, RAR and APS delegations need a mapping before
    a merchant can read "what was this agent allowed to do" from any of them.
 10. **Issuance transparency and issuer failure.** ANS is the only agent project found with a CT-style
-    log of issuance (clm-ati-projA-010). Partial analogues exist: ERC-8004 registrations sit on public
+    log of issuance (clm-ati-proja-010). Partial analogues exist: ERC-8004 registrations sit on public
     append-only blockchains (25 mainnets; permissionless, but the contracts are upgradeable by their
     owner, clm-ati-discover-014 to -016), and KYA-OS has an audit module that builds local Merkle
     checkpoints (project-comparison.json, `architecture`). DigiNotar, Symantec and Entrust show that issuers fail and must be
@@ -171,7 +171,7 @@ rather than single.
 
 - **For:** no single protocol answers all eight questions, and a clean design could.
 - **Against:** fragmentation is the dominant failure. There are 402 agent-named IETF drafts
-  (clm-ati-discover-001), four unrelated "Agent Identity Protocols" (clm-ati-projA-027), and many
+  (clm-ati-discover-001), four unrelated "Agent Identity Protocols" (clm-ati-proja-027), and many
   unadopted OAuth-for-agents drafts (clm-ati-standards-026). The working pieces exist; the standards
   stream found the chain "only as separate parts" (clm-ati-standards-035). Card networks, Cloudflare and
   the IETF have converged on RFC 9421, and a competitor would have to displace that.
@@ -235,7 +235,7 @@ rather than single.
   verification, an operator document (did:web or Signature Agent Card), an owner credential over
   OpenID4VP or SD-JWT VC, a mandate (AP2 or Verifiable Intent profile), status lists, a replay cache
   and the acceptance policy. Open verifiers exist: OpenBotAuth's verifier checks signatures and keeps
-  a nonce replay cache (clm-ati-projA-035), and Cloudflare's library leaves replay to a caller hook
+  a nonce replay cache (clm-ati-proja-035), and Cloudflare's library leaves replay to a caller hook
   (clm-ati-standards-012). No open verifier was found that combines signature verification, a replay
   cache, owner credentials, mandates and status checks with an acceptance policy. OpenBotAuth is prior
   art and a possible place to contribute rather than a gap to fill from scratch. A working verifier
@@ -265,7 +265,7 @@ rather than single.
    only. This fills gaps 1, 7 and 8 and tests whether gaps 2 to 5 can be closed with existing parts.
    It does not start from nothing: it should compose with, and where possible contribute to, existing
    open verifiers (OpenBotAuth) and check its policy format against the IETF AIPREF work and the new
-   Web Bot Auth individual drafts before claiming a gap (clm-ati-projA-035, clm-ati-standards-036).
+   Web Bot Auth individual drafts before claiming a gap (clm-ati-proja-035, clm-ati-standards-036).
 2. **Publish an open security-assessment methodology and attestation profile** (option 4). Cover
    operator controls, not model safety. Make the attestation short-lived, scoped, issued by many
    assessors and revocable through a status list. This fills gap 3.
@@ -318,9 +318,9 @@ needed.
 - AP2 v0.2 specification: https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/specification.md (src-ati-payments-ap2-spec-v02)
 - Verifiable Intent: https://github.com/agent-intent/verifiable-intent (src-ati-payments-vi-repo)
 - KYA-OS: https://github.com/decentralized-identity/kya-os-mcp (src-ati-discover-kya-os-repo)
-- Groundmark core draft: https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/ (src-ati-projA-groundmark-core-draft)
-- ANS reference implementation: https://github.com/agentnameservice/ans (src-ati-projA-ans-repo)
-- Beltic SDKs: https://www.npmjs.com/org/belticlabs (src-ati-projB-beltic-npm)
+- Groundmark core draft: https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/ (src-ati-proja-groundmark-core-draft)
+- ANS reference implementation: https://github.com/agentnameservice/ans (src-ati-proja-ans-repo)
+- Beltic SDKs: https://www.npmjs.com/org/belticlabs (src-ati-projb-beltic-npm)
 - W3C Bitstring Status List: https://www.w3.org/TR/vc-bitstring-status-list/ (src-ati-standards-w3c-bsl)
 - SD-JWT, RFC 9901: https://www.rfc-editor.org/rfc/rfc9901.txt (src-ati-standards-rfc9901)
 - IETF agent drafts listing: https://datatracker.ietf.org/api/v1/doc/document/?name__contains=agent&type=draft&limit=200&format=json (src-ati-discover-ietf-agent-drafts-api)

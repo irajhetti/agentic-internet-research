@@ -1,8 +1,8 @@
 # Stream projA: named projects, inspection notes
 
 As of 2026-11-30. Machine-readable results: `../sources/projects-projA.json` (per-project profile) and
-`../sources/projA.json` (sources and claims in evidence-registry format; ids `src-ati-projA-*`,
-`clm-ati-projA-NNN`).
+`../sources/projA.json` (sources and claims in evidence-registry format; ids `src-ati-proja-*`,
+`clm-ati-proja-NNN`).
 
 ## Method
 
@@ -238,12 +238,12 @@ unrelated projects (see below). "AgentIDP" is also used by an unrelated one-comm
   - Alien: removed "token network runs on Solana" / "Solana-based Alien network"; alien.org calls
     the Alien Network its own L1 blockchain.
   - ANS `security_assessed` partial -> no: the trust-discovery safety dimension scores 0 in v1.
-    New claim clm-ati-projA-034.
+    New claim clm-ati-proja-034.
   - AgentIDP `who_operates` yes -> partial: at Level 0 the owner is an unverified account.
-  - clm-ati-projA-018 status verified-multiple -> company-claim (both sources trace to Alien).
-  - clm-ati-projA-007 reworded: the header says Independent Submission, but Datatracker shows no
+  - clm-ati-proja-018 status verified-multiple -> company-claim (both sources trace to Alien).
+  - clm-ati-proja-007 reworded: the header says Independent Submission, but Datatracker shows no
     RFC stream yet.
-  - Creduent: added clm-ati-projA-033 (code: 365-day attestations; site: 30-day TTL).
+  - Creduent: added clm-ati-proja-033 (code: 365-day attestations; site: 30-day TTL).
   - Groundmark repo history starts May 2026, not July.
   - Governance source date set to the TSC.md commit date (5 Nov 2026); charter adoption date
     (9 Nov 2026) is stated inside the file.

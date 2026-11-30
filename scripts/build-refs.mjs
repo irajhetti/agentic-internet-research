@@ -30,9 +30,11 @@ export function mergeRegistry(root) {
     for (const c of doc.claims ?? []) claims.push({ ...c, topic: doc.topic });
   }
   // Same URL under several ids: the smallest id is canonical, the rest become aliases.
+  // Companion-study ids (src-ati-*) rank last, so the working paper keeps its own titles.
+  const isAti = (s) => (s.id.startsWith('src-ati-') ? 1 : 0);
   const canonical = new Map();
   const alias = new Map();
-  for (const s of all.sort(byId)) {
+  for (const s of all.sort((a, b) => isAti(a) - isAti(b) || byId(a, b))) {
     const k = urlKey(s.url);
     const c = canonical.get(k);
     if (!c) { canonical.set(k, { ...s, aliases: [] }); continue; }

@@ -143,7 +143,7 @@ edit it by hand; edit the registry.
 | `publications/` | Drafts for other channels (not published without approval) |
 | `docs/` | GitHub Pages website, **generated** by `npm run site`; do not hand-edit |
 | `decisions/` | Architecture and methodology decision records (ADRs) |
-| `agent-trust-infrastructure/` | Parallel research stream on agent identity and trust (own branch, own registry) |
+| `agent-trust-infrastructure/` | Companion study on agent identity and trust; its registry files in `sources/` are canonical and copied to `datasets/evidence/ati-*.json` |
 | `tests/` | Dataset validation and repository checks |
 
 ## 5. Workflow for agents

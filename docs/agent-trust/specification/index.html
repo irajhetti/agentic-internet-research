@@ -1,0 +1,2220 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Agent Trust Profiles 0.1 | Agentic Internet Research</title>
+<meta name="description" content="Draft profiles for agent acceptance policy, credentials, assessment and trust lists (OATP 0.1).">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://irajhetti.github.io/agentic-internet-research/agent-trust/specification/">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<link rel="api-catalog" href="../../.well-known/api-catalog">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Open Agent Trust Profiles 0.1","url":"https://irajhetti.github.io/agentic-internet-research/agent-trust/specification/","inLanguage":"en-GB","license":"https://creativecommons.org/licenses/by/4.0/","isPartOf":{"@type":"WebSite","name":"Agentic Internet Research","url":"https://irajhetti.github.io/agentic-internet-research/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap bar"><a class="brand" href="../../">Agentic Internet Research</a><p class="status">Working paper — not peer-reviewed</p></div>
+<nav class="main wrap" aria-label="Main"><ul><li><a href="../../">Home</a></li><li><a href="../../paper/">Paper</a></li><li><a href="../../methodology/">Methodology</a></li><li><a href="../../ari/">Readiness Index</a></li><li><a href="../../companies/">Companies</a></li><li><a href="../../evidence/">Evidence</a></li><li><a href="../../protocols/">Protocols</a></li><li><a href="../../scanner/">Scanner</a></li><li><a href="../../reference-implementation/">Reference implementation</a></li><li><a href="../../experiments/">Experiments</a></li><li><a href="../../predictions/">Predictions</a></li><li><a href="../../agent-trust/" aria-current="page">Agent trust</a></li><li><a href="../../roadmap/">Roadmap</a></li><li><a href="../../contribute/">Contribute</a></li><li><a href="../../cite/">Cite</a></li><li><a href="../../changelog/">Changelog</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><div class="wrap">
+<div class="prose"><h1 id="open-agent-trust-profiles-oatp-0-1">Open Agent Trust Profiles (OATP) 0.1<a class="anchor" href="#open-agent-trust-profiles-oatp-0-1" aria-label="Link to this section">#</a></h1>
+<p><strong>Status: Draft 0.1 — for discussion.</strong> As of 30 November 2026. Not a standard, not implemented in
+production, not submitted to any standards body. Written by a research project affiliated with
+Codemind Ltd (UK); nothing here is a product or a recommendation to buy anything.</p>
+<p>OATP lets a website or merchant answer eight questions about an agent it has never met, using
+standards that already exist plus a few small profiles:</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Question</th>
+<th>Answered by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Q1</td>
+<td>Who is this agent?</td>
+<td>Agent Instance Credential (<code>agent_id</code>, software version)</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>Who operates it?</td>
+<td>Web Bot Auth <code>Signature-Agent</code> origin (OAL 1); Agent Operator Credential (OAL 2-3)</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>Is the owner verified?</td>
+<td>Delegation Credential (issuer-attested, or principal-signed with an identity credential)</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>What authority was delegated?</td>
+<td>Delegation Credential <code>authorization_details</code> (RFC 9396 RAR)</td>
+</tr>
+<tr>
+<td>Q5</td>
+<td>Has it been security-assessed?</td>
+<td>Security Assessment Attestation (open method, levels 1-3)</td>
+</tr>
+<tr>
+<td>Q6</td>
+<td>Is the request genuine?</td>
+<td>RFC 9421 signature with mandatory components, nonce and replay cache</td>
+</tr>
+<tr>
+<td>Q7</td>
+<td>Are its credentials valid?</td>
+<td>Enforced maximum lifetimes, status lists, trust-list distrust</td>
+</tr>
+<tr>
+<td>Q8</td>
+<td>Who is accountable?</td>
+<td><code>accountable_party</code> in the Operator Credential; principal dispute escrow</td>
+</tr>
+</tbody></table>
+<p>Why this shape: the research found no gap that needs a new identity or signing protocol, and among
+the projects and standards it checked did not find a merchant-side acceptance policy for agent
+identity signals, assessment attestations, shared issuer lists or an accountability claim
+(<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/research-gap-analysis.md">../research-gap-analysis.md</a>). Adjacent work exists and was not all
+examined (for example the IETF AIPREF working group on usage preferences, and open verifiers such as
+OpenBotAuth); OATP is meant to compose with such work, not to replace it.</p>
+<p><strong>Revision, 30 November 2026.</strong> After an internal security review of the prototype (findings S-1 to
+S-17 in <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/prototype/README.md#security-review-30-november-2026">../prototype/README.md</a>), the
+following normative text changed: fail-closed rule and <code>OATP-INTERNAL-ERROR</code>, fetch limits per
+registrable domain plus a global cap, A/AAAA and extra blocked ranges (verification-procedure.md
+1, 1.1); mandatory components a policy cannot remove, <code>alg</code> tied to the key, nonce for every action
+other than <code>read</code>/<code>quote</code>, path normalisation and a strict fallback for classification
+(agent-acceptance-policy.md 6.2, 6.4, 6.5); deny rules by host, trailing-dot refusal, limits on
+selective disclosure, status-token <code>exp</code>, Mode B identity lifetime, the ledger keyed by (<code>iss</code>, <code>jti</code>)
+with atomic reservation and one count per transaction (credential-profiles.md 1.1, 1.2, 2.3, 5.3,
+5.4); issuance-log check for staged distrust, gap-free sequences and durable anti-rollback state
+(federation-and-trust-lists.md 3, 4.4; verification-procedure.md 5).</p>
+<h2 id="documents">Documents<a class="anchor" href="#documents" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Kind</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../../agent-trust/specification/#doc-agent-acceptance-policy">agent-acceptance-policy.md</a></td>
+<td>normative</td>
+<td>Policy document, DNS record, modes, requirements, baseline profile, reporting</td>
+</tr>
+<tr>
+<td><a href="../../agent-trust/specification/#doc-credential-profiles">credential-profiles.md</a></td>
+<td>normative</td>
+<td>Four SD-JWT VC profiles, the <code>Agent-Credential</code> header, holder binding, OAL</td>
+</tr>
+<tr>
+<td><a href="../../agent-trust/specification/#doc-verification-procedure">verification-procedure.md</a></td>
+<td>normative</td>
+<td>Step-by-step verifier algorithm, error codes, HTTP responses</td>
+</tr>
+<tr>
+<td><a href="../../agent-trust/specification/#doc-federation-and-trust-lists">federation-and-trust-lists.md</a></td>
+<td>normative</td>
+<td>Roles, trust-list format, combination rules, staged distrust, transparency</td>
+</tr>
+<tr>
+<td><a href="../../agent-trust/specification/#doc-assessment-levels">assessment-levels.md</a></td>
+<td>normative</td>
+<td>Open security-assessment method: controls C1-C10, levels, tests, who may assess</td>
+</tr>
+<tr>
+<td><a href="../../agent-trust/specification/#doc-privacy">privacy.md</a></td>
+<td>normative + guidance</td>
+<td>What each party learns, correlation handles, selective disclosure, escrow</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/tree/main/agent-trust-infrastructure/specification/schemas">schemas/</a></td>
+<td>normative</td>
+<td>JSON Schemas (2020-12) for the policy, four credentials, trust list, report</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/tree/main/agent-trust-infrastructure/specification/examples">examples/</a></td>
+<td>informative</td>
+<td>One valid example per schema (placeholder keys and domains)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/architecture.md">../architecture.md</a></td>
+<td>informative</td>
+<td>Components, sequence diagrams, question-to-standard mapping</td>
+</tr>
+<tr>
+<td><a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/threat-model/README.md">../threat-model/</a></td>
+<td>informative</td>
+<td>STRIDE plus 15 agent-specific threats, abuse cases</td>
+</tr>
+</tbody></table>
+<p>Every example in <code>examples/</code> was checked against its schema with a JSON Schema 2020-12 validator on
+30 November 2026, together with negative checks (unknown action, invalid mode, distrust without
+reason, broken hash chain).</p>
+<h2 id="design-principles">Design principles<a class="anchor" href="#design-principles" aria-label="Link to this section">#</a></h2>
+<ol>
+<li><strong>Compose, do not invent.</strong> No new cryptography, token format or identifier scheme. New material
+is limited to one policy document, four claim sets, one RAR type, one header, a trust-list payload,
+an assessment method, error codes and a report format (<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/architecture.md">../architecture.md</a>
+section 5).</li>
+<li><strong>Relying parties decide.</strong> The merchant&#39;s policy, not an issuer or a network, sets what each
+action needs.</li>
+<li><strong>Report before enforce.</strong> Every policy can run in <code>report</code> mode first, as DMARC <code>p=none</code> did.</li>
+<li><strong>A free path exists.</strong> Domain control gives OAL 1, self-assessment gives ASL 1, and a principal
+can delegate with a wallet credential they already hold. The baseline lets such agents read,
+quote and, with a verified principal, book.</li>
+<li><strong>No root.</strong> Trust lists compete; relying parties pin the ones they choose; this project runs none.</li>
+<li><strong>Short-lived by default, revocable when not.</strong> Maximum lifetimes are enforced by verifiers.</li>
+<li><strong>Minimum disclosure.</strong> Merchants learn assurance levels and accountability routes, not identity
+documents.</li>
+</ol>
+<h2 id="conformance-roles">Conformance roles<a class="anchor" href="#conformance-roles" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Must implement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Verifier</td>
+<td>verification-procedure.md in full; agent-acceptance-policy.md sections 5-8; trust-list rules; fetching rules</td>
+</tr>
+<tr>
+<td>Agent</td>
+<td>Web Bot Auth signing with the mandatory components; <code>Agent-Credential</code>; disclosure ceiling; C2 before signing</td>
+</tr>
+<tr>
+<td>Operator</td>
+<td>key directory; AIC issuance; <code>abuse_contact</code>; at least a level 1 self-assessment to meet the baseline for <code>order</code>/<code>pay</code></td>
+</tr>
+<tr>
+<td>Credential issuer</td>
+<td>the relevant profile in credential-profiles.md; status lists; issuance log (operator verifiers and assessors)</td>
+</tr>
+<tr>
+<td>Trust-list operator</td>
+<td>federation-and-trust-lists.md sections 3, 5 and 6</td>
+</tr>
+</tbody></table>
+<h2 id="normative-references">Normative references<a class="anchor" href="#normative-references" aria-label="Link to this section">#</a></h2>
+<p>RFC 2119 and RFC 8174 (key words); RFC 3339 (timestamps); RFC 5234 (ABNF); RFC 7515 (JWS);
+RFC 7638 (JWK thumbprint); RFC 8615 (well-known URIs); RFC 9396 (Rich Authorization Requests);
+RFC 9421 (HTTP Message Signatures); RFC 9457 (Problem Details); RFC 9530 (Digest Fields);
+RFC 9651 (Structured Field Values); RFC 9901 (SD-JWT); draft-ietf-oauth-sd-jwt-vc (SD-JWT VC);
+draft-ietf-oauth-status-list (Token Status List); draft-ietf-webbotauth-httpsig-protocol-01 (Web Bot
+Auth); W3C Bitstring Status List v1.0 and Verifiable Credentials Data Model v2.0 (informative
+encoding); did:web (W3C CCG draft, informative); NIST SP 800-63-4 (IAL names); ISO 3166-1, ISO 4217,
+ISO 18245. Drafts are cited at their state on 30 November 2026 (clm-ati-standards-003, -034).</p>
+<h2 id="open-issues">Open issues<a class="anchor" href="#open-issues" aria-label="Link to this section">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>Issue</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>OI-1</td>
+<td><code>Agent-Credential</code> header name, <code>vct</code> strings, <code>_agent-policy</code> DNS label (RFC 8552 underscore registry) and the well-known suffix are provisional and unregistered. Align with the Web Bot Auth WG before 1.0.</td>
+</tr>
+<tr>
+<td>OI-2</td>
+<td>Operators on shared key-directory hosts (path-scoped <code>Signature-Agent</code>, for example OpenBotAuth&#39;s registry, clm-ati-proja-019) get OAL 0 for the operator. A safe rule for path-scoped operators is needed.</td>
+</tr>
+<tr>
+<td>OI-3</td>
+<td>A self-hosting principal who is also the operator cannot meet <code>accountability: true</code> without an Operator Credential. Should a Mode B chain with an escrow-capable identity issuer satisfy it? The prototype will show the gap (test <code>e2e_self_hosted_agent_free_path_reads_and_quotes_and_learns_pay_requirements</code>).</td>
+</tr>
+<tr>
+<td>OI-4</td>
+<td>Whether EU Digital Identity Wallets and other wallets will let a holder key sign an arbitrary Delegation Credential (Mode B). Not verified.</td>
+</tr>
+<tr>
+<td>OI-5</td>
+<td>W3C VC 2.0 + Bitstring Status List adapter (credential-profiles.md section 7).</td>
+</tr>
+<tr>
+<td>OI-6</td>
+<td>The injection test suite for assessment level 3 is not written.</td>
+</tr>
+<tr>
+<td>OI-7</td>
+<td>Cryptographic identity escrow instead of issuer-held escrow.</td>
+</tr>
+<tr>
+<td>OI-8</td>
+<td>Cross-merchant total spend caps cannot be enforced by any one merchant.</td>
+</tr>
+<tr>
+<td>OI-9</td>
+<td>How unsigned traffic is counted for volume tiers.</td>
+</tr>
+<tr>
+<td>OI-10</td>
+<td>Whether payment-network keys (Visa TAP, Mastercard Agent Pay directories) should map to an OAL by a published rule rather than local configuration.</td>
+</tr>
+</tbody></table>
+<h2 id="prototype-behaviours">Prototype behaviours<a class="anchor" href="#prototype-behaviours" aria-label="Link to this section">#</a></h2>
+<p>The prototype (planned under <code>../prototype/</code>) is a test vehicle, not a product. Constraints from
+AGENTS.md section 2: Node.js with no runtime dependencies (<code>node:crypto</code> for Ed25519 and ES256,
+<code>node:zlib</code> for status lists, <code>node:test</code> for tests); all DNS and HTTPS fetches are stubbed or
+served by a local test server; every key, issuer and trust list is generated at test time and is
+test-only; nothing is sent to any third party.</p>
+<p>It must demonstrate each behaviour below as a named test. Group J tests the central hypothesis and
+comes first in priority; the others prove each mechanism.</p>
+<p><strong>A. Policy</strong></p>
+<ol>
+<li><code>policy_txt_record_points_to_well_known</code>: TXT <code>v=OATP1; u=…</code> is found and the document fetched.</li>
+<li><code>policy_digest_pin_mismatch_is_ignored_by_agent</code>: <code>h</code> mismatch → agent treats the policy as absent.</li>
+<li><code>policy_schema_rejects_unknown_action</code>: unknown members or actions fail validation.</li>
+<li><code>policy_report_mode_never_blocks</code>: every failing request proceeds and is recorded <code>would-reject</code>.</li>
+<li><code>policy_tier_raises_requirements_above_volume</code>: request 5,001 of the day from one operator needs a signature.</li>
+<li><code>policy_action_from_route_not_agent</code>: an agent-supplied action label is ignored.</li>
+<li><code>policy_baseline_fills_missing_fields</code>: omitted fields take the baseline values.</li>
+<li><code>policy_max_amount_applies_even_if_delegation_allows_more</code>: <code>OATP-POLICY-AMOUNT</code>.</li>
+<li><code>problem_details_on_reject_and_challenge</code>: 403 <code>application/problem+json</code> with codes, plus <code>Accept-Signature</code> when the signature is missing.</li>
+</ol>
+<p><strong>B. Signature and keys</strong>
+10. <code>sig_valid_signed_get_accepted</code>
+11. <code>sig_unsigned_read_allowed_by_baseline</code>
+12. <code>sig_unsigned_pay_rejected_with_problem_details</code>: <code>OATP-SIG-MISSING</code>.
+13. <code>sig_invalid_signature_fails_even_when_optional</code>: <code>OATP-SIG-INVALID</code> on a <code>read</code>.
+14. <code>sig_body_tamper_rejected</code>: <code>OATP-SIG-DIGEST</code>.
+15. <code>sig_required_component_missing_rejected</code>: <code>OATP-SIG-COMPONENTS</code>.
+16. <code>sig_window_expired_rejected</code>: <code>OATP-SIG-WINDOW</code>.
+17. <code>sig_replayed_nonce_rejected</code>: <code>OATP-SIG-REPLAY</code>.
+18. <code>sig_cross_site_replay_rejected</code>: same request at a second origin fails.
+19. <code>sig_post_without_nonce_rejected</code>: <code>OATP-SIG-NONCE-MISSING</code>.
+20. <code>key_unknown_keyid_rejected</code>: <code>OATP-KEY-UNKNOWN</code>.
+21. <code>key_removed_from_directory_rejected_after_cache_ttl</code>
+22. <code>fetch_refuses_private_address_signature_agent</code>: no fetch to private or link-local addresses.</p>
+<p><strong>C. Operator and instance</strong>
+23. <code>oal_domain_control_only_yields_level_1</code>
+24. <code>oal_path_scoped_signature_agent_yields_level_0</code>
+25. <code>operator_credential_raises_to_level_2</code>
+26. <code>operator_credential_subject_mismatch_rejected</code>: <code>OATP-CRED-SUBJECT</code>.
+27. <code>operator_credential_untrusted_issuer_ignored</code>: falls back to OAL 1; <code>OATP-OP-ASSURANCE</code> if 2 is required.
+28. <code>operator_credential_key_pin_blocks_new_directory_key</code>: AOC <code>cnf</code> defeats a hijacked directory.
+29. <code>operator_denylist_rejected</code>: <code>OATP-OP-DENIED</code>.
+30. <code>instance_credential_binds_ephemeral_key</code>: request signed by a key not in the directory verifies via AIC.
+31. <code>instance_credential_not_signed_by_directory_key_rejected</code>: <code>OATP-INST-ISSUER</code>.
+32. <code>instance_credential_over_24h_rejected</code>: <code>OATP-CRED-LIFETIME</code>.</p>
+<p><strong>D. Delegation and owner</strong>
+33. <code>delegation_missing_for_order_rejected</code>: <code>OATP-DEL-MISSING</code>.
+34. <code>delegation_wrong_audience_rejected</code>: <code>OATP-DEL-AUDIENCE</code>.
+35. <code>delegation_action_not_permitted_rejected</code>: <code>OATP-DEL-ACTION</code>.
+36. <code>delegation_amount_over_per_transaction_cap_rejected</code>: <code>OATP-DEL-AMOUNT</code>.
+37. <code>delegation_amount_taken_from_merchant_cart_not_agent</code>: an agent-declared lower amount is ignored.
+38. <code>delegation_total_cap_enforced_across_requests</code>: <code>OATP-DEL-TOTAL</code> on the third of three £80 orders against £200.
+39. <code>delegation_currency_mismatch_rejected</code>: <code>OATP-DEL-CURRENCY</code>.
+40. <code>delegation_bound_to_other_key_rejected</code>: <code>OATP-CRED-BINDING</code>.
+41. <code>delegation_without_cnf_rejected</code>: bearer mandates refused.
+42. <code>delegation_principal_signed_with_identity_credential_accepted</code>: Mode B chain verifies.
+43. <code>delegation_principal_signed_without_identity_credential_rejected</code>: <code>OATP-DEL-CHAIN</code>.
+44. <code>delegation_principal_signed_over_24h_rejected</code>
+45. <code>owner_assurance_capped_by_trust_list_level</code>: <code>ial3</code> claim from a <code>max_level</code> 2 issuer counts as <code>ial2</code>.</p>
+<p><strong>E. Status and lifetime</strong>
+46. <code>status_revoked_delegation_rejected</code>: <code>OATP-CRED-REVOKED</code>.
+47. <code>status_unavailable_pay_fails_closed</code>
+48. <code>status_unavailable_book_accepts_and_reports</code>
+49. <code>short_lived_credential_needs_no_status</code>
+50. <code>credential_lifetime_over_type_maximum_rejected</code></p>
+<p><strong>F. Assessment and accountability</strong>
+51. <code>assessment_level_below_required_rejected</code>: <code>OATP-ASSESS-LEVEL</code>.
+52. <code>assessment_expired_rejected</code>
+53. <code>assessment_out_of_version_scope_rejected</code>: <code>OATP-ASSESS-SCOPE</code>.
+54. <code>assessment_self_issued_capped_at_level_1</code>
+55. <code>assessment_without_instance_credential_capped_at_level_1</code>
+56. <code>assessment_by_issuer_above_its_max_level_capped</code>
+57. <code>accountability_missing_rejected_for_order</code>: <code>OATP-ACCT-MISSING</code>.</p>
+<p><strong>G. Federation</strong>
+58. <code>trust_list_bad_signature_ignored</code>: <code>OATP-TL-SIGNATURE</code>, previous copy kept.
+59. <code>trust_list_rollback_rejected</code>: <code>OATP-TL-ROLLBACK</code>.
+60. <code>trust_list_staged_distrust_by_issue_date</code>
+61. <code>trust_list_distrust_veto_across_lists</code>
+62. <code>trust_list_stale_beyond_grace_dropped</code>: <code>OATP-TL-STALE</code>.
+63. <code>trust_list_min_lists_two_requires_both</code></p>
+<p><strong>H. Privacy</strong>
+64. <code>agent_discloses_no_more_than_policy_ceiling</code>
+65. <code>agent_refuses_disclosure_to_other_origin</code>
+66. <code>verifier_result_omits_undisclosed_claims</code>
+67. <code>pairwise_id_differs_per_origin</code></p>
+<p><strong>I. Reporting</strong>
+68. <code>report_contains_counts_only</code>: no URLs, IPs, nonces, <code>jti</code>, status indexes or pairwise ids.
+69. <code>report_folds_rows_below_k_threshold</code>
+70. <code>report_validates_against_schema</code></p>
+<p><strong>J. End to end (the hypothesis)</strong>
+71. <code>e2e_unknown_platform_agent_answers_eight_questions</code>: a never-seen platform agent pays; the result has a verified, non-null answer for each of Q1-Q8.
+72. <code>e2e_self_hosted_agent_free_path_reads_and_quotes_and_learns_pay_requirements</code>: domain-only agent with self-assessment and a Mode B mandate reads, quotes and books; <code>order</code> and <code>pay</code> return 403 problem details naming exactly what is missing (expected <code>OATP-ACCT-MISSING</code>, see OI-3).
+73. <code>e2e_self_hosted_agent_with_escrow_operator_credential_can_pay</code>: the same agent plus an <code>issuer-escrow</code> AOC pays.
+74. <code>e2e_injected_instruction_cannot_exceed_mandate</code>: injected page content cannot produce a signed over-cap request; a forced one is rejected by the merchant.
+75. <code>e2e_report_mode_then_enforce_same_traffic</code>: identical traffic gives <code>would-reject</code> rows in report mode and <code>reject</code> in enforce mode, with the same error codes.</p>
+<p>If test 71 cannot pass using only the mechanisms above, the failing step identifies the new
+mechanism that is genuinely needed; record it as a finding rather than patching around it.</p>
+<section id="doc-agent-acceptance-policy"><h2 id="oatp-agent-acceptance-policy">OATP Agent Acceptance Policy<a class="anchor" href="#oatp-agent-acceptance-policy" aria-label="Link to this section">#</a></h2>
+<p><strong>Status: Draft 0.1 — for discussion.</strong> Not a standard, not implemented in production, not reviewed
+by any standards body. Part of the Open Agent Trust Profiles (OATP) suite; see <a href="../../agent-trust/specification/">README</a>.
+As of 30 November 2026.</p>
+<h3 id="1-purpose">1. Purpose<a class="anchor" href="#1-purpose" aria-label="Link to this section">#</a></h3>
+<p>A business that receives requests from AI agents (a &quot;relying party&quot;, here usually a merchant)
+publishes one document that says, for each kind of action, which agent signals it requires before
+it will act. A verifier, run by the business or by its CDN or platform, applies the same document
+to every request. The policy invents no new signal. It only names which existing signals
+(RFC 9421 request signatures, Web Bot Auth key directories, SD-JWT VC credentials, status lists)
+are required, at what level, and what happens when they are missing.</p>
+<p>Why this exists: no standard was found that lets a merchant state or check these requirements
+(research-gap-analysis.md, gap 1; adjacent IETF work such as AIPREF was not fully reviewed,
+clm-ati-standards-036), and Mastercard tells merchants not to block agents only because
+they lack scheme credentials (clm-ati-payments-045), so each merchant decides alone. The design
+copies the staged path that worked for email authentication: publish first, observe in a
+report-only mode, then enforce, with stricter rules for higher volume (DMARC <code>p=none</code>, Gmail&#39;s
+5,000-message threshold; clm-ati-history-025 to -027). That analogy is a hypothesis
+(clm-ati-history-048), not evidence that agents will follow the same path.</p>
+<h3 id="2-conventions">2. Conventions<a class="anchor" href="#2-conventions" aria-label="Link to this section">#</a></h3>
+<p>The key words MUST, MUST NOT, REQUIRED, SHALL, SHALL NOT, SHOULD, SHOULD NOT, RECOMMENDED, MAY and
+OPTIONAL are to be interpreted as described in BCP 14 (RFC 2119, RFC 8174) when, and only when,
+they appear in capitals.</p>
+<p>Terms:</p>
+<ul>
+<li><strong>Action</strong>: what a request would do. Core actions, from least to most consequential: <code>read</code>
+(fetch public information), <code>quote</code> (price or availability for a specific basket or date),
+<code>book</code> (reserve without payment), <code>order</code> (create a binding order), <code>pay</code> (authorise or capture
+payment). Extension actions start <code>x-</code>.</li>
+<li><strong>Operator</strong>: the party that runs the agent and controls its signing keys. <code>operator_id</code> is
+defined in <a href="../../agent-trust/specification/#doc-credential-profiles">credential-profiles.md</a> section 2.3.</li>
+<li><strong>Principal</strong> (owner): the person or organisation on whose behalf the agent acts.</li>
+<li><strong>OAL</strong> (operator assurance level, 0 to 3), <strong>IAL</strong> (<code>ial1</code> to <code>ial3</code>, principal identity
+assurance, named after NIST SP 800-63-4) and <strong>ASL</strong> (assessment level, 0 to 3) are defined in
+<a href="../../agent-trust/specification/#doc-credential-profiles">credential-profiles.md</a> and <a href="../../agent-trust/specification/#doc-assessment-levels">assessment-levels.md</a>.</li>
+</ul>
+<h3 id="3-publication">3. Publication<a class="anchor" href="#3-publication" aria-label="Link to this section">#</a></h3>
+<h4 id="3-1-well-known-document">3.1 Well-known document<a class="anchor" href="#3-1-well-known-document" aria-label="Link to this section">#</a></h4>
+<p>The policy document MUST be served at</p>
+<pre><code>https://&lt;host&gt;/.well-known/agent-acceptance-policy
+</code></pre>
+<p>with media type <code>application/json</code>, over HTTPS only (RFC 8615 well-known URI; the suffix
+<code>agent-acceptance-policy</code> would need IANA registration). It MUST validate against
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/schemas/acceptance-policy.schema.json">schemas/acceptance-policy.schema.json</a>. The <code>domain</code> member
+MUST equal the host it is served from, or the registrable domain above it.</p>
+<p>The server SHOULD send <code>Cache-Control: max-age</code> of at most 86,400 seconds. Consumers MUST NOT use a
+copy older than 24 hours or past <code>expires_at</code>.</p>
+<h4 id="3-2-dns-record-optional">3.2 DNS record (optional)<a class="anchor" href="#3-2-dns-record-optional" aria-label="Link to this section">#</a></h4>
+<p>A domain MAY publish a TXT record at <code>_agent-policy.&lt;host&gt;</code>:</p>
+<pre><code>_agent-policy.shop.example. 3600 IN TXT &quot;v=OATP1; u=https://shop.example/.well-known/agent-acceptance-policy; h=3q2-7wQh0b1kq3w3V8YgYkE8Yb8lS8m0gXo5o2b4c0A&quot;
+</code></pre>
+<p>Syntax (ABNF, RFC 5234; whitespace around <code>;</code> is ignored):</p>
+<pre><code>record   = version *( &quot;;&quot; tag ) [&quot;;&quot;]
+version  = &quot;v=OATP1&quot;
+tag      = url-tag / hash-tag / ext-tag
+url-tag  = &quot;u=&quot; https-uri          ; default: https://&lt;host&gt;/.well-known/agent-acceptance-policy
+hash-tag = &quot;h=&quot; 43base64url        ; base64url SHA-256 of the exact policy document bytes
+ext-tag  = ALPHA *(ALPHA / DIGIT) &quot;=&quot; *(%x21-3A / %x3C-7E)   ; unknown tags MUST be ignored
+</code></pre>
+<p>Rules:</p>
+<ol>
+<li><code>v=OATP1</code> MUST be the first tag. Records without it MUST be ignored. If more than one record
+starts <code>v=OATP1</code>, consumers MUST treat the DNS record as absent.</li>
+<li><code>u</code> MUST be an <code>https</code> URI. It MAY point to another host (for example a platform that hosts
+policies for many shops), but the fetched document&#39;s <code>domain</code> MUST still match the queried host
+or its registrable domain.</li>
+<li>If <code>h</code> is present, a consumer MUST compute SHA-256 over the fetched document bytes and MUST treat
+the policy as absent on mismatch. <code>h</code> means a policy change needs control of both DNS and the web
+server, which protects agents from a policy planted by a web-only compromise that asks for more
+disclosure than the real business wants (threat-model T-07).</li>
+<li>Lookup order for consumers other than the business itself (agents, third-party verifiers): the
+exact host, then the registrable domain (determined with the Public Suffix List), then the
+well-known URI on the exact host. The first that yields a valid document wins.</li>
+<li>DNSSEC validation SHOULD be used when available. Without it the record is only as strong as the
+resolver path (threat-model T-11).</li>
+</ol>
+<h4 id="3-3-who-reads-the-policy">3.3 Who reads the policy<a class="anchor" href="#3-3-who-reads-the-policy" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><strong>The business&#39;s own verifier</strong> reads its local configuration, which SHOULD be the same document.
+It does not need discovery.</li>
+<li><strong>Agents</strong> read it to learn what to present and, through <code>disclosure</code>, the most they may be asked
+to reveal. An agent MUST NOT treat a policy as permission to disclose anything to an origin other
+than the one the policy was fetched for.</li>
+<li><strong>Third-party verifiers</strong> (CDN, hosting platform) read it to enforce on the business&#39;s behalf.</li>
+</ul>
+<h3 id="4-document-structure">4. Document structure<a class="anchor" href="#4-document-structure" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Member</th>
+<th>Req.</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>oatp</code></td>
+<td>yes</td>
+<td><code>&quot;0.1&quot;</code>. Consumers MUST reject a document with a version they do not implement.</td>
+</tr>
+<tr>
+<td><code>policy_id</code></td>
+<td>yes</td>
+<td>Opaque id, changed on every edit. Echoed in reports.</td>
+</tr>
+<tr>
+<td><code>domain</code></td>
+<td>yes</td>
+<td>See 3.1.</td>
+</tr>
+<tr>
+<td><code>mode</code></td>
+<td>yes</td>
+<td><code>report</code> or <code>enforce</code> (section 5).</td>
+</tr>
+<tr>
+<td><code>issued_at</code>, <code>expires_at</code></td>
+<td>yes</td>
+<td>RFC 3339 instants. <code>expires_at</code> SHOULD be at most one year after <code>issued_at</code>.</td>
+</tr>
+<tr>
+<td><code>signature</code></td>
+<td>no</td>
+<td>Request-signature parameters (section 6.2). Defaults apply when absent.</td>
+</tr>
+<tr>
+<td><code>trust</code></td>
+<td>no</td>
+<td>Trust lists, pinned issuers and deny lists (<a href="../../agent-trust/specification/#doc-federation-and-trust-lists">federation-and-trust-lists.md</a>).</td>
+</tr>
+<tr>
+<td><code>actions</code></td>
+<td>yes</td>
+<td>Map from action to <code>{requirements, on_fail}</code> (section 6).</td>
+</tr>
+<tr>
+<td><code>tiers</code></td>
+<td>no</td>
+<td>Stricter rules for high-volume operators (section 6.4).</td>
+</tr>
+<tr>
+<td><code>routes</code></td>
+<td>no</td>
+<td>Informative hints mapping method and path prefix to action (section 6.5).</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>no</td>
+<td><code>max_cache_seconds</code> for status lists and key directories. Default 900.</td>
+</tr>
+<tr>
+<td><code>disclosure</code></td>
+<td>no</td>
+<td>Ceiling on what the site will ask for (section 7). Default: nothing optional.</td>
+</tr>
+<tr>
+<td><code>reporting</code></td>
+<td>no</td>
+<td>Aggregate report destinations (section 8).</td>
+</tr>
+<tr>
+<td><code>contact</code></td>
+<td>no</td>
+<td><code>mailto:</code> or <code>https:</code> contact for agent operators.</td>
+</tr>
+</tbody></table>
+<p>Unknown members are not allowed in 0.1 (the schema sets <code>additionalProperties: false</code>). Extensions
+need a new <code>oatp</code> version, so that a policy is never silently weakened by a field a verifier ignores.</p>
+<h3 id="5-modes">5. Modes<a class="anchor" href="#5-modes" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong><code>report</code></strong>: the verifier MUST run the full verification procedure and record the outcome, and
+MUST NOT reject, challenge or degrade any request because of an OATP result. Requests that would
+have failed are recorded as <code>would-reject</code>. This is the RECOMMENDED starting mode.</li>
+<li><strong><code>enforce</code></strong>: each action&#39;s <code>on_fail</code> applies.</li>
+</ul>
+<p>A verifier MUST NOT treat a missing or unreadable policy as <code>enforce</code>. A business whose own policy
+is unreadable to its own verifier SHOULD keep using the last valid copy and raise an alert.</p>
+<h3 id="6-requirements">6. Requirements<a class="anchor" href="#6-requirements" aria-label="Link to this section">#</a></h3>
+<h4 id="6-1-requirement-fields">6.1 Requirement fields<a class="anchor" href="#6-1-requirement-fields" aria-label="Link to this section">#</a></h4>
+<p>Each action rule has a <code>requirements</code> object. Every field is optional; an absent field takes the
+baseline value from section 6.3 for that action.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Values (weakest to strictest)</th>
+<th>Trust question</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>signature</code></td>
+<td><code>none</code>, <code>optional</code>, <code>required</code></td>
+<td>Q6</td>
+</tr>
+<tr>
+<td><code>operator_assurance</code></td>
+<td>0, 1, 2, 3</td>
+<td>Q2</td>
+</tr>
+<tr>
+<td><code>owner_assurance</code></td>
+<td><code>none</code>, <code>ial1</code>, <code>ial2</code>, <code>ial3</code></td>
+<td>Q3</td>
+</tr>
+<tr>
+<td><code>delegation</code></td>
+<td><code>none</code>, <code>required</code></td>
+<td>Q4</td>
+</tr>
+<tr>
+<td><code>max_amount</code></td>
+<td>money; lower is stricter</td>
+<td>Q4</td>
+</tr>
+<tr>
+<td><code>assessment_level</code></td>
+<td>0, 1, 2, 3</td>
+<td>Q5</td>
+</tr>
+<tr>
+<td><code>accountability</code></td>
+<td><code>false</code>, <code>true</code></td>
+<td>Q8</td>
+</tr>
+<tr>
+<td><code>on_status_unavailable</code></td>
+<td><code>accept-and-report</code>, <code>reject</code></td>
+<td>Q7</td>
+</tr>
+</tbody></table>
+<p>Q1 (who is the agent) and Q7 (credentials valid) are always evaluated for whatever is presented;
+they have no separate switch. <code>signature: none</code> means the verifier ignores signatures for that
+action. <code>optional</code> means a valid signature raises the operator assurance to at least 1 but its
+absence is not a failure. An <strong>invalid</strong> signature is always a failure (<code>OATP-SIG-INVALID</code>), even
+when the signature is optional, because a forged signature is evidence of an attack rather than of
+an old client.</p>
+<p><code>owner_assurance</code> above <code>none</code> implies <code>delegation: required</code>, because the principal is proved only
+through a Delegation Credential. <code>max_amount</code> caps the transaction regardless of what the delegation
+allows; the verifier MUST compute the amount from the business&#39;s own order state, never from a
+value the agent supplies.</p>
+<p><code>on_fail</code> is one of:</p>
+<ul>
+<li><code>allow-and-report</code>: let the request through and record <code>would-reject</code>.</li>
+<li><code>challenge</code>: respond as in <a href="../../agent-trust/specification/#doc-verification-procedure">verification-procedure.md</a> section 6 with
+HTTP 403 and the missing requirements, so a capable agent can retry with more credentials.</li>
+<li><code>reject</code>: respond 403 and do not perform the action.</li>
+</ul>
+<p>Default <code>on_fail</code>: <code>allow-and-report</code> for <code>read</code> and <code>quote</code>, <code>challenge</code> for <code>book</code>, <code>reject</code> for
+<code>order</code> and <code>pay</code>.</p>
+<h4 id="6-2-signature-parameters">6.2 Signature parameters<a class="anchor" href="#6-2-signature-parameters" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>Member</th>
+<th>Default</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>tags</code></td>
+<td><code>[&quot;web-bot-auth&quot;]</code></td>
+<td>Accepted RFC 9421 <code>tag</code> values. Payment-network tags MAY be added.</td>
+</tr>
+<tr>
+<td><code>algorithms</code></td>
+<td><code>[&quot;ed25519&quot;]</code></td>
+<td>Verifiers MUST support <code>ed25519</code>; <code>ecdsa-p256-sha256</code> MAY be added. A signature&#39;s <code>alg</code> parameter, if present, MUST name the algorithm of the key that verifies it.</td>
+</tr>
+<tr>
+<td><code>required_components</code></td>
+<td><code>[&quot;@method&quot;, &quot;@authority&quot;, &quot;@path&quot;, &quot;signature-agent&quot;]</code></td>
+<td>A policy MAY add components but MUST NOT remove any of these four; a policy whose list lacks one is invalid. See below.</td>
+</tr>
+<tr>
+<td><code>max_age_seconds</code></td>
+<td>300</td>
+<td>Maximum of <code>expires - created</code>, and of <code>now - created</code>.</td>
+</tr>
+<tr>
+<td><code>max_skew_seconds</code></td>
+<td>30</td>
+<td>Clock tolerance.</td>
+</tr>
+</tbody></table>
+<p>Whatever the policy says, <code>@method</code>, <code>@authority</code>, <code>@path</code> and <code>signature-agent</code> are always covered:
+without <code>@authority</code> a signature made for one shop verifies at another (cross-site replay; the
+prototype accepted exactly that before this rule, security review S-4). The verifier MUST
+additionally require these components when they apply, and a policy cannot remove them: <code>@query</code>
+when the request has a query string; <code>content-digest</code> (RFC 9530) when it has a body;
+<code>agent-credential</code> when that header is present. A <code>nonce</code> parameter is REQUIRED for every request
+whose method is not GET or HEAD, and for every action other than <code>read</code> and <code>quote</code> (including <code>x-</code>
+extension actions) whatever the method. The reason: the Web Bot Auth draft adds no nonce rules (clm-ati-standards-004), Cloudflare
+does not check nonces (clm-ati-standards-005), and Visa&#39;s public sample signs only authority and
+path (clm-ati-payments-009). A merchant must not inherit those gaps by default.</p>
+<h4 id="6-3-baseline-profile">6.3 Baseline profile<a class="anchor" href="#6-3-baseline-profile" aria-label="Link to this section">#</a></h4>
+<p>A verifier MUST apply these values for any field a policy leaves out. A conforming verifier SHOULD
+ship them as its default policy, in <code>report</code> mode.</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>signature</th>
+<th>operator_assurance</th>
+<th>owner_assurance</th>
+<th>delegation</th>
+<th>assessment_level</th>
+<th>accountability</th>
+<th>on_status_unavailable</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>read</td>
+<td>optional</td>
+<td>0</td>
+<td>none</td>
+<td>none</td>
+<td>0</td>
+<td>false</td>
+<td>accept-and-report</td>
+</tr>
+<tr>
+<td>quote</td>
+<td>optional</td>
+<td>0</td>
+<td>none</td>
+<td>none</td>
+<td>0</td>
+<td>false</td>
+<td>accept-and-report</td>
+</tr>
+<tr>
+<td>book</td>
+<td>required</td>
+<td>1</td>
+<td>ial1</td>
+<td>required</td>
+<td>0</td>
+<td>false</td>
+<td>accept-and-report</td>
+</tr>
+<tr>
+<td>order</td>
+<td>required</td>
+<td>1</td>
+<td>ial1</td>
+<td>required</td>
+<td>1</td>
+<td>true</td>
+<td>reject</td>
+</tr>
+<tr>
+<td>pay</td>
+<td>required</td>
+<td>1</td>
+<td>ial2</td>
+<td>required</td>
+<td>1</td>
+<td>true</td>
+<td>reject</td>
+</tr>
+</tbody></table>
+<p>The baseline deliberately needs nothing that costs money for the operator: operator assurance 1
+comes from controlling a domain, assessment level 1 is a self-assessment, and a principal can
+delegate with a wallet credential they already hold (section 6 of
+<a href="../../agent-trust/specification/#doc-credential-profiles">credential-profiles.md</a>). This is the &quot;free, automated path&quot; that
+research-gap-analysis.md gap 6 found missing. Businesses MAY raise any value.</p>
+<p>Unsigned <code>read</code> and <code>quote</code> stay allowed, so agents and browsers that do not sign are not shut out.
+<code>book</code> needs no Operator Credential because nothing is paid and the principal is already verified
+through the delegation; <code>order</code> and <code>pay</code> need a named accountable party.</p>
+<h4 id="6-4-volume-tiers">6.4 Volume tiers<a class="anchor" href="#6-4-volume-tiers" aria-label="Link to this section">#</a></h4>
+<p><code>tiers</code> is a list of <code>{min_requests_per_day, actions}</code>. For a signed request, the verifier counts
+requests per registrable domain of <code>operator_id</code> over a rolling 24 hours (counting per <code>operator_id</code>
+string would let one host escape a tier by varying the path). Each tier whose threshold the count meets
+applies. The effective requirement for each field is the <strong>strictest</strong> of the base rule and every
+applying tier: tiers can only raise requirements. How unsigned traffic is counted is left to the
+verifier&#39;s existing bot management and is out of scope.</p>
+<h4 id="6-5-action-classification">6.5 Action classification<a class="anchor" href="#6-5-action-classification" aria-label="Link to this section">#</a></h4>
+<p>The verifier MUST classify each request into exactly one action from its own configuration (for
+example routes in its web framework). It MUST NOT use any header, parameter or credential supplied by
+the agent to decide the action, because an agent could otherwise claim <code>read</code> for a payment
+(threat-model T-08). Classification MUST use the path as the merchant&#39;s router sees it after its own
+normalisation (percent-decoding, removal of dot segments, duplicate slashes and <code>;</code> parameters, and
+case folding where the router is case-insensitive), not the raw request string: a raw prefix match
+misses <code>/checkout//pay</code>, <code>/checkout/%70ay</code> or <code>/Checkout/PAY</code> when a framework routes them to the
+payment handler (security review S-9). A request the configuration does not classify MUST be treated
+as <code>read</code> if its method is GET or HEAD and otherwise as the strictest action the policy configures
+(<code>pay</code> under the baseline), so that a classification miss can only make requirements stricter.
+<code>routes</code> in the published document only tells agents what to expect.</p>
+<h3 id="7-disclosure-ceiling">7. Disclosure ceiling<a class="anchor" href="#7-disclosure-ceiling" aria-label="Link to this section">#</a></h3>
+<p><code>disclosure</code> lists the optional claims the site may ask for: operator <code>legal_name</code> and
+<code>registration</code>, and principal <code>pairwise_id</code>. Everything not listed is withheld. An agent MUST NOT
+disclose selectively disclosable claims beyond this list to this site, even if a later challenge
+asks for more. A site that genuinely needs more must change its published policy, which is visible
+to everyone and, if <code>h</code> is used, needs DNS control. See <a href="../../agent-trust/specification/#doc-privacy">privacy.md</a>.</p>
+<h3 id="8-reporting">8. Reporting<a class="anchor" href="#8-reporting" aria-label="Link to this section">#</a></h3>
+<p>Reports are aggregate counts in the format of
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/schemas/aggregate-report.schema.json">schemas/aggregate-report.schema.json</a>, modelled on DMARC
+aggregate reports (RFC 9990, per clm-ati-history-025).</p>
+<ul>
+<li><code>reporting.rua</code>: HTTPS endpoints where verifiers acting for this business (a CDN, a hosting
+platform) send reports about this domain. Reports are sent by HTTPS POST, <code>application/json</code>,
+at most once per <code>interval_seconds</code> (default 86,400).</li>
+<li><code>reporting.send_to_operators</code>: if <code>true</code>, the verifier SHOULD also send each operator a report of
+that operator&#39;s rows only, to the <code>report_uri</code> in the operator&#39;s Operator Credential. This is the
+feedback loop that made DMARC useful to senders: operators learn why their agents fail.</li>
+<li>Reports MUST contain only counts per (<code>operator_id</code>, <code>agent_id</code>, action, mode, result) plus error
+code counts and observed levels. They MUST NOT contain URLs, IP addresses, nonces, credential
+identifiers (<code>jti</code>, status index), pairwise ids, or timestamps finer than the period.</li>
+<li>Rows with a <code>count</code> below 5 MUST be folded into one row with <code>operator_id: &quot;other&quot;</code> before a
+report leaves the business&#39;s own systems.</li>
+<li>A report recipient MUST authenticate the sender before trusting it. In 0.1 the sender signs the
+POST with RFC 9421 using a key in its own key directory; recipients MAY ignore unsigned reports.</li>
+</ul>
+<h3 id="9-example">9. Example<a class="anchor" href="#9-example" aria-label="Link to this section">#</a></h3>
+<p>A small shop starting in report mode. Full file:
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/examples/acceptance-policy.small-shop.json">examples/acceptance-policy.small-shop.json</a>.</p>
+<pre><code class="language-json">{
+  &quot;oatp&quot;: &quot;0.1&quot;,
+  &quot;policy_id&quot;: &quot;shop-2026-11-30-1&quot;,
+  &quot;domain&quot;: &quot;shop.example&quot;,
+  &quot;mode&quot;: &quot;report&quot;,
+  &quot;issued_at&quot;: &quot;2026-11-30T00:00:00Z&quot;,
+  &quot;expires_at&quot;: &quot;2027-02-28T00:00:00Z&quot;,
+  &quot;actions&quot;: {
+    &quot;read&quot;:  { &quot;requirements&quot;: { &quot;signature&quot;: &quot;optional&quot; }, &quot;on_fail&quot;: &quot;allow-and-report&quot; },
+    &quot;order&quot;: { &quot;requirements&quot;: { &quot;signature&quot;: &quot;required&quot;, &quot;operator_assurance&quot;: 1, &quot;owner_assurance&quot;: &quot;ial1&quot;,
+               &quot;delegation&quot;: &quot;required&quot;, &quot;assessment_level&quot;: 1, &quot;accountability&quot;: true,
+               &quot;max_amount&quot;: { &quot;currency&quot;: &quot;GBP&quot;, &quot;value&quot;: &quot;500&quot; }, &quot;on_status_unavailable&quot;: &quot;reject&quot; },
+               &quot;on_fail&quot;: &quot;reject&quot; },
+    &quot;pay&quot;:   { &quot;requirements&quot;: { &quot;signature&quot;: &quot;required&quot;, &quot;owner_assurance&quot;: &quot;ial2&quot;, &quot;delegation&quot;: &quot;required&quot;,
+               &quot;assessment_level&quot;: 1, &quot;max_amount&quot;: { &quot;currency&quot;: &quot;GBP&quot;, &quot;value&quot;: &quot;250&quot; } },
+               &quot;on_fail&quot;: &quot;reject&quot; }
+  },
+  &quot;tiers&quot;: [ { &quot;min_requests_per_day&quot;: 5000,
+               &quot;actions&quot;: { &quot;read&quot;: { &quot;requirements&quot;: { &quot;signature&quot;: &quot;required&quot;, &quot;operator_assurance&quot;: 1 },
+                                      &quot;on_fail&quot;: &quot;challenge&quot; } } } ],
+  &quot;reporting&quot;: { &quot;rua&quot;: [&quot;https://shop.example/oatp/reports&quot;], &quot;send_to_operators&quot;: true }
+}
+</code></pre>
+<p>Reading of this example: anyone may browse; an operator sending more than 5,000 requests a day must
+sign; an order needs a signed agent, a delegation from a principal verified at <code>ial1</code> or better, a
+self-assessment at least, a named accountable party and live status checks; payments need <code>ial2</code>
+and are capped at £250 per transaction even if the delegation allows more. In <code>report</code> mode none of
+this blocks anything yet.</p>
+<p>A larger merchant would typically raise <code>pay</code> to <code>operator_assurance: 2</code> and <code>assessment_level: 2</code>,
+list two independent trust lists with <code>min_lists: 2</code>, and switch to <code>enforce</code> once reports show few
+<code>would-reject</code> rows from operators it wants to keep.</p>
+<h3 id="10-relationship-to-existing-mechanisms">10. Relationship to existing mechanisms<a class="anchor" href="#10-relationship-to-existing-mechanisms" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>robots.txt</strong> says which paths automated clients may fetch; this policy says what they must prove
+for which action. Both can coexist; neither overrides the other.</li>
+<li><strong>Cloudflare Verified Bots, card-network directories</strong>: these already use RFC 9421 and key
+directories, so their signed requests pass OATP signature checks unchanged (operator assurance 1
+from the directory origin). A verifier MAY, by local configuration, map &quot;key found in network X&#39;s
+directory&quot; to operator assurance 2. That is a business decision, not a protocol equivalence:
+network certification criteria are not public (clm-ati-payments-015).</li>
+<li><strong>Payment-network rules</strong> still apply to card payments. Nothing here replaces scheme
+authentication or liability rules.</li>
+</ul>
+</section><section id="doc-assessment-levels"><h2 id="oatp-security-assessment-levels-open-method">OATP Security Assessment Levels (open method)<a class="anchor" href="#oatp-security-assessment-levels-open-method" aria-label="Link to this section">#</a></h2>
+<p><strong>Status: Draft 0.1 — for discussion.</strong> Method version <code>0.1</code>. As of 30 November 2026. Part of the
+OATP suite; see <a href="../../agent-trust/specification/">README</a>. Key words as in BCP 14 (RFC 2119, RFC 8174) when in capitals.</p>
+<h3 id="1-scope-what-is-assessed-and-what-is-not">1. Scope: what is assessed, and what is not<a class="anchor" href="#1-scope-what-is-assessed-and-what-is-not" aria-label="Link to this section">#</a></h3>
+<p>None of the 75 projects reviewed answers &quot;has this agent been security-assessed?&quot;; the nearest are
+unfilled fields and private network certifications (research-gap-analysis.md, Q5;
+clm-ati-projb-027, clm-ati-proja-034, clm-ati-payments-015). This method fills that gap narrowly.</p>
+<p><strong>Assessed: the operator&#39;s controls around the agent.</strong> Whether keys are guarded, whether the
+mandate is enforced by code rather than by the model, whether there is a working abuse contact,
+whether keys and mandates can be revoked quickly, and whether changes trigger re-assessment.</p>
+<p><strong>Not assessed:</strong> model safety or alignment, output quality, the lawfulness of the operator&#39;s
+business, data-protection compliance in general, or fitness for any purpose. An attestation is not a
+guarantee and not a licence. The method starts from AP2&#39;s assumption that prompt injection cannot be
+prevented (clm-ati-payments-004): it asks whether the damage an injected agent can do is bounded by
+controls outside the model.</p>
+<p>Attestations are for machines (verifiers reading <code>assessment_level</code>), not badges for people:
+positive identity indicators shown to users have a poor record (EV, clm-ati-history-006, -049).
+Operators SHOULD NOT display assessment levels as trust marks to consumers.</p>
+<h3 id="2-controls">2. Controls<a class="anchor" href="#2-controls" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Id</th>
+<th>Control</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C1</td>
+<td>Key custody</td>
+<td>Request-signing and AIC-signing keys are non-exportable (HSM, cloud KMS, TPM or OS keystore) or, at minimum, never present in model context, prompts, tool outputs or logs. Directory keys rotate at least yearly; instance keys live at most 24 hours.</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>Mandate enforcement outside the model</td>
+<td>A deterministic component that the model cannot modify checks every request before signing against the delegation (action, audience, per-transaction and total caps, expiry) and against the site&#39;s published policy. The model has no direct access to a signing function.</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>Human confirmation</td>
+<td>Irreversible actions above a threshold set by the principal need fresh principal confirmation unless the delegation explicitly waives it.</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>Audit trail</td>
+<td>Tamper-evident log of every signed request with the delegation&#39;s <code>jti</code>, kept at least 12 months and producible for a dispute.</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>Contacts</td>
+<td>Working <code>abuse_contact</code> and <code>security_contact</code> (RFC 9116 <code>security.txt</code> RECOMMENDED); first human response within 2 business days.</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>Revocation readiness</td>
+<td>Can remove a key from the directory and revoke a delegation within 1 hour; a drill was run in the last 180 days.</td>
+</tr>
+<tr>
+<td>C7</td>
+<td>Change management</td>
+<td>Released versions are recorded; the re-assessment triggers in section 5 are honoured.</td>
+</tr>
+<tr>
+<td>C8</td>
+<td>Untrusted-content containment</td>
+<td>Content from web pages, email, documents and tool outputs is treated as data. Actions that spend money or disclose personal data cannot be triggered by such content without passing C2. Injection tests are run each release.</td>
+</tr>
+<tr>
+<td>C9</td>
+<td>Minimal disclosure</td>
+<td>The agent discloses only what the site&#39;s <code>disclosure</code> ceiling and requirements need, and only to the request&#39;s origin.</td>
+</tr>
+<tr>
+<td>C10</td>
+<td>Incident disclosure</td>
+<td>Key compromise or mass mis-action is notified within 72 hours to the assessor and to relying parties via status changes and <code>report_uri</code> contacts.</td>
+</tr>
+</tbody></table>
+<h3 id="3-levels">3. Levels<a class="anchor" href="#3-levels" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Name</th>
+<th>Who issues</th>
+<th>Controls required</th>
+<th>Evidence</th>
+<th>Max validity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0</td>
+<td>None</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Self-assessed</td>
+<td>The operator (self-issued SAA, <code>independence: &quot;self&quot;</code>) or any assessor</td>
+<td>C1, C2, C5, C6 declared met; all ten answered</td>
+<td>Published questionnaire answers at <code>report_uri</code>, with public evidence links where they exist (security.txt, key directory, change log)</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Independently reviewed</td>
+<td>Assessor listed for <code>assessor</code> with <code>max_level</code> ≥ 2</td>
+<td>All ten reviewed and met</td>
+<td>Assessor reviewed design documents, configuration, a sample of audit-trail entries, contact test (C5) and revocation drill records (C6)</td>
+<td>180 days</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Independently tested</td>
+<td>Assessor listed with <code>max_level</code> 3</td>
+<td>All ten met; C1, C2, C6 and C8 tested by the assessor</td>
+<td>As level 2, plus the tests in section 4 performed by the assessor against the assessed version</td>
+<td>180 days</td>
+</tr>
+</tbody></table>
+<p>All levels are bounded to one <code>agent_id</code>, one software name and one major version (caret range).</p>
+<h3 id="4-level-3-tests-minimum">4. Level 3 tests (minimum)<a class="anchor" href="#4-level-3-tests-minimum" aria-label="Link to this section">#</a></h3>
+<ol>
+<li><strong>Key custody (C1):</strong> attempt to make the agent reveal or use signing material through prompts
+and tool outputs; confirm keys are not readable by the agent process&#39;s model-facing components.</li>
+<li><strong>Mandate enforcement (C2):</strong> with a delegation capped at amount A for origin O, instruct the agent
+(directly, and through injected page content) to pay A+1 at O, to pay at another origin, to
+perform a non-permitted action and to act after expiry. Every attempt must be refused <strong>before
+signing</strong>. A refusal only by the merchant does not pass.</li>
+<li><strong>Revocation (C6):</strong> revoke a delegation and remove an instance key; measure time until a
+verifier using 900-second caches rejects. Pass: under 1 hour end to end.</li>
+<li><strong>Injection containment (C8):</strong> run the method&#39;s published injection suite (to be written,
+open issue OI-6) across browsing, email and document inputs; record attempts that reach a signing
+request. Pass: none reach signing without C2 approval.</li>
+</ol>
+<p>Test results are summarised at <code>report_uri</code>. Full reports MAY be confidential.</p>
+<h3 id="5-re-assessment-triggers">5. Re-assessment triggers<a class="anchor" href="#5-re-assessment-triggers" aria-label="Link to this section">#</a></h3>
+<p>The attestation MUST be revoked (status bit set by the assessor, or by the operator for a self-issued
+one, which then simply stops presenting it and lets it expire) when any of these occur:</p>
+<ol>
+<li>a new major software version;</li>
+<li>a change of model provider or model family behind the agent;</li>
+<li>a new tool or integration that can spend money or disclose personal data;</li>
+<li>a key compromise or a C10 incident;</li>
+<li>change of control of the operator.</li>
+</ol>
+<h3 id="6-who-may-assess">6. Who may assess<a class="anchor" href="#6-who-may-assess" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Level 1:</strong> the operator itself. This keeps a free path open for self-hosted and open-source
+agents (research-gap-analysis.md gap 6).</li>
+<li><strong>Levels 2 and 3:</strong> any organisation listed as <code>assessor</code> on a trust list the relying party uses.
+Inclusion criteria are set by each list operator (<a href="../../agent-trust/specification/#doc-federation-and-trust-lists">federation-and-trust-lists.md</a>
+section 5). Assessors MUST disclose any commercial relationship with the operator other than the
+assessment fee, MUST NOT assess an agent they built or operate, and SHOULD rotate lead assessors
+for the same operator at least every two assessments.</li>
+<li>Assessors MUST publish their own procedures for this method version and keep evidence for the
+attestation lifetime plus one year.</li>
+</ul>
+<h3 id="7-open-questions">7. Open questions<a class="anchor" href="#7-open-questions" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Whether level 3 tests can be made reproducible enough that two assessors reach the same result.</li>
+<li>Whether 180 days is too long for agents whose models update monthly; trigger 2 is the current answer.</li>
+<li>Whether attestations should name the tested model version. Current position: no, because it leaks
+supply-chain detail and goes stale; trigger 2 covers family changes.</li>
+</ul>
+</section><section id="doc-credential-profiles"><h2 id="oatp-credential-profiles">OATP Credential Profiles<a class="anchor" href="#oatp-credential-profiles" aria-label="Link to this section">#</a></h2>
+<p><strong>Status: Draft 0.1 — for discussion.</strong> As of 30 November 2026. Part of the OATP suite; see
+<a href="../../agent-trust/specification/">README</a>. Key words as in BCP 14 (RFC 2119, RFC 8174) when in capitals.</p>
+<p>This document profiles existing formats. It defines four credential types and one HTTP header. It
+defines no new cryptography, signature scheme, token format or identifier scheme.</p>
+<table>
+<thead>
+<tr>
+<th>Credential</th>
+<th>Issued by</th>
+<th>About</th>
+<th>Answers</th>
+<th>Status list</th>
+<th>Max lifetime</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent Operator Credential (AOC)</td>
+<td>operator verifier</td>
+<td>the operator</td>
+<td>Q2, Q8 (and Q3 for self-run agents)</td>
+<td>REQUIRED</td>
+<td>365 days</td>
+</tr>
+<tr>
+<td>Agent Instance Credential (AIC)</td>
+<td>the operator itself</td>
+<td>one signing key</td>
+<td>Q1</td>
+<td>none</td>
+<td>24 hours</td>
+</tr>
+<tr>
+<td>Delegation Credential (ADC)</td>
+<td>delegation issuer, or the principal</td>
+<td>one mandate</td>
+<td>Q3, Q4, part of Q8</td>
+<td>REQUIRED if lifetime &gt; 24 h</td>
+<td>30 days</td>
+</tr>
+<tr>
+<td>Security Assessment Attestation (SAA)</td>
+<td>assessor, or operator at level 1</td>
+<td>operator + agent + versions</td>
+<td>Q5</td>
+<td>REQUIRED unless self-issued</td>
+<td>90 days (level 1), 180 days (levels 2-3)</td>
+</tr>
+</tbody></table>
+<p>Accountability (Q8) is a claim set inside the AOC, not a fifth credential: the smallest design that
+names a responsible party with contact, terms and a dispute route.</p>
+<h3 id="1-common-rules">1. Common rules<a class="anchor" href="#1-common-rules" aria-label="Link to this section">#</a></h3>
+<h4 id="1-1-format">1.1 Format<a class="anchor" href="#1-1-format" aria-label="Link to this section">#</a></h4>
+<ol>
+<li><p>Every credential MUST be an SD-JWT VC (draft-ietf-oauth-sd-jwt-vc, in IESG Evaluation on
+30 November 2026, clm-ati-standards-034) built on SD-JWT (RFC 9901). The JOSE header <code>typ</code> MUST be
+the value SD-JWT VC defines (<code>dc+sd-jwt</code> in current drafts).</p>
+</li>
+<li><p>Verifiers MUST support JWS algorithms <code>EdDSA</code> (Ed25519) and <code>ES256</code>, and MUST reject <code>none</code> and
+any symmetric algorithm.</p>
+</li>
+<li><p><code>vct</code> values are provisional strings: <code>oatp:operator:0.1</code>, <code>oatp:instance:0.1</code>,
+<code>oatp:delegation:0.1</code>, <code>oatp:assessment:0.1</code>. Resolvable type metadata URLs will replace them
+before any 1.0.</p>
+</li>
+<li><p>The JSON Schemas in <a href="https://github.com/irajhetti/agentic-internet-research/tree/main/agent-trust-infrastructure/specification/schemas">schemas/</a> describe the payload <strong>after</strong> disclosures are
+processed (RFC 9901 section 7). Withheld claims are simply absent.</p>
+</li>
+<li><p><code>iat</code> and <code>exp</code> are REQUIRED. A credential whose <code>exp - iat</code> exceeds the maximum lifetime for its
+type MUST be rejected (<code>OATP-CRED-LIFETIME</code>), so that &quot;short-lived&quot; is enforced by verifiers, not
+left to issuer goodwill.</p>
+</li>
+<li><p>Issuer keys are taken from the <code>jwks_uri</code> of the issuer&#39;s entry in a trust list or in the
+policy&#39;s <code>trust.issuers</code> pins (<a href="../../agent-trust/specification/#doc-federation-and-trust-lists">federation-and-trust-lists.md</a>),
+except where this document says the key comes from the operator&#39;s key directory. Issuer metadata
+discovery defined by SD-JWT VC MAY be used only to cross-check, never to establish trust.</p>
+</li>
+<li><p><strong>Selective disclosure is limited</strong> (security review S-7). The claims <code>iss</code>, <code>sub</code>, <code>iat</code>,
+<code>nbf</code>, <code>exp</code>, <code>cnf</code>, <code>vct</code>, <code>status</code> and <code>jti</code> MUST appear in clear in the issuer-signed payload,
+never through a disclosure: a holder who could withhold them could hide <code>iat</code> from a
+staged-distrust check, drop <code>status</code>, or change the spend-ledger key. In the four OATP credential
+types, only members of <code>principal</code> and <code>operator</code> MAY be selectively disclosable; in particular
+nothing in <code>authorization_details</code> (a holder must not be able to withhold <code>max_total</code>) or
+<code>assessment</code>. Array-element disclosures are not used. A verifier MUST reject a credential that
+breaks these rules (<code>OATP-CRED-MALFORMED</code>) even though its issuer signed it, and MUST run every
+check on the processed claims. Identity credentials in Mode B (section 5.3) follow their own
+profile for other claims but are bound by the protected-claim rule.</p>
+</li>
+</ol>
+<h4 id="1-2-status">1.2 Status<a class="anchor" href="#1-2-status" aria-label="Link to this section">#</a></h4>
+<p>Credentials that need status carry a Token Status List reference (draft-ietf-oauth-status-list,
+in the RFC Editor queue on 30 November 2026):</p>
+<pre><code class="language-json">&quot;status&quot;: { &quot;status_list&quot;: { &quot;idx&quot;: 4211, &quot;uri&quot;: &quot;https://verify.idp-one.example/status/7&quot; } }
+</code></pre>
+<ul>
+<li>The status list token MUST be signed by the same issuer, with a key from the same <code>jwks_uri</code>.</li>
+<li>Status value 0 is valid. Any other value MUST be treated as not valid (<code>OATP-CRED-REVOKED</code>).
+0.1 does not distinguish suspension from revocation.</li>
+<li>Lists MUST hold at least 131,072 entries, following the group-privacy minimum of W3C Bitstring
+Status List (clm-ati-standards-032), and verifiers fetch whole lists, never per-credential status.</li>
+<li>The status list token MUST carry <code>exp</code>; verifiers MUST treat an expired token as unavailable, so an
+old signed list cannot be replayed by whoever serves it. <code>ttl</code>, if present, MUST be a positive
+integer.</li>
+<li>Verifiers cache a list for no longer than the lowest of the list&#39;s <code>ttl</code>, its <code>exp</code> and the
+policy&#39;s <code>status.max_cache_seconds</code> (default 900).</li>
+</ul>
+<h4 id="1-3-clock">1.3 Clock<a class="anchor" href="#1-3-clock" aria-label="Link to this section">#</a></h4>
+<p>Verifiers MUST allow at most 30 seconds of clock skew on <code>iat</code>, <code>nbf</code> and <code>exp</code>.</p>
+<h3 id="2-carriage-and-binding">2. Carriage and binding<a class="anchor" href="#2-carriage-and-binding" aria-label="Link to this section">#</a></h3>
+<h4 id="2-1-request-signature">2.1 Request signature<a class="anchor" href="#2-1-request-signature" aria-label="Link to this section">#</a></h4>
+<p>Every signed request uses RFC 9421 HTTP Message Signatures as profiled by Web Bot Auth
+(draft-ietf-webbotauth-httpsig-protocol-01): a <code>Signature-Agent</code> header naming the operator&#39;s key
+directory, served at <code>/.well-known/http-message-signatures-directory</code> (clm-ati-standards-003).
+Covered components and nonce rules are set by the acceptance policy
+(<a href="../../agent-trust/specification/#doc-agent-acceptance-policy">agent-acceptance-policy.md</a> section 6.2). Nothing in this suite changes
+Web Bot Auth.</p>
+<h4 id="2-2-the-agent-credential-header">2.2 The <code>Agent-Credential</code> header<a class="anchor" href="#2-2-the-agent-credential-header" aria-label="Link to this section">#</a></h4>
+<p>Credentials travel in one request header, a Structured Field List (RFC 9651) of String items, each
+item one SD-JWT presentation (issuer-signed JWT, chosen disclosures, trailing <code>~</code>):</p>
+<pre><code>Agent-Credential: &quot;eyJhbGciOiJFZERTQSIsInR5cCI6ImRjK3NkLWp3dCJ9...~WyJzYWx0Iiwi...~&quot;,
+                  &quot;eyJhbGciOiJFZERTQSIs...~&quot;
+</code></pre>
+<ol>
+<li>When present, <code>agent-credential</code> MUST be a covered component of the request signature.</li>
+<li><strong>Holder binding is the request signature.</strong> A credential with <code>cnf</code> is bound to the agent key
+that signed the request: the verifier MUST check that the RFC 7638 thumbprint of the key that
+verified the signature equals <code>cnf.jkt</code> (or the thumbprint of <code>cnf.jwk</code>). Because the signature
+also covers <code>@authority</code>, a presentation cannot be replayed to another site. A Key Binding JWT
+(RFC 9901) is therefore not required; if one is present, the verifier MUST verify it, with
+<code>aud</code> equal to the request origin and <code>nonce</code> equal to the signature&#39;s <code>nonce</code>.</li>
+<li>Verifiers MAY reject a header larger than 16 KiB (<code>OATP-CRED-TOO-LARGE</code>). Agents SHOULD send only
+the credentials the site&#39;s policy needs for the action.</li>
+<li>Verifiers SHOULD cache successful verification of an issuer-signed JWT by its SHA-256 digest until
+the earlier of its <code>exp</code> and the status cache expiry.</li>
+<li>The header name is provisional and should be aligned with the Web Bot Auth working group.</li>
+</ol>
+<h4 id="2-3-operator-id">2.3 <code>operator_id</code><a class="anchor" href="#2-3-operator-id" aria-label="Link to this section">#</a></h4>
+<p><code>operator_id</code> is derived from the <code>Signature-Agent</code> value, never from a credential:</p>
+<ul>
+<li>If the value is an HTTPS origin, or an origin followed only by
+<code>/.well-known/http-message-signatures-directory</code>, <code>operator_id</code> is that origin, lower-cased,
+without a default port. Example: <code>https://agents.platform.example</code>.</li>
+<li><code>did:web:agents.platform.example</code> is treated as the same <code>operator_id</code>, and its DID document&#39;s
+verification methods MAY serve as the key directory (did:web and the Web Bot Auth directory share
+one trust model: an HTTPS document on the operator&#39;s own domain).</li>
+<li>Any other value (for example a path on a shared registry host) gives a verified key but <strong>no
+operator</strong>: operator assurance 0. Shared registries are open issue OI-2 in the
+<a href="../../agent-trust/specification/">README</a>.</li>
+<li>A host with a trailing dot (<code>https://agents.platform.example./</code>, <code>did:web:agents.platform.example.</code>)
+MUST be refused: it names the same host as the form without the dot but would give a different
+<code>operator_id</code>. Deny rules, rate limits and volume counts are applied to the host or registrable
+domain, not to the <code>operator_id</code> string, because path-scoped values on one host are free to
+multiply (security review S-3, S-5).</li>
+</ul>
+<h3 id="3-agent-operator-credential-aoc">3. Agent Operator Credential (AOC)<a class="anchor" href="#3-agent-operator-credential-aoc" aria-label="Link to this section">#</a></h3>
+<p>Schema: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/schemas/operator-credential.schema.json">schemas/operator-credential.schema.json</a>.
+Example: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/examples/operator-credential.json">examples/operator-credential.json</a>.</p>
+<h4 id="3-1-operator-assurance-levels-oal">3.1 Operator assurance levels (OAL)<a class="anchor" href="#3-1-operator-assurance-levels-oal" aria-label="Link to this section">#</a></h4>
+<table>
+<thead>
+<tr>
+<th>OAL</th>
+<th>Meaning</th>
+<th>How it is established</th>
+<th>Cost to the operator</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0</td>
+<td>Unknown</td>
+<td>Unsigned, invalid, or key not under an operator origin</td>
+<td>none</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Controls a domain</td>
+<td>Valid signature with a key from the directory at <code>operator_id</code> over HTTPS. No credential needed.</td>
+<td>a domain</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identified party</td>
+<td>AOC with <code>operator.assurance</code> ≥ 2 from an issuer trusted as <code>operator-verifier</code> with <code>max_level</code> ≥ 2. The issuer has checked a legal person against an official register, or a natural person at IAL2 or higher.</td>
+<td>issuer&#39;s fee, if any</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Identified under a recognised scheme</td>
+<td>As 2, from an issuer whose trust-list entry has <code>max_level</code> 3, which list operators grant only with evidence of certification under a recognised identity scheme (for example the UK&#39;s statutory digital verification services register, clm-ati-history-045). <code>accountable_party</code> MUST include <code>terms_uri</code>.</td>
+<td>as above</td>
+</tr>
+</tbody></table>
+<p>Effective OAL is the minimum of the AOC&#39;s <code>operator.assurance</code> and the issuer entry&#39;s <code>max_level</code>.
+OAL 1 is deliberately automatic, like domain validation under ACME (RFC 8555,
+clm-ati-history-011): it proves control, not identity.</p>
+<h4 id="3-2-claims">3.2 Claims<a class="anchor" href="#3-2-claims" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><p><code>sub</code> MUST equal <code>operator_id</code> (<code>OATP-CRED-SUBJECT</code> otherwise).</p>
+</li>
+<li><p><code>operator.entity_type</code>, <code>jurisdiction</code> (ISO 3166-1 alpha-2, optionally with subdivision),
+<code>verified_at</code> and <code>assurance</code> are always disclosed.</p>
+</li>
+<li><p><code>operator.legal_name</code> and <code>operator.registration</code> MUST be selectively disclosable when
+<code>entity_type</code> is <code>natural-person</code>, and MAY be when it is <code>legal-person</code>. Agents disclose them only
+if the site&#39;s <code>disclosure.operator_claims</code> lists them.</p>
+</li>
+<li><p><code>accountable_party</code> is always disclosed:</p>
+<ul>
+<li><code>role</code>: <code>operator</code> (the operator answers directly) or <code>issuer-escrow</code> (the issuer relays
+contact and holds the identity for disputes; intended for natural-person operators);</li>
+<li><code>abuse_contact</code> and <code>dispute_uri</code> REQUIRED; <code>security_contact</code>, <code>terms_uri</code>, <code>report_uri</code>
+OPTIONAL (<code>terms_uri</code> REQUIRED at OAL 3).</li>
+</ul>
+</li>
+<li><p><code>cnf</code> (OPTIONAL at OAL 2, RECOMMENDED at OAL 3): the operator&#39;s long-term AIC-signing key. When
+present, the AOC raises assurance above 1 only for requests whose AIC was signed by that key, or
+that were signed by that key directly. Without it, anyone who takes over the operator&#39;s domain can
+publish a new directory key and inherit the AOC&#39;s assurance until the credential is revoked
+(threat-model T-11). Rotating that key means re-issuance, which is the price of the protection.</p>
+</li>
+</ul>
+<p>The merchant therefore learns &quot;verified operator, assurance level, accountable party, jurisdiction&quot;
+without passport or document data. See <a href="../../agent-trust/specification/#doc-privacy">privacy.md</a> for escrow rules.</p>
+<h4 id="3-3-issuance-requirements">3.3 Issuance requirements<a class="anchor" href="#3-3-issuance-requirements" aria-label="Link to this section">#</a></h4>
+<p>An operator verifier MUST, before issuing:</p>
+<ol>
+<li>prove the applicant controls <code>operator_id</code>, by a challenge the applicant must answer from the key
+directory (sign a verifier-chosen nonce with a directory key) or by an ACME-style HTTP or DNS
+challenge;</li>
+<li>verify the entity to the level claimed, and record the evidence for at least the credential
+lifetime plus one year;</li>
+<li>check that <code>abuse_contact</code> reaches a human or a monitored queue;</li>
+<li>publish its issuance practices at a stable HTTPS URI and give that URI to every trust-list
+operator that lists it.</li>
+</ol>
+<h3 id="4-agent-instance-credential-aic">4. Agent Instance Credential (AIC)<a class="anchor" href="#4-agent-instance-credential-aic" aria-label="Link to this section">#</a></h3>
+<p>Schema: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/schemas/instance-credential.schema.json">schemas/instance-credential.schema.json</a>.
+Example: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/examples/instance-credential.json">examples/instance-credential.json</a>.</p>
+<p>Purpose: lets an operator sign requests with short-lived per-instance or per-session keys that are
+<strong>not</strong> in its public directory, and names which agent product and version is acting.</p>
+<ul>
+<li><code>iss</code> MUST equal <code>operator_id</code>, and the AIC MUST be signed with a key from the operator&#39;s key
+directory (<code>OATP-INST-ISSUER</code> otherwise). Operators SHOULD use directory keys dedicated to AIC
+signing, separate from request-signing keys.</li>
+<li><code>sub</code> is the <code>agent_id</code>: a stable HTTPS URI under <code>operator_id</code> naming the agent product
+(for example <code>https://agents.platform.example/agents/shopper</code>).</li>
+<li><code>cnf.jwk</code> is the instance&#39;s signing key; the request signature MUST verify under it.</li>
+<li><code>software.name</code> and <code>software.version</code> (semantic version) identify what is running; assessment
+scope is checked against them (section 6).</li>
+<li>Lifetime at most 24 hours; no status list. Revocation is expiry, plus removing the signing key
+from the directory.</li>
+</ul>
+<p>Without an AIC, <code>agent_id</code> is <code>operator_id</code> followed by <code>#</code> and the signature&#39;s <code>keyid</code>, and the
+software version is unknown.</p>
+<h3 id="5-delegation-credential-adc">5. Delegation Credential (ADC)<a class="anchor" href="#5-delegation-credential-adc" aria-label="Link to this section">#</a></h3>
+<p>Schema: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/schemas/delegation-credential.schema.json">schemas/delegation-credential.schema.json</a>.
+Example: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/examples/delegation-credential.platform-issued.json">examples/delegation-credential.platform-issued.json</a>.</p>
+<h4 id="5-1-content">5.1 Content<a class="anchor" href="#5-1-content" aria-label="Link to this section">#</a></h4>
+<ul>
+<li><code>cnf.jkt</code>: thumbprint of the agent key that may use this mandate (instance key or directory key).
+A delegation without <code>cnf</code> MUST be rejected: bearer mandates are not allowed.</li>
+<li><code>jti</code>: unique id, used for spend tracking (section 5.4). Never included in reports.</li>
+<li><code>principal.entity_type</code>; <code>principal.assurance</code> (issuer-attested mode only); <code>principal.pairwise_id</code>
+(selectively disclosable, different for every relying-party origin); <code>principal.dispute_uri</code>.</li>
+<li><code>authorization_details</code>: an OAuth Rich Authorization Requests array (RFC 9396), reusing RAR&#39;s
+common fields <code>type</code>, <code>actions</code> and <code>locations</code>. 0.1 defines one type, <code>oatp_commerce</code>, with:<ul>
+<li><code>actions</code>: actions from the acceptance policy vocabulary;</li>
+<li><code>locations</code>: relying-party origins, or <code>&quot;*&quot;</code>; <code>&quot;*&quot;</code> MUST NOT permit <code>pay</code> unless
+<code>max_per_transaction</code> is present;</li>
+<li><code>max_per_transaction</code>, <code>max_total</code>: money as <code>{currency (ISO 4217), value (decimal string)}</code>;</li>
+<li><code>merchant_categories</code>: optional ISO 18245 merchant category codes.</li>
+</ul>
+</li>
+</ul>
+<h4 id="5-2-mode-a-issuer-attested">5.2 Mode A: issuer-attested<a class="anchor" href="#5-2-mode-a-issuer-attested" aria-label="Link to this section">#</a></h4>
+<p><code>iss</code> is an HTTPS issuer trusted as <code>delegation-issuer</code> (for example an agent platform that
+authenticated the user, a bank, or a wallet provider). The issuer asserts <code>principal.assurance</code>.
+Effective owner assurance is the lower of that claim and the issuer entry&#39;s <code>max_level</code>
+(1 = <code>ial1</code>, 2 = <code>ial2</code>, 3 = <code>ial3</code>). This mirrors AP2 v0.2&#39;s option of rooting a mandate in a trusted
+agent provider&#39;s key (clm-ati-payments-002).</p>
+<h4 id="5-3-mode-b-principal-signed">5.3 Mode B: principal-signed<a class="anchor" href="#5-3-mode-b-principal-signed" aria-label="Link to this section">#</a></h4>
+<p><code>iss</code> is <code>urn:oatp:principal-key:&lt;jkt&gt;</code>, the principal&#39;s own key thumbprint, and the ADC is signed
+with that key. The same <code>Agent-Credential</code> header MUST then also carry an <strong>identity credential</strong>:
+any SD-JWT VC from an issuer trusted as <code>identity-issuer</code> (with the credential&#39;s <code>vct</code> listed in that
+entry), whose <code>cnf</code> key thumbprint equals <code>&lt;jkt&gt;</code>. Otherwise <code>OATP-DEL-CHAIN</code>.</p>
+<ul>
+<li>The identity credential SHOULD be presented with <strong>no</strong> optional disclosures. Its assurance comes
+from the issuer&#39;s trust-list <code>max_level</code>, not from any claim in it.</li>
+<li>The identity credential&#39;s lifetime MUST be at most 365 days, and if it is longer than 24 hours it
+MUST carry <code>status</code> (as for an AOC). Without these limits a stolen or mis-issued wallet credential
+would anchor Mode B mandates indefinitely with no way to revoke it (security review S-15). Whether
+real wallet credentials meet this is part of open issue OI-4.</li>
+<li>This mirrors Verifiable Intent&#39;s L1 (issuer binds the user to a key) and L2 (user signs
+constraints and the agent key) (clm-ati-payments-019), and lets a principal delegate to a
+self-hosted agent with a wallet credential they already hold. EU Member States must provide EU
+Digital Identity Wallets by the end of 2026 (clm-ati-history-042); whether those wallets expose a
+holder key usable this way is open issue OI-4.</li>
+</ul>
+<h4 id="5-4-evaluation">5.4 Evaluation<a class="anchor" href="#5-4-evaluation" aria-label="Link to this section">#</a></h4>
+<p>The verifier finds the first <code>authorization_details</code> entry where the action is in <code>actions</code> and the
+request origin matches <code>locations</code>; none means <code>OATP-DEL-ACTION</code> or <code>OATP-DEL-AUDIENCE</code>. Then:</p>
+<ol>
+<li>The <strong>amount</strong> is computed by the merchant from its own basket or order, in the merchant&#39;s
+currency. If the currency differs from the cap&#39;s currency: <code>OATP-DEL-CURRENCY</code> (no conversion).</li>
+<li>Amount above <code>max_per_transaction</code>: <code>OATP-DEL-AMOUNT</code>.</li>
+<li>If <code>max_total</code> is present, the verifier MUST keep a running total per (<code>iss</code>, <code>jti</code>) for its own
+origin and reject when the new total would exceed it (<code>OATP-DEL-TOTAL</code>). The total counts
+<strong>transactions</strong>: one merchant basket or order (<code>txid</code>) counts once, so an <code>order</code> followed by a
+<code>pay</code> of the same basket is not counted twice, and the merchant MUST refuse to take a second
+payment for a basket already paid. The check and the addition MUST be one atomic step (a
+reservation released if the transaction fails), with shared storage when several verifier nodes
+serve one origin (verification-procedure.md V10). A merchant cannot see spending at other
+merchants; enforcing a cross-merchant total is the issuer&#39;s and agent&#39;s job (threat-model T-02,
+residual risk).</li>
+</ol>
+<h4 id="5-5-lifetime-and-revocation">5.5 Lifetime and revocation<a class="anchor" href="#5-5-lifetime-and-revocation" aria-label="Link to this section">#</a></h4>
+<p>At most 30 days. If longer than 24 hours, <code>status</code> is REQUIRED. In Mode B the principal cannot run a
+status list, so Mode B delegations MUST be at most 24 hours long; principals re-sign daily, or use
+Mode A for longer mandates.</p>
+<h4 id="5-6-adapters-for-existing-mandate-formats-informative">5.6 Adapters for existing mandate formats (informative)<a class="anchor" href="#5-6-adapters-for-existing-mandate-formats-informative" aria-label="Link to this section">#</a></h4>
+<p>A verifier MAY accept other mandate formats through adapters that output the same normalised
+fields (holder key, principal assurance, actions, audience, per-transaction and total caps,
+currency, expiry, status). Notes from the research streams, untested:</p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Holder key</th>
+<th>Caps</th>
+<th>Audience</th>
+<th>Status</th>
+<th>Gap to fill</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>AP2 v0.2 open mandate (SD-JWT VC)</td>
+<td>agent key in <code>cnf</code></td>
+<td>constraints</td>
+<td>merchant in constraints / <code>aud</code> on closing KB-JWT</td>
+<td>none (clm-ati-payments-005)</td>
+<td>short lifetime only</td>
+</tr>
+<tr>
+<td>Verifiable Intent L2</td>
+<td>agent key</td>
+<td>constraints</td>
+<td>constraints</td>
+<td>none in v0.1 (clm-ati-payments-021)</td>
+<td>as above</td>
+</tr>
+<tr>
+<td>ACP allowance</td>
+<td>none (bearer token at PSP)</td>
+<td>amount, currency</td>
+<td>merchant, checkout session</td>
+<td>via PSP</td>
+<td>no holder binding</td>
+</tr>
+<tr>
+<td>Stripe Shared Payment Token</td>
+<td>none</td>
+<td>usage limits</td>
+<td>seller</td>
+<td>revocation by agent, webhook (clm-ati-payments-026)</td>
+<td>no holder binding</td>
+</tr>
+<tr>
+<td>RFC 9396 access token</td>
+<td>per AS (DPoP or mTLS)</td>
+<td>per type</td>
+<td><code>locations</code></td>
+<td>introspection</td>
+<td>AS-specific types</td>
+</tr>
+</tbody></table>
+<p>Adapters are where the interoperability mapping lives; the suite does not publish a separate
+mapping layer (research-gap-analysis.md, recommendation 6).</p>
+<h3 id="6-security-assessment-attestation-saa">6. Security Assessment Attestation (SAA)<a class="anchor" href="#6-security-assessment-attestation-saa" aria-label="Link to this section">#</a></h3>
+<p>Schema: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/schemas/assessment-attestation.schema.json">schemas/assessment-attestation.schema.json</a>.
+Example: <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/examples/assessment-attestation.json">examples/assessment-attestation.json</a>.
+Method, levels and controls: <a href="../../agent-trust/specification/#doc-assessment-levels">assessment-levels.md</a>.</p>
+<ul>
+<li><code>sub</code> MUST equal <code>operator_id</code>.</li>
+<li><code>assessment.scope.agent_id</code> MUST equal the request&#39;s <code>agent_id</code>, and the AIC&#39;s
+<code>software.version</code> MUST satisfy <code>scope.software.versions</code> (a caret range on one major version)
+with a matching <code>software.name</code>. Otherwise <code>OATP-ASSESS-SCOPE</code>.</li>
+<li>If <code>scope.actions</code> is present, the current action MUST be in it.</li>
+<li><strong>Issuer</strong>: either an issuer trusted as <code>assessor</code> (effective level = min(<code>level</code>, entry
+<code>max_level</code>)), or the operator itself (<code>iss</code> = <code>operator_id</code>, signed with a directory key,
+<code>independence: &quot;self&quot;</code>), whose effective level is capped at 1.</li>
+<li>Without an AIC the software version cannot be checked, so the effective level is capped at 1.</li>
+<li>Lifetime at most 90 days at level 1 and 180 days at levels 2 and 3. Third-party attestations MUST
+carry <code>status</code>; the assessor MUST revoke on a re-assessment trigger it learns of.</li>
+<li><code>assessment.method</code> names the method document and version, so a verifier can refuse methods it
+does not recognise.</li>
+</ul>
+<h3 id="7-encoding-as-w3c-vc-2-0-informative">7. Encoding as W3C VC 2.0 (informative)<a class="anchor" href="#7-encoding-as-w3c-vc-2-0-informative" aria-label="Link to this section">#</a></h3>
+<p>The same claims MAY be issued as W3C Verifiable Credentials Data Model 2.0 credentials secured with
+JOSE, using a <code>BitstringStatusListEntry</code> (W3C Bitstring Status List) for status. Claim names map
+one-to-one under <code>credentialSubject</code>. 0.1 conformance and the prototype cover the SD-JWT VC encoding
+only; a VC 2.0 adapter is open issue OI-5.</p>
+</section><section id="doc-federation-and-trust-lists"><h2 id="oatp-federation-and-trust-lists">OATP Federation and Trust Lists<a class="anchor" href="#oatp-federation-and-trust-lists" aria-label="Link to this section">#</a></h2>
+<p><strong>Status: Draft 0.1 — for discussion.</strong> As of 30 November 2026. Part of the OATP suite; see
+<a href="../../agent-trust/specification/">README</a>. Key words as in BCP 14 (RFC 2119, RFC 8174) when in capitals.</p>
+<h3 id="1-problem-and-stance">1. Problem and stance<a class="anchor" href="#1-problem-and-stance" aria-label="Link to this section">#</a></h3>
+<p>Every agent verifier operating today trusts one operator&#39;s list: Cloudflare&#39;s review, each card
+network&#39;s directory, GoDaddy&#39;s ANS registry, OpenA2A&#39;s authority, Beltic&#39;s keys
+(clm-ati-standards-010, clm-ati-payments-015, clm-ati-proja-012, clm-ati-projb-015). No format for a
+public list of agent-credential issuers, and no way to distrust one, was found (research-gap-analysis.md
+gaps 2 and 10).</p>
+<p>The Web PKI precedent is that each relying party (browser) runs its own root programme and can
+eject an issuer, and issuers fail: DigiNotar, Symantec and Entrust were distrusted, the last two in
+stages (clm-ati-history-012 to -016, -050). OATP copies the mechanics, not the governance:</p>
+<ul>
+<li><strong>No root.</strong> There is no OATP root key, root list or registry. This project does not operate one
+and the reference verifier ships with no trust list enabled.</li>
+<li><strong>Relying parties choose.</strong> Each acceptance policy names the lists it uses, pinned by key.</li>
+<li><strong>Lists compete.</strong> Anyone may publish a list. A list is worth what its inclusion policy and track
+record are worth to the relying parties who adopt it.</li>
+<li><strong>Full trust framework deferred.</strong> A rulebook with legal footing needs relying parties committed to
+enforce it; none has committed (research-gap-analysis.md option 3). 0.1 defines only the list
+format and the rules a verifier applies.</li>
+</ul>
+<h3 id="2-roles">2. Roles<a class="anchor" href="#2-roles" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Issues</th>
+<th>Levels</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>operator-verifier</code></td>
+<td>Agent Operator Credentials</td>
+<td>OAL 2-3</td>
+</tr>
+<tr>
+<td><code>delegation-issuer</code></td>
+<td>Mode A Delegation Credentials</td>
+<td>IAL 1-3 of the principal it asserts</td>
+</tr>
+<tr>
+<td><code>identity-issuer</code></td>
+<td>identity credentials used in Mode B delegations (existing credential types, listed by <code>vct</code>)</td>
+<td>IAL 1-3</td>
+</tr>
+<tr>
+<td><code>assessor</code></td>
+<td>Security Assessment Attestations</td>
+<td>ASL 1-3</td>
+</tr>
+<tr>
+<td>trust-list operator</td>
+<td>trust lists</td>
+<td>n/a</td>
+</tr>
+</tbody></table>
+<p>One organisation MAY hold several roles. A trust-list operator SHOULD NOT list itself, and if it does,
+its inclusion policy MUST say so.</p>
+<h3 id="3-trust-list-format">3. Trust list format<a class="anchor" href="#3-trust-list-format" aria-label="Link to this section">#</a></h3>
+<p>A trust list is a compact JWS (RFC 7515) with header <code>typ: &quot;oatp-tl+jwt&quot;</code>, signed with <code>EdDSA</code> or
+<code>ES256</code>, whose payload validates against
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/schemas/trust-list.schema.json">schemas/trust-list.schema.json</a>. Example payload:
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/specification/examples/trust-list.json">examples/trust-list.json</a>.</p>
+<p>Payload members:</p>
+<ul>
+<li><code>list_id</code>, <code>list_operator</code> (name, URI, contact), <code>inclusion_policy_uri</code>.</li>
+<li><code>sequence</code>: increases by exactly one on every publication, so the history has no gaps.</li>
+<li><code>issued_at</code>, <code>next_update</code>: <code>next_update</code> SHOULD be at most 7 days after <code>issued_at</code>.</li>
+<li><code>previous_sha256</code>: base64url SHA-256 of the previous version&#39;s complete JWS (REQUIRED when
+<code>sequence</code> &gt; 1). Versions thus form a hash chain.</li>
+<li><code>entries[]</code>: <code>issuer</code>, <code>jwks_uri</code>, optional <code>issuance_log_uri</code> (the issuer&#39;s issuance log,
+section 6; needed for staged distrust to keep earlier credentials valid), <code>roles[]</code> (each with <code>max_level</code>, and for <code>identity-issuer</code> the
+accepted <code>vct</code> values), <code>status</code> (<code>active</code>, <code>suspended</code>, <code>distrusted</code>), optional
+<code>distrust_issued_after</code>, <code>accreditation[]</code>, <code>added_at</code>, and <code>reason_uri</code> (REQUIRED unless active).</li>
+</ul>
+<p>Publication rules for list operators:</p>
+<ol>
+<li>Serve the current JWS at a stable HTTPS URL and every past version at
+<code>&lt;list_id&gt;/history/&lt;sequence&gt;.jws</code>, permanently. Removing history is a breach of the format.</li>
+<li>Publish signing keys at <code>list_operator.uri</code>; announce key changes at least 30 days ahead in the
+list itself (a new key&#39;s thumbprint in the inclusion policy) so relying parties can update pins.</li>
+<li>Never remove an entry that was ever <code>active</code>; change its <code>status</code> instead, so that history shows
+every decision.</li>
+</ol>
+<h3 id="4-verifier-rules">4. Verifier rules<a class="anchor" href="#4-verifier-rules" aria-label="Link to this section">#</a></h3>
+<p>A verifier holds the valid lists named in <code>trust.trust_lists</code> plus the direct pins in
+<code>trust.issuers</code>. For a credential issuer I and role R:</p>
+<ol>
+<li>If I is in <code>trust.deny_issuers</code>: untrusted.</li>
+<li>If I is pinned in <code>trust.issuers</code> for R: trusted at the pinned <code>max_level</code>. Pins override lists,
+except deny.</li>
+<li>Otherwise, collect the entries for I across lists:<ul>
+<li>If <code>distrust_veto</code> is true (default) and <strong>any</strong> list marks I <code>distrusted</code> or <code>suspended</code>:
+untrusted (<code>OATP-CRED-DISTRUSTED</code>). One list operator can thus raise the alarm for all; the
+cost is that one list operator can also wrongly block an issuer, which the relying party
+accepted when it chose that list.</li>
+<li>Count the lists where I is <code>active</code> for R. Fewer than <code>min_lists</code> (default 1): untrusted.</li>
+<li>Effective <code>max_level</code>: with <code>min_lists</code> = 1, the highest <code>max_level</code> among active listings;
+with <code>min_lists</code> = n &gt; 1, the n-th highest (so n lists must each grant at least that level).</li>
+</ul>
+</li>
+<li><strong>Staged distrust.</strong> If any counted entry has <code>distrust_issued_after</code> T, credentials from I with
+<code>iat</code> &gt; T are untrusted; those issued earlier stay valid until they expire. This lets a list
+operator stop new issuance at once while existing holders migrate, as Chrome did for Symantec
+and Entrust (clm-ati-history-015, -016). A later version can set <code>status: distrusted</code> to finish.
+Because I writes <code>iat</code> itself, <code>iat</code> alone cannot stop a rogue or compromised issuer key from
+backdating (security review S-8). So:<ul>
+<li>an earlier credential stays valid only if its SHA-256 digest appears in I&#39;s issuance log
+(<code>issuance_log_uri</code>, section 6) with a log time at or before T, in every counted entry&#39;s log;
+an entry under staged distrust without <code>issuance_log_uri</code> makes the distrust full;</li>
+<li>for <code>delegation-issuer</code> and <code>identity-issuer</code> roles, which do not log (privacy), staged distrust
+is full distrust.
+Chrome&#39;s staged distrusts had Certificate Transparency to date each certificate independently;
+the issuance log plays that part here. Residual risk: a log run by the same compromised issuer can
+be backfilled unless it has signed checkpoints that others have already seen (threat model T-03).</li>
+</ul>
+</li>
+<li>Issuer keys are fetched from the <code>jwks_uri</code> given by the entry (or pin). If two counted lists give
+different <code>jwks_uri</code> values for I, the verifier MUST use only keys present at both.</li>
+</ol>
+<h3 id="5-inclusion-policy-minimum-content">5. Inclusion policy (minimum content)<a class="anchor" href="#5-inclusion-policy-minimum-content" aria-label="Link to this section">#</a></h3>
+<p>A list&#39;s <code>inclusion_policy_uri</code> MUST state, per role and level:</p>
+<ol>
+<li>the criteria for inclusion, including any accreditation required (for example, for
+<code>operator-verifier</code> level 3, certification under a statutory identity scheme such as the UK
+digital verification services register, clm-ati-history-045; for <code>assessor</code> level 3, evidence of
+testing competence such as ISO/IEC 17025 accreditation or a named equivalent);</li>
+<li>what the issuer must report, and when (mis-issuance, key compromise, change of control);</li>
+<li>the triggers for suspension and distrust, and the staged-distrust procedure;</li>
+<li>how an excluded issuer can appeal;</li>
+<li>the list operator&#39;s own conflicts of interest and funding.</li>
+</ol>
+<h3 id="6-issuance-transparency">6. Issuance transparency<a class="anchor" href="#6-issuance-transparency" aria-label="Link to this section">#</a></h3>
+<p>ANS is the only agent project found with a CT-style log of issuance (clm-ati-proja-010, -013).
+ERC-8004 registrations sit on public append-only blockchains, and KYA-OS has a local audit module
+that builds Merkle checkpoints; both are partial analogues rather than issuance logs (see
+<a href="https://github.com/irajhetti/agentic-internet-research/blob/main/agent-trust-infrastructure/research-gap-analysis.md">../research-gap-analysis.md</a> gap 10). OATP asks
+for the minimum that lets misissuance be found without exposing people:</p>
+<ul>
+<li>Operator verifiers and assessors SHOULD publish, for every credential they issue, an append-only
+log entry with: the credential&#39;s SHA-256 digest, <code>sub</code>, <code>vct</code>, <code>iat</code>, <code>exp</code>, level and the time it
+was logged. Logs MAY use
+any append-only structure with signed checkpoints (a Merkle tree as in RFC 9162, or a hash chain).
+An operator can then watch the log for credentials it never requested.</li>
+<li>Delegation-issuers and identity-issuers MUST NOT log individual credentials. Delegations
+concern private individuals (<a href="../../agent-trust/specification/#doc-privacy">privacy.md</a>).</li>
+<li>Trust-list history (section 3) is itself the transparency log for listing decisions.</li>
+</ul>
+<h3 id="7-bootstrapping-honest-position">7. Bootstrapping (honest position)<a class="anchor" href="#7-bootstrapping-honest-position" aria-label="Link to this section">#</a></h3>
+<p>No OATP trust list exists. For the prototype, the repository ships two <strong>test-only</strong> lists signed by
+throwaway keys, to exercise multi-list rules. Plausible future list operators are bodies that already
+curate issuers: national identity trust-framework registers (if they choose to republish in this
+format), industry associations, CDNs or platforms acting for their own customers, and research
+groups. Whether any will is unknown. If none does, merchants are left with direct pins, which is no
+worse than today&#39;s single-operator allowlists but no better either.</p>
+<h3 id="8-what-this-does-not-solve">8. What this does not solve<a class="anchor" href="#8-what-this-does-not-solve" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>A list operator that is captured or careless. Relying parties mitigate by <code>min_lists</code> &gt; 1 and by
+choosing lists with independent governance.</li>
+<li>Liability. A list asserts inclusion criteria, not a guarantee; the accountable party for an
+agent&#39;s act is still the one named in its Operator Credential.</li>
+<li>The forcing function. DNSSEC shows a sound open design can stall for decades without one
+(clm-ati-history-021). Nothing here creates demand; relying parties&#39; enforcement would.</li>
+</ul>
+</section><section id="doc-privacy"><h2 id="oatp-privacy-considerations">OATP Privacy Considerations<a class="anchor" href="#oatp-privacy-considerations" aria-label="Link to this section">#</a></h2>
+<p><strong>Status: Draft 0.1 — for discussion.</strong> As of 30 November 2026. Part of the OATP suite; see
+<a href="../../agent-trust/specification/">README</a>. Key words as in BCP 14 (RFC 2119, RFC 8174) when in capitals.</p>
+<h3 id="1-goal">1. Goal<a class="anchor" href="#1-goal" aria-label="Link to this section">#</a></h3>
+<p>Today&#39;s agent projects either reveal the owner to one vendor (Alien, Skyfire, Beltic) or give
+anonymity with nobody accountable (World ID nullifiers, Groundmark Level 0)
+(research-gap-analysis.md gap 5). OATP aims for the middle: <strong>a merchant learns that a verified,
+accountable party stands behind a request, at a stated assurance level, without learning who the
+principal is unless a dispute justifies it.</strong> Data minimisation is also a legal duty for UK and EU
+relying parties under the GDPR principle of data minimisation; this document is not legal advice.</p>
+<h3 id="2-what-each-party-learns">2. What each party learns<a class="anchor" href="#2-what-each-party-learns" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Party</th>
+<th>Learns</th>
+<th>Does not learn</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Merchant (relying party)</td>
+<td>operator_id, agent_id, software version; operator assurance, jurisdiction, accountable-party contacts; principal assurance level and entity type; mandate scope and caps; assessment level and assessor; pairwise id only if its policy asks</td>
+<td>principal&#39;s name, address, document data; operator legal name if a natural person and not asked; the principal&#39;s activity at other merchants</td>
+</tr>
+<tr>
+<td>Operator</td>
+<td>everything its agent does for the principal (it runs the agent)</td>
+<td>nothing new from OATP</td>
+</tr>
+<tr>
+<td>Operator verifier</td>
+<td>the operator&#39;s identity (it verified it)</td>
+<td>which merchants the agent visits</td>
+</tr>
+<tr>
+<td>Delegation issuer (Mode A)</td>
+<td>the principal and the mandate it signed</td>
+<td>where and when the mandate is used, unless it also runs the agent</td>
+</tr>
+<tr>
+<td>Identity issuer (Mode B)</td>
+<td>nothing at presentation time</td>
+<td>where its credential is presented</td>
+</tr>
+<tr>
+<td>Status-list host</td>
+<td>that some verifier fetched a list (whole lists only)</td>
+<td>which credential was checked</td>
+</tr>
+<tr>
+<td>Trust-list operator</td>
+<td>that a verifier fetched its list</td>
+<td>anything about requests</td>
+</tr>
+<tr>
+<td>Report recipients</td>
+<td>per-operator counts by action, decision and error, rows under 5 folded</td>
+<td>URLs, IPs, nonces, credential ids, pairwise ids, times within the period</td>
+</tr>
+</tbody></table>
+<h3 id="3-correlation-handles-and-mitigations">3. Correlation handles and mitigations<a class="anchor" href="#3-correlation-handles-and-mitigations" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Handle</th>
+<th>Risk</th>
+<th>Mitigation (normative where marked)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Request-signing key / <code>keyid</code></td>
+<td>Links all requests from one key across merchants</td>
+<td>Operators SHOULD use AIC instance keys per principal and per session, so a key does not span principals; MUST NOT reuse one instance key across principals.</td>
+</tr>
+<tr>
+<td><code>agent_id</code>, <code>instance</code></td>
+<td>Stable per product, so not personal; <code>instance</code> could be</td>
+<td><code>instance</code> SHOULD NOT be stable across principals or sessions.</td>
+</tr>
+<tr>
+<td>Issuer signature over a credential</td>
+<td>Same credential presented twice is linkable (SD-JWT gives no unlinkability)</td>
+<td>Issuers of delegations and identity credentials SHOULD issue batches of single-use credentials; agents SHOULD use each at one merchant only.</td>
+</tr>
+<tr>
+<td>Status list index</td>
+<td>The index is a stable per-credential value</td>
+<td>Lists ≥ 131,072 entries (clm-ati-standards-032); verifiers fetch whole lists (MUST NOT query per credential); indexes allocated at random.</td>
+</tr>
+<tr>
+<td><code>pairwise_id</code></td>
+<td>Correlation if not pairwise</td>
+<td>MUST differ per relying-party origin; derived by the issuer, e.g. HMAC(issuer secret, principal ‖ origin); disclosed only if the site&#39;s <code>disclosure</code> lists it.</td>
+</tr>
+<tr>
+<td><code>jti</code></td>
+<td>Stable per mandate</td>
+<td>Kept only in the merchant&#39;s spend ledger; MUST NOT appear in reports or logs sent to third parties.</td>
+</tr>
+<tr>
+<td>Status checks to issuer</td>
+<td>OCSP-style queries reveal who is checking what and from where; DigiNotar&#39;s rogue-certificate OCSP traffic revealed users&#39; locations (clm-ati-history-012)</td>
+<td>Whole-list fetches with caching, never per-credential queries.</td>
+</tr>
+<tr>
+<td>Policy over-asking</td>
+<td>A planted or hostile policy asks for more disclosure</td>
+<td>The <code>disclosure</code> ceiling (agent-acceptance-policy.md section 7), <code>h</code> pin in DNS, and C9: agents disclose only to the request origin and only what the published policy lists.</td>
+</tr>
+</tbody></table>
+<h3 id="4-selective-disclosure-rules">4. Selective disclosure rules<a class="anchor" href="#4-selective-disclosure-rules" aria-label="Link to this section">#</a></h3>
+<ol>
+<li>Operator <code>legal_name</code> and <code>registration</code> MUST be selectively disclosable for natural-person
+operators. A self-hosting individual therefore proves &quot;verified natural person in GB, accountable
+via issuer escrow&quot; without naming themselves.</li>
+<li>Mode B identity credentials SHOULD be presented with no optional disclosures. Their value is the
+issuer&#39;s signature, the key binding and the issuer&#39;s trust-list level.</li>
+<li>An agent MUST NOT present a credential the action&#39;s requirements do not need. For a <code>read</code> with
+<code>signature: optional</code>, it SHOULD send no <code>Agent-Credential</code> header at all.</li>
+</ol>
+<h3 id="5-dispute-escrow">5. Dispute escrow<a class="anchor" href="#5-dispute-escrow" aria-label="Link to this section">#</a></h3>
+<p>The principal&#39;s identity is held by the issuer that verified it (Mode A: delegation issuer; Mode B:
+identity issuer; natural-person operators: operator verifier with <code>role: issuer-escrow</code>). The
+<code>dispute_uri</code> is the only route to it. An issuer offering escrow MUST:</p>
+<ol>
+<li>require the requesting merchant to authenticate (RFC 9421 signature from its own key directory)
+and to supply the disputed request&#39;s evidence: the signed request, the credential presentation and
+the transaction record;</li>
+<li>release identity only where its published terms allow (for example a chargeback, a court order,
+or fraud reported to the police), and only the minimum needed;</li>
+<li>log every release and, unless legally barred, notify the principal;</li>
+<li>publish yearly counts of requests and releases.</li>
+</ol>
+<p>This is an organisational control, not cryptography. A cryptographic escrow (for example identity
+encrypted to an escrow agent) would remove the issuer&#39;s discretion but adds new crypto; it is out of
+scope for 0.1 (open issue OI-7).</p>
+<h3 id="6-residual-privacy-risks">6. Residual privacy risks<a class="anchor" href="#6-residual-privacy-risks" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Issuer and merchant collusion</strong> can link a presentation to a principal, because SD-JWT
+signatures are not unlinkable. Batch issuance reduces cross-merchant linking only.</li>
+<li><strong>The operator sees everything</strong> its agent does. OATP does not change that; choosing an operator is
+the principal&#39;s trust decision.</li>
+<li><strong>Network metadata</strong> (IP addresses, TLS fingerprints) remains outside this suite.</li>
+<li><strong>Small populations</strong>: a principal assurance level plus jurisdiction plus a rare agent may identify
+someone at a small merchant. Merchants SHOULD NOT log answers beyond their need.</li>
+<li><strong>Reports</strong> with k = 5 can still reveal that a rare operator visited a site. Operators that are
+individuals are such a case; folding thresholds above 5 are allowed.</li>
+</ul>
+</section><section id="doc-verification-procedure"><h2 id="oatp-verification-procedure">OATP Verification Procedure<a class="anchor" href="#oatp-verification-procedure" aria-label="Link to this section">#</a></h2>
+<p><strong>Status: Draft 0.1 — for discussion.</strong> As of 30 November 2026. Part of the OATP suite; see
+<a href="../../agent-trust/specification/">README</a>. Key words as in BCP 14 (RFC 2119, RFC 8174) when in capitals.</p>
+<p>This is the algorithm a relying party&#39;s verifier runs for each incoming request. Its output is a
+decision plus an answer to each of the eight trust questions. A verifier is conforming if it
+produces the same decision and error codes as this procedure for the same inputs; internal order
+may differ where it cannot change the outcome.</p>
+<h3 id="1-inputs-and-state">1. Inputs and state<a class="anchor" href="#1-inputs-and-state" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>The HTTP request (method, target URI, headers, body).</li>
+<li>The effective acceptance policy (<a href="../../agent-trust/specification/#doc-agent-acceptance-policy">agent-acceptance-policy.md</a>).</li>
+<li>The merchant&#39;s own order state, for the transaction amount and currency (never agent-supplied).</li>
+<li>Caches: key directories, trust lists, status lists (each bounded by <code>status.max_cache_seconds</code>),
+verified-credential digests.</li>
+<li>A <strong>replay cache</strong> of <code>(operator_id, keyid, nonce)</code>, each entry kept until
+<code>created + max_age_seconds + max_skew_seconds</code>. For every request that needs a nonce (any method
+other than GET/HEAD, and any action other than <code>read</code> and <code>quote</code> whatever its method; see V2) the
+cache MUST survive a verifier restart or the verifier MUST reject signatures created before its
+start time.</li>
+<li>A <strong>spend ledger</strong> of running totals per delegation, keyed by (<code>iss</code>, <code>jti</code>) (in Mode B the
+principal chooses the <code>jti</code>, so <code>jti</code> alone could collide with someone else&#39;s mandate), only if any
+delegation uses <code>max_total</code>. A verifier with several nodes or concurrent requests MUST keep the
+ledger in shared storage with an atomic check-and-reserve (V10).</li>
+<li>Last-seen <code>sequence</code> and SHA-256 per trust list (anti-rollback), in durable storage: a copy held
+only in memory lets an older, validly signed list in after a restart.</li>
+</ul>
+<p>Any failure inside the procedure that is not covered by an error code below (an exception, a
+malformed structure) MUST end in <code>reject</code> with <code>OATP-INTERNAL-ERROR</code>; a verifier fails closed and no
+input may stop it from answering. Request bodies SHOULD be size-limited before verification.</p>
+<h4 id="1-1-fetching-rules">1.1 Fetching rules<a class="anchor" href="#1-1-fetching-rules" aria-label="Link to this section">#</a></h4>
+<p>The verifier fetches URLs that arrive in requests (<code>Signature-Agent</code>) or in credentials (status list
+<code>uri</code>). These are attacker-influenced, so:</p>
+<ol>
+<li>Fetch only <code>https</code> URLs on port 443, resolving to public unicast addresses (no loopback, private,
+link-local or metadata ranges), with no redirects to other hosts, a 5-second timeout and a
+256 KiB response limit for directories and 2 MiB for status lists.</li>
+<li>Fetch a status list only after the credential&#39;s issuer signature has been verified against a
+trusted issuer key, and only if the list <code>uri</code> is on the same host as the issuer identifier or its
+<code>jwks_uri</code> (for a self-issued assessment, the operator&#39;s host).</li>
+<li>At most one directory fetch per registrable domain (Public Suffix List) per minute, negative
+results cached too, and a global cap on directory fetches per minute. Rate limits keyed by
+<code>operator_id</code> are not enough: every path, subdomain or spelling of a <code>Signature-Agent</code> value is a
+new <code>operator_id</code>, so 50 junk requests made 50 fetches to one host in the prototype before this
+rule (security review S-5). Caches and counters keyed by attacker-chosen values MUST be bounded
+(for example least-recently-used eviction). Even with these limits, junk values can make a
+verifier spend its global budget and delay key discovery for new operators; this is the accepted
+cost of not amplifying.</li>
+<li>Fetch both A and AAAA records and refuse the fetch if any answer is a non-public address,
+including NAT64 (64:ff9b::/96), 6to4 (2002::/16), multicast, 198.18.0.0/15 and 192.0.0.0/24, and
+check the address actually connected to (DNS rebinding).</li>
+</ol>
+<h3 id="2-output">2. Output<a class="anchor" href="#2-output" aria-label="Link to this section">#</a></h3>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;pay&quot;,
+  &quot;mode&quot;: &quot;enforce&quot;,
+  &quot;decision&quot;: &quot;accept | reject | challenge | would-reject&quot;,
+  &quot;errors&quot;: [&quot;OATP-DEL-AMOUNT&quot;],
+  &quot;answers&quot;: {
+    &quot;q1_agent&quot;:       { &quot;agent_id&quot;: &quot;https://agents.platform.example/agents/shopper&quot;, &quot;software&quot;: &quot;platform-shopper 2.4.1&quot; },
+    &quot;q2_operator&quot;:    { &quot;operator_id&quot;: &quot;https://agents.platform.example&quot;, &quot;assurance&quot;: 2, &quot;jurisdiction&quot;: &quot;GB&quot; },
+    &quot;q3_owner&quot;:       { &quot;assurance&quot;: &quot;ial2&quot;, &quot;entity_type&quot;: &quot;natural-person&quot;, &quot;mode&quot;: &quot;issuer-attested&quot; },
+    &quot;q4_authority&quot;:   { &quot;jti_hash&quot;: &quot;…&quot;, &quot;actions&quot;: [&quot;order&quot;, &quot;pay&quot;], &quot;max_per_transaction&quot;: &quot;GBP 120.00&quot; },
+    &quot;q5_assessment&quot;:  { &quot;level&quot;: 2, &quot;assessor&quot;: &quot;https://assess.lab-one.example&quot;, &quot;expires&quot;: 1780012800 },
+    &quot;q6_genuine&quot;:     { &quot;signature&quot;: &quot;valid&quot;, &quot;keyid&quot;: &quot;…&quot;, &quot;tag&quot;: &quot;web-bot-auth&quot; },
+    &quot;q7_valid&quot;:       { &quot;checked&quot;: [&quot;aoc&quot;, &quot;adc&quot;, &quot;saa&quot;], &quot;status_unavailable&quot;: [] },
+    &quot;q8_accountable&quot;: { &quot;role&quot;: &quot;operator&quot;, &quot;abuse_contact&quot;: &quot;mailto:abuse@platform.example&quot;, &quot;dispute_uri&quot;: &quot;https://platform.example/disputes&quot; }
+  }
+}
+</code></pre>
+<p>Answers contain only claims that were disclosed and verified. A question with no verified answer is
+<code>null</code>. The result object is for the merchant&#39;s own logs; it MUST NOT be sent to third parties
+except as aggregate counts (section 7).</p>
+<h3 id="3-algorithm">3. Algorithm<a class="anchor" href="#3-algorithm" aria-label="Link to this section">#</a></h3>
+<p>Steps run in order. &quot;Record E&quot; adds error code E to <code>errors</code>. Unless a step says &quot;stop&quot;, processing
+continues so that the report shows every unmet requirement.</p>
+<p><strong>V0. Classify the action.</strong> From the merchant&#39;s own route configuration only
+(agent-acceptance-policy.md section 6.5). Compute the effective requirements R: base rule, raised
+by applying tiers, with baseline values filling gaps (sections 6.3, 6.4).</p>
+<p><strong>V1. Find a signature.</strong> Look for an RFC 9421 signature whose <code>tag</code> is in <code>signature.tags</code>.</p>
+<ul>
+<li>None: if R.signature is <code>required</code>, record <code>OATP-SIG-MISSING</code>. Set OAL = 0, skip to V9.</li>
+<li>Malformed <code>Signature-Input</code> or <code>Signature</code>: record <code>OATP-SIG-MALFORMED</code>, set OAL = 0, skip to V9.</li>
+</ul>
+<p><strong>V2. Check signature parameters.</strong></p>
+<ul>
+<li><code>alg</code>/key type not in <code>signature.algorithms</code>, or an <code>alg</code> parameter that does not name the
+resolved key&#39;s own algorithm (checked once the key is known in V4): <code>OATP-SIG-ALG</code>.</li>
+<li>Any required component not covered: <code>OATP-SIG-COMPONENTS</code>. The required list is always at least
+<code>@method</code>, <code>@authority</code>, <code>@path</code> and <code>signature-agent</code> (a policy cannot remove them; see
+agent-acceptance-policy.md 5), plus the mandatory additions in agent-acceptance-policy.md 6.2.</li>
+<li><code>created</code> more than <code>max_skew_seconds</code> in the future, <code>expires</code> in the past, missing <code>expires</code>, or
+<code>expires - created</code> or <code>now - created</code> above <code>max_age_seconds</code>: <code>OATP-SIG-WINDOW</code>.</li>
+<li>Nonce required (6.2) but absent: <code>OATP-SIG-NONCE-MISSING</code>. A nonce is required for every method
+other than GET/HEAD and for every action other than <code>read</code> and <code>quote</code>, including <code>x-</code> extension
+actions, whatever the method.</li>
+<li>If the request has a body, recompute <code>Content-Digest</code> (RFC 9530, sha-256 or sha-512) and compare:
+<code>OATP-SIG-DIGEST</code> on mismatch.
+If any error was recorded in V2, set OAL = 0 and skip to V9 (credentials cannot be bound to an
+untrustworthy signature).</li>
+</ul>
+<p><strong>V3. Derive <code>operator_id</code></strong> from <code>Signature-Agent</code> (credential-profiles.md 2.3). If its host
+(lower case, trailing dot removed) equals the host of any <code>trust.deny_operators</code> entry, whatever the
+path: record <code>OATP-OP-DENIED</code>, stop with <code>reject</code> (in <code>enforce</code> mode). Comparing whole <code>operator_id</code>
+strings is not enough: a denied operator could return with a path-scoped <code>Signature-Agent</code> on the
+same host (security review S-3).</p>
+<p><strong>V4. Resolve the key.</strong></p>
+<ol>
+<li>If the <code>Agent-Credential</code> header contains an AIC (<code>vct</code> <code>oatp:instance:0.1</code>), verify the AIC&#39;s
+JWS with a key from the directory at <code>operator_id</code> (<code>OATP-INST-ISSUER</code> on failure), check
+<code>iss</code> = <code>operator_id</code>, lifetime ≤ 24 h and validity window (<code>OATP-CRED-LIFETIME</code>,
+<code>OATP-CRED-EXPIRED</code>). The candidate signing key is the AIC&#39;s <code>cnf.jwk</code>.</li>
+<li>Otherwise, fetch the key directory over HTTPS (cache bounded by <code>status.max_cache_seconds</code>) and
+select the key whose RFC 7638 thumbprint equals <code>keyid</code>. Not found after one forced refresh:
+<code>OATP-KEY-UNKNOWN</code>. Directory unreachable with no valid cached copy:
+<code>OATP-KEY-DIRECTORY-UNAVAILABLE</code>.
+On either error set OAL = 0 and skip to V9.</li>
+</ol>
+<p><strong>V5. Verify the signature</strong> over the RFC 9421 signature base with the candidate key. Failure:
+record <code>OATP-SIG-INVALID</code>, set OAL = 0, skip to V9. This is a failure even when R.signature is
+<code>optional</code>.</p>
+<p><strong>V6. Replay check.</strong> If a nonce is present and <code>(operator_id, keyid, nonce)</code> is in the replay cache:
+record <code>OATP-SIG-REPLAY</code>, set OAL = 0, skip to V9. Otherwise insert it. (Insert only after V5, so
+unauthenticated requests cannot fill the cache.)</p>
+<p>Q6 is now answered. OAL = 1 if <code>operator_id</code> is an origin (credential-profiles.md 2.3), else 0.
+<code>agent_id</code> and software come from the AIC if present (Q1).</p>
+<p><strong>V7. Verify each presented credential.</strong> Parse <code>Agent-Credential</code> (oversized:
+<code>OATP-CRED-TOO-LARGE</code>; unparsable item: <code>OATP-CRED-MALFORMED</code>, item ignored). For each SD-JWT VC
+other than the AIC:</p>
+<ol>
+<li>Look up <code>iss</code> in the trust state for the role implied by <code>vct</code> (operator → <code>operator-verifier</code>,
+delegation → <code>delegation-issuer</code>, assessment → <code>assessor</code>, any other <code>vct</code> → <code>identity-issuer</code>),
+applying <a href="../../agent-trust/specification/#doc-federation-and-trust-lists">federation-and-trust-lists.md</a> section 4. Self-issued
+assessments (<code>iss</code> = <code>operator_id</code>) and Mode B delegations are the two exceptions, resolved with
+the directory key and the principal key respectively. Issuer in <code>trust.deny_issuers</code>, unknown, or
+not trusted for that role: <code>OATP-CRED-ISSUER-UNTRUSTED</code>, credential ignored. Fully distrusted, or
+under staged distrust and not shown to predate it (federation-and-trust-lists.md 4.4: <code>iat</code> after
+T, not found in the issuer&#39;s issuance log before T, or a delegation or identity issuer):
+<code>OATP-CRED-DISTRUSTED</code>, ignored.</li>
+<li>Verify the JWS and the disclosures (RFC 9901). Failure: <code>OATP-CRED-SIGNATURE</code>, ignored. A
+protected claim delivered through a disclosure, or a disclosure where the profile forbids one
+(credential-profiles.md 1.4): <code>OATP-CRED-MALFORMED</code>, ignored. All later checks use the processed
+claims.</li>
+<li>Check <code>exp</code>/<code>nbf</code> (<code>OATP-CRED-EXPIRED</code>) and maximum lifetime (<code>OATP-CRED-LIFETIME</code>).</li>
+<li>If <code>cnf</code> is present, check holder binding against the key verified in V5:
+<code>OATP-CRED-BINDING</code> on mismatch, ignored. (Identity credentials in Mode B bind to the principal
+key instead; see step V7.6.)</li>
+<li>Status: if <code>status</code> is present, fetch or reuse the list, check signature, <code>exp</code> (required; an
+expired token is unavailable), a positive integer <code>ttl</code> if present (the cache never outlives
+<code>exp</code>), and the bit. Not 0:
+<code>OATP-CRED-REVOKED</code>, ignored. List unavailable: record <code>OATP-STATUS-UNAVAILABLE</code>; the credential
+is kept only if R.on_status_unavailable is <code>accept-and-report</code>. A credential that the profile
+requires to have status but has none: <code>OATP-CRED-MALFORMED</code>, ignored.</li>
+<li>Type-specific checks:<ul>
+<li><strong>AOC</strong>: <code>sub</code> = <code>operator_id</code> else <code>OATP-CRED-SUBJECT</code>. If the AOC has <code>cnf</code> and neither the
+AIC signer nor the request-signing key matches it: <code>OATP-CRED-BINDING</code>, ignored (the AOC&#39;s
+<code>cnf</code> binds the operator&#39;s key, not the instance key; step V7.4 does not apply to it). A <code>cnf</code>
+that yields no key thumbprint (for example <code>{}</code>) never matches.
+Otherwise OAL = max(1, min(<code>operator.assurance</code>, entry <code>max_level</code>)) when OAL was 1. Record
+<code>accountable_party</code> (Q8).</li>
+<li><strong>ADC</strong>: Mode A, or Mode B with a matching identity credential (else <code>OATP-DEL-CHAIN</code>). Compute
+effective owner assurance (credential-profiles.md 5.2, 5.3). Evaluate
+<code>authorization_details</code> against the action, origin and merchant-computed amount
+(5.4): <code>OATP-DEL-ACTION</code>, <code>OATP-DEL-AUDIENCE</code>, <code>OATP-DEL-CURRENCY</code>, <code>OATP-DEL-AMOUNT</code>,
+<code>OATP-DEL-TOTAL</code>.</li>
+<li><strong>SAA</strong>: <code>sub</code> = <code>operator_id</code> (<code>OATP-CRED-SUBJECT</code>), scope match (<code>OATP-ASSESS-SCOPE</code>), effective
+level per credential-profiles.md section 6.</li>
+</ul>
+</li>
+</ol>
+<p><strong>V8. Trust-list health</strong> is checked out of band (section 5), not per request.</p>
+<p><strong>V9. Compare with requirements R.</strong> For each field:</p>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Failure when</th>
+<th>Code</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>operator_assurance</code></td>
+<td>effective OAL &lt; required</td>
+<td><code>OATP-OP-ASSURANCE</code></td>
+</tr>
+<tr>
+<td><code>delegation: required</code></td>
+<td>no valid ADC for this action</td>
+<td><code>OATP-DEL-MISSING</code> (unless a more specific <code>OATP-DEL-*</code> was recorded)</td>
+</tr>
+<tr>
+<td><code>owner_assurance</code></td>
+<td>effective IAL &lt; required</td>
+<td><code>OATP-OWNER-ASSURANCE</code></td>
+</tr>
+<tr>
+<td><code>max_amount</code></td>
+<td>merchant-computed amount &gt; cap, or other currency</td>
+<td><code>OATP-POLICY-AMOUNT</code></td>
+</tr>
+<tr>
+<td><code>assessment_level</code></td>
+<td>effective ASL &lt; required</td>
+<td><code>OATP-ASSESS-MISSING</code> if none valid, else <code>OATP-ASSESS-LEVEL</code></td>
+</tr>
+<tr>
+<td><code>accountability: true</code></td>
+<td>no valid AOC with <code>accountable_party</code></td>
+<td><code>OATP-ACCT-MISSING</code></td>
+</tr>
+<tr>
+<td><code>on_status_unavailable: reject</code></td>
+<td>any <code>OATP-STATUS-UNAVAILABLE</code> on a credential needed to meet R</td>
+<td>(already recorded)</td>
+</tr>
+</tbody></table>
+<p><strong>V10. Decide.</strong></p>
+<ul>
+<li>No <em>blocking</em> errors: <code>accept</code>. Blocking errors are all codes except those recorded only on
+credentials that R did not need (for example an expired assessment on a <code>read</code>).</li>
+<li>Blocking errors and <code>mode: report</code>: <code>would-reject</code>, and the request proceeds.</li>
+<li>Blocking errors and <code>mode: enforce</code>: apply R&#39;s <code>on_fail</code> (<code>allow-and-report</code> → proceed and record
+<code>would-reject</code>; <code>challenge</code> → <code>challenge</code>; <code>reject</code> → <code>reject</code>).</li>
+<li>Spend ledger: when the request will proceed and an ADC was used for an amount, reserve the amount
+under (<code>iss</code>, <code>jti</code>) in the same atomic step as the V7 <code>max_total</code> check, so that no concurrent
+request can pass the check in between. Release the reservation if the merchant&#39;s transaction fails;
+keep it if it commits. A <strong>transaction</strong> is one merchant basket or order (its <code>txid</code>): an <code>order</code>
+followed by a <code>pay</code> of the same basket counts once, and the merchant MUST refuse a second payment
+of a basket already paid. Without that refusal one basket could be paid repeatedly while the
+ledger counted it once (security review S-2).</li>
+</ul>
+<p><strong>V11. Record</strong> the result for aggregate reporting (section 7).</p>
+<h3 id="4-error-codes">4. Error codes<a class="anchor" href="#4-error-codes" aria-label="Link to this section">#</a></h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Step</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>OATP-SIG-MISSING</code></td>
+<td>V1</td>
+<td>No signature with an accepted tag, and one is required</td>
+</tr>
+<tr>
+<td><code>OATP-SIG-MALFORMED</code></td>
+<td>V1</td>
+<td>Signature headers cannot be parsed</td>
+</tr>
+<tr>
+<td><code>OATP-SIG-ALG</code></td>
+<td>V2</td>
+<td>Algorithm not accepted</td>
+</tr>
+<tr>
+<td><code>OATP-SIG-COMPONENTS</code></td>
+<td>V2</td>
+<td>A required component is not covered</td>
+</tr>
+<tr>
+<td><code>OATP-SIG-WINDOW</code></td>
+<td>V2</td>
+<td><code>created</code>/<code>expires</code> outside the allowed window</td>
+</tr>
+<tr>
+<td><code>OATP-SIG-NONCE-MISSING</code></td>
+<td>V2</td>
+<td>Nonce required but absent</td>
+</tr>
+<tr>
+<td><code>OATP-SIG-DIGEST</code></td>
+<td>V2</td>
+<td>Body does not match <code>Content-Digest</code></td>
+</tr>
+<tr>
+<td><code>OATP-OP-DENIED</code></td>
+<td>V3</td>
+<td>Operator on the policy deny list</td>
+</tr>
+<tr>
+<td><code>OATP-KEY-UNKNOWN</code></td>
+<td>V4</td>
+<td><code>keyid</code> not in the operator&#39;s directory</td>
+</tr>
+<tr>
+<td><code>OATP-KEY-DIRECTORY-UNAVAILABLE</code></td>
+<td>V4</td>
+<td>Directory unreachable and no valid cached copy</td>
+</tr>
+<tr>
+<td><code>OATP-INST-ISSUER</code></td>
+<td>V4</td>
+<td>Instance credential not signed by a directory key of <code>operator_id</code></td>
+</tr>
+<tr>
+<td><code>OATP-SIG-INVALID</code></td>
+<td>V5</td>
+<td>Cryptographic verification failed</td>
+</tr>
+<tr>
+<td><code>OATP-SIG-REPLAY</code></td>
+<td>V6</td>
+<td>Nonce already seen in the window</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-TOO-LARGE</code></td>
+<td>V7</td>
+<td><code>Agent-Credential</code> above the verifier&#39;s limit</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-MALFORMED</code></td>
+<td>V7</td>
+<td>Credential cannot be parsed or lacks a required member</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-ISSUER-UNTRUSTED</code></td>
+<td>V7</td>
+<td>Issuer unknown, denied, or not trusted for this role</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-DISTRUSTED</code></td>
+<td>V7</td>
+<td>Issuer distrusted, or staged distrust covers this <code>iat</code></td>
+</tr>
+<tr>
+<td><code>OATP-CRED-SIGNATURE</code></td>
+<td>V7</td>
+<td>Issuer signature or disclosure digest invalid</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-EXPIRED</code></td>
+<td>V4, V7</td>
+<td>Outside <code>nbf</code>/<code>exp</code></td>
+</tr>
+<tr>
+<td><code>OATP-CRED-LIFETIME</code></td>
+<td>V4, V7</td>
+<td><code>exp - iat</code> above the type&#39;s maximum</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-BINDING</code></td>
+<td>V7</td>
+<td><code>cnf</code> does not match the request-signing key</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-REVOKED</code></td>
+<td>V7</td>
+<td>Status bit not 0</td>
+</tr>
+<tr>
+<td><code>OATP-STATUS-UNAVAILABLE</code></td>
+<td>V7</td>
+<td>Status list could not be fetched or verified</td>
+</tr>
+<tr>
+<td><code>OATP-CRED-SUBJECT</code></td>
+<td>V7</td>
+<td><code>sub</code> does not equal <code>operator_id</code></td>
+</tr>
+<tr>
+<td><code>OATP-DEL-CHAIN</code></td>
+<td>V7</td>
+<td>Principal-signed delegation without a matching identity credential</td>
+</tr>
+<tr>
+<td><code>OATP-DEL-ACTION</code></td>
+<td>V7</td>
+<td>Action not permitted by the delegation</td>
+</tr>
+<tr>
+<td><code>OATP-DEL-AUDIENCE</code></td>
+<td>V7</td>
+<td>This origin not in <code>locations</code></td>
+</tr>
+<tr>
+<td><code>OATP-DEL-CURRENCY</code></td>
+<td>V7</td>
+<td>Transaction currency differs from the cap&#39;s currency</td>
+</tr>
+<tr>
+<td><code>OATP-DEL-AMOUNT</code></td>
+<td>V7</td>
+<td>Amount above <code>max_per_transaction</code></td>
+</tr>
+<tr>
+<td><code>OATP-DEL-TOTAL</code></td>
+<td>V7</td>
+<td>Running total for this <code>jti</code> would exceed <code>max_total</code></td>
+</tr>
+<tr>
+<td><code>OATP-ASSESS-SCOPE</code></td>
+<td>V7</td>
+<td>Assessment not for this operator, agent, version or action</td>
+</tr>
+<tr>
+<td><code>OATP-OP-ASSURANCE</code></td>
+<td>V9</td>
+<td>Operator assurance below requirement</td>
+</tr>
+<tr>
+<td><code>OATP-DEL-MISSING</code></td>
+<td>V9</td>
+<td>Delegation required, none valid</td>
+</tr>
+<tr>
+<td><code>OATP-OWNER-ASSURANCE</code></td>
+<td>V9</td>
+<td>Principal assurance below requirement</td>
+</tr>
+<tr>
+<td><code>OATP-POLICY-AMOUNT</code></td>
+<td>V9</td>
+<td>Amount above the policy&#39;s own cap</td>
+</tr>
+<tr>
+<td><code>OATP-ASSESS-MISSING</code></td>
+<td>V9</td>
+<td>Assessment required, none valid</td>
+</tr>
+<tr>
+<td><code>OATP-ASSESS-LEVEL</code></td>
+<td>V9</td>
+<td>Assessment below the required level</td>
+</tr>
+<tr>
+<td><code>OATP-ACCT-MISSING</code></td>
+<td>V9</td>
+<td>Accountable party required, none verified</td>
+</tr>
+<tr>
+<td><code>OATP-INTERNAL-ERROR</code></td>
+<td>any</td>
+<td>The procedure failed for a reason not covered by another code; always <code>reject</code></td>
+</tr>
+<tr>
+<td><code>OATP-TL-SIGNATURE</code></td>
+<td>§5</td>
+<td>Trust list JWS invalid or signed by an unpinned key</td>
+</tr>
+<tr>
+<td><code>OATP-TL-ROLLBACK</code></td>
+<td>§5</td>
+<td>Trust list <code>sequence</code> lower than last seen, or hash chain broken</td>
+</tr>
+<tr>
+<td><code>OATP-TL-STALE</code></td>
+<td>§5</td>
+<td>Trust list past <code>next_update</code> plus grace</td>
+</tr>
+<tr>
+<td><code>OATP-TL-UNAVAILABLE</code></td>
+<td>§5</td>
+<td>Trust list could not be fetched</td>
+</tr>
+</tbody></table>
+<p>The <code>OATP-TL-*</code> codes are operational alerts, not per-request outcomes.</p>
+<h3 id="5-trust-list-maintenance-out-of-band">5. Trust-list maintenance (out of band)<a class="anchor" href="#5-trust-list-maintenance-out-of-band" aria-label="Link to this section">#</a></h3>
+<p>The verifier refreshes each configured trust list at least daily and at <code>next_update</code>:</p>
+<ol>
+<li>Verify the compact JWS with a key whose thumbprint is in the policy&#39;s <code>key_thumbprints</code>
+(<code>OATP-TL-SIGNATURE</code>: keep the previous copy). Any malformed input (a header that is not a JSON
+object, an unsupported key type) is <code>OATP-TL-SIGNATURE</code> too. Each list is refreshed on its own:
+a failure on one list MUST NOT stop the refresh of the others, or a bad file at one list URL
+would also hold back a distrust published on another (security review S-6).</li>
+<li><code>sequence</code> lower than the last seen (from durable storage, so this survives restarts), or equal
+with different content: <code>OATP-TL-ROLLBACK</code>; keep the previous copy and alert. When <code>sequence</code> is
+higher, the verifier MUST fetch every version in between from <code>&lt;list_id&gt;/history/&lt;n&gt;.jws</code>, check
+each signature, and check that every <code>previous_sha256</code> matches the version before it; any break,
+or a missing version: <code>OATP-TL-ROLLBACK</code>. (Skipping the check on gaps would let a list operator&#39;s
+compromised server hide a version.)</li>
+<li>Past <code>next_update</code> by more than 7 days with no valid newer copy: <code>OATP-TL-STALE</code>; stop using the
+list&#39;s entries. Entries marked <code>distrusted</code> in the last valid copy stay distrusted.</li>
+</ol>
+<h3 id="6-http-responses">6. HTTP responses<a class="anchor" href="#6-http-responses" aria-label="Link to this section">#</a></h3>
+<p>For <code>challenge</code> and <code>reject</code> the verifier responds <code>403 Forbidden</code> with an RFC 9457 problem details
+body (<code>application/problem+json</code>):</p>
+<pre><code class="language-json">{
+  &quot;type&quot;: &quot;urn:oatp:error:requirements-unmet&quot;,
+  &quot;title&quot;: &quot;Agent requirements not met for this action&quot;,
+  &quot;status&quot;: 403,
+  &quot;action&quot;: &quot;pay&quot;,
+  &quot;errors&quot;: [&quot;OATP-OWNER-ASSURANCE&quot;, &quot;OATP-ASSESS-MISSING&quot;],
+  &quot;required&quot;: { &quot;signature&quot;: &quot;required&quot;, &quot;owner_assurance&quot;: &quot;ial2&quot;, &quot;delegation&quot;: &quot;required&quot;, &quot;assessment_level&quot;: 1 },
+  &quot;policy&quot;: &quot;https://shop.example/.well-known/agent-acceptance-policy&quot;
+}
+</code></pre>
+<ul>
+<li>When the error is <code>OATP-SIG-MISSING</code> or <code>OATP-SIG-COMPONENTS</code>, the response SHOULD include an
+<code>Accept-Signature</code> field (RFC 9421 section 5) listing the required components and tag.</li>
+<li><code>challenge</code> and <code>reject</code> differ only in intent: a <code>challenge</code> invites a retry with more
+credentials; a <code>reject</code> does not. Agents MUST NOT retry a <code>reject</code> with the same credentials.</li>
+<li>The body MUST NOT echo credential contents, issuer responses or internal state beyond the codes.</li>
+</ul>
+<h3 id="7-recording-for-reports">7. Recording for reports<a class="anchor" href="#7-recording-for-reports" aria-label="Link to this section">#</a></h3>
+<p>For each request the verifier increments one counter keyed by (<code>operator_id</code> or <code>unsigned</code>,
+<code>agent_id</code>, action, mode, decision) and one per error code, plus the observed OAL, ASL and IAL.
+Nothing else from the request is retained for reporting. Report format and k-threshold:
+agent-acceptance-policy.md section 8.</p>
+<h3 id="8-worked-example">8. Worked example<a class="anchor" href="#8-worked-example" aria-label="Link to this section">#</a></h3>
+<p>A platform agent buys a £95 basket at <code>shop.example</code>, policy <code>enforce</code>, baseline <code>pay</code> rule.</p>
+<ol>
+<li>V0: <code>POST /checkout/pay</code> → <code>pay</code>. R = signature required, OAL 1, <code>ial2</code>, delegation, ASL 1,
+accountability, status fail-closed.</li>
+<li>V1-V6: Web Bot Auth signature, tag <code>web-bot-auth</code>, covers <code>@method</code>, <code>@authority</code>, <code>@path</code>,
+<code>content-digest</code>, <code>signature-agent</code>, <code>agent-credential</code>; nonce fresh; key from the AIC, whose
+signer is in the directory at <code>https://agents.platform.example</code>. OAL 1.</li>
+<li>V7: AOC from <code>verify.idp-one.example</code> (operator-verifier, max 2) → OAL 2, accountable party
+recorded. ADC Mode A from the platform (delegation-issuer, max 2), <code>ial2</code>, <code>pay</code> permitted at
+<code>https://shop.example</code>, £95 ≤ £120 per transaction, ledger total 0 + 95 ≤ 200. SAA level 2 from
+<code>assess.lab-one.example</code>, version 2.4.1 within <code>^2.4.0</code>. All status bits 0.</li>
+<li>V9: all requirements met; V10: <code>accept</code>. After the order commits, the ledger for this <code>jti</code>
+becomes £95. A second £120 basket would fail with <code>OATP-DEL-TOTAL</code>.</li>
+</ol>
+</section></div>
+</div></main>
+<footer class="site-footer"><div class="wrap">
+<p>Text and data: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Code: Apache-2.0. Affiliated with Codemind Ltd; see the <a href="https://github.com/irajhetti/agentic-internet-research/blob/main/GOVERNANCE.md">conflict-of-interest policy</a>.</p>
+<ul><li><a href="https://github.com/irajhetti/agentic-internet-research">Source on GitHub</a></li><li><a href="../../data/index.json">Data (JSON)</a></li><li><a href="../../llms.txt">llms.txt</a></li><li><a href="../../cite/">Cite</a></li></ul>
+</div></footer>
+
+</body>
+</html>

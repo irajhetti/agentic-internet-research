@@ -15,8 +15,9 @@
 
 Personal AI agents that search, compare and buy for people are moving from demonstrations into
 products. This working paper tests the hypothesis in its title: that businesses which do not open
-themselves to such agents risk becoming invisible. It draws on an evidence registry of 1,202 source
-records and 1,249 classified claims collected on 30 November 2026, capability files for 37 companies
+themselves to such agents risk becoming invisible. It draws on an evidence registry of 1,317 unique
+sources and 1,485 classified claims collected on 30 November 2026, including a companion study of
+agent trust, capability files for 37 companies
 scored with a draft Agent Readiness Index, three experiments and adoption scenarios. The descriptive
 half of the hypothesis is supported: assistants are changing where people look, AI summaries cut
 clicks to websites, platforms connect businesses to agents by default, and large retailers treat agent
@@ -31,7 +32,9 @@ challenged or timed out at 10 of the 36 homepages it requested; a language-model
 checkout was scaled back once and is largely closed to UK-only sellers. In a sandbox built to
 demonstrate an agent API, scripted agents read products and prices equally well through HTML and the
 API; delegated OAuth with server-side checks enforced limits and revocation, which a shared-session
-agent did not. Our scenarios, which rest on judgement-based baselines and unsourced growth rates, put
+agent did not. Of 75 agent-trust projects and standards reviewed in the companion study, none answers
+whether an unknown agent has been security-assessed, and every live verifier of agent identity it
+found relies on one operator's list or review. Our scenarios, which rest on judgement-based baselines and unsourced growth rates, put
 agent-placed orders at 0-8% of UK online retail value in 2030 in the conservative and moderate cases,
 against 9-35% for AI-influenced purchases (5-35% with a lower 2026 baseline); today about 0.3-1.7% of
 orders arrive by a click from an AI assistant. For UK small businesses the practical risk is wrong or
@@ -211,8 +214,10 @@ method is in [methodology.md](methodology.md) and its weaknesses are in [limitat
 **Evidence registry.** Twenty research streams (protocols, AI platforms, payments, UK retail, global
 companies, bot access, community experience, economics, regulation, UK small businesses, academic work
 and eight "gap" streams commissioned to fill holes) each produced a registry file and a narrative
-note; a 21st file holds evidence added while writing this paper. The registry holds 1,202 source
-records, pointing to 1,045 distinct URLs, and 1,249 claims. Each claim is one checkable sentence with a
+note; a 21st file holds evidence added while writing this paper. These 21 files hold 1,202 source
+records, pointing to 1,045 distinct URLs, and 1,249 claims; the figures in this paragraph are for
+them. The six files of the companion agent-trust study (section 10.1) bring the merged registry to
+1,317 unique sources by URL and 1,485 claims. Each claim is one checkable sentence with a
 classification (fact 714, company claim 277, reported claim 116, anecdote 80, opinion 36, hypothesis
 13, prediction 13) and a status (verified by two or more independent sources 106, by one source 751,
 company claim only 257, anecdotal 85, unverified 41, disputed 8, contradicted 1). The rules in
@@ -730,9 +735,7 @@ regulators' call for views supported "Know Your Agent" systems [clm-regulation-0
 yet answers the question businesses care most about: which human stands behind an agent, and what has
 that person authorised?
 
-A parallel study of agent trust infrastructure, covering agent identity and trust with its own
-registry, is under review on the branch `research/agent-trust-infrastructure`. It will be reported
-separately; none of its findings are used here.
+A companion study of agent trust infrastructure takes up that question; section 10.1 summarises it.
 
 **Privacy.** Agents carry personal context, such as order history [clm-global-asia-011]. The ICO's
 horizon-scanning report on agentic AI, which is not guidance, says organisations deploying agentic AI
@@ -745,6 +748,86 @@ Platforms are reshaping data flows around agents: Amazon stopped naming items in
 change linked to agents that read inboxes [clm-community-067], and Walmart says its gateway lets agents
 find a customer's usual items without seeing their wider purchase history
 [clm-gap-weak-west-companies-045].
+
+### 10.1 Companion study: trust infrastructure for agents
+
+The question left open above is the subject of a companion study in this repository,
+*Trust Infrastructure for Human-Authorised AI Agents*
+([overview](../agent-trust-infrastructure/README.md), [working paper](../agent-trust-infrastructure/research-paper.md)).
+It is by the same author, was collected on the same day, and keeps its evidence in six registry files
+of its own (claim ids `clm-ati-*`). It is a Draft 0.1 that has had internal reviews only. It frames a
+merchant's problem as eight questions about a request from an agent the merchant has never seen: who
+is this agent (Q1), who operates it (Q2), is the owner verified (Q3), what authority was delegated
+(Q4), has it been security-assessed (Q5), is the request cryptographically genuine (Q6), are its
+credentials still valid (Q7), and who is accountable if it goes wrong (Q8).
+
+**What the landscape covers.** The study scored 75 projects, standards and programmes against the
+eight questions, and no entry answers all eight; the scores are the study team's judgement, recorded
+with reasons in its comparison file. Request signing has largely converged on RFC 9421 HTTP Message
+Signatures: Visa's Trusted Agent Protocol is built on them and aligned with Web Bot Auth, Mastercard
+Agent Pay agents sign with them, and so does Groundmark [clm-ati-payments-008] [clm-ati-payments-014]
+[clm-ati-proja-002]. A signature identifies an operator's key, and the parts around it are weak. The
+Web Bot Auth draft adds no nonce rules of its own and Cloudflare does not validate nonces
+[clm-ati-standards-004] [clm-ati-standards-005]; Visa's public sample signs only the host and path,
+leaving the method and body unprotected [clm-ati-payments-009]. Every live verifier of agent identity
+found relies on one operator's list or review: Cloudflare's manual review, card-network
+certification as Mastercard describes it, GoDaddy as the only listed Agent Name Service registry, and OpenA2A's own trust
+authority [clm-ati-standards-010] [clm-ati-payments-015] [clm-ati-proja-012] [clm-ati-projb-015].
+Delegated authority is expressed many times, incompatibly, and several payment mandate formats define
+no revocation and rely on expiry [clm-ati-payments-005] [clm-ati-payments-021] [clm-ati-payments-034].
+
+**What it does not cover.** None of the 75 entries answers Q5. The nearest are unfilled hooks, such as
+Beltic's safety-score fields, ERC-8004's Validation Registry, which has no mainnet deployment, and
+payment-network certification whose criteria are not public [clm-ati-projb-027]
+[clm-ati-discover-014] [clm-ati-payments-015]. Four entries name an accountable party (Q8), such as
+KYA-OS's "Responsible Party" and the sponsor recorded for a Microsoft Entra agent identity, each only
+inside its own system [clm-ati-discover-022] [clm-ati-discover-012]. No standard was found that lets a
+merchant state which signals it requires for which action. Mastercard tells merchants that
+consumer-owned agents will not carry scheme credentials and that their absence does not make the
+traffic malicious, which leaves the decision with the merchant [clm-ati-payments-045]. One of its
+research streams hypothesises that the parts exist but nothing joins them: no standard it reviewed
+links a request to a verified owner, a mandate and an assessment together [clm-ati-standards-035].
+The study's internal review narrowed related gap statements: OpenBotAuth already offers an open verifier with a nonce replay cache
+[clm-ati-proja-035], and adjacent IETF work (the AIPREF working group and two November 2026 Web Bot
+Auth drafts) was confirmed to exist but not read [clm-ati-standards-036].
+
+**Recommendation.** The study argues against a new identity or signing protocol: the IETF already
+listed 402 Internet-Drafts with "agent" in the name (a name match that includes unrelated drafts)
+[clm-ati-discover-001], and at least four unrelated
+projects share the name Agent Identity Protocol [clm-ati-proja-027]. It recommends instead, in order:
+an acceptance policy profile that lets a merchant map each action (read, quote, book, order, pay) to
+the signals it requires, with a report-only mode, tested in an open reference verifier that composes
+existing standards and existing open verifiers; an open security-assessment method that assesses the
+operator's controls (key custody, scope enforcement, logging, abuse contact, update process), not the
+model, through short-lived attestations from many assessors; and contributions to existing venues
+(IETF Web Bot Auth, WIMSE and OAuth, the OpenID Foundation, DIF, ANS, AP2 and Verifiable Intent)
+rather than a rival. Its reading of history supports this only as hypothesis: relying parties, not
+issuers, set the rules for the Web PKI, email and payments [clm-ati-history-048]; Gmail and Yahoo
+required authentication from senders of more than 5,000 messages a day and accept a report-only DMARC
+policy [clm-ati-history-026] [clm-ati-history-027]; and trust indicators shown to people have not been
+shown to change their behaviour [clm-ati-history-049].
+
+**Prototype and experiments.** A synthetic, local prototype tested whether a merchant can answer all
+eight questions for a stranger agent with existing standards plus small profiles
+([recorded results](../agent-trust-infrastructure/experiments/results/)). All 102 of its tests pass
+on Node v26.12.1. For an agent run by a platform, the verifier answered each question with no mechanism
+beyond the draft profiles. A self-hosted agent on the free path could read, quote and book, but not order or pay,
+for want of one thing: an accountable operator credential. A fully credentialed payment verified in a
+median of 1,681.3 µs (p95 1,905.5 µs) on one core of a 2.40 GHz Xeon E5-2630 v3 with warm caches, and
+its credentials added 4,321 bytes of headers. With a status list and a 900-second cache, a revoked
+mandate stayed usable for a median of 315 seconds and at most 895 seconds over 20 trials; without
+status, exposure is the credential's remaining life. Of 40 attack scenarios, 34 were blocked and 6
+succeeded, all six documented residual risks, among them spending £285 across two shops against a
+£200 combined limit with the agent's own check bypassed and a domain hijack where the operator credential pinned no key. In a policy
+experiment on an invented population of 300 agents, accountability was the requirement most often
+unmet for payment (194 of 300); the percentages say nothing about real agents.
+
+**Limitations.** The study is a one-day snapshot in which web-search budgets ran out in several
+streams; its scores are judgements; its historical lessons are analogies; and its prototype has no real
+network, wallet, identity check, payment or language model. It has had an internal security review but
+no independent review, fuzzing or peer review. None of the paper's other findings rests on it. It does
+qualify one recommendation in section 14: signed-agent verification tells a business which operator
+sent a request, and the study found no open, cross-operator way to learn the rest.
 
 ## 11. Consumer protection and regulation
 
@@ -1008,6 +1091,15 @@ yet observes for real small businesses, and build an independent, repeated UK se
 journeys start and how many orders agents place [clm-gap-uk-demand-economics-011]. Use blind second
 graders and pre-registered samples.
 
+**Agent trust work.** The companion study (section 10.1) suggests building on what exists rather than
+adding another agent identity protocol [clm-ati-discover-001]. Standards bodies could define which
+request components must be signed and when a nonce is required for agent payments
+[clm-ati-standards-004] [clm-ati-payments-009], and mandate formats could gain a revocation or status
+mechanism [clm-ati-payments-005] [clm-ati-payments-021]. Three pieces nobody was found to provide are a
+merchant acceptance policy, an open operator-focused security-assessment method and cross-party
+accountability; the policy and the attestation format have been tried only in a synthetic prototype,
+and the assessment method itself is not yet written.
+
 ## 15. Limitations
 
 The full list is in [limitations.md](limitations.md). The most important are these.
@@ -1114,16 +1206,16 @@ experiment protocols, raw results and summaries in `benchmarks/`, and scenarios 
 `npm test` runs the component tests and dataset validation; `node agent-readiness-index/score.mjs`
 regenerates the ARI scores; and `node scripts/paper-references.mjs` regenerates the References section
 below from the registry. The merged registry (`datasets/evidence-registry.json`) and the BibTeX file
-(`research/references.bib`) are generated from all 21 topic files by `npm run refs`, which merges
-records that share a normalised URL (1,202 records become 1,041 entries, with the other ids kept as
-aliases); the copies first
+(`research/references.bib`) are generated from all 27 topic files (the paper's 21 and the agent-trust study's six) by `npm run
+refs`, which merges records that share a normalised URL (1,508 records become 1,317 entries, with the
+other ids kept as aliases); the copies first
 published with this draft predated the eight gap streams and the paper additions and have been
 regenerated, and continuous integration fails if the committed copies differ from a fresh build. Text
 and data are licensed CC BY 4.0 and code Apache-2.0. No version DOI has been issued yet.
 
 ## References
 
-*Generated by `scripts/paper-references.mjs` from the evidence registry (`datasets/evidence/*.json`); do not edit by hand. Each claim id cited in the text is listed with its evidence status and the sources it rests on: 272 claims, 361 sources. Source ids are given so that each entry can be traced in the registry.*
+*Generated by `scripts/paper-references.mjs` from the evidence registry (`datasets/evidence/*.json`); do not edit by hand. Each claim id cited in the text is listed with its evidence status and the sources it rests on: 301 claims, 403 sources. Source ids are given so that each entry can be traced in the registry.*
 
 - **clm-academic-003** (verified-single)
   - Xue, Qi, Shi, Song et al. *An Illusion of Progress? Assessing the Current State of Web Agents (Online-Mind2Web)*. arXiv (COLM 2025 per arXiv journal-ref), 2025-04-02. <https://arxiv.org/abs/2504.01382> (accessed 2026-11-30). `src-academic-online-mind2web`
@@ -1230,6 +1322,81 @@ and data are licensed CC BY 4.0 and code Apache-2.0. No version DOI has been iss
   - *About the Universal Commerce Protocol (UCP) and UCP-powered checkout feature on Google (Merchant Center Help)*. Google, n.d. <https://support.google.com/merchants/answer/16837055?hl=en> (accessed 2026-11-30). `src-ai-platforms-google-ucp-merchant-help`
   - *Microsoft launches checkout inside Copilot as AI commerce battle intensifies*. PPC Land, 2026-01-10. <https://ppc.land/microsoft-launches-checkout-inside-copilot-as-ai-commerce-battle-intensifies/> (accessed 2026-11-30). `src-ai-platforms-ppc-copilot-checkout`
   - *Perplexity Selects PayPal to Power Agentic Commerce*. PayPal, 2025-05-14. <https://newsroom.paypal-corp.com/2025-05-14-Perplexity-Selects-PayPal-to-Power-Agentic-Commerce> (accessed 2026-11-30). `src-ai-platforms-paypal-perplexity`
+- **clm-ati-discover-001** (verified-single)
+  - *IETF Datatracker API: Internet-Drafts whose name contains 'agent' (402 results)*. IETF, n.d. <https://datatracker.ietf.org/api/v1/doc/document/?name__contains=agent&type=draft&limit=200&format=json> (accessed 2026-11-30). `src-ati-discover-ietf-agent-drafts-api`
+- **clm-ati-discover-012** (company-claim)
+  - *What are agent identities? (Microsoft Entra Agent ID)*. Microsoft, 2026-11-05. <https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities> (accessed 2026-11-30). `src-ati-discover-entra-agent-identities`
+- **clm-ati-discover-014** (verified-single)
+  - *erc-8004/erc-8004-contracts (registry contracts and deployment addresses)*. ERC-8004 team, 2025-10-08. <https://github.com/erc-8004/erc-8004-contracts> (accessed 2026-11-30). `src-ati-discover-erc8004-contracts-repo`
+- **clm-ati-discover-022** (verified-single)
+  - *decentralized-identity/kya-os-mcp (KYA-OS reference implementation and SPEC.md)*. Decentralized Identity Foundation, 2026-03-10. <https://github.com/decentralized-identity/kya-os-mcp> (accessed 2026-11-30). `src-ati-discover-kya-os-repo`
+- **clm-ati-history-026** (verified-multiple)
+  - Neil Kumaran. *New Gmail protections for a safer, less spammy inbox*. Google, 2023-10-03. <https://blog.google/products/gmail/gmail-security-authentication-spam-protection/> (accessed 2026-11-30). `src-ati-history-gmail-2023`
+  - *Email sender guidelines (Google Workspace Admin Help)*. Google, n.d. <https://support.google.com/a/answer/81126?hl=en> (accessed 2026-11-30). `src-ati-history-google-sender-guidelines`
+  - *Sender Best Practices (Yahoo Sender Hub)*. Yahoo, n.d. <https://senders.yahooinc.com/best-practices/> (accessed 2026-11-30). `src-ati-history-yahoo-sender`
+- **clm-ati-history-027** (verified-multiple)
+  - *Email sender guidelines (Google Workspace Admin Help)*. Google, n.d. <https://support.google.com/a/answer/81126?hl=en> (accessed 2026-11-30). `src-ati-history-google-sender-guidelines`
+  - *Sender Best Practices (Yahoo Sender Hub)*. Yahoo, n.d. <https://senders.yahooinc.com/best-practices/> (accessed 2026-11-30). `src-ati-history-yahoo-sender`
+- **clm-ati-history-048** (unverified)
+  - Emily Schechter. *A secure web is here to stay*. Chromium Blog (Google), 2018-02-08. <https://blog.chromium.org/2018/02/a-secure-web-is-here-to-stay.html> (accessed 2026-11-30). `src-ati-history-chromium-not-secure`
+  - *Certificate Transparency Enforcement in Google Chrome (ct-policy group notice)*. Google Chrome (ct-policy mailing list), 2018-02. <https://groups.google.com/a/chromium.org/g/ct-policy/c/wHILiYf31DE> (accessed 2026-11-30). `src-ati-history-chrome-ct-2018`
+  - Neil Kumaran. *New Gmail protections for a safer, less spammy inbox*. Google, 2023-10-03. <https://blog.google/products/gmail/gmail-security-authentication-spam-protection/> (accessed 2026-11-30). `src-ati-history-gmail-2023`
+  - *Deadline extension for Strong Customer Authentication*. Financial Conduct Authority, 2021-05-20. <https://www.fca.org.uk/news/statements/deadline-extension-strong-customer-authentication> (accessed 2026-11-30). `src-ati-history-fca-sca-2021`
+- **clm-ati-history-049** (unverified)
+  - *EV UI Moving to Page Info (Chromium security docs)*. Chromium project, 2019. <https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ev-to-page-info.md> (accessed 2026-11-30). `src-ati-history-chromium-ev-page-info`
+  - *BIMI FAQs for Senders and ESPs*. AuthIndicators Working Group (BIMI Group), n.d. <https://bimigroup.org/faqs-for-senders-esps/> (accessed 2026-11-30). `src-ati-history-bimi-faq`
+- **clm-ati-payments-005** (verified-single)
+  - *AP2 Security and Privacy Considerations, docs/ap2/security\_and\_privacy\_considerations.md*. Google (google-agentic-commerce organisation), 2026-04-28. <https://github.com/google-agentic-commerce/AP2/blob/main/docs/ap2/security_and_privacy_considerations.md> (accessed 2026-11-30). `src-ati-payments-ap2-security`
+  - *google-agentic-commerce/AP2 repository*. GitHub, 2025-05-30. <https://github.com/google-agentic-commerce/AP2> (accessed 2026-11-30). `src-protocols-ap2-github`
+- **clm-ati-payments-008** (verified-multiple)
+  - *Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce*. Visa, 2025-10-14. <https://investor.visa.com/news/news-details/2025/Visa-Introduces-Trusted-Agent-Protocol-An-Ecosystem-Led-Framework-for-AI-Commerce/default.aspx> (accessed 2026-11-30). `src-protocols-visa-tap-press`
+  - *Securing agentic commerce: helping AI Agents transact with Visa and Mastercard*. Cloudflare, 2025-10-24. <https://blog.cloudflare.com/secure-agentic-commerce/> (accessed 2026-11-30). `src-payments-cloudflare-agentic-2025`
+- **clm-ati-payments-009** (verified-single)
+  - *visa/trusted-agent-protocol (GitHub repository README)*. Visa, n.d. <https://github.com/visa/trusted-agent-protocol> (accessed 2026-11-30). `src-bot-access-visa-tap-github`
+- **clm-ati-payments-014** (verified-single)
+  - *Level 1 Agentic Commerce - Enable Agent Support with Minimal Changes (Mastercard Developers)*. Mastercard, n.d. <https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/agentic-commerce-guide/21/index.md> (accessed 2026-11-30). `src-ati-payments-mastercard-level1-guide`
+- **clm-ati-payments-015** (company-claim)
+  - *Level 1 Agentic Commerce - Enable Agent Support with Minimal Changes (Mastercard Developers)*. Mastercard, n.d. <https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/agentic-commerce-guide/21/index.md> (accessed 2026-11-30). `src-ati-payments-mastercard-level1-guide`
+  - *The Rails for Agentic Commerce (Mastercard Developers, merchant-cloud tutorials)*. Mastercard, n.d. <https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/ai-revolution/14/index.md> (accessed 2026-11-30). `src-ati-payments-mastercard-rails-guide`
+- **clm-ati-payments-021** (verified-single)
+  - *agent-intent/verifiable-intent repository (Verifiable Intent v0.1 draft spec and Python SDK)*. Verifiable Intent contributors (README: maintained by Mastercard), 2026-04-20. <https://github.com/agent-intent/verifiable-intent> (accessed 2026-11-30). `src-ati-payments-vi-repo`
+- **clm-ati-payments-034** (verified-single)
+  - *skyfire-xyz/draft-skyfire-oauth-kyapay-token repository (draft source)*. Skyfire Systems, 2026-11-16. <https://github.com/skyfire-xyz/draft-skyfire-oauth-kyapay-token> (accessed 2026-11-30). `src-ati-payments-kyapay-draft-repo`
+- **clm-ati-payments-045** (company-claim)
+  - *Level 1 Agentic Commerce - Enable Agent Support with Minimal Changes (Mastercard Developers)*. Mastercard, n.d. <https://developer.mastercard.com/merchant-cloud/documentation/tutorials-and-guides/agentic-commerce-guide/21/index.md> (accessed 2026-11-30). `src-ati-payments-mastercard-level1-guide`
+- **clm-ati-proja-002** (verified-multiple)
+  - E. Noss; M. E. Jeftovic. *draft-noss-jeftovic-groundmark-core (Groundmark Core), revision 01, IETF Datatracker*. IETF Datatracker (individual Internet-Draft), 2026-11-23. <https://datatracker.ietf.org/doc/draft-noss-jeftovic-groundmark-core/> (accessed 2026-11-30). `src-ati-proja-groundmark-core-draft`
+  - *Groundmark/groundmark-protocol (drafts and proof-of-concept verifier), GitHub*. Groundmark (GitHub organisation), 2026-11-22. <https://github.com/Groundmark/groundmark-protocol> (accessed 2026-11-30). `src-ati-proja-groundmark-repo`
+- **clm-ati-proja-012** (verified-single)
+  - *agentnameservice/ans-spec: ANS specifications ANS-0 to ANS-6, API specs, PKI bundles, known registries*. Agent Name Service project (GitHub organisation), 2025-11-19. <https://github.com/agentnameservice/ans-spec> (accessed 2026-11-30). `src-ati-proja-ans-spec-repo`
+- **clm-ati-proja-027** (verified-multiple)
+  - *openagentidentityprotocol/agentidentityprotocol: AIP spec, conformance suite, docs, GitHub*. Open Agent Identity Protocol (GitHub organisation), 2026-01-20. <https://github.com/openagentidentityprotocol/agentidentityprotocol> (accessed 2026-11-30). `src-ati-proja-aip-oaip-repo`
+  - *sunilp/aip: Agent Identity Protocol (Python and Rust), GitHub*. Independent author (GitHub), 2026-03-22. <https://github.com/sunilp/aip> (accessed 2026-11-30). `src-ati-proja-aip-prakash-repo`
+  - *opena2a-standards/agent-identity-protocol (OpenA2A AIP spec), GitHub*. OpenA2A (GitHub organisation), 2026-03-23. <https://github.com/opena2a-standards/agent-identity-protocol> (accessed 2026-11-30). `src-ati-proja-aip-opena2a-repo`
+  - A. Fane. *draft-fane-opena2a-aip (OpenA2A Agent Identity Protocol), IETF Datatracker*. IETF Datatracker (individual Internet-Draft), 2026-10-06. <https://datatracker.ietf.org/doc/draft-fane-opena2a-aip/> (accessed 2026-11-30). `src-ati-proja-aip-opena2a-draft`
+- **clm-ati-proja-035** (verified-single)
+  - *OpenBotAuth/openbotauth: registry, verifier, proxy, SDKs, WordPress plugin, GitHub*. OpenBotAuth (GitHub organisation), 2025-11-17. <https://github.com/OpenBotAuth/openbotauth> (accessed 2026-11-30). `src-ati-proja-oba-repo`
+- **clm-ati-projb-015** (company-claim)
+  - *OpenA2A homepage*. OpenA2A, n.d. <https://opena2a.org> (accessed 2026-11-30). `src-ati-projb-opena2a-site`
+- **clm-ati-projb-027** (verified-single)
+  - *@belticlabs npm packages (kya, kya-core, verifier, agent-signer, agent-risk-sdk, wizard): registry metadata and kya/kya-core/verifier 1.3.3 tarballs*. npm registry / Beltic, 2026-09-15. <https://www.npmjs.com/org/belticlabs> (accessed 2026-11-30). `src-ati-projb-beltic-npm`
+- **clm-ati-standards-004** (verified-single)
+  - T. Meunier; S. Major. *HTTP Message Signatures for automated traffic (draft-ietf-webbotauth-httpsig-protocol-01)*. IETF Web Bot Auth WG, 2026-10-29. <https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.txt> (accessed 2026-11-30). `src-ati-standards-draft-webbotauth-protocol-01`
+- **clm-ati-standards-005** (company-claim)
+  - *Web Bot Auth (Cloudflare bot verification docs)*. Cloudflare, 2026-10-08. <https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/> (accessed 2026-11-30). `src-community-cf-web-bot-auth-docs`
+- **clm-ati-standards-010** (company-claim)
+  - *Cloudflare Bots docs: Verified bots (the former 'Signed agents' URL redirects here)*. Cloudflare, 2026-11-12. <https://developers.cloudflare.com/bots/concepts/bot/verified-bots/> (accessed 2026-11-30). `src-ati-standards-cf-signed-agents-docs`
+  - *Web Bot Auth (Cloudflare bot verification docs)*. Cloudflare, 2026-10-08. <https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/> (accessed 2026-11-30). `src-community-cf-web-bot-auth-docs`
+- **clm-ati-standards-035** (unverified)
+  - *Web Bot Auth (webbotauth) working group charter*. IETF, 2025-10-23. <https://datatracker.ietf.org/wg/webbotauth/about/> (accessed 2026-11-30). `src-protocols-ietf-webbotauth-wg`
+  - P. Kasselman; J. Lombardo; Y. Rosomakho; B. Campbell; N. Steele; A. Parecki. *AI Identity Management System (draft-ietf-wimse-aims-01)*. IETF WIMSE WG, 2026-11-02. <https://www.ietf.org/archive/id/draft-ietf-wimse-aims-01.txt> (accessed 2026-11-30). `src-ati-standards-draft-wimse-aims-01`
+  - *A2A Protocol specification (docs/specification.md section 8.4 Agent Card Signing; specification/a2a.proto) at commit 34a8c6a*. A2A Project (Linux Foundation), n.d. <https://github.com/a2aproject/A2A/blob/main/docs/specification.md> (accessed 2026-11-30). `src-ati-standards-a2a-spec`
+  - *Model Context Protocol specification 2026-07-28, Basic \> Authorization (docs/specification/2026-07-28/basic/authorization/\*.mdx at commit 1f91d49)*. Model Context Protocol project, 2026-07-28. <https://github.com/modelcontextprotocol/modelcontextprotocol/tree/main/docs/specification/2026-07-28/basic/authorization> (accessed 2026-11-30). `src-ati-standards-mcp-auth-2026-07-28`
+  - *Verifiable Credentials Data Model v2.0 (W3C Recommendation)*. W3C, 2025-05-15. <https://www.w3.org/TR/vc-data-model-2.0/> (accessed 2026-11-30). `src-ati-standards-w3c-vc2`
+- **clm-ati-standards-036** (verified-single)
+  - *IETF Datatracker API: group record for aipref (AI Preferences), state active*. IETF Datatracker, n.d. <https://datatracker.ietf.org/api/v1/group/group/?acronym=aipref&format=json> (accessed 2026-11-30). `src-ati-standards-dt-aipref-group`
+  - *IETF Datatracker: draft-meunier-webbotauth-capacity-management-00 (individual submission, 15 Nov 2026)*. IETF Datatracker, n.d. <https://datatracker.ietf.org/doc/draft-meunier-webbotauth-capacity-management/doc.json> (accessed 2026-11-30). `src-ati-standards-dt-meunier-capacity`
+  - *IETF Datatracker: draft-suresh-webbotauth-verification-outcome-00 (individual submission, 21 Nov 2026)*. IETF Datatracker, n.d. <https://datatracker.ietf.org/doc/draft-suresh-webbotauth-verification-outcome/doc.json> (accessed 2026-11-30). `src-ati-standards-dt-suresh-outcome`
 - **clm-bot-access-005** (company-claim)
   - *Bad Bot Report 2026: Bot Traffic Stats & Trends*. Imperva (Thales), 2026. <https://www.imperva.com/bad-bot-report/> (accessed 2026-11-30). `src-bot-access-imperva-bbr-2026`
   - Tim Chang. *Bad Bot Report 2026: The Internet Is No Longer Human and It's Changing How Business Works*. Imperva (Thales), 2026-04-29. <https://www.imperva.com/blog/bad-bot-report-2026-bots-agentic-age/> (accessed 2026-11-30). `src-bot-access-imperva-blog-2026`
@@ -1731,6 +1898,10 @@ and data are licensed CC BY 4.0 and code Apache-2.0. No version DOI has been iss
 - **clm-protocols-049** (verified-single)
   - *HTTP Message Signatures for automated traffic (draft-ietf-webbotauth-httpsig-protocol-01)*. IETF, 2026-10-29. <https://www.ietf.org/archive/id/draft-ietf-webbotauth-httpsig-protocol-01.html> (accessed 2026-11-30). `src-protocols-ietf-webbotauth-protocol-01`
   - *RFC 9421: HTTP Message Signatures*. RFC Editor / IETF, 2024-02. <https://www.rfc-editor.org/rfc/rfc9421.html> (accessed 2026-11-30). `src-protocols-rfc9421`
+- **clm-protocols-052** (verified-single)
+  - *The OAuth 2.1 Authorization Framework (draft-ietf-oauth-v2-1-17), datatracker*. IETF, 2026-10-31. <https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/> (accessed 2026-11-30). `src-protocols-ietf-oauth-v21`
+- **clm-protocols-054** (verified-single)
+  - *OAuth for AI agents on behalf of users (draft-oauth-ai-agents-on-behalf-of-user-02)*. IETF (individual submission), 2026-02-27. <https://datatracker.ietf.org/doc/draft-oauth-ai-agents-on-behalf-of-user/> (accessed 2026-11-30). `src-protocols-ietf-obo-agents`
 - **clm-protocols-064** (verified-single)
   - Jeremy Howard. *The /llms.txt file (proposal)*. llmstxt.org, 2024-09-03. <https://llmstxt.org/> (accessed 2026-11-30). `src-protocols-llmstxt-org`
   - *AnswerDotAI/llms-txt repository metadata (GitHub API)*. GitHub, 2024-09-01. <https://github.com/AnswerDotAI/llms-txt> (accessed 2026-11-30). `src-protocols-llmstxt-github`

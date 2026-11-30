@@ -26,8 +26,8 @@ tries to fill, and the weaknesses of the literature itself.
 
 ### 2.1 Sources searched
 
-The review draws on the project's evidence registry, which on 30 November 2026 held 1,202
-sources and 1,249 claims across 21 topic files. The core is the academic topic file
+The review draws on the project's evidence registry, whose own 21 topic files held 1,202
+sources and 1,249 claims on 30 November 2026. The core is the academic topic file
 (`datasets/evidence/academic.json`, narrative note `evidence/academic/academic.md`): 64 sources and
 70 claims. Of those 64 sources, 54 are classed as academic, 5 as primary official publications,
 1 as primary documentation and 4 as industry reports (security research blogs and a leaderboard

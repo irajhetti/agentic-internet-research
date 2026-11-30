@@ -90,8 +90,8 @@ archived; that outcome is acceptable and will be published.
 | IETF OAuth WG | Implementation feedback on SD-JWT VC and Token Status List; the `oatp_commerce` RAR type if it is useful beyond OATP | Both drafts are with the IESG or RFC Editor (clm-ati-standards-034) |
 | OpenID Foundation AI Identity Management CG, and the AAuth WG | Use cases and the gap analysis; the CG cannot write specifications itself | clm-ati-standards-030, clm-ati-discover-009 |
 | W3C Verifiable Credentials WG | A VC 2.0 and Bitstring Status List encoding of the credential profiles (OI-5) | VC 2.0 and Bitstring Status List are W3C Recommendations (clm-ati-standards-032) |
-| DIF Trusted AI Agents WG | Assessment and accountability claim types; comparison with KYA-OS's Responsible Party | KYA-OS sits there and Groundmark says it is moving there (clm-ati-discover-020, clm-ati-projA-001) |
-| OWASP GenAI Security Project | Assessment controls C1 to C10 and the level 3 injection suite | ANS originated there (clm-ati-projA-006) |
+| DIF Trusted AI Agents WG | Assessment and accountability claim types; comparison with KYA-OS's Responsible Party | KYA-OS sits there and Groundmark says it is moving there (clm-ati-discover-020, clm-ati-proja-001) |
+| OWASP GenAI Security Project | Assessment controls C1 to C10 and the level 3 injection suite | ANS originated there (clm-ati-proja-006) |
 | FIDO Alliance | Hardware-backed keys for operator key custody (C1) and principal confirmation (C3); whether passkey-style keys can sign Mode B delegations | Passkey platform commitments (clm-ati-history-040); no agent-specific FIDO work was researched |
 
 Also to follow, without contributing for now: NIST's agent standards initiative (clm-ati-standards-027,
