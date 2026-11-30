@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 650" width="880" height="650" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <title id="t">Agent Readiness Index v0.1: categories and weights</title>
+  <desc id="d">Eight categories, the capabilities each one scores, and their weights out of 100 for three profiles (retailer or marketplace; local business; service provider). Discoverability, agent product discovery: 20, 25, 20. Machine-readable information, public API and listing management: 15, 20, 15. Authorised agent access, authorised browser automation, partner API and published agent policy: 15, 10, 15. Accurate pricing and availability, real-time price and stock: 15, 15, 10. Transaction capabilities, automated checkout: 10, 10, 15. Identity and delegated permissions, agent identity verification and delegated authentication: 10, 5, 10. Secure payment, agent payments: 5, 5, 5. Post-purchase support, order tracking and returns: 10, 10, 10. Status credit: public production 1, restricted partnership or pilot 0.5, announced, not found or blocked 0, with blocked shown as a negative signal. Unknown is excluded and reported as coverage; no score below 50 per cent coverage; platforms, payments firms and AI platforms are enablers and are not scored. Source: agent-readiness-index/weights.json.</desc>
+  <rect width="880" height="650" fill="#ffffff"/>
+  <g font-size="13" fill="#1a1a1a">
+    <text x="20" y="30" font-size="12" font-weight="700" fill="#444444">CATEGORY AND THE CAPABILITIES IT SCORES</text>
+    <text x="560" y="22" font-size="12" font-weight="700" fill="#444444" text-anchor="middle">WEIGHT OUT OF 100</text>
+    <text x="560" y="40" font-size="12" text-anchor="middle" fill="#444444">Retailer /</text>
+    <text x="560" y="54" font-size="12" text-anchor="middle" fill="#444444">marketplace</text>
+    <text x="690" y="47" font-size="12" text-anchor="middle" fill="#444444">Local business</text>
+    <text x="820" y="47" font-size="12" text-anchor="middle" fill="#444444">Service provider</text>
+  </g>
+
+  <!-- rows: y start 64, height 52 -->
+  <g font-size="13" fill="#1a1a1a">
+    <rect x="16" y="64" width="848" height="52" fill="#f4f4f4"/>
+    <text x="24" y="86" font-weight="700">Discoverability</text>
+    <text x="24" y="105" font-size="12" fill="#444444">agent product discovery</text>
+
+    <rect x="16" y="116" width="848" height="52" fill="#ffffff"/>
+    <text x="24" y="138" font-weight="700">Machine-readable information</text>
+    <text x="24" y="157" font-size="12" fill="#444444">public API; listing management</text>
+
+    <rect x="16" y="168" width="848" height="52" fill="#f4f4f4"/>
+    <text x="24" y="190" font-weight="700">Authorised agent access</text>
+    <text x="24" y="209" font-size="12" fill="#444444">authorised browser automation; partner API; published agent policy</text>
+
+    <rect x="16" y="220" width="848" height="52" fill="#ffffff"/>
+    <text x="24" y="242" font-weight="700">Accurate pricing and availability</text>
+    <text x="24" y="261" font-size="12" fill="#444444">real-time price and stock</text>
+
+    <rect x="16" y="272" width="848" height="52" fill="#f4f4f4"/>
+    <text x="24" y="294" font-weight="700">Transaction capabilities</text>
+    <text x="24" y="313" font-size="12" fill="#444444">automated checkout or booking</text>
+
+    <rect x="16" y="324" width="848" height="52" fill="#ffffff"/>
+    <text x="24" y="346" font-weight="700">Identity and delegated permissions</text>
+    <text x="24" y="365" font-size="12" fill="#444444">agent identity verification; delegated authentication</text>
+
+    <rect x="16" y="376" width="848" height="52" fill="#f4f4f4"/>
+    <text x="24" y="398" font-weight="700">Secure payment</text>
+    <text x="24" y="417" font-size="12" fill="#444444">agent payments with the customer's authorisation</text>
+
+    <rect x="16" y="428" width="848" height="52" fill="#ffffff"/>
+    <text x="24" y="450" font-weight="700">Post-purchase support</text>
+    <text x="24" y="469" font-size="12" fill="#444444">order tracking; returns and refunds</text>
+  </g>
+
+  <!-- weight bars: 4px per point; columns start at 510, 640, 770 -->
+  <g fill="#2f4a8a">
+    <rect x="510" y="80" width="80" height="20"/><rect x="640" y="80" width="100" height="20"/><rect x="770" y="80" width="80" height="20"/>
+    <rect x="510" y="132" width="60" height="20"/><rect x="640" y="132" width="80" height="20"/><rect x="770" y="132" width="60" height="20"/>
+    <rect x="510" y="184" width="60" height="20"/><rect x="640" y="184" width="40" height="20"/><rect x="770" y="184" width="60" height="20"/>
+    <rect x="510" y="236" width="60" height="20"/><rect x="640" y="236" width="60" height="20"/><rect x="770" y="236" width="40" height="20"/>
+    <rect x="510" y="288" width="40" height="20"/><rect x="640" y="288" width="40" height="20"/><rect x="770" y="288" width="60" height="20"/>
+    <rect x="510" y="340" width="40" height="20"/><rect x="640" y="340" width="20" height="20"/><rect x="770" y="340" width="40" height="20"/>
+    <rect x="510" y="392" width="20" height="20"/><rect x="640" y="392" width="20" height="20"/><rect x="770" y="392" width="20" height="20"/>
+    <rect x="510" y="444" width="40" height="20"/><rect x="640" y="444" width="40" height="20"/><rect x="770" y="444" width="40" height="20"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#1a1a1a">
+    <text x="596" y="95">20</text><text x="746" y="95">25</text><text x="856" y="95">20</text>
+    <text x="576" y="147">15</text><text x="726" y="147">20</text><text x="836" y="147">15</text>
+    <text x="576" y="199">15</text><text x="686" y="199">10</text><text x="836" y="199">15</text>
+    <text x="576" y="251">15</text><text x="706" y="251">15</text><text x="816" y="251">10</text>
+    <text x="556" y="303">10</text><text x="686" y="303">10</text><text x="836" y="303">15</text>
+    <text x="556" y="355">10</text><text x="666" y="355">5</text><text x="816" y="355">10</text>
+    <text x="536" y="407">5</text><text x="666" y="407">5</text><text x="796" y="407">5</text>
+    <text x="556" y="459">10</text><text x="686" y="459">10</text><text x="816" y="459">10</text>
+  </g>
+
+  <!-- scoring rules -->
+  <rect x="16" y="494" width="848" height="140" rx="6" fill="#fff4e0" stroke="#a65e00" stroke-width="1.5"/>
+  <text font-size="13" fill="#1a1a1a">
+    <tspan x="28" y="516" font-weight="700">Credit per capability status</tspan>
+    <tspan x="28" y="537">Public production 1; restricted partnership or pilot 0.5; announced, not found or blocked 0</tspan>
+    <tspan x="28" y="556">(blocked is also shown as a negative signal).</tspan>
+    <tspan x="28" y="577">Unknown is left out and reported as coverage; no score below 50% coverage; a positive status</tspan>
+    <tspan x="28" y="596">without a verified source counts as unknown. Platforms, payment firms and AI platforms are enablers</tspan>
+    <tspan x="28" y="615">and are not scored. Weights are provisional judgements, not fitted to outcome data.</tspan>
+  </text>
+</svg>
