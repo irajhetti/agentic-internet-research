@@ -1,0 +1,1163 @@
+{
+  "experiment": "policy-decision-matrix",
+  "run_at_utc": "2026-11-30T12:05:27.517Z",
+  "command": "POP=300 SEED=20261130 node experiments/policy-matrix.mjs",
+  "node": "v26.12.1",
+  "platform": "linux 6.18.58.1-microsoft-standard-WSL2 x64",
+  "cpu": "Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz",
+  "cpu_count": 16,
+  "prototype": "oatp-prototype 0.1.0 (no runtime dependencies)",
+  "note": "Synthetic, local only. In-process HTTPS stand-in and DNS stub; no network latency is included unless stated.",
+  "parameters": {
+    "population": 300,
+    "seed": 20261130,
+    "basket_for_order_and_pay": "GBP 80 (toaster)",
+    "guard": "agent C2 guard bypassed (force) so that the merchant decision is what is measured"
+  },
+  "policies": [
+    "baseline only (enforce)",
+    "spec small-shop example (enforce)",
+    "strict merchant: OAL 2 + ASL 2 for order/pay (enforce)",
+    "strict merchant + min_lists 2 (enforce)",
+    "spec small-shop example (report)"
+  ],
+  "profiles": {
+    "unsigned client": {
+      "op": "platform",
+      "signed": false,
+      "aoc": "trusted",
+      "saa": 2,
+      "mandate": "A-ial2"
+    },
+    "tampered signature": {
+      "op": "platform",
+      "tamper": true,
+      "aoc": "trusted",
+      "saa": 2,
+      "mandate": "A-ial2"
+    },
+    "shared-registry key (OAL 0) + Mode A ial2": {
+      "op": "registry",
+      "mandate": "A-ial2"
+    },
+    "self-hosted, domain only, no mandate": {
+      "op": "home",
+      "saa": "self"
+    },
+    "self-hosted free path: self-assessed + Mode B wallet": {
+      "op": "home",
+      "saa": "self",
+      "mandate": "B"
+    },
+    "self-hosted + issuer-escrow AOC": {
+      "op": "home",
+      "saa": "self",
+      "mandate": "B",
+      "aoc": "escrow"
+    },
+    "platform full: AOC + SAA L2 + Mode A ial2": {
+      "op": "platform",
+      "aoc": "trusted",
+      "saa": 2,
+      "mandate": "A-ial2"
+    },
+    "platform, Mode A ial1 only": {
+      "op": "platform",
+      "aoc": "trusted",
+      "saa": 2,
+      "mandate": "A-ial1"
+    },
+    "platform, AOC from unlisted issuer": {
+      "op": "platform",
+      "aoc": "unlisted",
+      "saa": 2,
+      "mandate": "A-ial2"
+    },
+    "platform, AOC from distrusted issuer": {
+      "op": "platform",
+      "aoc": "distrusted",
+      "saa": 2,
+      "mandate": "A-ial2"
+    },
+    "platform, revoked mandate": {
+      "op": "platform",
+      "aoc": "trusted",
+      "saa": 2,
+      "mandate": "A-ial2",
+      "revoked": true
+    },
+    "platform, mandate cap GBP 50 (basket GBP 80)": {
+      "op": "platform",
+      "aoc": "trusted",
+      "saa": 2,
+      "mandate": "A-ial2",
+      "perTx": "50.00"
+    },
+    "platform, expired assessment": {
+      "op": "platform",
+      "aoc": "trusted",
+      "saa": 2,
+      "saaExpired": true,
+      "mandate": "A-ial2"
+    },
+    "platform, self-assessment only": {
+      "op": "platform",
+      "aoc": "trusted",
+      "saa": "self",
+      "mandate": "A-ial2"
+    }
+  },
+  "matrix": {
+    "baseline only (enforce)": {
+      "unsigned client": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "tampered signature": {
+        "read": "would-reject: OATP-SIG-INVALID",
+        "quote": "would-reject: OATP-SIG-INVALID",
+        "book": "challenge: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "shared-registry key (OAL 0) + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-OP-ASSURANCE",
+        "order": "reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "self-hosted, domain only, no mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ACCT-MISSING",
+        "pay": "reject: OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ACCT-MISSING"
+      },
+      "self-hosted free path: self-assessed + Mode B wallet": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-ACCT-MISSING",
+        "pay": "reject: OATP-ACCT-MISSING"
+      },
+      "self-hosted + issuer-escrow AOC": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      },
+      "platform full: AOC + SAA L2 + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      },
+      "platform, Mode A ial1 only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "reject: OATP-OWNER-ASSURANCE"
+      },
+      "platform, AOC from unlisted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-ACCT-MISSING"
+      },
+      "platform, AOC from distrusted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-DISTRUSTED OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-DISTRUSTED OATP-ACCT-MISSING"
+      },
+      "platform, revoked mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "pay": "reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE"
+      },
+      "platform, mandate cap GBP 50 (basket GBP 80)": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE",
+        "pay": "reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE"
+      },
+      "platform, expired assessment": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING"
+      },
+      "platform, self-assessment only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      }
+    },
+    "spec small-shop example (enforce)": {
+      "unsigned client": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "tampered signature": {
+        "read": "would-reject: OATP-SIG-INVALID",
+        "quote": "would-reject: OATP-SIG-INVALID",
+        "book": "challenge: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "shared-registry key (OAL 0) + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-OP-ASSURANCE",
+        "order": "reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "self-hosted, domain only, no mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ACCT-MISSING",
+        "pay": "reject: OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ACCT-MISSING"
+      },
+      "self-hosted free path: self-assessed + Mode B wallet": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-ACCT-MISSING",
+        "pay": "reject: OATP-ACCT-MISSING"
+      },
+      "self-hosted + issuer-escrow AOC": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      },
+      "platform full: AOC + SAA L2 + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      },
+      "platform, Mode A ial1 only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "reject: OATP-OWNER-ASSURANCE"
+      },
+      "platform, AOC from unlisted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-ACCT-MISSING"
+      },
+      "platform, AOC from distrusted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-DISTRUSTED OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-DISTRUSTED OATP-ACCT-MISSING"
+      },
+      "platform, revoked mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "pay": "reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE"
+      },
+      "platform, mandate cap GBP 50 (basket GBP 80)": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE",
+        "pay": "reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE"
+      },
+      "platform, expired assessment": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING"
+      },
+      "platform, self-assessment only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      }
+    },
+    "strict merchant: OAL 2 + ASL 2 for order/pay (enforce)": {
+      "unsigned client": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "tampered signature": {
+        "read": "would-reject: OATP-SIG-INVALID",
+        "quote": "would-reject: OATP-SIG-INVALID",
+        "book": "challenge: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "shared-registry key (OAL 0) + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-OP-ASSURANCE",
+        "order": "reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "self-hosted, domain only, no mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING",
+        "pay": "reject: OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING"
+      },
+      "self-hosted free path: self-assessed + Mode B wallet": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-OP-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING",
+        "pay": "reject: OATP-OP-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING"
+      },
+      "self-hosted + issuer-escrow AOC": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-ASSESS-LEVEL",
+        "pay": "reject: OATP-ASSESS-LEVEL"
+      },
+      "platform full: AOC + SAA L2 + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      },
+      "platform, Mode A ial1 only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "reject: OATP-OWNER-ASSURANCE"
+      },
+      "platform, AOC from unlisted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-ACCT-MISSING"
+      },
+      "platform, AOC from distrusted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-DISTRUSTED OATP-OP-ASSURANCE OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-DISTRUSTED OATP-OP-ASSURANCE OATP-ACCT-MISSING"
+      },
+      "platform, revoked mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "pay": "reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE"
+      },
+      "platform, mandate cap GBP 50 (basket GBP 80)": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE",
+        "pay": "reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE"
+      },
+      "platform, expired assessment": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING"
+      },
+      "platform, self-assessment only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "reject: OATP-ASSESS-LEVEL",
+        "pay": "reject: OATP-ASSESS-LEVEL"
+      }
+    },
+    "strict merchant + min_lists 2 (enforce)": {
+      "unsigned client": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "tampered signature": {
+        "read": "would-reject: OATP-SIG-INVALID",
+        "quote": "would-reject: OATP-SIG-INVALID",
+        "book": "challenge: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "shared-registry key (OAL 0) + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "self-hosted, domain only, no mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING",
+        "pay": "reject: OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING"
+      },
+      "self-hosted free path: self-assessed + Mode B wallet": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-CHAIN OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-CHAIN OATP-OP-ASSURANCE OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-CHAIN OATP-OP-ASSURANCE OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL OATP-ACCT-MISSING"
+      },
+      "self-hosted + issuer-escrow AOC": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-CHAIN OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-CHAIN OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-CHAIN OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL"
+      },
+      "platform full: AOC + SAA L2 + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING"
+      },
+      "platform, Mode A ial1 only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING"
+      },
+      "platform, AOC from unlisted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "platform, AOC from distrusted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-DISTRUSTED OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "reject: OATP-CRED-DISTRUSTED OATP-CRED-ISSUER-UNTRUSTED OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "platform, revoked mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING"
+      },
+      "platform, mandate cap GBP 50 (basket GBP 80)": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING"
+      },
+      "platform, expired assessment": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING"
+      },
+      "platform, self-assessment only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "challenge: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL",
+        "pay": "reject: OATP-CRED-ISSUER-UNTRUSTED OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-LEVEL"
+      }
+    },
+    "spec small-shop example (report)": {
+      "unsigned client": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "would-reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "would-reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "would-reject: OATP-SIG-MISSING OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "tampered signature": {
+        "read": "would-reject: OATP-SIG-INVALID",
+        "quote": "would-reject: OATP-SIG-INVALID",
+        "book": "would-reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "would-reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "would-reject: OATP-SIG-INVALID OATP-OP-ASSURANCE OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "shared-registry key (OAL 0) + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "would-reject: OATP-OP-ASSURANCE",
+        "order": "would-reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING",
+        "pay": "would-reject: OATP-OP-ASSURANCE OATP-ASSESS-MISSING OATP-ACCT-MISSING"
+      },
+      "self-hosted, domain only, no mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "would-reject: OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "would-reject: OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ACCT-MISSING",
+        "pay": "would-reject: OATP-DEL-MISSING OATP-OWNER-ASSURANCE OATP-ACCT-MISSING"
+      },
+      "self-hosted free path: self-assessed + Mode B wallet": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "would-reject: OATP-ACCT-MISSING",
+        "pay": "would-reject: OATP-ACCT-MISSING"
+      },
+      "self-hosted + issuer-escrow AOC": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      },
+      "platform full: AOC + SAA L2 + Mode A ial2": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      },
+      "platform, Mode A ial1 only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "would-reject: OATP-OWNER-ASSURANCE"
+      },
+      "platform, AOC from unlisted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "would-reject: OATP-CRED-ISSUER-UNTRUSTED OATP-ACCT-MISSING",
+        "pay": "would-reject: OATP-CRED-ISSUER-UNTRUSTED OATP-ACCT-MISSING"
+      },
+      "platform, AOC from distrusted issuer": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "would-reject: OATP-CRED-DISTRUSTED OATP-ACCT-MISSING",
+        "pay": "would-reject: OATP-CRED-DISTRUSTED OATP-ACCT-MISSING"
+      },
+      "platform, revoked mandate": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "would-reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "order": "would-reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE",
+        "pay": "would-reject: OATP-CRED-REVOKED OATP-DEL-MISSING OATP-OWNER-ASSURANCE"
+      },
+      "platform, mandate cap GBP 50 (basket GBP 80)": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "would-reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE",
+        "pay": "would-reject: OATP-DEL-AMOUNT OATP-OWNER-ASSURANCE"
+      },
+      "platform, expired assessment": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "would-reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING",
+        "pay": "would-reject: OATP-CRED-EXPIRED OATP-ASSESS-MISSING"
+      },
+      "platform, self-assessment only": {
+        "read": "accept",
+        "quote": "accept",
+        "book": "accept",
+        "order": "accept",
+        "pay": "accept"
+      }
+    }
+  },
+  "profile_accept_counts": {
+    "baseline only (enforce)": {
+      "read": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "quote": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "book": {
+        "accept": 9,
+        "proceed": 9,
+        "of": 14
+      },
+      "order": {
+        "accept": 4,
+        "proceed": 4,
+        "of": 14
+      },
+      "pay": {
+        "accept": 3,
+        "proceed": 3,
+        "of": 14
+      }
+    },
+    "spec small-shop example (enforce)": {
+      "read": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "quote": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "book": {
+        "accept": 9,
+        "proceed": 9,
+        "of": 14
+      },
+      "order": {
+        "accept": 4,
+        "proceed": 4,
+        "of": 14
+      },
+      "pay": {
+        "accept": 3,
+        "proceed": 3,
+        "of": 14
+      }
+    },
+    "strict merchant: OAL 2 + ASL 2 for order/pay (enforce)": {
+      "read": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "quote": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "book": {
+        "accept": 9,
+        "proceed": 9,
+        "of": 14
+      },
+      "order": {
+        "accept": 2,
+        "proceed": 2,
+        "of": 14
+      },
+      "pay": {
+        "accept": 1,
+        "proceed": 1,
+        "of": 14
+      }
+    },
+    "strict merchant + min_lists 2 (enforce)": {
+      "read": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "quote": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "book": {
+        "accept": 0,
+        "proceed": 0,
+        "of": 14
+      },
+      "order": {
+        "accept": 0,
+        "proceed": 0,
+        "of": 14
+      },
+      "pay": {
+        "accept": 0,
+        "proceed": 0,
+        "of": 14
+      }
+    },
+    "spec small-shop example (report)": {
+      "read": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "quote": {
+        "accept": 13,
+        "proceed": 14,
+        "of": 14
+      },
+      "book": {
+        "accept": 9,
+        "proceed": 14,
+        "of": 14
+      },
+      "order": {
+        "accept": 4,
+        "proceed": 14,
+        "of": 14
+      },
+      "pay": {
+        "accept": 3,
+        "proceed": 14,
+        "of": 14
+      }
+    }
+  },
+  "random_population": {
+    "attribute_distribution": "see randomSpec() in policy-matrix.mjs",
+    "results": {
+      "baseline only (enforce)": {
+        "read": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "quote": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "book": {
+          "accept_rate": 0.703,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 48
+            },
+            {
+              "code": "OATP-SIG-MISSING",
+              "agents": 25
+            }
+          ]
+        },
+        "order": {
+          "accept_rate": 0.167,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 121
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-DEL-AMOUNT",
+              "agents": 51
+            }
+          ]
+        },
+        "pay": {
+          "accept_rate": 0.13,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 166
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-DEL-AMOUNT",
+              "agents": 51
+            }
+          ]
+        }
+      },
+      "spec small-shop example (enforce)": {
+        "read": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "quote": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "book": {
+          "accept_rate": 0.703,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 48
+            },
+            {
+              "code": "OATP-SIG-MISSING",
+              "agents": 25
+            }
+          ]
+        },
+        "order": {
+          "accept_rate": 0.167,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 121
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-DEL-AMOUNT",
+              "agents": 51
+            }
+          ]
+        },
+        "pay": {
+          "accept_rate": 0.13,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 166
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-DEL-AMOUNT",
+              "agents": 51
+            }
+          ]
+        }
+      },
+      "strict merchant: OAL 2 + ASL 2 for order/pay (enforce)": {
+        "read": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "quote": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "book": {
+          "accept_rate": 0.703,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 48
+            },
+            {
+              "code": "OATP-SIG-MISSING",
+              "agents": 25
+            }
+          ]
+        },
+        "order": {
+          "accept_rate": 0.067,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 194
+            },
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 121
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-ASSESS-LEVEL",
+              "agents": 110
+            }
+          ]
+        },
+        "pay": {
+          "accept_rate": 0.053,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 194
+            },
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 166
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-ASSESS-LEVEL",
+              "agents": 110
+            }
+          ]
+        }
+      },
+      "strict merchant + min_lists 2 (enforce)": {
+        "read": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "quote": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "book": {
+          "accept_rate": 0,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 300
+            },
+            {
+              "code": "OATP-CRED-ISSUER-UNTRUSTED",
+              "agents": 230
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 203
+            },
+            {
+              "code": "OATP-DEL-CHAIN",
+              "agents": 97
+            },
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 48
+            }
+          ]
+        },
+        "order": {
+          "accept_rate": 0,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 300
+            },
+            {
+              "code": "OATP-CRED-ISSUER-UNTRUSTED",
+              "agents": 251
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 203
+            },
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 194
+            },
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            }
+          ]
+        },
+        "pay": {
+          "accept_rate": 0,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 300
+            },
+            {
+              "code": "OATP-CRED-ISSUER-UNTRUSTED",
+              "agents": 251
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 203
+            },
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 194
+            },
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            }
+          ]
+        }
+      },
+      "spec small-shop example (report)": {
+        "read": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "quote": {
+          "accept_rate": 1,
+          "top_blocking_codes": []
+        },
+        "book": {
+          "accept_rate": 0.703,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 70
+            },
+            {
+              "code": "OATP-OP-ASSURANCE",
+              "agents": 48
+            },
+            {
+              "code": "OATP-SIG-MISSING",
+              "agents": 25
+            }
+          ]
+        },
+        "order": {
+          "accept_rate": 0.167,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 121
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-DEL-AMOUNT",
+              "agents": 51
+            }
+          ]
+        },
+        "pay": {
+          "accept_rate": 0.13,
+          "top_blocking_codes": [
+            {
+              "code": "OATP-ACCT-MISSING",
+              "agents": 194
+            },
+            {
+              "code": "OATP-OWNER-ASSURANCE",
+              "agents": 166
+            },
+            {
+              "code": "OATP-ASSESS-MISSING",
+              "agents": 119
+            },
+            {
+              "code": "OATP-DEL-MISSING",
+              "agents": 70
+            },
+            {
+              "code": "OATP-DEL-AMOUNT",
+              "agents": 51
+            }
+          ]
+        }
+      }
+    }
+  }
+}

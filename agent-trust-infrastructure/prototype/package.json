@@ -1,0 +1,14 @@
+{
+  "name": "oatp-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Test vehicle for Open Agent Trust Profiles (OATP) Draft 0.1. Synthetic, local only, not a product.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo.js",
+    "experiments": "node ../experiments/latency.mjs && node ../experiments/policy-matrix.mjs && node ../experiments/revocation.mjs && node ../experiments/attacks.mjs"
+  }
+}

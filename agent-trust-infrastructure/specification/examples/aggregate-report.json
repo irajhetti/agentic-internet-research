@@ -1,0 +1,12 @@
+{
+  "oatp_report": "0.1",
+  "reporter": { "domain": "shop.example", "contact": "mailto:agents@shop.example" },
+  "policy_id": "shop-2026-11-30-1",
+  "period": { "start": "2026-11-29T00:00:00Z", "end": "2026-11-30T00:00:00Z" },
+  "records": [
+    { "operator_id": "https://agents.platform.example", "agent_id": "https://agents.platform.example/agents/shopper", "action": "pay", "mode": "report", "result": "accept", "count": 41, "observed": { "operator_assurance": 2, "assessment_level": 2, "owner_assurance": "ial2" } },
+    { "operator_id": "https://agents.platform.example", "action": "pay", "mode": "report", "result": "would-reject", "count": 6, "errors": { "OATP-DEL-AMOUNT": 4, "OATP-STATUS-UNAVAILABLE": 2 } },
+    { "operator_id": "unsigned", "action": "read", "mode": "report", "result": "accept", "count": 1880 },
+    { "operator_id": "other", "action": "order", "mode": "report", "result": "would-reject", "count": 9, "errors": { "OATP-ASSESS-MISSING": 9 } }
+  ]
+}

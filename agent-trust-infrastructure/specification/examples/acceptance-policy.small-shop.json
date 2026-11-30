@@ -1,0 +1,45 @@
+{
+  "oatp": "0.1",
+  "policy_id": "shop-2026-11-30-1",
+  "domain": "shop.example",
+  "mode": "report",
+  "issued_at": "2026-11-30T00:00:00Z",
+  "expires_at": "2027-02-28T00:00:00Z",
+  "signature": {
+    "tags": ["web-bot-auth"],
+    "algorithms": ["ed25519"],
+    "required_components": ["@method", "@authority", "@path", "signature-agent"],
+    "max_age_seconds": 300,
+    "max_skew_seconds": 30
+  },
+  "trust": {
+    "trust_lists": [
+      { "url": "https://lists.tl-one.example/oatp/current.jws", "key_thumbprints": ["NzbLsXh8uDCcd-6MNwXF4W_7noWXFZAfHkxZsRGC9Xs"] },
+      { "url": "https://registry.tl-two.example/oatp.jws", "key_thumbprints": ["Zm9vYmFyYmF6cXV4cXV1eGNvcmdlZ3JhdWx0Z2FycGw"] }
+    ],
+    "min_lists": 1,
+    "distrust_veto": true,
+    "deny_issuers": [],
+    "deny_operators": []
+  },
+  "actions": {
+    "read":  { "requirements": { "signature": "optional" }, "on_fail": "allow-and-report" },
+    "quote": { "requirements": { "signature": "optional" }, "on_fail": "allow-and-report" },
+    "book":  { "requirements": { "signature": "required", "operator_assurance": 1, "owner_assurance": "ial1", "delegation": "required", "accountability": false, "on_status_unavailable": "accept-and-report" }, "on_fail": "challenge" },
+    "order": { "requirements": { "signature": "required", "operator_assurance": 1, "owner_assurance": "ial1", "delegation": "required", "assessment_level": 1, "accountability": true, "max_amount": { "currency": "GBP", "value": "500" }, "on_status_unavailable": "reject" }, "on_fail": "reject" },
+    "pay":   { "requirements": { "signature": "required", "operator_assurance": 1, "owner_assurance": "ial2", "delegation": "required", "assessment_level": 1, "accountability": true, "max_amount": { "currency": "GBP", "value": "250" }, "on_status_unavailable": "reject" }, "on_fail": "reject" }
+  },
+  "tiers": [
+    { "min_requests_per_day": 5000, "actions": { "read": { "requirements": { "signature": "required", "operator_assurance": 1 }, "on_fail": "challenge" } } }
+  ],
+  "routes": [
+    { "method": "GET", "path_prefix": "/products", "action": "read" },
+    { "method": "POST", "path_prefix": "/basket/quote", "action": "quote" },
+    { "method": "POST", "path_prefix": "/checkout/order", "action": "order" },
+    { "method": "POST", "path_prefix": "/checkout/pay", "action": "pay" }
+  ],
+  "status": { "max_cache_seconds": 900 },
+  "disclosure": { "operator_claims": [], "principal_claims": ["pairwise_id"] },
+  "reporting": { "rua": ["https://shop.example/oatp/reports"], "send_to_operators": true, "interval_seconds": 86400 },
+  "contact": "mailto:agents@shop.example"
+}

@@ -1,0 +1,20 @@
+{
+  "iss": "https://assess.lab-one.example",
+  "sub": "https://agents.platform.example",
+  "vct": "oatp:assessment:0.1",
+  "iat": 1764460800,
+  "exp": 1780012800,
+  "status": { "status_list": { "idx": 17, "uri": "https://assess.lab-one.example/status/1" } },
+  "assessment": {
+    "level": 2,
+    "method": { "uri": "https://methods.example/oatp-assessment", "version": "0.1" },
+    "scope": {
+      "agent_id": "https://agents.platform.example/agents/shopper",
+      "software": { "name": "platform-shopper", "versions": "^2.4.0" },
+      "actions": ["read", "quote", "order", "pay"]
+    },
+    "controls": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"],
+    "assessed_at": 1764374400,
+    "independence": "third-party"
+  }
+}

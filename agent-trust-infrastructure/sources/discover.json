@@ -1,0 +1,925 @@
+{
+  "topic": "agent-trust-discover",
+  "title": "Agent trust infrastructure: independently discovered projects (discover stream)",
+  "as_of": "2026-11-30",
+  "sources": [
+    {
+      "id": "src-ati-discover-ietf-agent-drafts-api",
+      "title": "IETF Datatracker API: Internet-Drafts whose name contains 'agent' (402 results)",
+      "url": "https://datatracker.ietf.org/api/v1/doc/document/?name__contains=agent&type=draft&limit=200&format=json",
+      "publisher": "IETF",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-wimse-aims-datatracker",
+      "title": "draft-ietf-wimse-aims: AI Identity Management System (Datatracker)",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
+      "publisher": "IETF WIMSE WG",
+      "author": null,
+      "published": "2026-11-02",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-wimse-aims-repo",
+      "title": "ietf-wg-wimse/draft-ietf-wimse-aims (GitHub source of the draft)",
+      "url": "https://github.com/ietf-wg-wimse/draft-ietf-wimse-aims",
+      "publisher": "IETF WIMSE WG",
+      "author": null,
+      "published": "2025-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-idjag-datatracker",
+      "title": "draft-ietf-oauth-identity-assertion-authz-grant (ID-JAG), Datatracker",
+      "url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-assertion-authz-grant/",
+      "publisher": "IETF OAuth WG",
+      "author": null,
+      "published": "2026-10-31",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-idjag-repo",
+      "title": "oauth-wg/oauth-identity-assertion-authz-grant (GitHub)",
+      "url": "https://github.com/oauth-wg/oauth-identity-assertion-authz-grant",
+      "publisher": "IETF OAuth WG",
+      "author": null,
+      "published": "2023-11-20",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-mcp-ema",
+      "title": "Enterprise-Managed Authorization extension (MCP documentation)",
+      "url": "https://modelcontextprotocol.io/extensions/auth/enterprise-managed-authorization",
+      "publisher": "Model Context Protocol project",
+      "author": null,
+      "published": "2026-07-28",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-okta-xaa-docs",
+      "title": "Cross App Access (XAA) concept page",
+      "url": "https://developer.okta.com/docs/concepts/xaa",
+      "publisher": "Okta",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-aauth-repo",
+      "title": "dickhardt/AAuth: AAuth specifications and implementations list",
+      "url": "https://github.com/dickhardt/AAuth",
+      "publisher": "Dick Hardt (editor)",
+      "author": null,
+      "published": "2025-10-25",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-oidf-aauth-wg",
+      "title": "OpenID Foundation AAuth Working Group page",
+      "url": "https://openid.net/wg/aauth/",
+      "publisher": "OpenID Foundation",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-aauth-datatracker",
+      "title": "draft-hardt-oauth-aauth-protocol-11 (Datatracker)",
+      "url": "https://datatracker.ietf.org/doc/draft-hardt-oauth-aauth-protocol",
+      "publisher": "IETF (individual draft)",
+      "author": null,
+      "published": "2026-09-25",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-entra-overview",
+      "title": "What is Microsoft Entra Agent ID?",
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id",
+      "publisher": "Microsoft",
+      "author": null,
+      "published": "2026-04-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-entra-agent-identities",
+      "title": "What are agent identities? (Microsoft Entra Agent ID)",
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities",
+      "publisher": "Microsoft",
+      "author": null,
+      "published": "2026-11-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-eip-8004",
+      "title": "ERC-8004: Trustless Agents",
+      "url": "https://eips.ethereum.org/EIPS/eip-8004",
+      "publisher": "Ethereum Improvement Proposals",
+      "author": null,
+      "published": "2025-08-13",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-erc8004-contracts-repo",
+      "title": "erc-8004/erc-8004-contracts (registry contracts and deployment addresses)",
+      "url": "https://github.com/erc-8004/erc-8004-contracts",
+      "publisher": "ERC-8004 team",
+      "author": null,
+      "published": "2025-10-08",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-8004scan",
+      "title": "8004scan explorer home page (registered-agent counter)",
+      "url": "https://www.8004scan.io/",
+      "publisher": "8004scan (credits AltLayer)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "community",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-agntcy-identity-repo",
+      "title": "agntcy/identity (Go node, issuer, SDK)",
+      "url": "https://github.com/agntcy/identity",
+      "publisher": "AGNTCY (LF Projects)",
+      "author": null,
+      "published": "2025-05-27",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-agntcy-identity-spec",
+      "title": "AGNTCY Identity specification: introduction",
+      "url": "https://spec.identity.agntcy.org/docs/intro",
+      "publisher": "AGNTCY",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-agntcy-org",
+      "title": "AGNTCY home page",
+      "url": "https://agntcy.org/",
+      "publisher": "AGNTCY (LF Projects)",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-kya-os-repo",
+      "title": "decentralized-identity/kya-os-mcp (KYA-OS reference implementation and SPEC.md)",
+      "url": "https://github.com/decentralized-identity/kya-os-mcp",
+      "publisher": "Decentralized Identity Foundation",
+      "author": null,
+      "published": "2026-03-10",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-dif-kya-os-blog",
+      "title": "Why We Brought KYA-OS (formerly MCP-I) to DIF (and Why DIF Said Yes)",
+      "url": "https://blog.identity.foundation/why-dif-said-yes-to-mcp-i/",
+      "publisher": "Decentralized Identity Foundation",
+      "author": null,
+      "published": "2026-03-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-dif-taawg-repo",
+      "title": "decentralized-identity/trusted-ai-agents (Trusted AI Agents WG)",
+      "url": "https://github.com/decentralized-identity/trusted-ai-agents",
+      "publisher": "Decentralized Identity Foundation",
+      "author": null,
+      "published": "2025-09-10",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-vouched-donation-pr",
+      "title": "Vouched Donates MCP-I Identity Framework to the Decentralized Identity Foundation (press release)",
+      "url": "https://www.businesswire.com/news/home/20260305055181/en",
+      "publisher": "Business Wire / Vouched",
+      "author": null,
+      "published": "2026-03-05",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-ati-discover-npm-downloads",
+      "title": "npm registry download counts API (last month, 2026-10-31 to 2026-11-29)",
+      "url": "https://api.npmjs.org/downloads/point/last-month/",
+      "publisher": "npm",
+      "author": null,
+      "published": "2026-11-29",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-a2a-spec-repo",
+      "title": "A2A specification (docs/specification.md and specification/a2a.proto)",
+      "url": "https://github.com/a2aproject/A2A",
+      "publisher": "A2A project",
+      "author": null,
+      "published": "2025-03-25",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-a2a-site",
+      "title": "A2A Protocol specification (latest)",
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "publisher": "A2A project",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "standard",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-agentkit-repo",
+      "title": "worldcoin/agentkit (archived; AgentBook contract, x402 integration)",
+      "url": "https://github.com/worldcoin/agentkit",
+      "publisher": "World / Tools for Humanity",
+      "author": null,
+      "published": "2026-02-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-techcrunch-agentkit",
+      "title": "World launches tool to verify humans behind AI shopping agents",
+      "url": "https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/",
+      "publisher": "TechCrunch",
+      "author": null,
+      "published": "2026-03-17",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-billions-repo",
+      "title": "BillionsNetwork/verified-agent-identity (agent skill and scripts)",
+      "url": "https://github.com/BillionsNetwork/verified-agent-identity",
+      "publisher": "Billions Network",
+      "author": null,
+      "published": "2026-02-20",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-billions-blog-agents",
+      "title": "The existing infrastructure for AI agents: 5 ways to build with Billions Network",
+      "url": "https://billions.network/blog/the-existing-infrastructure-for-ai-agents-5-ways-to-build-with-billions-network",
+      "publisher": "Billions Network",
+      "author": null,
+      "published": "2026-05-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-billions-funding",
+      "title": "Billions reveals $30M backing, signs Sentient partnership",
+      "url": "https://www.biometricupdate.com/202508/billions-reveals-30m-backing-signs-sentient-partnership",
+      "publisher": "Biometric Update",
+      "author": null,
+      "published": "2025-08-05",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-worldpay-trulioo-pr",
+      "title": "Worldpay and Trulioo Collaborate to Embed Trust in the Agentic Commerce Era",
+      "url": "https://www.worldpay.com/en/press-releases/worldpay-and-trulioo-collaborate-embed-trust-agentic-commerce",
+      "publisher": "Worldpay",
+      "author": null,
+      "published": "2025-08-14",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-finovate-prove",
+      "title": "Prove's new Verified Agent solution brings trust and verification for autonomous agents",
+      "url": "https://finovate.com/proves-new-verified-agent-solution-brings-trust-and-verification-for-autonomous-agents/",
+      "publisher": "Finovate",
+      "author": null,
+      "published": "2025-10-27",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-prove-pr",
+      "title": "Prove Launches Verified Agent Solution (press release)",
+      "url": "https://www.businesswire.com/news/home/20251023729694/en",
+      "publisher": "Business Wire / Prove",
+      "author": null,
+      "published": "2025-10-23",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": false
+    },
+    {
+      "id": "src-ati-discover-keycard-securityweek",
+      "title": "Keycard Emerges From Stealth Mode With $38 Million in Funding",
+      "url": "https://www.securityweek.com/keycard-emerges-from-stealth-mode-with-38-million-in-funding/",
+      "publisher": "SecurityWeek",
+      "author": null,
+      "published": "2025-10-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-keycard-sdk-repo",
+      "title": "keycardai/typescript-sdk (OAuth, MCP, A2A packages)",
+      "url": "https://github.com/keycardai/typescript-sdk",
+      "publisher": "Keycard",
+      "author": null,
+      "published": "2026-02-18",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-indicio-biometricupdate",
+      "title": "Who verifies the verifier? Indicio on the race to give AI agents an identity",
+      "url": "https://www.biometricupdate.com/202609/who-verifies-the-verifier-indicio-on-the-race-to-give-ai-agents-an-identity",
+      "publisher": "Biometric Update",
+      "author": null,
+      "published": "2026-09-22",
+      "accessed": "2026-11-30",
+      "source_type": "news",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-nanda-index-repo",
+      "title": "projnanda/nanda-index-v2 (NANDA Index server, TRUST_CONTRACT.md)",
+      "url": "https://github.com/projnanda/nanda-index-v2",
+      "publisher": "Project NANDA",
+      "author": null,
+      "published": "2026-06-09",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-nanda-agentfacts-repo",
+      "title": "projnanda/agentfacts-format (AgentFacts JSON schema)",
+      "url": "https://github.com/projnanda/agentfacts-format",
+      "publisher": "Project NANDA",
+      "author": null,
+      "published": "2025-06-17",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-projnanda-readme",
+      "title": "projnanda/projnanda organisation README",
+      "url": "https://github.com/projnanda/projnanda",
+      "publisher": "Project NANDA",
+      "author": null,
+      "published": "2025-06-16",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-nanda-arxiv",
+      "title": "Beyond DNS: Unlocking the Internet of AI Agents (arXiv 2507.14263)",
+      "url": "https://arxiv.org/abs/2507.14263",
+      "publisher": "arXiv",
+      "author": null,
+      "published": "2025-07-18",
+      "accessed": "2026-11-30",
+      "source_type": "academic",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-aembit-site",
+      "title": "Aembit home page (IAM for Agentic AI)",
+      "url": "https://aembit.io/",
+      "publisher": "Aembit",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-astrix-redirect",
+      "title": "astrix.security HTTP 301 redirect to cisco.com identity-intelligence page (observed)",
+      "url": "https://astrix.security/",
+      "publisher": "Astrix Security / Cisco",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "primary-official",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-github-search",
+      "title": "GitHub repository search results (gh search repos) for agent identity terms",
+      "url": "https://github.com/search?q=agent+identity&type=repositories",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "2026-11-30",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-human-verified-agent-repo",
+      "title": "HumanSecurity/human-verified-ai-agent",
+      "url": "https://github.com/HumanSecurity/human-verified-ai-agent",
+      "publisher": "HUMAN Security",
+      "author": null,
+      "published": "2025-07-15",
+      "accessed": "2026-11-30",
+      "source_type": "primary-docs",
+      "verified": true
+    },
+    {
+      "id": "src-ati-discover-gh-kya-os-commits",
+      "title": "GitHub API: default-branch commits of decentralized-identity/kya-os-mcp since 2026-09-01, grouped by author account",
+      "url": "https://api.github.com/repos/decentralized-identity/kya-os-mcp/commits?since=2026-09-01T00:00:00Z&per_page=100",
+      "publisher": "GitHub",
+      "author": null,
+      "published": "unknown",
+      "accessed": "2026-11-30",
+      "source_type": "dataset",
+      "verified": true
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-ati-discover-001",
+      "statement": "On 2026-11-30 the IETF Datatracker listed 402 Internet-Drafts whose name contains 'agent', most of them created in 2025-2026 and dozens addressing agent identity, delegation or attestation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-ietf-agent-drafts-api"
+      ],
+      "notes": "Name match only; includes unrelated legacy drafts (DHCP relay agent, SNMP AgentX). Signals fragmentation more than consensus.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-002",
+      "statement": "draft-ietf-wimse-aims is an adopted IETF WIMSE working-group document (revision -01, 2 November 2026) that replaces the individual draft draft-klrc-aiagent-auth.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-wimse-aims-datatracker"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-003",
+      "statement": "draft-ietf-wimse-aims is co-authored by people from Defakto Security, AWS, Zscaler, Ping Identity, OpenAI and Okta.",
+      "classification": "fact",
+      "status": "verified-multiple",
+      "sources": [
+        "src-ati-discover-wimse-aims-datatracker",
+        "src-ati-discover-wimse-aims-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-004",
+      "statement": "draft-ietf-wimse-aims requires each agent to have exactly one WIMSE identifier (which may be a SPIFFE ID) bound to short-lived credentials, and calls static API keys an antipattern.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-wimse-aims-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-005",
+      "statement": "The Identity Assertion JWT Authorization Grant (ID-JAG) is an IETF OAuth working-group document at revision -06 (31 October 2026) authored by people from Okta and Ping Identity plus an independent author.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-idjag-datatracker"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-006",
+      "statement": "MCP's Enterprise-Managed Authorization extension uses ID-JAG obtained by RFC 8693 token exchange and redeemed with the JWT bearer grant; its stable specification is dated 2026-07-28.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-mcp-ema"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-007",
+      "statement": "MCP documentation lists Okta, Ping Identity (PingFederate 13.1+), Descope, Athenz, Janssen and ThunderID as both issuing and accepting ID-JAGs with vendor label 'Available', and Stytch and AuthPlane as accepting them.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-mcp-ema"
+      ],
+      "notes": "Labels are each vendor's own release labels as recorded by MCP; not tested here.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-008",
+      "statement": "Okta describes Cross App Access as suited to agents acting for a signed-in user and not to autonomous agents without a user session.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-discover-okta-xaa-docs"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-009",
+      "statement": "The OpenID Foundation has formed an AAuth working group whose first meeting was scheduled for 30 November 2026, with chairs still to be confirmed.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-oidf-aauth-wg"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-010",
+      "statement": "AAuth gives each agent an identifier of the form aauth:local@domain bound to a signing key, and every request is signed so that no credential is a bearer token.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-aauth-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-011",
+      "statement": "Microsoft's Entra Agent ID overview (updated 2026-11-17) says Agent ID is available for all Microsoft Entra customers, while extending Entra security features to agents requires a Microsoft Agent 365 licence.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-discover-entra-overview"
+      ],
+      "notes": "Earlier Microsoft pages described a public preview; no formal GA announcement found.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-012",
+      "statement": "Agents built in Copilot Studio each receive a Microsoft Entra agent identity and the creating user is recorded as the agent's sponsor.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-discover-entra-agent-identities"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-013",
+      "statement": "ERC-8004 (Trustless Agents) is a Draft ERC created on 2025-08-13 defining Identity, Reputation and Validation registries, with each agent represented as an ERC-721 token.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-eip-8004"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-014",
+      "statement": "The erc-8004-contracts README lists Identity and Reputation registry deployments at the same two addresses on 25 mainnet networks (including Ethereum, Base, Arbitrum and Abstract), and no Validation Registry mainnet deployment.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-erc8004-contracts-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-015",
+      "statement": "The ERC-8004 Identity Registry contract is upgradeable by its owner (UUPS _authorizeUpgrade is onlyOwner), and agent registration is permissionless.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-erc8004-contracts-repo"
+      ],
+      "notes": "Read from contracts/IdentityRegistryUpgradeable.sol.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-016",
+      "statement": "The 8004scan explorer reported 2,231,911 registered ERC-8004 agents across 29 networks on 2026-11-30.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-8004scan"
+      ],
+      "notes": "Permissionless minting means this counts registrations, not verified or active agents.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-017",
+      "statement": "AGNTCY is a series of LF Projects, LLC, and its site shows Cisco, Dell, Google, Oracle and Red Hat under its technical steering committee.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-agntcy-org"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-018",
+      "statement": "In AGNTCY Identity, an issuer whose registration proof is self-issued rather than from a supported IdP (Okta, Duo, Ory, Ping, Entra or generic OIDC) is recorded as unverified.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-agntcy-identity-repo"
+      ],
+      "notes": "internal/core/issuer/verification/service.go",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-019",
+      "statement": "AGNTCY Identity verification checks a credential's JOSE signature against keys in the subject's ResolverMetadata and checks a revocation status entry.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-agntcy-identity-repo"
+      ],
+      "notes": "internal/node/vc_service.go",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-020",
+      "statement": "Vouched donated MCP-I to the Decentralized Identity Foundation in March 2026, where it was renamed KYA-OS and placed under the Trusted AI Agents Working Group.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-dif-kya-os-blog"
+      ],
+      "notes": "Vouched press release seen only as a search snippet.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-021",
+      "statement": "The KYA-OS specification states version 1.0.0 'Stable' and says it was ratified as a DIF standard.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-discover-kya-os-repo"
+      ],
+      "notes": "Ratification not confirmed on a DIF page in this session.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-022",
+      "statement": "KYA-OS roots every delegation chain at a 'Responsible Party' DID that is accountable for actions under the chain, uses W3C VCs for delegation and StatusList2021 for revocation.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-kya-os-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-023",
+      "statement": "The decentralized-identity/kya-os-mcp repository had 625 commits between 2026-09-01 and 2026-11-30, and npm @kya-os/mcp had 44,624 downloads from 2026-10-31 to 2026-11-29.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-kya-os-repo",
+        "src-ati-discover-npm-downloads"
+      ],
+      "notes": "Fix 2026-11-30 (research review 13): downgraded from verified-multiple; this is a composite claim and each part rests on one source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-024",
+      "statement": "A2A Agent Cards MAY be signed with JWS over a JCS (RFC 8785) canonical form, and verifying clients SHOULD verify at least one signature before trusting a card.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-a2a-spec-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-025",
+      "statement": "TechCrunch reported on 17 March 2026 that World (Tools for Humanity) had released AgentKit in beta that week, to let websites check via x402 that a World ID-verified human stands behind an agent.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-techcrunch-agentkit"
+      ],
+      "notes": "Verifier 2026-11-30: the article says the beta was released \"this week\", not on 17 March itself; the Coinbase/x402 v2 framing is a Tools for Humanity statement quoted in the article.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-026",
+      "statement": "The worldcoin/agentkit GitHub repository was marked deprecated on 2026-10-20 and is archived, while npm @worldcoin/agentkit still had 15,900 downloads in the month to 2026-11-29.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-agentkit-repo",
+        "src-ati-discover-npm-downloads"
+      ],
+      "notes": "Fix 2026-11-30 (research review 13): downgraded from verified-multiple; this is a composite claim and each part rests on one source.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-027",
+      "statement": "World's AgentBook contract maps an agent wallet to an anonymous World ID nullifier hash after verifying a World ID proof, and has no function to unregister an agent.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-agentkit-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-028",
+      "statement": "Billions Network disclosed US$30m funding from Coinbase Ventures, Polychain Capital, Polygon, Liberty City Ventures and Bitkraft in August 2025.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-billions-funding"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-029",
+      "statement": "BillionsNetwork/verified-agent-identity showed 752 stars, 6,565 forks and 3 contributors on 2026-11-30.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-billions-repo"
+      ],
+      "notes": "The fork-to-star ratio is anomalous and should not be read as adoption.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-030",
+      "statement": "Worldpay and Trulioo announced on 14 August 2025 a collaboration around Trulioo's Know Your Agent framework and Digital Agent Passport, developed with PayOS.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-discover-worldpay-trulioo-pr"
+      ],
+      "notes": "Forward-looking language; no live deployment verified.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-031",
+      "statement": "Prove announced Verified Agent in October 2025, describing signed credentials for agents tied to verified people or businesses and co-signed transactions.",
+      "classification": "company-claim",
+      "status": "company-claim",
+      "sources": [
+        "src-ati-discover-finovate-prove"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-032",
+      "statement": "Keycard emerged from stealth on 22 October 2025 with US$38m (US$8m seed co-led by Andreessen Horowitz and Boldstart; US$30m Series A led by Acrew Capital).",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-keycard-securityweek"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-033",
+      "statement": "Keycard's open-source TypeScript SDK implements RFC 8693 token exchange with separate subject and actor tokens and workload identity federation from cloud platform tokens.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-keycard-sdk-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-034",
+      "statement": "Indicio's Proven issues W3C credentials for humans; issuing credentials to AI agents was described in September 2026 as a roadmap item, with agent delegation not yet shown.",
+      "classification": "reported-claim",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-indicio-biometricupdate"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-035",
+      "statement": "The NANDA Index verifies organisation domain ownership with a DNS TXT challenge, while signed time-bounded resolution pointers are only proposed in TRUST_CONTRACT.md.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-nanda-index-repo"
+      ],
+      "notes": "",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-036",
+      "statement": "astrix.security returned an HTTP 301 redirect to a cisco.com identity-intelligence page on 2026-11-30.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-astrix-redirect"
+      ],
+      "notes": "Suggests a Cisco acquisition or rebrand; not confirmed by an announcement in this session.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-037",
+      "statement": "Several GitHub repositories returned by 'agent identity' searches show star counts far above their contributor and commit activity (e.g. MetapriseAI/OrgKernel 2,671 stars, 1 contributor, no commits in 90 days).",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-github-search"
+      ],
+      "notes": "Star counts in this field are unreliable adoption signals.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "id": "clm-ati-discover-038",
+      "statement": "Of the 625 default-branch commits to decentralized-identity/kya-os-mcp between 2026-09-01 and 2026-11-30, 610 came from one account, 14 from dependabot and 1 from another account.",
+      "classification": "fact",
+      "status": "verified-single",
+      "sources": [
+        "src-ati-discover-gh-kya-os-commits"
+      ],
+      "notes": "Measured with the authenticated GitHub API on 2026-11-30 (research review 10). Account names are not recorded. Commit counts measure activity, and a single dominant account is a bus-factor risk, as noted for Agent Passport System and OpenA2A AIM.",
+      "as_of": "2026-11-30"
+    }
+  ]
+}

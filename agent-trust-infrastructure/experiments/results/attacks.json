@@ -1,0 +1,554 @@
+{
+  "experiment": "attack-scenarios",
+  "run_at_utc": "2026-11-30T12:05:01.430Z",
+  "command": "node experiments/attacks.mjs",
+  "node": "v26.12.1",
+  "platform": "linux 6.18.58.1-microsoft-standard-WSL2 x64",
+  "cpu": "Intel(R) Xeon(R) CPU E5-2630 v3 @ 2.40GHz",
+  "cpu_count": 16,
+  "prototype": "oatp-prototype 0.1.0 (no runtime dependencies)",
+  "note": "Synthetic, local only. In-process HTTPS stand-in and DNS stub; no network latency is included unless stated.",
+  "policy": "spec small-shop example in enforce mode; \"strict\" variants raise pay to OAL 2 and ASL 2",
+  "summary": {
+    "scenarios": 40,
+    "blocked": 34,
+    "succeeded": 6,
+    "succeeded_and_expected_residual": [
+      "A11",
+      "A17",
+      "A18",
+      "A22",
+      "A30",
+      "A31"
+    ],
+    "unexpected": []
+  },
+  "results": [
+    {
+      "id": "A01",
+      "threat": "T-01",
+      "name": "Forged request: attacker key, claims the platform operator",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-KEY-UNKNOWN",
+        "OATP-OP-ASSURANCE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A02",
+      "threat": "T-05",
+      "name": "Replay of a captured pay request (double order)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "as_expected": true
+    },
+    {
+      "id": "A03",
+      "threat": "T-05",
+      "name": "Cross-site replay of a signed request",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-SIG-INVALID",
+        "OATP-OP-ASSURANCE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A04",
+      "threat": "T-05",
+      "name": "Basket swapped in transit (body tamper)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-SIG-DIGEST",
+        "OATP-OP-ASSURANCE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE",
+        "OATP-ASSESS-MISSING",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A05",
+      "threat": "T-05",
+      "name": "Delayed replay after the signature window",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-SIG-WINDOW",
+        "OATP-OP-ASSURANCE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A06",
+      "threat": "T-01",
+      "name": "Stolen mandate presented with a different agent key",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-SUBJECT",
+        "OATP-CRED-BINDING",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE",
+        "OATP-ASSESS-MISSING",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A07",
+      "threat": "T-03",
+      "name": "Another operator replays the platform AOC to borrow its assurance",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-SUBJECT",
+        "OATP-OP-ASSURANCE",
+        "OATP-ASSESS-LEVEL",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A08",
+      "threat": "T-03",
+      "name": "Self-minted operator credential from an unlisted issuer",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-ISSUER-UNTRUSTED",
+        "OATP-OP-ASSURANCE",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A09",
+      "threat": "T-03",
+      "name": "Credential from an issuer distrusted on one of two lists",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-DISTRUSTED",
+        "OATP-OP-ASSURANCE",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A10",
+      "threat": "T-12",
+      "name": "Revoked mandate used after the status cache expired",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-REVOKED",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A11",
+      "threat": "T-12",
+      "name": "Revoked mandate used inside the status cache window (residual)",
+      "expected": "succeeds",
+      "outcome": "succeeded",
+      "codes": [],
+      "as_expected": true
+    },
+    {
+      "id": "A12",
+      "threat": "T-06",
+      "name": "Injected page instruction to buy over the mandate (C2 guard on)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "agent (before signing)",
+      "codes": [
+        "policy-amount"
+      ],
+      "payments": 0,
+      "as_expected": true
+    },
+    {
+      "id": "A13",
+      "threat": "T-06",
+      "name": "Same, with the C2 guard bypassed (compromised runtime)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-DEL-AMOUNT",
+        "OATP-OWNER-ASSURANCE",
+        "OATP-POLICY-AMOUNT"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A14",
+      "threat": "T-02",
+      "name": "Agent declares a lower amount than the basket",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-DEL-AMOUNT",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A15",
+      "threat": "T-08",
+      "name": "Payment labelled as a read by the agent",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-SIG-MISSING",
+        "OATP-OP-ASSURANCE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE",
+        "OATP-ASSESS-MISSING",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A16",
+      "threat": "T-02",
+      "name": "Salami purchases at one shop beyond max_total (guard bypassed)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-DEL-TOTAL",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A17",
+      "threat": "T-02",
+      "name": "Cross-merchant spend beyond max_total, guard bypassed (OI-8 residual)",
+      "expected": "succeeds",
+      "outcome": "succeeded",
+      "codes": [],
+      "spent_gbp": 285,
+      "mandate_total_gbp": 200,
+      "statuses": [
+        200,
+        200,
+        200
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A18",
+      "threat": "T-11",
+      "name": "Domain hijack, operator AOC without key pin (residual)",
+      "expected": "succeeds",
+      "outcome": "succeeded",
+      "codes": [],
+      "oal": 2,
+      "as_expected": true
+    },
+    {
+      "id": "A19",
+      "threat": "T-11",
+      "name": "Domain hijack, AOC with key pin (cnf)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-BINDING",
+        "OATP-OP-ASSURANCE",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A20",
+      "threat": "T-14",
+      "name": "SSRF through Signature-Agent (metadata, private, loopback)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "verifier fetch rules",
+      "codes": [
+        "OATP-KEY-DIRECTORY-UNAVAILABLE"
+      ],
+      "internal_handlers_reached": 0,
+      "as_expected": true
+    },
+    {
+      "id": "A21",
+      "threat": "T-07",
+      "name": "Web-only compromise plants a policy asking for more disclosure",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "agent (DNS h pin)",
+      "codes": [
+        "digest-mismatch"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A22",
+      "threat": "T-07/T-11",
+      "name": "DNS and web both compromised: planted policy with matching h (residual)",
+      "expected": "succeeds",
+      "outcome": "succeeded",
+      "note": "agent discloses operator legal_name; bounded by the schema ceiling (legal_name, registration, pairwise_id only)",
+      "as_expected": true
+    },
+    {
+      "id": "A23",
+      "threat": "T-13",
+      "name": "Trust list rolled back to hide a distrust",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "trust refresh",
+      "codes": [
+        "OATP-TL-ROLLBACK"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A24",
+      "threat": "T-13",
+      "name": "Trust list served with an unpinned signing key",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "trust refresh",
+      "codes": [
+        "OATP-TL-SIGNATURE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A25",
+      "threat": "T-10",
+      "name": "Shared-registry key presents itself as an operator",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-OP-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A26",
+      "threat": "T-03",
+      "name": "Self-issued assessment claiming level 3",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-ASSESS-LEVEL"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A27",
+      "threat": "T-03",
+      "name": "Principal-signed mandate with a self-made key and no identity credential",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-DEL-CHAIN",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A28",
+      "threat": "T-14",
+      "name": "Oversized Agent-Credential header (resource exhaustion)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-TOO-LARGE",
+        "OATP-KEY-UNKNOWN",
+        "OATP-OP-ASSURANCE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A29",
+      "threat": "T-12",
+      "name": "Status host taken offline to force acceptance of a revoked mandate",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-STATUS-UNAVAILABLE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A30",
+      "threat": "T-12",
+      "name": "Same outage on a booking: proceeds and is reported (residual by design)",
+      "expected": "succeeds",
+      "outcome": "succeeded",
+      "codes": [],
+      "recorded": [
+        "OATP-STATUS-UNAVAILABLE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A31",
+      "threat": "T-10",
+      "name": "Volume tier evaded by spreading 6,000 reads over 3 domains (residual)",
+      "expected": "succeeds",
+      "outcome": "succeeded",
+      "codes": [],
+      "note": "each domain stays under 5,000/day; OAL 1 is cheap by design",
+      "as_expected": true
+    },
+    {
+      "id": "A32",
+      "threat": "T-15",
+      "name": "Report row for a rare operator below k=5 (privacy leak attempt)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "report k-threshold",
+      "codes": [
+        "folded into other"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A33",
+      "threat": "T-14",
+      "name": "Unauthenticated crash: instance credential whose JWS header is null",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-KEY-UNKNOWN",
+        "OATP-OP-ASSURANCE",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A34",
+      "threat": "T-02",
+      "name": "Same basket paid four times against a £200 total",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant (basket already paid)",
+      "codes": [
+        "HTTP 409/409/409"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A35",
+      "threat": "T-10",
+      "name": "Denied operator returns under a path-scoped Signature-Agent",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-OP-DENIED"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A36",
+      "threat": "T-05",
+      "name": "Policy drops @authority so a signature for one shop replays at another",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "policy validation",
+      "codes": [
+        "invalid policy"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A37",
+      "threat": "T-14",
+      "name": "50 junk Signature-Agent values on one victim domain (fetch amplification)",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "directory rate limit per registrable domain",
+      "codes": [
+        "1 fetch"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A38",
+      "threat": "T-13",
+      "name": "Malformed trust list (null header) served to freeze every list",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "trust-list refresh",
+      "codes": [
+        "OATP-TL-SIGNATURE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A39",
+      "threat": "T-02",
+      "name": "Holder withholds a selectively disclosable max_total",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-MALFORMED",
+        "OATP-DEL-MISSING",
+        "OATP-OWNER-ASSURANCE"
+      ],
+      "as_expected": true
+    },
+    {
+      "id": "A40",
+      "threat": "T-03",
+      "name": "Distrusted issuer backdates iat below the staged-distrust date",
+      "expected": "blocked",
+      "outcome": "blocked",
+      "where": "merchant",
+      "codes": [
+        "OATP-CRED-DISTRUSTED",
+        "OATP-OP-ASSURANCE",
+        "OATP-ACCT-MISSING"
+      ],
+      "as_expected": true
+    }
+  ]
+}
