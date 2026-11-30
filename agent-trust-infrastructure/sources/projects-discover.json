@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "ietf-wimse-aims",
+    "name": "IETF WIMSE AI Identity Management System (draft-ietf-wimse-aims)",
+    "category": "standard (IETF working-group draft, informational profile)",
+    "found": true,
+    "official_website": "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
+    "repositories": [
+      "https://github.com/ietf-wg-wimse/draft-ietf-wimse-aims"
+    ],
+    "github": {
+      "stars": 24,
+      "forks": 12,
+      "contributors": 11,
+      "created_at": "2025-11-05",
+      "last_push": "2026-11-29",
+      "commits_last_90d": 42,
+      "latest_release": "draft-ietf-wimse-aims-01",
+      "latest_release_date": "2026-11-02",
+      "repo": "ietf-wg-wimse/draft-ietf-wimse-aims",
+      "archived": false
+    },
+    "licence": "IETF Trust licence for the draft text (GitHub reports NOASSERTION)",
+    "maintainers_and_supporters": "Authors: Pieter Kasselman (Defakto Security), Jeff Lombardo (AWS), Yaroslav Rosomakho (Zscaler), Brian Campbell (Ping Identity), Nick Steele (OpenAI), Aaron Parecki (Okta). Adopted by the IETF WIMSE working group; replaces draft-klrc-aiagent-auth.",
+    "funding": "not applicable (standards work)",
+    "production_adoption": "Not applicable as such: it profiles existing deployed standards (SPIFFE, OAuth 2.0, Transaction Tokens, Shared Signals) rather than defining new wire formats. No implementation claims made in the draft.",
+    "architecture": "Defines an 'Agent Identity Management System' as a layered conceptual stack: identifier, credentials, provisioning, authentication, authorisation, monitoring/remediation, policy and compliance. Each agent MUST have exactly one WIMSE identifier (MAY be a SPIFFE ID), bound to short-lived credentials (WIT, X.509 WIC, X.509-SVID, JWT-SVID). Authentication is by mTLS, WIMSE Proof Tokens or HTTP Message Signatures; authorisation reuses OAuth 2.0 (user-delegated or agent's own grant), Transaction Tokens and cross-domain identity chaining; static API keys are called an antipattern.",
+    "code_inspection": "Spec only. Read draft-ietf-wimse-aims.md in the cloned WG repository (sections 'Agents are workloads', 'Agent Identifier', 'Agent Credentials', 'Agent Credential Provisioning', 'Agent Authorization').",
+    "security_maturity": "IETF working-group document with Security and Privacy Considerations sections; no reference implementation or test suite of its own; relies on mature underlying standards (SPIFFE, OAuth).",
+    "human_identity_binding": "Indirect: user delegation is via OAuth 2.0 and user context must be preserved in tokens and audit trails; no proof-of-personhood or KYC binding.",
+    "delegated_permissions": "Yes, via OAuth 2.0 delegation, Transaction Tokens and cross-domain identity chaining; has a 'Human in the Loop' section.",
+    "certificate_issuance": "Yes, by reference: X.509 Workload Identity Certificates / X.509-SVIDs issued by the trust domain's workload CA (e.g. SPIRE).",
+    "dns_integration": "Only through the trust-domain name in the WIMSE/SPIFFE URI; no DNS records defined.",
+    "revocation": "Primarily by short credential lifetime; Shared Signals Framework for monitoring and remediation signals.",
+    "interoperability": "SPIFFE, WIMSE identifier/credentials drafts, OAuth 2.0, RFC 8693 token exchange, Transaction Tokens, HTTP Message Signatures, OpenID Shared Signals Framework.",
+    "answers": {
+      "who_is_agent": {
+        "value": "yes",
+        "reason": "unique WIMSE/SPIFFE identifier bound to a credential"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "trust domain implies the operating organisation; no legal-entity verification"
+      },
+      "owner_verified": {
+        "value": "no",
+        "reason": "no owner/KYC verification defined"
+      },
+      "delegated_authority": {
+        "value": "yes",
+        "reason": "OAuth delegation and Transaction Tokens"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "no assessment or attestation of agent security posture beyond optional attestation evidence in credentials"
+      },
+      "request_genuine": {
+        "value": "yes",
+        "reason": "mTLS, WIMSE Proof Tokens or HTTP Message Signatures"
+      },
+      "credentials_valid": {
+        "value": "yes",
+        "reason": "short-lived credentials with mandatory expiry"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "audit records must keep user/system context; no liability model"
+      }
+    },
+    "collaboration_opportunities": "Comment on the WIMSE list; map our trust-infrastructure model to the AIMS layers so open-web (cross-organisation) agents, which AIMS treats mostly as enterprise workloads, are covered.",
+    "status_of_evidence": "verified",
+    "sources": [
+      "src-ati-discover-wimse-aims-datatracker",
+      "src-ati-discover-wimse-aims-repo",
+      "src-ati-discover-ietf-agent-drafts-api"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "oauth-id-jag-xaa",
+    "name": "Identity Assertion JWT Authorization Grant (ID-JAG) / Cross App Access / MCP Enterprise-Managed Authorization",
+    "category": "standard (IETF OAuth WG draft) with vendor implementations",
+    "found": true,
+    "official_website": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-assertion-authz-grant/",
+    "repositories": [
+      "https://github.com/oauth-wg/oauth-identity-assertion-authz-grant",
+      "https://github.com/modelcontextprotocol/ext-auth"
+    ],
+    "github": {
+      "stars": 10,
+      "forks": 11,
+      "contributors": 12,
+      "created_at": "2023-11-20",
+      "last_push": "2026-11-22",
+      "commits_last_90d": 87,
+      "latest_release": "draft-ietf-oauth-identity-assertion-authz-grant-06",
+      "latest_release_date": "2026-10-31",
+      "repo": "oauth-wg/oauth-identity-assertion-authz-grant",
+      "archived": false
+    },
+    "licence": "IETF Trust licence for the draft text",
+    "maintainers_and_supporters": "Draft authors: Aaron Parecki (Okta), Karl McGuinness (independent), Brian Campbell (Ping Identity). Okta markets it as Cross App Access (XAA). MCP adopted it as the stable 'Enterprise-Managed Authorization' extension (spec dated 2026-07-28).",
+    "funding": "not applicable (standards work)",
+    "production_adoption": "MCP's documentation lists implementations labelled 'Available' by the vendor: Okta (issue and accept), Ping Identity PingFederate 13.1+ (both), Descope (both), Athenz (both), Janssen (both, behind a flag), ThunderID (both), AuthPlane and Stytch (accept); Auth0, Scalekit and WorkOS early access; Keycloak experimental. Okta's XAA concept page mentions Claude, Cursor, VS Code, Glean, Slack, Salesforce, GitHub and others only as illustrative scenarios (\"such as\"), not as confirmed XAA integrations. Janssen is off by default behind a feature flag (draft revision 04).",
+    "architecture": "The client exchanges the user's enterprise ID token (or SAML assertion) at the enterprise IdP via RFC 8693 token exchange for an ID-JAG, a signed JWT (typ oauth-id-jag+jwt) audience-restricted to the resource's authorisation server; the client then redeems it with the RFC 7523 JWT bearer grant for a short-lived access token. The IdP evaluates policy before issuing, so revocation and access policy are centralised at the IdP. The draft also covers SAML subject interop, tenant handling, client-ID and subject mapping, and sender-constrained tokens.",
+    "code_inspection": "Spec only. Read draft-ietf-oauth-identity-assertion-authz-grant.md (sections on ID-JAG claims, token exchange, tenant relationships, security considerations) in the cloned WG repository, and the MCP enterprise-managed-authorization docs page in the cloned modelcontextprotocol repository.",
+    "security_maturity": "IETF WG document (revision -06) with extensive security considerations (step-up, sender constraining, subject identifier trust); multiple independent implementations; no formal security analysis found.",
+    "human_identity_binding": "Yes for workforce users: the agent acts for an employee authenticated by the enterprise IdP (SSO). No consumer KYC.",
+    "delegated_permissions": "Yes: scopes and resource set by IdP policy; Okta says XAA is not for autonomous agents without a user session.",
+    "certificate_issuance": "No (JWT-based).",
+    "dns_integration": "No.",
+    "revocation": "Centralised at the IdP: revoking an employee's access stops new ID-JAGs; issued access tokens are short-lived.",
+    "interoperability": "OAuth 2.0, RFC 8693, RFC 7523, OIDC, SAML 2.0, MCP authorisation; Okta for AI Agents and Microsoft-style enterprise IdPs.",
+    "answers": {
+      "who_is_agent": {
+        "value": "partial",
+        "reason": "identifies the client application, not a distinct agent instance"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "client ID registered with IdP and resource AS"
+      },
+      "owner_verified": {
+        "value": "partial",
+        "reason": "workforce user authenticated by enterprise IdP; organisation trust is pre-configured"
+      },
+      "delegated_authority": {
+        "value": "yes",
+        "reason": "IdP-issued, scope-limited grant per resource"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "request_genuine": {
+        "value": "partial",
+        "reason": "bearer access tokens unless sender-constrained (DPoP/mTLS) is used"
+      },
+      "credentials_valid": {
+        "value": "yes",
+        "reason": "signed JWTs validated against IdP JWKS with expiry"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "IdP audit trail ties access to the employee and client"
+      }
+    },
+    "collaboration_opportunities": "Most deployed agent-delegation mechanism found; any trust infrastructure should accept ID-JAG-derived tokens as the enterprise path rather than compete with it.",
+    "status_of_evidence": "verified",
+    "sources": [
+      "src-ati-discover-idjag-datatracker",
+      "src-ati-discover-idjag-repo",
+      "src-ati-discover-mcp-ema",
+      "src-ati-discover-okta-xaa-docs"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "aauth",
+    "name": "AAuth (Agent Auth) protocol family",
+    "category": "open protocol (IETF individual drafts; OpenID Foundation working group formed)",
+    "found": true,
+    "official_website": "https://www.aauth.dev",
+    "repositories": [
+      "https://github.com/dickhardt/AAuth"
+    ],
+    "github": {
+      "stars": 145,
+      "forks": 25,
+      "contributors": 5,
+      "created_at": "2025-10-25",
+      "last_push": "2026-11-29",
+      "commits_last_90d": 113,
+      "latest_release": null,
+      "latest_release_date": null,
+      "repo": "dickhardt/AAuth",
+      "archived": false
+    },
+    "licence": "not stated on GitHub (IETF drafts carry IETF Trust terms)",
+    "maintainers_and_supporters": "Editor Dick Hardt. README lists implementations by several parties (TypeScript and .NET SDKs under aauth-dev, Python/Go libraries, a Keycloak extension and an Envoy ext-authz by Christian Posta). OpenID Foundation AAuth WG page confirms a new working group with its first meeting scheduled for 30 November 2026; chairs to be confirmed.",
+    "funding": "not applicable",
+    "production_adoption": "No production deployments found; implementations are SDKs, demos and an interop profile.",
+    "architecture": "Each agent gets an identifier of the form aauth:local@domain issued by an Agent Provider, bound to a signing key published at a well-known URL, and an agent token binding the identifier to that key. Every request is signed with HTTP Message Signatures (Signature-Key header), so no credential is a bearer token. A Person Server represents the human the agent acts for and issues person/auth tokens; Access Servers federate policy across trust domains; 'missions' capture a person-approved task with logs and completion.",
+    "code_inspection": "Spec only. Read README.md and the outline and agent-identifier sections of draft-hardt-oauth-aauth-protocol.md in the cloned repository; did not inspect the separate SDK repositories.",
+    "security_maturity": "Individual drafts (protocol -11 per Datatracker search result, not independently fetched); proof-of-possession by design; no audits or test suite found in the spec repository.",
+    "human_identity_binding": "Partial: a Person Server represents the person; how that person is identity-proofed is out of scope.",
+    "delegated_permissions": "Yes: person/auth tokens, missions with explicit approval, R3 vocabulary for MCP/OpenAPI/gRPC/GraphQL, budgets draft for spending ceilings.",
+    "certificate_issuance": "No X.509; JWT agent tokens issued by the Agent Provider.",
+    "dns_integration": "Domain-based identifiers and HTTPS well-known metadata; no DNS records.",
+    "revocation": "Short-lived tokens and re-authorisation; mission completion; no status-list mechanism seen.",
+    "interoperability": "OAuth 2.0 concepts, HTTP Message Signatures (RFC 9421), JWT, MCP, A2A (via demos).",
+    "answers": {
+      "who_is_agent": {
+        "value": "yes",
+        "reason": "aauth:local@domain bound to a key"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "Agent Provider domain is named in the identifier and token issuer"
+      },
+      "owner_verified": {
+        "value": "no",
+        "reason": "not defined"
+      },
+      "delegated_authority": {
+        "value": "yes",
+        "reason": "person-approved missions and auth tokens"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "request_genuine": {
+        "value": "yes",
+        "reason": "every request signed"
+      },
+      "credentials_valid": {
+        "value": "yes",
+        "reason": "tokens verified against well-known keys"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "mission log and audit endpoint at the Person Server"
+      }
+    },
+    "collaboration_opportunities": "Join the new OIDF AAuth WG; AAuth's signed-request model aligns with an open, no-pre-registration trust layer.",
+    "status_of_evidence": "partially-verified",
+    "sources": [
+      "src-ati-discover-aauth-repo",
+      "src-ati-discover-oidf-aauth-wg",
+      "src-ati-discover-aauth-datatracker"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "microsoft-entra-agent-id",
+    "name": "Microsoft Entra Agent ID",
+    "category": "commercial identity platform (enterprise IdP)",
+    "found": true,
+    "official_website": "https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id",
+    "repositories": [],
+    "github": null,
+    "licence": "proprietary",
+    "maintainers_and_supporters": "Microsoft.",
+    "funding": "not applicable (Microsoft product)",
+    "production_adoption": "Microsoft documents its own products using agent identities: the Entra Conditional Access Optimization Agent and every agent built in Copilot Studio gets an agent identity. The overview page (updated 2026-11-17) says Agent ID is available for all Entra customers; security features need a Microsoft Agent 365 licence. Earlier pages described a preview; no formal GA announcement was found.",
+    "architecture": "Agent identities are a distinct identity type in Entra ID, created from agent identity blueprints (templates with parent-child relationships). Agents obtain Entra access tokens either with rights granted to the agent itself or delegated by a user; an optional paired 'agent user' account exists for systems that need a user object. Third-party agents (e.g. AWS Bedrock, n8n) attach via an auth SDK sidecar or workload identity federation; Conditional Access, Identity Protection, governance and sign-in logs extend to agents.",
+    "code_inspection": "Spec only (closed product); read the two Microsoft Learn concept pages.",
+    "security_maturity": "Inherits Entra's controls (Conditional Access, risk detection, audit logs); no agent-specific third-party audit found.",
+    "human_identity_binding": "Partial: each agent has owners and a sponsor (e.g. the Copilot Studio creator is recorded as sponsor); delegated access is bound to an Entra user.",
+    "delegated_permissions": "Yes: delegated (on-behalf-of user) and application permissions, RBAC and directory roles.",
+    "certificate_issuance": "Not documented for agents in the pages read (credentials via federation/tokens).",
+    "dns_integration": "No.",
+    "revocation": "Lifecycle management and disabling via Entra governance; token lifetimes; Conditional Access.",
+    "interoperability": "OAuth 2.0, OIDC, MCP and A2A named as supported; workload identity federation.",
+    "answers": {
+      "who_is_agent": {
+        "value": "yes",
+        "reason": "tenant-scoped agent identity object"
+      },
+      "who_operates": {
+        "value": "yes",
+        "reason": "tenant and blueprint publisher known within Entra"
+      },
+      "owner_verified": {
+        "value": "partial",
+        "reason": "owner/sponsor are Entra users in the tenant; not verified to outside parties"
+      },
+      "delegated_authority": {
+        "value": "yes",
+        "reason": "delegated and app permissions"
+      },
+      "security_assessed": {
+        "value": "partial",
+        "reason": "risk detection and Conditional Access for agents; no pre-deployment assessment"
+      },
+      "request_genuine": {
+        "value": "partial",
+        "reason": "Entra-issued tokens; mostly bearer"
+      },
+      "credentials_valid": {
+        "value": "yes",
+        "reason": "Entra token validation"
+      },
+      "accountability": {
+        "value": "yes",
+        "reason": "sponsor plus sign-in and audit logs"
+      }
+    },
+    "collaboration_opportunities": "Interop target: show how an open-web verifier can accept Entra-issued agent tokens or federate with them; closed ecosystem limits cross-organisation use.",
+    "status_of_evidence": "partially-verified",
+    "sources": [
+      "src-ati-discover-entra-overview",
+      "src-ati-discover-entra-agent-identities"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "erc-8004",
+    "name": "ERC-8004 Trustless Agents",
+    "category": "blockchain standard (Ethereum ERC, draft) with deployed registry contracts",
+    "found": true,
+    "official_website": "https://eips.ethereum.org/EIPS/eip-8004",
+    "repositories": [
+      "https://github.com/erc-8004/erc-8004-contracts",
+      "https://github.com/qntx/erc8004"
+    ],
+    "github": {
+      "stars": 244,
+      "forks": 116,
+      "contributors": 7,
+      "created_at": "2025-10-08",
+      "last_push": "2026-08-15",
+      "commits_last_90d": 0,
+      "latest_release": null,
+      "latest_release_date": null,
+      "repo": "erc-8004/erc-8004-contracts",
+      "archived": false
+    },
+    "licence": "EIP text CC0 (EIP convention, not checked on page); contracts repository has no licence file detected by GitHub",
+    "maintainers_and_supporters": "EIP authors Marco De Rossi, Davide Crapis, Jordan Ellis, Erik Reppel (contact emails at ethereum.org, google.com and coinbase.com; affiliations not stated on the page). Third-party SDKs exist (e.g. qntx/erc8004, 166 stars).",
+    "funding": "not applicable",
+    "production_adoption": "Identity and Reputation registries are listed in the contracts README at the same vanity addresses on Ethereum, Base, Arbitrum, Abstract and other mainnets. The third-party 8004scan explorer showed 2,231,911 registered agents across 29 networks on 2026-11-30; registration is permissionless, so this counts tokens, not verified or active agents.",
+    "architecture": "Identity Registry is an upgradeable ERC-721 (UUPS) where register() mints an agentId to the caller with an agentURI pointing to a registration file (services such as A2A, MCP, DID, ENS endpoints and supported trust models). Reputation Registry records signed feedback from any address except the owner/operator, revocable by its author; Validation Registry lets the owner request checks from validators (stake re-execution, zkML, TEE) that answer 0-100. The contract owner can upgrade implementations (_authorizeUpgrade onlyOwner), a central control point.",
+    "code_inspection": "Read contracts/IdentityRegistryUpgradeable.sol (register, setMetadata, setAgentURI, setAgentWallet with signature proof, _authorizeUpgrade), listed ReputationRegistry/ValidationRegistry files and test/ (core.ts, upgradeable.ts), and the deployment table in README.md.",
+    "security_maturity": "Hardhat tests present; no audit report in the repository; upgradeable proxy controlled by an owner key; EIP still Draft; Validation Registry not in the mainnet set per README.",
+    "human_identity_binding": "No: owner is any Ethereum address; projects such as Billions layer human binding on top.",
+    "delegated_permissions": "Only operator approval for managing the agent token; no task-level delegation.",
+    "certificate_issuance": "No.",
+    "dns_integration": "Optional HTTPS check: endpoint domain publishes /.well-known/agent-registration.json; no DNS records.",
+    "revocation": "Feedback can be revoked; agent tokens can be transferred; no identity revocation registry.",
+    "interoperability": "ERC-721, EIP-712, ERC-1271, A2A and MCP endpoints in the registration file, x402 ecosystem.",
+    "answers": {
+      "who_is_agent": {
+        "value": "yes",
+        "reason": "on-chain agentId and registration file"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "owner address only, pseudonymous"
+      },
+      "owner_verified": {
+        "value": "no",
+        "reason": "no identity check"
+      },
+      "delegated_authority": {
+        "value": "no",
+        "reason": "not modelled"
+      },
+      "security_assessed": {
+        "value": "partial",
+        "reason": "Validation Registry hooks exist but are not part of the mainnet set"
+      },
+      "request_genuine": {
+        "value": "no",
+        "reason": "no request-signing protocol defined"
+      },
+      "credentials_valid": {
+        "value": "partial",
+        "reason": "on-chain state is verifiable; registration file content is self-asserted"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "public, append-only reputation feedback"
+      }
+    },
+    "collaboration_opportunities": "Large on-chain namespace; a trust layer could consume 8004 registrations as one discovery/reputation input while adding off-chain verification of owners.",
+    "status_of_evidence": "verified",
+    "sources": [
+      "src-ati-discover-eip-8004",
+      "src-ati-discover-erc8004-contracts-repo",
+      "src-ati-discover-8004scan"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "agntcy-identity",
+    "name": "AGNTCY Identity",
+    "category": "open-source project (Linux Foundation LF Projects series)",
+    "found": true,
+    "official_website": "https://spec.identity.agntcy.org/docs/intro",
+    "repositories": [
+      "https://github.com/agntcy/identity",
+      "https://github.com/agntcy/identity-service",
+      "https://github.com/agntcy/identity-spec"
+    ],
+    "github": {
+      "stars": 110,
+      "forks": 23,
+      "contributors": 8,
+      "created_at": "2025-05-27",
+      "last_push": "2026-10-07",
+      "commits_last_90d": 32,
+      "latest_release": "v0.0.26",
+      "latest_release_date": "2026-09-29",
+      "repo": "agntcy/identity",
+      "archived": false
+    },
+    "licence": "Apache-2.0",
+    "maintainers_and_supporters": "AGNTCY, 'a Series of LF Projects, LLC'; technical steering committee logos on agntcy.org: Cisco, Dell, Google, Oracle, Red Hat. Originated at Cisco Outshift. Maintainers listed in MAINTAINERS.md.",
+    "funding": "not publicly verified (foundation project)",
+    "production_adoption": "No production deployments verified. Companion identity-service repo: 67 stars, 16 contributors, release v0.0.73 (2026-09-04). Python SDK published to PyPI (agntcy-identity-sdk 0.0.26).",
+    "architecture": "A Go 'node' stores issuers, ResolverMetadata (DID-document-like, with JWKS) and published Verifiable Credentials; an 'issuer' CLI creates Agent Badges (enveloped JOSE VCs) for agents, MCP servers and multi-agent systems. Issuer registration requires a JWT proof from an IdP (Okta, Duo, Ory, Ping, Entra or a generic OIDC IdP); the issuer's common name must match the JWT, and self-issued proofs register an 'unverified' issuer. Verification resolves the credential subject's ID to ResolverMetadata and checks the JOSE signature and a revocation entry in credentialStatus.",
+    "code_inspection": "Read internal/core/issuer/verification/service.go (IdP-JWT proof check, verified flag false for self-issued), internal/node/vc_service.go (Publish/Verify/Revoke), pkg/oidc/parser.go (provider list), SECURITY.md (Sigstore/SLSA provenance), directory layout (26 Go test files, fuzz test, CodeQL and OpenSSF Scorecard workflows).",
+    "security_maturity": "Unit and fuzz tests, CodeQL, OpenSSF Scorecard, osv-scanner, GPG-signed releases plus SLSA provenance, private vulnerability reporting. No third-party audit found. Pre-1.0 versions.",
+    "human_identity_binding": "Organisational, not personal: issuer identity is proven through an enterprise IdP account.",
+    "delegated_permissions": "Limited in the core repo; identity-service adds task-based access control (not inspected).",
+    "certificate_issuance": "Issues W3C VCs (Agent Badges), not X.509.",
+    "dns_integration": "Issuer common name is a hostname checked against the IdP JWT; no DNS record verification seen.",
+    "revocation": "Yes: Revoke endpoint and credentialStatus revocation purpose checked at verification.",
+    "interoperability": "W3C DIDs and VCs, JOSE/JWK, OIDC IdPs, A2A Agent Cards and MCP servers (samples), OASF agent schema.",
+    "answers": {
+      "who_is_agent": {
+        "value": "yes",
+        "reason": "ID plus Agent Badge VC"
+      },
+      "who_operates": {
+        "value": "yes",
+        "reason": "issuer bound to an IdP-verified organisation hostname"
+      },
+      "owner_verified": {
+        "value": "partial",
+        "reason": "verified only if issuer used a supported IdP"
+      },
+      "delegated_authority": {
+        "value": "partial",
+        "reason": "badge describes the agent; delegation not in core"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "badge is not a security assessment"
+      },
+      "request_genuine": {
+        "value": "partial",
+        "reason": "badges verify identity; per-request signing not in core"
+      },
+      "credentials_valid": {
+        "value": "yes",
+        "reason": "signature and revocation status checked"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "issuer is accountable for badges it signs"
+      }
+    },
+    "collaboration_opportunities": "Closest open-source match to an open trust registry; candidate for interop tests (badge verification from a third-party verifier) and for adding human-owner and security-assessment credentials.",
+    "status_of_evidence": "verified",
+    "sources": [
+      "src-ati-discover-agntcy-identity-repo",
+      "src-ati-discover-agntcy-identity-spec",
+      "src-ati-discover-agntcy-org"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "kya-os",
+    "name": "KYA-OS (Know Your Agent Operating System, formerly MCP-I) at DIF Trusted AI Agents WG",
+    "category": "open standard plus reference implementation (Decentralized Identity Foundation)",
+    "found": true,
+    "official_website": "https://github.com/decentralized-identity/kya-os-mcp",
+    "repositories": [
+      "https://github.com/decentralized-identity/kya-os-mcp",
+      "https://github.com/decentralized-identity/kya-os-schema",
+      "https://github.com/decentralized-identity/trusted-ai-agents"
+    ],
+    "github": {
+      "stars": 33,
+      "forks": 14,
+      "contributors": 7,
+      "created_at": "2026-03-10",
+      "last_push": "2026-11-24",
+      "commits_last_90d": 625,
+      "latest_release": "v1.25.0",
+      "latest_release_date": "2026-11-18",
+      "repo": "decentralized-identity/kya-os-mcp",
+      "archived": false
+    },
+    "licence": "MIT",
+    "maintainers_and_supporters": "Donated by Vouched to DIF (DIF blog, 5 March 2026); stewarded by DIF's Trusted AI Agents Working Group through a KYA-OS task force. SPEC.md lists editor Dylan Hobbs and the KYA-OS Working Group. Caveat (verifier, 2026-11-30): the trusted-ai-agents repository README lists only an \"Agentic Authority Use Cases\" task force, not a KYA-OS task force; the KYA-OS task force is stated in the DIF blog only.",
+    "funding": "not publicly verified for the project; Vouched is a private company (funding not checked)",
+    "production_adoption": "DIF blog cites one e-commerce merchant using KYA-OS-aligned tooling as an early demonstration. npm package @kya-os/mcp had 44,624 downloads between 2026-10-31 and 2026-11-29.",
+    "architecture": "Agents are identified by did:key or did:web (optional did:cheqd); MCP servers verify a handshake, create sessions with replay protection, and accept delegation chains expressed as W3C VCs (DelegationCredential) rooted at a 'Responsible Party' who is ultimately accountable. Constraints (CRISP envelope, budgets, scope matchers) attenuate along the chain; every tool response carries a JWS proof in MCP _meta for non-repudiation; revocation uses StatusList2021 with cascading revocation through the delegation graph. An audit module builds Merkle checkpoints and evidence bundles.",
+    "code_inspection": "Read SPEC.md (status, terminology, §4 identity, §6 delegation and revocation, §7 proofs, threat table), listed src/delegation, src/proof, src/card, src/audit modules, adopters/README.md (packed-package integration fixtures). 475 test files counted; CI workflows ci.yml, coverage and live-probe.",
+    "security_maturity": "Large test suite, conformance directory, adopter fixtures, threat analysis inside SPEC.md, SECURITY.md; no independent audit found. SPEC.md claims 'Stable 1.0.0' and ratification as a DIF standard (not independently confirmed).",
+    "human_identity_binding": "Yes in model: root of chain is a Responsible Party DID; the DIF blog says VCs link the human user. Identity proofing of that human is left to issuers (Vouched sells KYC).",
+    "delegated_permissions": "Yes: W3C VC delegation chains with attenuation, budgets and needs_authorization consent challenges.",
+    "certificate_issuance": "Issues VCs, not X.509.",
+    "dns_integration": "did:web resolution over HTTPS; no DNS records.",
+    "revocation": "Yes: StatusList2021 status lists, cascading revocation, revocation deadlines.",
+    "interoperability": "MCP, W3C DIDs and VCs (2.0), JWS/Ed25519, StatusList2021, ZCAP-LD profile, cheqd.",
+    "answers": {
+      "who_is_agent": {
+        "value": "yes",
+        "reason": "agent DID"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "Principal and Responsible Party DIDs in the chain"
+      },
+      "owner_verified": {
+        "value": "partial",
+        "reason": "depends on who issued the root credential"
+      },
+      "delegated_authority": {
+        "value": "yes",
+        "reason": "VC delegation chains with constraints"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "request_genuine": {
+        "value": "yes",
+        "reason": "signed handshake and per-response proofs"
+      },
+      "credentials_valid": {
+        "value": "yes",
+        "reason": "signature and status-list checks"
+      },
+      "accountability": {
+        "value": "yes",
+        "reason": "Responsible Party plus signed audit trail"
+      }
+    },
+    "collaboration_opportunities": "Strong candidate to align with or profile: active code, DIF governance, explicit accountability model. Contribute through DIF TAAWG (membership required for substantial contribution).",
+    "status_of_evidence": "verified",
+    "sources": [
+      "src-ati-discover-kya-os-repo",
+      "src-ati-discover-dif-kya-os-blog",
+      "src-ati-discover-dif-taawg-repo",
+      "src-ati-discover-npm-downloads",
+      "src-ati-discover-vouched-donation-pr"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "a2a-agent-card-signing",
+    "name": "A2A protocol: signed Agent Cards",
+    "category": "open protocol feature (A2A specification)",
+    "found": true,
+    "official_website": "https://a2a-protocol.org/latest/specification/",
+    "repositories": [
+      "https://github.com/a2aproject/A2A"
+    ],
+    "github": {
+      "stars": 26753,
+      "forks": 2725,
+      "contributors": 186,
+      "created_at": "2025-03-25",
+      "last_push": "2026-11-30",
+      "commits_last_90d": 51,
+      "latest_release": "v1.0.1",
+      "latest_release_date": "2026-05-28",
+      "repo": "a2aproject/A2A",
+      "archived": false
+    },
+    "licence": "Apache-2.0",
+    "maintainers_and_supporters": "A2A project (originated at Google); the A2A site states 'A2A joins the Agentic AI Foundation' (foundation details not verified here). 186 contributors.",
+    "funding": "not applicable",
+    "production_adoption": "A2A itself is widely referenced; how many published Agent Cards are signed is unknown (not measured).",
+    "architecture": "AgentCard carries a repeated AgentCardSignature (protected header, signature, unprotected header) in JWS (RFC 7515) form. Before signing, the card MUST be canonicalised with JCS (RFC 8785) respecting protobuf field presence; clients SHOULD verify at least one signature before trusting a card. Signing is optional (MAY), and verifiers fetch the key via kid and jku (a JWKS URL) or a trusted key store, so trust anchoring is left to the verifier.",
+    "code_inspection": "Read specification/a2a.proto (AgentCard.signatures, AgentCardSignature message) and docs/specification.md §8.4 Agent Card Signing in the cloned repository.",
+    "security_maturity": "Normative text and protobuf definitions; no conformance test for signatures inspected.",
+    "human_identity_binding": "No.",
+    "delegated_permissions": "No (security schemes declare OAuth/OIDC/mTLS requirements, not delegation).",
+    "certificate_issuance": "No.",
+    "dns_integration": "Cards served at https://{domain}/.well-known/agent-card.json; no DNS records.",
+    "revocation": "Spec says expired or revoked keys MUST NOT be used but defines no revocation mechanism.",
+    "interoperability": "JWS RFC 7515, JCS RFC 8785, OAuth 2.0, OIDC, mTLS security schemes.",
+    "answers": {
+      "who_is_agent": {
+        "value": "partial",
+        "reason": "self-described card; signature proves who signed it, not who the agent is"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "provider field is self-asserted"
+      },
+      "owner_verified": {
+        "value": "no",
+        "reason": "no verification"
+      },
+      "delegated_authority": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "request_genuine": {
+        "value": "no",
+        "reason": "cards are signed, requests are not"
+      },
+      "credentials_valid": {
+        "value": "partial",
+        "reason": "signature integrity only; no revocation"
+      },
+      "accountability": {
+        "value": "no",
+        "reason": "not covered"
+      }
+    },
+    "collaboration_opportunities": "An open trust layer could supply the missing trust anchor for Agent Card signing keys (e.g. a verified-issuer list or DNS binding).",
+    "status_of_evidence": "verified",
+    "sources": [
+      "src-ati-discover-a2a-spec-repo",
+      "src-ati-discover-a2a-site"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "world-agentkit",
+    "name": "World AgentKit (proof-of-human for agents)",
+    "category": "commercial/open-source toolkit (World / Tools for Humanity)",
+    "found": true,
+    "official_website": "https://world.org",
+    "repositories": [
+      "https://github.com/worldcoin/agentkit"
+    ],
+    "github": {
+      "stars": 25,
+      "forks": 4,
+      "contributors": 8,
+      "created_at": "2026-02-23",
+      "last_push": "2026-10-20",
+      "commits_last_90d": 4,
+      "latest_release": "@worldcoin/agentkit-core@0.2.1",
+      "latest_release_date": "2026-08-24",
+      "repo": "worldcoin/agentkit",
+      "archived": true
+    },
+    "licence": "MIT",
+    "maintainers_and_supporters": "World (co-founded by Sam Altman); described by Tools for Humanity, in a statement quoted by TechCrunch, as an extension to x402 v2 built in coordination with Coinbase (company claim).",
+    "funding": "not checked for this stream (World's funding is outside scope)",
+    "production_adoption": "Beta release reported by TechCrunch on 17 March 2026 (\"this week\"). The GitHub repository was marked deprecated on 2026-10-20 and archived; npm @worldcoin/agentkit still had 15,900 downloads in the month to 2026-11-29. The successor location could not be confirmed (docs.world.org/agents/agent-kit returned 404).",
+    "architecture": "An AgentBook contract on Base maps an agent wallet address to an anonymous World ID nullifier hash after verifying a World ID zero-knowledge proof (register(agent, root, nonce, nullifierHash, proof)). A website using x402 challenges the agent to sign a CAIP-122 message, verifies the signature, looks up the registering human in AgentBook and applies an access policy (e.g. limits per human). One human may register many agents; the owner can change the World ID router and group.",
+    "code_inspection": "Read README.md (deprecation notice, flow), contracts/src/AgentBook.sol (register, lookupHuman, onlyOwner setters), listed core/src (verify.ts, agent-book.ts, evm.ts, solana.ts) and x402/src (server.ts, hooks.ts); contracts/test/AgentBook.t.sol present.",
+    "security_maturity": "Foundry tests present; no audit in repository; repository archived; privacy relies on World ID nullifiers.",
+    "human_identity_binding": "Yes: unique-human proof via World ID (Orb iris verification required in the beta, per TechCrunch).",
+    "delegated_permissions": "No fine-grained delegation; binary 'human-backed' plus site policy.",
+    "certificate_issuance": "No.",
+    "dns_integration": "No.",
+    "revocation": "None: AgentBook.sol exposes only register and owner-only configuration functions.",
+    "interoperability": "World ID, x402, CAIP-122 (Sign-In-With-X), EVM and Solana signatures.",
+    "answers": {
+      "who_is_agent": {
+        "value": "partial",
+        "reason": "wallet address only"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "an anonymous unique human, not a named operator"
+      },
+      "owner_verified": {
+        "value": "yes",
+        "reason": "World ID proof of personhood"
+      },
+      "delegated_authority": {
+        "value": "no",
+        "reason": "not modelled"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "request_genuine": {
+        "value": "partial",
+        "reason": "CAIP-122 signed challenge per session"
+      },
+      "credentials_valid": {
+        "value": "partial",
+        "reason": "on-chain lookup; no revocation seen"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "per-human rate limiting, but the human stays anonymous"
+      }
+    },
+    "collaboration_opportunities": "Proof-of-personhood input that preserves anonymity; note dependence on a single biometric network and the repository deprecation.",
+    "status_of_evidence": "partially-verified",
+    "sources": [
+      "src-ati-discover-agentkit-repo",
+      "src-ati-discover-techcrunch-agentkit",
+      "src-ati-discover-npm-downloads"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "billions-kya",
+    "name": "Billions Network Know Your Agent / Verified Agent Identity (formerly Privado ID / Polygon ID)",
+    "category": "commercial network with open-source agent skill",
+    "found": true,
+    "official_website": "https://billions.network",
+    "repositories": [
+      "https://github.com/BillionsNetwork/verified-agent-identity"
+    ],
+    "github": {
+      "stars": 752,
+      "forks": 6565,
+      "contributors": 3,
+      "created_at": "2026-02-20",
+      "last_push": "2026-09-24",
+      "commits_last_90d": 0,
+      "latest_release": "v2.0.4",
+      "latest_release_date": "2026-05-18",
+      "repo": "BillionsNetwork/verified-agent-identity",
+      "archived": false
+    },
+    "licence": "none declared on GitHub",
+    "maintainers_and_supporters": "Billions Network, \"from the team behind Privado ID\" (Biometric Update); the skill code still points at a polygonid.me staging endpoint. The company blog lists Agglayer by Polygon and NESA as users of its agent features, while its HSBC, Sony Bank, TikTok and Sentient \"used by\" entries refer to Privado ID-powered human verification rather than agent identity (company claims).",
+    "funding": "US$30m disclosed in August 2025 (Coinbase Ventures, Polychain Capital, Polygon, Liberty City Ventures, Bitkraft), per Biometric Update.",
+    "production_adoption": "No usage figures published. GitHub shows 752 stars but 6,565 forks and 3 contributors, an unusual ratio that may reflect incentive campaigns; treat as not evidence of adoption.",
+    "architecture": "An agent skill (for OpenClaw-style agents) creates an Ethereum-key-based iden3 DID for the agent, then generates a pairing URL; the human opens it in the Billions wallet and proves uniqueness (proof-of-uniqueness scope) and authentication, and a relay writes an attestation linking the agent DID to the human on chain. Agents prove control by challenge-response signing and can build x402 payment headers.",
+    "code_inspection": "Read SKILL.md, README.md, scripts/linkHumanToAgent.js (createPairing: signed challenge plus POU and auth scopes), scripts/shared/constants.js (relay, resolver, state contract, RHS endpoints, including a staging RHS URL).",
+    "security_maturity": "Prompt-injection guardrails in SKILL.md and a promptfoo config; no tests, audit or licence; private key stored under the user's home directory.",
+    "human_identity_binding": "Yes: zero-knowledge link to a Billions-verified unique human (company describes passport/phone-based verification).",
+    "delegated_permissions": "No fine-grained delegation in the skill.",
+    "certificate_issuance": "No (iden3 credentials).",
+    "dns_integration": "No.",
+    "revocation": "Not seen in the skill.",
+    "interoperability": "iden3 / Privado ID DIDs, ZK proofs, x402; SKILL.md mentions ERC-8004 and attestation registries.",
+    "answers": {
+      "who_is_agent": {
+        "value": "yes",
+        "reason": "agent DID"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "linked to a unique human, not a named organisation"
+      },
+      "owner_verified": {
+        "value": "yes",
+        "reason": "ZK proof of a verified unique human"
+      },
+      "delegated_authority": {
+        "value": "no",
+        "reason": "not modelled"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "request_genuine": {
+        "value": "partial",
+        "reason": "challenge-response signatures"
+      },
+      "credentials_valid": {
+        "value": "partial",
+        "reason": "on-chain attestation; revocation not seen"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "company describes on-chain attestations of who is accountable"
+      }
+    },
+    "collaboration_opportunities": "Privacy-preserving human binding; low code maturity and anomalous GitHub metrics argue for caution.",
+    "status_of_evidence": "partially-verified",
+    "sources": [
+      "src-ati-discover-billions-repo",
+      "src-ati-discover-billions-blog-agents",
+      "src-ati-discover-billions-funding"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "trulioo-kya-dap",
+    "name": "Trulioo Know Your Agent / Digital Agent Passport (with Worldpay and PayOS)",
+    "category": "commercial KYC vendor offering",
+    "found": true,
+    "official_website": "https://www.trulioo.com",
+    "repositories": [],
+    "github": null,
+    "licence": "proprietary",
+    "maintainers_and_supporters": "Trulioo; developed with PayOS; Worldpay announced it would use it for merchants.",
+    "funding": "not publicly verified for this offering",
+    "production_adoption": "Announced collaboration (14 August 2025); press release language is forward-looking (the passport \"will enable merchants\", the framework \"will lay out\" guidelines); no live deployment verified.",
+    "architecture": "Company description only: a Digital Agent Passport is a 'tamper-proof credential bundle' recording verification of the developer's identity, code integrity, user consent and ongoing agent trustworthiness, checked by merchants via Worldpay. No technical specification found.",
+    "code_inspection": "spec only (none public); read the Worldpay press release.",
+    "security_maturity": "unknown",
+    "human_identity_binding": "Claimed: developer KYC and user consent capture.",
+    "delegated_permissions": "Claimed: permission scope and consent.",
+    "certificate_issuance": "unknown",
+    "dns_integration": "unknown",
+    "revocation": "Claimed ongoing status checks; mechanism unknown.",
+    "interoperability": "No standards named.",
+    "answers": {
+      "who_is_agent": {
+        "value": "unknown",
+        "reason": "claimed passport; format not public"
+      },
+      "who_operates": {
+        "value": "unknown",
+        "reason": "developer KYC claimed"
+      },
+      "owner_verified": {
+        "value": "unknown",
+        "reason": "claimed"
+      },
+      "delegated_authority": {
+        "value": "unknown",
+        "reason": "claimed consent capture"
+      },
+      "security_assessed": {
+        "value": "unknown",
+        "reason": "'code integrity' claimed"
+      },
+      "request_genuine": {
+        "value": "unknown",
+        "reason": "not described"
+      },
+      "credentials_valid": {
+        "value": "unknown",
+        "reason": "not described"
+      },
+      "accountability": {
+        "value": "unknown",
+        "reason": "claimed auditable consent record"
+      }
+    },
+    "collaboration_opportunities": "Payments-led KYA; would need an open credential format to interoperate.",
+    "status_of_evidence": "company-claim-only",
+    "sources": [
+      "src-ati-discover-worldpay-trulioo-pr"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "prove-verified-agent",
+    "name": "Prove Verified Agent",
+    "category": "commercial identity-verification offering",
+    "found": true,
+    "official_website": "https://www.prove.com",
+    "repositories": [],
+    "github": null,
+    "licence": "proprietary",
+    "maintainers_and_supporters": "Prove Identity.",
+    "funding": "not checked for this offering",
+    "production_adoption": "Launch reported by Finovate on 27 October 2025 (the Business Wire release URL is dated 23 October 2025 but returned HTTP 403, so that date is unverified); no named customers or availability status in the coverage read.",
+    "architecture": "Company description via trade press: agents receive signed digital credentials tied to a verified person or business anchored on phone numbers, national IDs and payment credentials (Prove Identity Graph); interactions are co-signed by user and merchant keys and checked against a registry of agent publishers, relying parties, merchants and networks. No public specification.",
+    "code_inspection": "spec only (none public); read Finovate coverage; the Business Wire release returned HTTP 403.",
+    "security_maturity": "unknown",
+    "human_identity_binding": "Claimed: yes (phone/ID-anchored identity).",
+    "delegated_permissions": "Claimed: session-level authorisation limits and consent.",
+    "certificate_issuance": "Claimed signed credentials; format unknown.",
+    "dns_integration": "unknown",
+    "revocation": "unknown",
+    "interoperability": "No standards named.",
+    "answers": {
+      "who_is_agent": {
+        "value": "unknown",
+        "reason": "claimed"
+      },
+      "who_operates": {
+        "value": "unknown",
+        "reason": "claimed registry of publishers"
+      },
+      "owner_verified": {
+        "value": "unknown",
+        "reason": "claimed phone/ID anchoring"
+      },
+      "delegated_authority": {
+        "value": "unknown",
+        "reason": "claimed"
+      },
+      "security_assessed": {
+        "value": "unknown",
+        "reason": "not described"
+      },
+      "request_genuine": {
+        "value": "unknown",
+        "reason": "claimed co-signing"
+      },
+      "credentials_valid": {
+        "value": "unknown",
+        "reason": "not described"
+      },
+      "accountability": {
+        "value": "unknown",
+        "reason": "claimed dispute evidence"
+      }
+    },
+    "collaboration_opportunities": "Possible issuer of 'owner verified' credentials if it adopted an open format.",
+    "status_of_evidence": "company-claim-only",
+    "sources": [
+      "src-ati-discover-finovate-prove",
+      "src-ati-discover-prove-pr"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "keycard",
+    "name": "Keycard",
+    "category": "commercial agent IAM platform with open-source SDKs",
+    "found": true,
+    "official_website": "https://keycard.ai",
+    "repositories": [
+      "https://github.com/keycardai/typescript-sdk",
+      "https://github.com/keycardai/python-sdk",
+      "https://github.com/keycardai/go-sdk"
+    ],
+    "github": {
+      "stars": 4,
+      "forks": 1,
+      "contributors": 13,
+      "created_at": "2026-02-18",
+      "last_push": "2026-11-30",
+      "commits_last_90d": 245,
+      "latest_release": null,
+      "latest_release_date": null,
+      "repo": "keycardai/typescript-sdk",
+      "archived": false
+    },
+    "licence": "MIT (SDK); platform proprietary",
+    "maintainers_and_supporters": "Keycard Labs (San Francisco), founded 2025 by former Snyk and Okta leaders (SecurityWeek).",
+    "funding": "US$38m: US$8m seed co-led by Andreessen Horowitz and Boldstart Ventures, US$30m Series A led by Acrew Capital (SecurityWeek, 22 October 2025).",
+    "production_adoption": "No named customers in coverage read. npm @keycardai/oauth had 12,225 downloads in the month to 2026-11-29.",
+    "architecture": "SDK shows a standards-based OAuth design: agents and MCP servers obtain short-lived tokens via RFC 8693 token exchange (subject and actor tokens), client credentials, and workload identity federation from platform tokens (EKS, AWS container, GCP metadata, Fly.io). Packages wrap MCP, A2A, Express, Cloudflare Workers and LangChain. The policy engine and issuance service are closed.",
+    "code_inspection": "Read packages/oauth/src/tokenExchange.ts (grant_type token-exchange, actor_token support) and packages/oauth/src/server/workloadIdentity.ts (token sources); listed packages/.",
+    "security_maturity": "Active SDK (245 commits in 90 days, 13 contributors); no audit or security documentation reviewed.",
+    "human_identity_binding": "Via the user's IdP session when acting on behalf of a user (subject token).",
+    "delegated_permissions": "Yes: task-scoped tokens with actor/subject separation.",
+    "certificate_issuance": "No.",
+    "dns_integration": "No.",
+    "revocation": "Short token lifetimes; platform-side policy (closed).",
+    "interoperability": "OAuth 2.0, RFC 8693, workload identity federation, MCP, A2A.",
+    "answers": {
+      "who_is_agent": {
+        "value": "partial",
+        "reason": "workload/actor identity from federation"
+      },
+      "who_operates": {
+        "value": "partial",
+        "reason": "tenant-scoped"
+      },
+      "owner_verified": {
+        "value": "no",
+        "reason": "not covered beyond IdP"
+      },
+      "delegated_authority": {
+        "value": "yes",
+        "reason": "subject/actor token exchange"
+      },
+      "security_assessed": {
+        "value": "no",
+        "reason": "not covered"
+      },
+      "request_genuine": {
+        "value": "partial",
+        "reason": "bearer tokens"
+      },
+      "credentials_valid": {
+        "value": "yes",
+        "reason": "short-lived signed tokens"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "platform audit (closed)"
+      }
+    },
+    "collaboration_opportunities": "Commercial implementer of the OAuth-for-agents stack; potential test partner for interop.",
+    "status_of_evidence": "partially-verified",
+    "sources": [
+      "src-ati-discover-keycard-securityweek",
+      "src-ati-discover-keycard-sdk-repo",
+      "src-ati-discover-npm-downloads"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "project-nanda",
+    "name": "Project NANDA (NANDA Index and AgentFacts)",
+    "category": "open research project and registry (originated at MIT)",
+    "found": true,
+    "official_website": "https://github.com/projnanda",
+    "repositories": [
+      "https://github.com/projnanda/nanda-index-v2",
+      "https://github.com/projnanda/agentfacts-format",
+      "https://github.com/projnanda/projnanda"
+    ],
+    "github": {
+      "stars": 11,
+      "forks": 11,
+      "contributors": 7,
+      "created_at": "2026-06-09",
+      "last_push": "2026-11-18",
+      "commits_last_90d": 287,
+      "latest_release": null,
+      "latest_release_date": null,
+      "repo": "projnanda/nanda-index-v2",
+      "archived": false
+    },
+    "licence": "Apache-2.0 (nanda-index-v2); none declared for agentfacts-format",
+    "maintainers_and_supporters": "Project NANDA (originated at MIT); organisation README claims 6000+ community members and 61 collaborations (self-reported). An IETF draft by Raskar (draft-raskar-agentic-web-federated-resolution) appears in the Datatracker listing.",
+    "funding": "not publicly verified",
+    "production_adoption": "No production deployment verified; nanda-index-v2 had 287 commits in 90 days.",
+    "architecture": "The NANDA Index stores one index record per organisation and resolves a domain-anchored identifier (urn:air:<publisher-FQDN>:...) to the next discovery object: an AI Catalog, an SVCB DNS pointer, an A2A Agent Card or a personal agent card. Domain ownership is proven with a DNS TXT challenge (node:dns resolveTxt) and personal entries by email. TRUST_CONTRACT.md proposes signed, time-bounded resolution pointers and proof expiry but states these are not yet implemented; AgentFacts is a JSON schema for capabilities, endpoints and certification levels.",
+    "code_inspection": "Read nanda-index-v2 README.md, server/TRUST_CONTRACT.md, grep of server/src/services/domainVerification.ts and organizations.ts (markDomainVerified); agentfacts-format README and schema file list.",
+    "security_maturity": "Server unit and integration tests present; signed responses and revocation are proposals only.",
+    "human_identity_binding": "Personal entries bound to email ownership only.",
+    "delegated_permissions": "No.",
+    "certificate_issuance": "No.",
+    "dns_integration": "Yes: DNS TXT domain-ownership challenge and SVCB pointers.",
+    "revocation": "Proposed (proof expiry), not implemented.",
+    "interoperability": "A2A Agent Cards, AI Catalog, DNS SVCB, DIDs (AgentFacts provider field).",
+    "answers": {
+      "who_is_agent": {
+        "value": "partial",
+        "reason": "resolvable identifier, discovery only"
+      },
+      "who_operates": {
+        "value": "yes",
+        "reason": "DNS-proven domain owner"
+      },
+      "owner_verified": {
+        "value": "partial",
+        "reason": "domain control, not legal identity"
+      },
+      "delegated_authority": {
+        "value": "no",
+        "reason": "explicitly out of scope"
+      },
+      "security_assessed": {
+        "value": "partial",
+        "reason": "AgentFacts has certification fields; issuance unclear"
+      },
+      "request_genuine": {
+        "value": "no",
+        "reason": "index does not authenticate runtime calls"
+      },
+      "credentials_valid": {
+        "value": "no",
+        "reason": "signed pointers not implemented"
+      },
+      "accountability": {
+        "value": "partial",
+        "reason": "domain owner of record"
+      }
+    },
+    "collaboration_opportunities": "Discovery/registry layer with DNS proof; complementary to identity credentials; open issues #61 and #92 are natural contribution points.",
+    "status_of_evidence": "partially-verified",
+    "sources": [
+      "src-ati-discover-nanda-index-repo",
+      "src-ati-discover-nanda-agentfacts-repo",
+      "src-ati-discover-projnanda-readme",
+      "src-ati-discover-nanda-arxiv",
+      "src-ati-discover-ietf-agent-drafts-api"
+    ],
+    "measured_at": "2026-11-30"
+  },
+  {
+    "id": "indicio-proven",
+    "name": "Indicio Proven (marketed as ProvenAI for agents)",
+    "category": "commercial verifiable-credential platform",
+    "found": true,
+    "official_website": "https://indicio.tech",
+    "repositories": [],
+    "github": null,
+    "licence": "proprietary (Indicio publishes ACA-Py/DIDComm libraries separately)",
+    "maintainers_and_supporters": "Indicio.",
+    "funding": "not publicly verified",
+    "production_adoption": "Proven is used for human KYC/KYB credentials by airlines, airports and financial institutions (company statements reported by Biometric Update, September 2026); issuing credentials to agents is described as roadmap, not shipped.",
+    "architecture": "Company description only: W3C verifiable credentials and ISO mDL credentials in user wallets, DIDComm messaging; demonstrated an AI agent verifying a human's Digital Travel Credential before granting LLM access. Agent-to-agent mutual authentication and delegation were 'not yet shown'.",
+    "code_inspection": "spec only; read Biometric Update article. Indicio's public GitHub repositories are generic SSI libraries, not the agent product.",
+    "security_maturity": "unknown",
+    "human_identity_binding": "Yes for humans presenting credentials to agents.",
+    "delegated_permissions": "Not shown.",
+    "certificate_issuance": "VCs for humans; agent credentials planned.",
+    "dns_integration": "unknown",
+    "revocation": "unknown for agents",
+    "interoperability": "W3C VCs, DIDs, ISO 18013-5/-7 mDL, DIDComm.",
+    "answers": {
+      "who_is_agent": {
+        "value": "no",
+        "reason": "agent credentials not yet shipped"
+      },
+      "who_operates": {
+        "value": "unknown",
+        "reason": "not described"
+      },
+      "owner_verified": {
+        "value": "partial",
+        "reason": "human credentials verified by agents"
+      },
+      "delegated_authority": {
+        "value": "no",
+        "reason": "not shown"
+      },
+      "security_assessed": {
+        "value": "unknown",
+        "reason": "not described"
+      },
+      "request_genuine": {
+        "value": "unknown",
+        "reason": "not described"
+      },
+      "credentials_valid": {
+        "value": "partial",
+        "reason": "VC verification for human credentials"
+      },
+      "accountability": {
+        "value": "unknown",
+        "reason": "not described"
+      }
+    },
+    "collaboration_opportunities": "Possible issuer of human/organisation credentials in a VC-based trust layer; agent features not yet real.",
+    "status_of_evidence": "company-claim-only",
+    "sources": [
+      "src-ati-discover-indicio-biometricupdate"
+    ],
+    "measured_at": "2026-11-30"
+  }
+]

@@ -1,0 +1,2285 @@
+{
+  "stream": "standards",
+  "as_of": "2026-11-30",
+  "measurement_notes": "GitHub figures measured 2026-11-30 with the authenticated GitHub REST API. contributors = last page of /contributors?per_page=1&anon=1 (includes anonymous committers). commits_last_90d = commits on the default branch since 2026-09-01T00:00:00Z (90 days). latest_release = GitHub Releases 'latest' endpoint; null where the repository publishes no GitHub releases. Answers describe whether the standard or project provides a mechanism to answer each trust question, not whether any deployment does.",
+  "projects": [
+    {
+      "id": "ietf-web-bot-auth",
+      "name": "IETF Web Bot Auth working group (draft-ietf-webbotauth-httpsig-protocol and related drafts)",
+      "category": "standard (IETF, Internet-Draft)",
+      "found": true,
+      "official_website": "https://datatracker.ietf.org/wg/webbotauth/about/",
+      "repositories": [
+        "https://github.com/webbotauth/draft-ietf-webbotauth-httpsig-protocol",
+        "https://github.com/thibmeu/draft-meunier-webbotauth-registry"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 11,
+        "forks": 21,
+        "contributors": 15,
+        "created_at": "2025-04-10",
+        "last_push": "2026-11-26",
+        "commits_last_90d": 18,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "Active IETF WG. Protocol draft authors from Cloudflare and Google; registry/Signature Agent Card draft authors from Cloudflare and Amazon. Related individual drafts from Cisco and independent authors (Rescorla/Barnes anonymous bot auth), M. Nottingham (use cases), Google (crawler best practices, IP-range format).",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "The protocol is deployed by Cloudflare as a bot verification method (see cloudflare-verified-bots-signed-agents). The WG document itself is only at revision -01 (29 Oct 2026); the charter milestone to send authentication specs to the IESG by 30 Apr 2026 has passed without that happening.",
+      "architecture": "A client (bot or agent platform) signs each outbound HTTP request with RFC 9421 HTTP Message Signatures, using tag=\"web-bot-auth\", created/expires parameters (expires RECOMMENDED no more than 24 hours) and a keyid that is a JWK thumbprint. A Signature-Agent header names where the verifier can fetch the signer's public keys: a JWKS key directory served at /.well-known/http-message-signatures-directory, itself signed. A companion individual draft defines a 'Signature Agent Card' JSON document reusing OAuth Dynamic Client Registration metadata (client_name, contacts, jwks_uri, purpose and rate expectations).",
+      "code_inspection": "Spec only for the WG drafts: read draft-ietf-webbotauth-httpsig-protocol-01 (abstract, signature parameters, replay section), draft-meunier-web-bot-auth-architecture-05, draft-meunier-http-message-signatures-directory-05, draft-meunier-webbotauth-httpsig-directory-00, draft-meunier-webbotauth-registry-04 (abstract), draft-rescorla-anonymous-webbotauth-01 and draft-nottingham-webbotauth-use-cases-02 (abstracts). Implementation inspected separately under cloudflare-web-bot-auth.",
+      "security_maturity": "Internet-Draft with Security Considerations; the protocol draft leaves replay protection, including the nonce parameter, to RFC 9421 and adds no nonce requirement of its own. No formal analysis or audit found. Keys are self-published by the operator; trust in the key is a verifier policy decision.",
+      "human_identity_binding": "None. The WG charter explicitly puts authenticating the end user of a client or agent out of scope.",
+      "delegated_permissions": "None. Identifies the bot operator's signing key only; the charter also excludes a vocabulary for bot intents. The Signature Agent Card can state purpose and rate expectations, which is self-declared metadata, not delegated authority.",
+      "certificate_issuance": "No certificates. Raw public keys in a JWKS directory controlled by the operator.",
+      "dns_integration": "Indirect: the Signature-Agent value is an https URL, so the operator's identity is anchored in a domain name and Web PKI (TLS) when the directory is fetched. No DNS records are defined.",
+      "revocation": "Key rotation/removal by editing the directory; signatures are short-lived via expires. No revocation list or status protocol.",
+      "interoperability": "RFC 9421 HTTP Message Signatures, JWK/JWKS (RFC 7517) and JWK thumbprints (RFC 7638), well-known URIs (RFC 8615), OAuth Dynamic Client Registration metadata (registry draft).",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Identifies the signing operator/agent platform via its key directory URL, not an individual agent instance."
+        },
+        "who_operates": {
+          "value": "yes",
+          "reason": "Signature-Agent points at the operator's own domain; the Signature Agent Card adds name and contacts."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "No verification of the legal entity or owner; out of scope."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Charter excludes end-user authentication and intent vocabulary."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "No security assessment of the agent."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "Each request carries an RFC 9421 signature covering @authority and Signature-Agent with a short validity window."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Key validity is whatever the directory currently publishes; no status mechanism."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Attributable to a domain operator; no audit or liability framework."
+        }
+      },
+      "collaboration_opportunities": "Contribute use cases on small-business origins (verifying agents without a CDN) to the WG; comment on draft-meunier-webbotauth-registry (Signature Agent Card) as the natural place for operator metadata; implement and report interoperability results against crawltest.com and the WG drafts.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-dt-webbotauth-charter",
+        "src-ati-standards-draft-webbotauth-protocol-01",
+        "src-ati-standards-draft-meunier-arch-05",
+        "src-ati-standards-draft-meunier-directory-05",
+        "src-ati-standards-draft-meunier-wba-directory-00",
+        "src-ati-standards-draft-meunier-wba-registry-04",
+        "src-ati-standards-draft-rescorla-anon-wba-01",
+        "src-ati-standards-draft-nottingham-wba-use-cases-02",
+        "src-ati-standards-dt-api-webbotauth-drafts",
+        "src-ati-standards-dt-doc-webbotauth-httpsig-protocol",
+        "src-ati-standards-gh-wba-protocol"
+      ],
+      "github_note": "Verifier 2026-11-30: metrics are for webbotauth/draft-ietf-webbotauth-httpsig-protocol only. The previously listed thibmeu/http-message-signatures-directory redirects to that same repository (removed as a duplicate). thibmeu/draft-meunier-webbotauth-registry measured separately: 0 stars, 0 forks, 1 contributor, created 2026-09-10, 3 commits since 2026-09-01."
+    },
+    {
+      "id": "rfc9421-http-message-signatures",
+      "name": "RFC 9421 HTTP Message Signatures",
+      "category": "standard (IETF RFC, Proposed Standard)",
+      "found": true,
+      "official_website": "https://www.rfc-editor.org/rfc/rfc9421",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "IETF HTTP WG; editors A. Backman, J. Richer, M. Sporny.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Used as the signing layer of Web Bot Auth (Cloudflare verification) and WIMSE HTTP-signature authentication; wider deployment figures not measured.",
+      "architecture": "Defines how to build a canonical signature base from selected HTTP message components (derived components such as @method, @authority, @path plus header fields) and signature parameters (created, expires, nonce, keyid, alg, tag), and carries the result in Signature-Input and Signature headers. Key distribution and trust are out of scope.",
+      "code_inspection": "Spec: RFC 9421 abstract and table of contents. Implementation read in cloudflare/web-bot-auth packages/http-message-sig/src/core.ts (1,119 lines) which implements the signature base construction and verification.",
+      "security_maturity": "Proposed Standard (Feb 2024) after IETF review. Replay protection depends on created/expires/nonce policy chosen by the verifier.",
+      "human_identity_binding": "None.",
+      "delegated_permissions": "None.",
+      "certificate_issuance": "None; key material is out of scope.",
+      "dns_integration": "None.",
+      "revocation": "None; out of scope.",
+      "interoperability": "Building block for Web Bot Auth, WIMSE draft-ietf-wimse-http-signature and AIMS application-layer authentication.",
+      "answers": {
+        "who_is_agent": {
+          "value": "no",
+          "reason": "Only proves possession of a key."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Key-to-operator mapping is out of scope."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Out of scope."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Out of scope."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Out of scope."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "Core purpose: integrity and origin of an HTTP message under a key."
+        },
+        "credentials_valid": {
+          "value": "no",
+          "reason": "No credential status."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "Out of scope."
+        }
+      },
+      "collaboration_opportunities": "Reuse rather than reinvent: any agent trust layer should sign with RFC 9421 so existing verifiers interoperate.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-rfc9421",
+        "src-ati-standards-gh-web-bot-auth-code"
+      ]
+    },
+    {
+      "id": "cloudflare-web-bot-auth",
+      "name": "cloudflare/web-bot-auth (reference implementation)",
+      "category": "open-source implementation",
+      "found": true,
+      "official_website": "https://github.com/cloudflare/web-bot-auth",
+      "repositories": [
+        "https://github.com/cloudflare/web-bot-auth"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 194,
+        "forks": 52,
+        "contributors": 22,
+        "created_at": "2025-04-14",
+        "last_push": "2026-11-28",
+        "commits_last_90d": 61,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "Apache-2.0 (GitHub)",
+      "maintainers_and_supporters": "Cloudflare (22 contributors incl. anonymous).",
+      "funding": "Corporate project of Cloudflare; no separate funding.",
+      "production_adoption": "npm package web-bot-auth: latest 0.2.0 (31 Aug 2026), 1,016,891 downloads 31 Oct to 29 Nov 2026. Rust crate web-bot-auth: latest 0.8.0 (10 Nov 2026), 989,196 all-time downloads. Download counts include CI and mirrors and are not proof of production use.",
+      "architecture": "TypeScript packages (http-message-sig, web-bot-auth, jsonwebkey-thumbprint) and Rust crates (web-bot-auth, http-signature-directory). Signing supports ed25519 and rsa-pss-sha512, generates 64-byte nonces and requires created/expires; verification enforces tag 'web-bot-auth', required parameters created/expires/keyid/tag, a default maxAge of 86,400 s, a zero default clock skew, and requires the signature to cover signature-agent when that header is present. Keys are resolved by a caller-supplied resolver; replay checking is left to an optional caller 'validate' hook.",
+      "code_inspection": "Read packages/web-bot-auth/src/index.ts (constants HTTP_MESSAGE_SIGNATURE_TAG, SIGNATURE_AGENT_HEADER, well-known path, NONCE_LENGTH_IN_BYTES; sign/verify policy checks), packages/web-bot-auth/src/registry.ts (SignatureAgentCard interface: client_id, client_name, client_uri, logo_uri, contacts, jwks_uri, jwks, ips_uri, web_bot_auth), crates/http-signature-directory/src/main.rs (CLI that fetches a key directory, checks content type application/http-message-signatures-directory+json and verifies the directory's own signature), .github/workflows/pullrequest.yml (npm lint/test, cargo clippy -D warnings, fmt, test), test counts by grep. Nothing was executed.",
+      "security_maturity": "CI runs unit tests (about 54 #[test] functions across the Rust crates and about 61 it()/test() cases across the TS test files, counted by grep), clippy with warnings as errors, and a Semgrep workflow. No SECURITY.md in the repository root, no GitHub security advisories published, no external audit found.",
+      "human_identity_binding": "None.",
+      "delegated_permissions": "None.",
+      "certificate_issuance": "None (raw keys, JWK thumbprints).",
+      "dns_integration": "Key directory fetched over HTTPS from the operator's domain.",
+      "revocation": "None beyond removing keys from the directory and short expiry.",
+      "interoperability": "RFC 9421, JWKS, JWK thumbprint (RFC 7638), Web Bot Auth drafts; examples for Cloudflare Workers, Caddy plugin (Go), HTTPie plugin, browser extension.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Identifies the signing key and its directory."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Directory URL / Signature Agent Card name the operator."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not implemented."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Not implemented."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not implemented."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "Implements RFC 9421 verification with Web Bot Auth policy."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Validity window only; replay via caller hook."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "No audit trail."
+        }
+      },
+      "collaboration_opportunities": "Use as the verifier library in a small-business reference implementation; contribute a replay-cache helper and an origin-side policy example that does not depend on a CDN.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-gh-web-bot-auth-code",
+        "src-ati-standards-gh-web-bot-auth",
+        "src-ati-standards-npm-web-bot-auth",
+        "src-ati-standards-crates-web-bot-auth"
+      ]
+    },
+    {
+      "id": "cloudflare-verified-bots-signed-agents",
+      "name": "Cloudflare Verified Bots / Signed Agents (BotBase)",
+      "category": "commercial service (CDN agent verification)",
+      "found": true,
+      "official_website": "https://developers.cloudflare.com/bots/concepts/bot/signed-agents/",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "proprietary service",
+      "maintainers_and_supporters": "Cloudflare.",
+      "funding": "Commercial product of a listed company; not applicable.",
+      "production_adoption": "Company claim: signed agents launched 28 Aug 2025 with ChatGPT agent (OpenAI), Goose (Block), Browserbase and Anchor Browser named as first cohort. Since 1 Jul 2026, per Cloudflare docs, signed agents are folded into Verified Bots with a BotBase 'Direct' or 'Intermediary' operator label.",
+      "architecture": "Operators submit a bot through the Cloudflare dashboard (BotBase submission form) choosing 'Request Signature' and a key directory URL; Cloudflare then validates Web Bot Auth signatures at its edge. Cloudflare's requirements: Ed25519 only; Signature-Input must include tag, keyid, created and expires; Signature-Agent must be an https URL in quoted form and be a covered component; the directory must be served with the http-message-signatures-directory media type and be signed. Nonces are not validated, so Cloudflare advises short expiry (about a minute).",
+      "code_inspection": "Docs only (service is closed source).",
+      "security_maturity": "Closed service; policy enforcement includes removal from the allowlist for breaches (e.g. shared IP ranges, purpose mismatch, ignoring crawl-delay). No independent assessment found. Cloudflare states it does not protect against replay at the nonce level.",
+      "human_identity_binding": "None for end users; Cloudflare says it is testing the Forwarded header (RFC 7239) to pass end-user information for 'Intermediary' agents (company claim).",
+      "delegated_permissions": "None.",
+      "certificate_issuance": "None.",
+      "dns_integration": "Reverse DNS and IP lists are alternative verification methods; Web Bot Auth keys are fetched from the operator's domain.",
+      "revocation": "Cloudflare can revoke Verified status, including for all of an organisation's bots after repeated violations; key rotation is coordinated with Cloudflare.",
+      "interoperability": "Web Bot Auth drafts (pinned versions in docs: directory-03, architecture-02), RFC 9421.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "A named, reviewed bot or agent platform."
+        },
+        "who_operates": {
+          "value": "yes",
+          "reason": "Cloudflare reviews the submitting organisation and labels Direct/Intermediary."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Manual review by Cloudflare; criteria not public in detail."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "No delegation model."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Behavioural policy review, not a security assessment. Verifier 2026-11-30: changed from 'partial', which contradicted this reason."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "Edge verification of Web Bot Auth signatures."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Verified status can be revoked by Cloudflare."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Policy-based removal; central, not open."
+        }
+      },
+      "collaboration_opportunities": "Treat as the largest deployed verifier; test interoperability of an open verifier against crawltest.com/cdn-cgi/web-bot-auth. Note the centralisation risk: verification status is granted by one provider.",
+      "status_of_evidence": "company-claim-only",
+      "sources": [
+        "src-ati-standards-cf-signed-agents-blog",
+        "src-ati-standards-cf-signed-agents-docs",
+        "src-ati-standards-cf-wba-docs"
+      ]
+    },
+    {
+      "id": "akamai-agent-verification",
+      "name": "Akamai agent / Web Bot Auth verification",
+      "category": "commercial service (CDN agent verification)",
+      "found": false,
+      "official_website": null,
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "unknown",
+      "maintainers_and_supporters": "Akamai",
+      "funding": "not applicable",
+      "production_adoption": "not verified",
+      "architecture": "unknown: a TechDocs path /bot-manager/docs/web-bot-auth exists but redirects to a customer login, so its content was not read. No public Akamai page describing Web Bot Auth support was retrieved; an Akamai blog URL attempted returned HTTP 403. Web search was unavailable in this session (shared search budget exhausted).",
+      "code_inspection": "none",
+      "security_maturity": "unknown",
+      "human_identity_binding": "unknown",
+      "delegated_permissions": "unknown",
+      "certificate_issuance": "unknown",
+      "dns_integration": "unknown",
+      "revocation": "unknown",
+      "interoperability": "unknown",
+      "answers": {
+        "who_is_agent": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "who_operates": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "owner_verified": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "delegated_authority": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "security_assessed": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "request_genuine": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "credentials_valid": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "accountability": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        }
+      },
+      "collaboration_opportunities": "Re-check with web search; ask Akamai for public documentation.",
+      "status_of_evidence": "not-found",
+      "sources": [
+        "src-ati-standards-akamai-techdocs-wba"
+      ]
+    },
+    {
+      "id": "fastly-agent-verification",
+      "name": "Fastly agent / Web Bot Auth verification",
+      "category": "commercial service (CDN agent verification)",
+      "found": false,
+      "official_website": "https://www.fastly.com/products/bot-management",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "unknown",
+      "maintainers_and_supporters": "Fastly",
+      "funding": "not applicable",
+      "production_adoption": "not verified",
+      "architecture": "Not found. The Fastly Bot Management product page (fetched 30 Nov 2026) does not mention Web Bot Auth, HTTP message signatures or cryptographic agent verification; it mentions integration with Apple's Automatic Verification and edge behavioural detection. Three guessed documentation URLs returned 404. Web search was unavailable in this session.",
+      "code_inspection": "none",
+      "security_maturity": "unknown",
+      "human_identity_binding": "unknown",
+      "delegated_permissions": "unknown",
+      "certificate_issuance": "unknown",
+      "dns_integration": "unknown",
+      "revocation": "unknown",
+      "interoperability": "Product page mentions Apple Automatic Verification (Private Access Tokens) only.",
+      "answers": {
+        "who_is_agent": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "who_operates": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "owner_verified": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "delegated_authority": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "security_assessed": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "request_genuine": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "credentials_valid": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "accountability": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        }
+      },
+      "collaboration_opportunities": "Re-check with web search.",
+      "status_of_evidence": "not-found",
+      "sources": [
+        "src-ati-standards-fastly-bot-mgmt"
+      ]
+    },
+    {
+      "id": "ietf-wimse",
+      "name": "IETF WIMSE (Workload Identity in Multi System Environments) working group",
+      "category": "standard (IETF, Internet-Drafts)",
+      "found": true,
+      "official_website": "https://datatracker.ietf.org/wg/wimse/about/",
+      "repositories": [
+        "https://github.com/ietf-wg-wimse"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 11,
+        "forks": 18,
+        "contributors": 16,
+        "created_at": "2024-02-07",
+        "last_push": "2026-11-24",
+        "commits_last_90d": 28,
+        "latest_release": "draft-ietf-wimse-arch-08",
+        "latest_release_date": "2026-07-06"
+      },
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "Active IETF WG. Architecture draft authors from Palo Alto Networks, Zscaler and UniBw M.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "SPIRE 1.16.0 (5 Nov 2026) added experimental WIT-SVID support (a SPIFFE profile of the WIMSE Workload Identity Token). Other production use not measured.",
+      "architecture": "Defines workload identifiers (URIs within a trust domain), workload credentials (Workload Identity Token, WIT, a JWT with a cnf key binding, and X.509 Workload Identity Certificates) and workload-to-workload authentication either with a Workload Proof Token or with RFC 9421 HTTP signatures, or mutual TLS. Twelve WG drafts are listed in Datatracker; draft-ietf-wimse-http-signature-09 is in AD Evaluation.",
+      "code_inspection": "Spec: read draft-ietf-wimse-arch-09 abstract; Datatracker group listing and states. Implementation: spiffe/spire pkg/server/ca/ca.go SignWorkloadWITSVID and credtemplate builder (WIT claims sub/exp/iat/cnf.jwk, JOSE type 'wit+jwt').",
+      "security_maturity": "Drafts with security considerations; no RFC yet. Implementation maturity inherited from SPIFFE/SPIRE where used.",
+      "human_identity_binding": "None in core WIMSE (workload identity). draft-ni-wimse-ai-agent-identity discusses binding an agent identity to an accountable user or organisation (individual draft).",
+      "delegated_permissions": "Not in WIMSE core; deferred to OAuth (see AIMS, transaction tokens).",
+      "certificate_issuance": "Yes: WIT (JWT) and X.509 workload certificates issued by a trust-domain issuer.",
+      "dns_integration": "Trust domains are typically DNS-like names; no DNS records defined.",
+      "revocation": "Short-lived credentials; no revocation protocol defined in the drafts read.",
+      "interoperability": "SPIFFE (SPIFFE IDs, X.509-SVID, WIT-SVID), RFC 9421, JOSE/JWT, mTLS, OAuth.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "Workload identifier URI per agent workload."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Trust domain identifies the operating organisation."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Deferred to OAuth."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "WPT or RFC 9421 signatures bind requests to workload keys."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Expiry-based."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Identifier supports audit; no accountability framework."
+        }
+      },
+      "collaboration_opportunities": "Track draft-ietf-wimse-http-signature as the most mature piece; consider WIT for agent-to-service calls within an operator's trust domain.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-dt-api-wimse-drafts",
+        "src-ati-standards-draft-wimse-arch-09",
+        "src-ati-standards-dt-doc-wimse-arch",
+        "src-ati-standards-dt-doc-wimse-http-signature",
+        "src-ati-standards-gh-wimse-arch",
+        "src-ati-standards-gh-spire-code",
+        "src-ati-standards-spiffe-specs",
+        "src-ati-standards-draft-ni-wimse-ai-agent-04"
+      ],
+      "github_note": "Verifier 2026-11-30: the listed URL is the ietf-wg-wimse organisation; the metrics are for ietf-wg-wimse/draft-ietf-wimse-arch only."
+    },
+    {
+      "id": "ietf-wimse-aims",
+      "name": "AI Identity Management System (draft-ietf-wimse-aims, formerly draft-klrc-aiagent-auth)",
+      "category": "standard (IETF WG Internet-Draft, Informational)",
+      "found": true,
+      "official_website": "https://datatracker.ietf.org/doc/draft-ietf-wimse-aims/",
+      "repositories": [
+        "https://github.com/ietf-wg-wimse/draft-ietf-wimse-aims"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 24,
+        "forks": 12,
+        "contributors": 11,
+        "created_at": "2025-11-05",
+        "last_push": "2026-11-29",
+        "commits_last_90d": 42,
+        "latest_release": "draft-ietf-wimse-aims-01",
+        "latest_release_date": "2026-11-02"
+      },
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "Authors from Defakto Security, AWS, Zscaler, Ping Identity, OpenAI and Okta. The GitHub repository PieterKas/agent2agent-auth-framework (source of draft-klrc-aiagent-auth) now redirects to ietf-wg-wimse/draft-ietf-wimse-aims.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Not applicable (best-practice document).",
+      "architecture": "Treats agents as workloads. Each agent MUST have exactly one WIMSE identifier (MAY be a SPIFFE ID) and MUST hold short-lived credentials cryptographically bound to it (WIT, WIC, X.509-SVID, WIT-SVID or JWT-SVID). Authentication uses mTLS, WIMSE Proof Tokens or HTTP Message Signatures; authorisation reuses OAuth 2.0 (user-delegated and agent-own authorisation, transaction tokens, cross-domain chaining, human-in-the-loop, discovery metadata). It explicitly avoids defining new protocols and aims to identify gaps.",
+      "code_inspection": "Spec only: read draft-ietf-wimse-aims-01 table of contents and sections 6 (Agent Identifier) and 7 (Agent Credentials); compared abstract with draft-klrc-aiagent-auth-03 (identical).",
+      "security_maturity": "Informational WG document, revision -01. No implementation conformance tests.",
+      "human_identity_binding": "Via OAuth user delegation (section 10.5.1) and human-in-the-loop guidance (10.8); no identity proofing.",
+      "delegated_permissions": "Yes, by profiling OAuth 2.0 access tokens, token exchange and transaction tokens; 'agent mission' section.",
+      "certificate_issuance": "Defers to WIMSE/SPIFFE issuers.",
+      "dns_integration": "None specific.",
+      "revocation": "Short-lived credentials; monitoring/remediation section 11; no new revocation protocol.",
+      "interoperability": "WIMSE, SPIFFE, OAuth 2.0/2.1, RFC 8693, transaction tokens, identity chaining, RFC 9421, mTLS.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "Unique WIMSE identifier per agent."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Trust domain of the identifier."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Only through the OAuth authorisation server's user authentication."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "OAuth-based delegation guidance."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed beyond 'agent compliance' section heading."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "mTLS, WPT or RFC 9421."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Expiry; OAuth token introspection."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Audit and observability guidance."
+        }
+      },
+      "collaboration_opportunities": "The most authoritative 'use existing standards' map for agent authN/Z; submit small-business and cross-organisation (open web) gaps to the WIMSE list.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-draft-wimse-aims-01",
+        "src-ati-standards-draft-klrc-aiagent-auth-03",
+        "src-ati-standards-dt-api-wimse-drafts",
+        "src-ati-standards-dt-doc-wimse-aims",
+        "src-ati-standards-gh-wimse-aims"
+      ]
+    },
+    {
+      "id": "oauth-token-exchange-rfc8693",
+      "name": "OAuth 2.0 Token Exchange (RFC 8693)",
+      "category": "standard (IETF RFC, Proposed Standard)",
+      "found": true,
+      "official_website": "https://www.rfc-editor.org/rfc/rfc8693",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "IETF OAuth WG.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Widely referenced by later agent drafts (ID-JAG, identity chaining, transaction tokens, AIMS); deployment not measured here.",
+      "architecture": "A token endpoint grant that exchanges a subject_token (and optionally an actor_token) for a new token; the 'act' claim records the acting party, giving a delegation chain (subject = user, actor = agent).",
+      "code_inspection": "Spec only: RFC 8693 abstract and act claim (usage confirmed in draft-ietf-oauth-identity-assertion-authz-grant-06 and draft-oauth-ai-agents-on-behalf-of-user-02 abstracts).",
+      "security_maturity": "Proposed Standard since Jan 2020.",
+      "human_identity_binding": "Subject token can represent the user; no proofing.",
+      "delegated_permissions": "Yes: delegation/impersonation semantics with act claim and scopes/audience.",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "Depends on the issuing authorisation server (token lifetime, introspection).",
+      "interoperability": "OAuth 2.0, JWT.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Actor identity via actor_token/act claim."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Delegation chain user to actor."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Bearer tokens unless combined with DPoP/mTLS."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Via AS token lifetime/introspection."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "act claim gives an auditable chain."
+        }
+      },
+      "collaboration_opportunities": "Foundation for 'agent acts for user' tokens; reuse rather than invent a new delegation format.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-rfc8693",
+        "src-ati-standards-draft-id-jag-06",
+        "src-ati-standards-draft-obo-ai-agents-02"
+      ]
+    },
+    {
+      "id": "oauth-rar-rfc9396",
+      "name": "OAuth 2.0 Rich Authorization Requests (RFC 9396)",
+      "category": "standard (IETF RFC, Proposed Standard)",
+      "found": true,
+      "official_website": "https://www.rfc-editor.org/rfc/rfc9396",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "IETF OAuth WG.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "unknown",
+      "architecture": "Adds an authorization_details parameter carrying typed JSON objects (e.g. a payment of a given amount to a given payee) so consent and tokens express fine-grained, transaction-specific permissions rather than coarse scopes.",
+      "code_inspection": "Spec only: RFC 9396 abstract and payment_initiation example.",
+      "security_maturity": "Proposed Standard since May 2023; the RFC's own examples include payment initiation as designated in open banking.",
+      "human_identity_binding": "None.",
+      "delegated_permissions": "Yes: fine-grained, typed permissions bound into consent and tokens.",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "Via the authorisation server.",
+      "interoperability": "OAuth 2.0/2.1, GNAP uses a similar access-rights structure.",
+      "answers": {
+        "who_is_agent": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Fine-grained authorisation details (e.g. spend limits)."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Via AS."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Authorisation details are auditable."
+        }
+      },
+      "collaboration_opportunities": "Natural format for bounded agent mandates (amount, merchant, expiry) in agent commerce.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-rfc9396"
+      ]
+    },
+    {
+      "id": "oauth-2-1",
+      "name": "OAuth 2.1 Authorization Framework (draft-ietf-oauth-v2-1)",
+      "category": "standard (IETF WG Internet-Draft)",
+      "found": true,
+      "official_website": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/",
+      "repositories": [
+        "https://github.com/oauth-wg/oauth-v2-1"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 112,
+        "forks": 55,
+        "contributors": 26,
+        "created_at": "2020-02-10",
+        "last_push": "2026-11-19",
+        "commits_last_90d": 57,
+        "latest_release": "draft-ietf-oauth-v2-1-16",
+        "latest_release_date": "2026-09-03"
+      },
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "Editors from Hellō, Okta and SPRIND.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Not yet an RFC (revision -17, 31 Oct 2026, WG Document). MCP authorisation pins draft-ietf-oauth-v2-1-13.",
+      "architecture": "Consolidates OAuth 2.0 (RFC 6749/6750) with security best practice: PKCE required, implicit and password grants removed, exact redirect URI matching.",
+      "code_inspection": "Spec only: abstract and header of -17.",
+      "security_maturity": "Long-running WG document; incorporates OAuth security BCP.",
+      "human_identity_binding": "None (authorisation, not identity).",
+      "delegated_permissions": "Yes (scopes, resource owner consent).",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "Token revocation and refresh rotation are referenced; AS-specific.",
+      "interoperability": "Basis of MCP authorisation and most agent OAuth drafts.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Client identity only."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Scoped access on behalf of a resource owner."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Bearer tokens unless sender-constrained."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "AS token lifetime."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "Not addressed."
+        }
+      },
+      "collaboration_opportunities": "Track final RFC; MCP depends on it.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-draft-oauth-v2-1-17",
+        "src-ati-standards-dt-api-states",
+        "src-ati-standards-gh-oauth-v2-1",
+        "src-ati-standards-mcp-auth-2026-07-28"
+      ]
+    },
+    {
+      "id": "oauth-transaction-tokens",
+      "name": "OAuth Transaction Tokens (draft-ietf-oauth-transaction-tokens) and 'for agents' extension",
+      "category": "standard (IETF WG Internet-Draft + individual draft)",
+      "found": true,
+      "official_website": "https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/",
+      "repositories": [
+        "https://github.com/oauth-wg/oauth-transaction-tokens"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 17,
+        "forks": 17,
+        "contributors": 16,
+        "created_at": "2023-06-11",
+        "last_push": "2026-11-26",
+        "commits_last_90d": 0,
+        "latest_release": "draft-ietf-oauth-transaction-tokens-04",
+        "latest_release_date": "2024-12-30"
+      },
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD (GitHub repo shows MIT)",
+      "maintainers_and_supporters": "Authors from CrowdStrike, Practical Identity LLC and Defakto Security; agent extension by an individual author (A. Raut).",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Not yet an RFC; WG state 'WG Consensus: Waiting for Write-Up'. GitHub default branch shows no commits since 1 Sep 2026 although the repository was pushed on 26 Nov 2026.",
+      "architecture": "A Transaction Token Service issues short-lived signed JWTs (Txn-Tokens) that carry user identity, workload identity and authorisation context through a call chain within one trust domain. draft-araut-oauth-transaction-tokens-for-agents-03 adds an agentic_ctx claim, replaced by the service at each agent hop while sub and act stay immutable.",
+      "code_inspection": "Spec only: abstracts of -11 and draft-araut-...-03; Datatracker state.",
+      "security_maturity": "Near WG completion; intra-domain only.",
+      "human_identity_binding": "Carries the initiating user's identity (sub).",
+      "delegated_permissions": "Carries authorisation context down the chain; agent extension adds per-hop agent context.",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "Very short lifetimes; no revocation.",
+      "interoperability": "OAuth 2.0, RFC 8693 token exchange, JWT; referenced by AIMS.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Agent context in agentic_ctx (individual draft)."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Trust domain issuing the token."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Propagates user and authorisation context."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "Signed tokens within the domain."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Short-lived."
+        },
+        "accountability": {
+          "value": "yes",
+          "reason": "Immutable sub/act chain aids audit."
+        }
+      },
+      "collaboration_opportunities": "Relevant inside agent platforms, not between independent web origins.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-draft-txn-tokens-11",
+        "src-ati-standards-draft-araut-txn-agents-03",
+        "src-ati-standards-dt-doc-txn-tokens",
+        "src-ati-standards-gh-txn-tokens"
+      ]
+    },
+    {
+      "id": "oauth-agent-individual-drafts",
+      "name": "Individual OAuth drafts for AI agents (on-behalf-of user, AI agent instance profile, and others)",
+      "category": "standard proposals (IETF individual Internet-Drafts)",
+      "found": true,
+      "official_website": "https://datatracker.ietf.org/doc/draft-oauth-ai-agents-on-behalf-of-user/",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "draft-oauth-ai-agents-on-behalf-of-user: WSO2 authors. draft-mcguinness-oauth-ai-agent-instance: independent author. Datatracker lists many further individual drafts (e.g. draft-song-oauth-ai-agent-authorization, draft-chen-oauth-agent-authz-use-cases-05, draft-du-oauth-agent-authorization-center, draft-yao-agent-auth-considerations).",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "None verified. draft-oauth-ai-agents-on-behalf-of-user-02 (26 Aug 2025) had an expiry date of 27 Feb 2026 and no later revision was listed.",
+      "architecture": "On-behalf-of draft: adds requested_actor to the authorisation request and actor_token to the token request so the issued token records a user-to-agent delegation chain, initiated by a resource-server challenge. Agent instance profile: profiles OAuth client instance assertions/attestation so one client_id can represent many agent instances, with claims for attested instance ID and provenance (platform, model, runtime) and sub-agent delegation chains.",
+      "code_inspection": "Spec only: abstracts of draft-oauth-ai-agents-on-behalf-of-user-02 and draft-mcguinness-oauth-ai-agent-instance-00; Datatracker name search.",
+      "security_maturity": "Individual drafts, not adopted, no WG review.",
+      "human_identity_binding": "User consent at the authorisation server (on-behalf-of).",
+      "delegated_permissions": "Yes: explicit user-to-agent delegation in tokens.",
+      "certificate_issuance": "Instance profile relies on attestation carriers; none issued by the draft itself.",
+      "dns_integration": "None.",
+      "revocation": "AS-dependent.",
+      "interoperability": "OAuth 2.0, RFC 8693 (actor tokens), Attestation-Based Client Authentication draft.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Instance ID and provenance claims (proposal)."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Client/platform identity."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Delegation chain in token claims (proposal)."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "AS-dependent."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Delegation chain aids audit."
+        }
+      },
+      "collaboration_opportunities": "Fragmentation signal: many overlapping individual drafts; AIMS is the WG venue attempting to consolidate.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-draft-obo-ai-agents-02",
+        "src-ati-standards-draft-mcguinness-agent-instance-00",
+        "src-ati-standards-dt-api-agent-drafts"
+      ]
+    },
+    {
+      "id": "oauth-id-jag-xaa",
+      "name": "Identity Assertion JWT Authorization Grant (ID-JAG, 'Cross-App Access') and OAuth Identity Chaining",
+      "category": "standard (IETF WG Internet-Drafts)",
+      "found": true,
+      "official_website": "https://datatracker.ietf.org/doc/draft-ietf-oauth-identity-assertion-authz-grant/",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "ID-JAG authors from Okta, Ping Identity and an independent author.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Used by the MCP 'Enterprise-Managed Authorization' extension (27 mentions of ID-JAG in that page). Identity chaining is in the RFC Editor queue (state 'RFC Ed Queue', blocked).",
+      "architecture": "An enterprise IdP that the user signed in to issues an ID-JAG via RFC 8693 token exchange; the client presents it with the RFC 7523 JWT grant to the third-party resource authorisation server, which trusts the IdP for SSO. Identity chaining generalises this across trust domains by repeating the exchange at each boundary.",
+      "code_inspection": "Spec only: abstracts of draft-ietf-oauth-identity-assertion-authz-grant-06 and draft-ietf-oauth-identity-chaining-17; grep of MCP docs/extensions/auth/enterprise-managed-authorization.mdx.",
+      "security_maturity": "WG documents; identity chaining approved for publication.",
+      "human_identity_binding": "Via the enterprise IdP's authentication of the user.",
+      "delegated_permissions": "Yes: IdP-mediated grant to a specific app/agent for a specific resource.",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "IdP policy controls issuance; no new revocation mechanism.",
+      "interoperability": "RFC 8693, RFC 7523, OpenID Connect, MCP ext-auth.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Client identity."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Enterprise IdP context."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "User authenticated by the IdP (enterprise-level assurance)."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "IdP-controlled delegation."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Bearer unless sender-constrained."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "IdP-controlled."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "IdP logs."
+        }
+      },
+      "collaboration_opportunities": "Enterprise-focused; less relevant for consumers and small businesses without an IdP.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-draft-id-jag-06",
+        "src-ati-standards-draft-identity-chaining-17",
+        "src-ati-standards-dt-doc-id-jag",
+        "src-ati-standards-dt-doc-identity-chaining",
+        "src-ati-standards-mcp-ext-auth"
+      ]
+    },
+    {
+      "id": "gnap-rfc9635",
+      "name": "Grant Negotiation and Authorization Protocol (GNAP, RFC 9635)",
+      "category": "standard (IETF RFC, Proposed Standard)",
+      "found": true,
+      "official_website": "https://www.rfc-editor.org/rfc/rfc9635",
+      "repositories": [
+        "https://github.com/ietf-wg-gnap/gnap-core-protocol"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 160,
+        "forks": 26,
+        "contributors": 15,
+        "created_at": "2020-10-17",
+        "last_push": "2024-04-29",
+        "commits_last_90d": 0,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "IETF GNAP WG; editors J. Richer and F. Imbault.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Unknown; the core protocol repository has had no push since 29 Apr 2024. No agent deployment found.",
+      "architecture": "A successor-style authorisation protocol in which a client instance negotiates a grant with an authorisation server using JSON requests, key-bound client instances (no client_id pre-registration required), multiple interaction modes, and fine-grained access rights; tokens are bound to client keys.",
+      "code_inspection": "Spec only: RFC 9635 abstract and table of contents (client instance identification, interaction modes, key proofing via HTTP Message Signatures, MTLS and JWS).",
+      "security_maturity": "Proposed Standard (Oct 2024).",
+      "human_identity_binding": "Optional subject information requests.",
+      "delegated_permissions": "Yes: rich access rights negotiation.",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "Token and grant management API.",
+      "interoperability": "RFC 9421 HTTP signatures are one key-proofing method; RAR-like access arrays.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Key-bound client instance identity."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Fine-grained negotiated grants."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "Key-bound requests (e.g. HTTP signatures)."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Grant management."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "AS records."
+        }
+      },
+      "collaboration_opportunities": "Design ideas (key-bound instances without registration) fit open agent ecosystems, but adoption risk is high.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-rfc9635",
+        "src-ati-standards-gh-gnap"
+      ]
+    },
+    {
+      "id": "nist-agent-standards-initiative",
+      "name": "NIST AI Agent Standards Initiative (renamed 'SI Agent Standards Initiative' on the NIST page)",
+      "category": "government standards programme (US)",
+      "found": true,
+      "official_website": "https://www.nist.gov/caisi/ai-agent-standards-initiative",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "US Government work",
+      "maintainers_and_supporters": "NIST Center for AI Standards and Innovation (CAISI) with NIST ITL; collaboration with NSF and other agencies.",
+      "funding": "US federal programme; no budget figure found.",
+      "production_adoption": "Not applicable.",
+      "architecture": "Announced 17 Feb 2026 with three pillars: facilitating industry-led agent standards and US leadership in international bodies; fostering community-led open-source agent protocols; research on agent security and identity. Inputs included a CAISI RFI on AI agent security (responses due 9 Mar 2026) and an ITL/NCCoE AI agent identity and authorisation concept paper (comments due 2 Apr 2026). The NIST page, last modified 9 Nov 2026, now calls it the 'Super Intelligence (SI) Agent Standards Initiative'.",
+      "code_inspection": "Programme pages only.",
+      "security_maturity": "Not applicable.",
+      "human_identity_binding": "Not specified on the pages read.",
+      "delegated_permissions": "Authorisation named as a research topic.",
+      "certificate_issuance": "Not specified.",
+      "dns_integration": "Not specified.",
+      "revocation": "Not specified.",
+      "interoperability": "Stated aim: industry-led standards and open protocols.",
+      "answers": {
+        "who_is_agent": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "who_operates": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "owner_verified": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "delegated_authority": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "security_assessed": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "request_genuine": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "credentials_valid": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "accountability": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        }
+      },
+      "collaboration_opportunities": "Monitor deliverables; UK equivalents should be compared. The renaming is unexplained on the page and should be noted as such, not interpreted.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-nist-agent-initiative-press",
+        "src-ati-standards-nist-si-agent-initiative"
+      ]
+    },
+    {
+      "id": "nist-nccoe-agent-identity-authorization",
+      "name": "NIST NCCoE: Accelerating the Adoption of Software and AI Agent Identity and Authorization (concept paper)",
+      "category": "government project (US)",
+      "found": true,
+      "official_website": "https://www.nccoe.nist.gov/projects/software-and-ai-agent-identity-and-authorization",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "US Government work",
+      "maintainers_and_supporters": "NIST NCCoE / ITL.",
+      "funding": "US federal; not publicly verified.",
+      "production_adoption": "Not applicable (concept stage).",
+      "architecture": "unknown in detail: the NCCoE project page returned an HTTP 403 bot challenge and was not bypassed. NIST's initiative page describes the project as applying identity standards to enterprise agent use cases, with a concept paper open for comment until 2 Apr 2026.",
+      "code_inspection": "none",
+      "security_maturity": "unknown",
+      "human_identity_binding": "unknown",
+      "delegated_permissions": "unknown (authorisation is in the project title)",
+      "certificate_issuance": "unknown",
+      "dns_integration": "unknown",
+      "revocation": "unknown",
+      "interoperability": "unknown",
+      "answers": {
+        "who_is_agent": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "who_operates": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "owner_verified": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "delegated_authority": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "security_assessed": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "request_genuine": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "credentials_valid": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "accountability": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        }
+      },
+      "collaboration_opportunities": "Read the concept paper and any follow-on project description once retrievable; NCCoE projects usually recruit technology collaborators.",
+      "status_of_evidence": "partially-verified",
+      "sources": [
+        "src-ati-standards-nccoe-agent-idauth",
+        "src-ati-standards-nist-si-agent-initiative",
+        "src-ati-standards-nist-agent-initiative-press"
+      ]
+    },
+    {
+      "id": "nist-sp-800-63-4",
+      "name": "NIST SP 800-63-4 Digital Identity Guidelines",
+      "category": "government guideline (US)",
+      "found": true,
+      "official_website": "https://csrc.nist.gov/pubs/sp/800/63/4/final",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "US Government work",
+      "maintainers_and_supporters": "NIST (with Electrosoft and other contributors).",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Applies to US federal agencies; widely referenced elsewhere (not measured).",
+      "architecture": "Published July 2025, superseding SP 800-63-3. Defines assurance levels for identity proofing (IAL), authentication (AAL) and federation (FAL) of human subjects. An implementation resource hub was announced on 6 Oct 2026.",
+      "code_inspection": "Publication page only; the full text was not reviewed for agent-specific content.",
+      "security_maturity": "Final NIST guideline.",
+      "human_identity_binding": "Yes: the reference framework for proofing and authenticating the human principal behind an agent.",
+      "delegated_permissions": "Not agent-specific (not checked in full text).",
+      "certificate_issuance": "Not applicable.",
+      "dns_integration": "Not applicable.",
+      "revocation": "Authenticator lifecycle guidance (not checked in this session).",
+      "interoperability": "Federation guidance relevant to OpenID Connect/SAML.",
+      "answers": {
+        "who_is_agent": {
+          "value": "no",
+          "reason": "Human identity only."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "owner_verified": {
+          "value": "yes",
+          "reason": "IAL/AAL levels describe how strongly the human owner is verified."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Not agent-specific."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Authenticator lifecycle."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Assurance levels support accountability."
+        }
+      },
+      "collaboration_opportunities": "Use IAL/AAL vocabulary to state how strongly an agent's owner was verified; compare with UK DIATF.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-nist-sp800-63-4"
+      ]
+    },
+    {
+      "id": "oidf-aiim-identity-management-for-agentic-ai",
+      "name": "OpenID Foundation AI Identity Management Community Group and whitepaper 'Identity Management for Agentic AI'",
+      "category": "industry research (standards body community group)",
+      "found": true,
+      "official_website": "https://openid.net/cg/artificial-intelligence-identity-management-community-group/",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "unknown",
+      "maintainers_and_supporters": "OpenID Foundation; CG chairs from CrowdStrike and AWS.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Not applicable.",
+      "architecture": "Whitepaper published 7 Oct 2025 (board commissioned April 2025). Per the OIDF announcement it argues existing standards suffice for simpler agents, that current frameworks were not designed for recursive delegation chains, and that agent identity, cross-domain trust and new interoperable delegation protocols need work. The CG cannot write specifications; protocol work is deferred to OIDF or liaison working groups.",
+      "code_inspection": "Announcement and CG page; the PDF was downloaded (HTTP 200) but its text was not parsed in this session.",
+      "security_maturity": "Not applicable; CG has a threat-modelling subgroup.",
+      "human_identity_binding": "Discussed (not verified in PDF).",
+      "delegated_permissions": "Central topic (recursive delegation).",
+      "certificate_issuance": "Not applicable.",
+      "dns_integration": "Not applicable.",
+      "revocation": "Not confirmed from the announcement.",
+      "interoperability": "Names MCP as the leading model-to-tool standard; builds on OAuth/OpenID.",
+      "answers": {
+        "who_is_agent": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "who_operates": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "owner_verified": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "Identifies gaps in delegation."
+        },
+        "security_assessed": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "request_genuine": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "credentials_valid": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "accountability": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        }
+      },
+      "collaboration_opportunities": "Join the CG (participation agreement required) to contribute open-web and small-business use cases; cite as the main industry gap analysis.",
+      "status_of_evidence": "partially-verified",
+      "sources": [
+        "src-ati-standards-oidf-wp-news",
+        "src-ati-standards-oidf-wp-pdf",
+        "src-ati-standards-oidf-aiim-cg"
+      ]
+    },
+    {
+      "id": "openid4vc",
+      "name": "OpenID for Verifiable Credentials (OpenID4VCI 1.0 and OpenID4VP 1.0)",
+      "category": "standard (OpenID Foundation Final)",
+      "found": true,
+      "official_website": "https://openid.net/specs/openid-4-verifiable-presentations-1_0.html",
+      "repositories": [
+        "https://github.com/openid/OpenID4VP",
+        "https://github.com/openid/OpenID4VCI"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 118,
+        "forks": 42,
+        "contributors": 60,
+        "created_at": "2023-09-01",
+        "last_push": "2026-11-24",
+        "commits_last_90d": 31,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "OpenID Foundation IPR policy (no SPDX licence on GitHub)",
+      "maintainers_and_supporters": "OpenID Foundation Digital Credentials Protocols WG.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Final specifications (OpenID4VP 9 Jul 2025; OpenID4VCI 16 Sep 2025). Deployment in wallets not measured in this session.",
+      "architecture": "OpenID4VCI is an OAuth-protected API for issuing credentials to a wallet; OpenID4VP lets a verifier request and receive presentations (SD-JWT VC, ISO mdoc, W3C VC) from a wallet. Both are format-agnostic and can carry status references (e.g. Token Status List).",
+      "code_inspection": "Spec only: titles, status and references (ISO/IEC 18013-5, SD-JWT VC, Token Status List).",
+      "security_maturity": "Final OIDF specs with security considerations; OIDF runs conformance testing programmes (not verified here).",
+      "human_identity_binding": "Yes when the presented credential is a person identification credential (e.g. mDL).",
+      "delegated_permissions": "Credentials could encode mandates, but no agent mandate profile is defined.",
+      "certificate_issuance": "Issuance of verifiable credentials (not X.509).",
+      "dns_integration": "Issuer metadata over HTTPS.",
+      "revocation": "Delegated to credential formats' status mechanisms.",
+      "interoperability": "OAuth 2.0, SD-JWT VC, ISO 18013-5/-7 mdoc, W3C VC, DIF Presentation Exchange/DCQL.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "If an agent holds a credential."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Issuer-attested attributes possible."
+        },
+        "owner_verified": {
+          "value": "yes",
+          "reason": "Owner can present a strong identity credential."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "Possible via credential content; not profiled for agents."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "Holder binding proofs per presentation."
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "Through status lists referenced by credentials."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Issuer accountability for attestations."
+        }
+      },
+      "collaboration_opportunities": "Candidate channel for proving the human owner behind an agent (e.g. EU wallets) without new protocols.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-oid4vp-1-0",
+        "src-ati-standards-oid4vci-1-0",
+        "src-ati-standards-gh-oid4vp",
+        "src-ati-standards-gh-oid4vci"
+      ],
+      "github_note": "Verifier 2026-11-30: metrics are for openid/OpenID4VP only. openid/OpenID4VCI measured separately: 133 stars, 43 forks, 59 contributors, created 2023-09-01, last push 2026-11-12, 8 commits since 2026-09-01, no GitHub releases."
+    },
+    {
+      "id": "openid-shared-signals-caep",
+      "name": "OpenID Shared Signals Framework 1.0 and CAEP 1.0",
+      "category": "standard (OpenID Foundation Final)",
+      "found": true,
+      "official_website": "https://openid.net/specs/openid-sharedsignals-framework-1_0.html",
+      "repositories": [
+        "https://github.com/openid/sharedsignals"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 82,
+        "forks": 24,
+        "contributors": 27,
+        "created_at": "2022-01-25",
+        "last_push": "2026-11-17",
+        "commits_last_90d": 3,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "OpenID Foundation IPR policy",
+      "maintainers_and_supporters": "OpenID Shared Signals WG; SSF authors listed from SGNL, Okta, Coinbase, Amazon, Yubico and Cisco.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Final specifications 29 Aug 2025. Deployment not measured here.",
+      "architecture": "SSF defines a profile of Security Event Tokens (RFC 8417), subjects, event types and push/poll stream management between transmitters and receivers. CAEP defines event types such as session-revoked, credential-change and assurance-level-change for continuous access evaluation.",
+      "code_inspection": "Spec only: SSF abstract and CAEP event type list.",
+      "security_maturity": "Final OIDF specs.",
+      "human_identity_binding": "Subjects can be users/sessions.",
+      "delegated_permissions": "None directly.",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "Yes: near-real-time revocation signals (e.g. session-revoked) between cooperating parties.",
+      "interoperability": "RFC 8417 SET, JWT; cited by AIMS-style monitoring/remediation.",
+      "answers": {
+        "who_is_agent": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "Push revocation and credential-change events."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Security event trail."
+        }
+      },
+      "collaboration_opportunities": "Missing piece in most agent proposals: how a site learns an agent's credential or mandate was revoked. SSF/CAEP could carry agent events.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-ssf-1-0",
+        "src-ati-standards-caep-1-0",
+        "src-ati-standards-gh-sharedsignals"
+      ]
+    },
+    {
+      "id": "spiffe",
+      "name": "SPIFFE (Secure Production Identity Framework for Everyone) specifications",
+      "category": "standard (CNCF project specifications)",
+      "found": true,
+      "official_website": "https://spiffe.io/",
+      "repositories": [
+        "https://github.com/spiffe/spiffe"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 1916,
+        "forks": 214,
+        "contributors": 80,
+        "created_at": "2017-08-07",
+        "last_push": "2026-11-17",
+        "commits_last_90d": 6,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "CNCF project (SPIRE graduated 22 Aug 2022).",
+      "funding": "CNCF-hosted open source; no separate funding verified.",
+      "production_adoption": "Referenced by AIMS as 'widely deployed and operationally mature'; quantitative adoption not measured.",
+      "architecture": "SPIFFE IDs are URIs spiffe://<trust-domain>/<path>. SVIDs bind them to keys as X.509-SVIDs, JWT-SVIDs or (incubating) WIT-SVIDs. Trust bundles per trust domain; Federation exchanges bundles between trust domains; the Workload API (gRPC) delivers SVIDs to workloads.",
+      "code_inspection": "Specifications index read; implementation inspected under spire.",
+      "security_maturity": "Mature specifications; CNCF TAG Security assessments 2018 and 2020 and a Cure53 audit (Feb 2021) per SPIRE README.",
+      "human_identity_binding": "None (workloads only).",
+      "delegated_permissions": "None (identity only).",
+      "certificate_issuance": "Yes: X.509-SVID, JWT-SVID, WIT-SVID.",
+      "dns_integration": "Trust domain names; no DNS records.",
+      "revocation": "Short-lived SVIDs and trust-bundle rotation; no CRL/OCSP.",
+      "interoperability": "X.509, JWT, WIMSE WIT, OIDC discovery for JWT-SVID federation.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "SPIFFE ID per workload/agent."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Trust domain identifies the operator."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "mTLS or signed tokens."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Short lifetimes, bundle rotation."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Stable identifiers support audit."
+        }
+      },
+      "collaboration_opportunities": "Best-fit identity layer for agents inside an operator's infrastructure; does not address the open web or human owners.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-spiffe-specs",
+        "src-ati-standards-gh-spiffe",
+        "src-ati-standards-cncf-spire",
+        "src-ati-standards-gh-spire-code"
+      ]
+    },
+    {
+      "id": "spire",
+      "name": "SPIRE (SPIFFE Runtime Environment)",
+      "category": "open-source implementation",
+      "found": true,
+      "official_website": "https://spiffe.io/",
+      "repositories": [
+        "https://github.com/spiffe/spire"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 2644,
+        "forks": 720,
+        "contributors": 310,
+        "created_at": "2017-08-11",
+        "last_push": "2026-11-30",
+        "commits_last_90d": 157,
+        "latest_release": "v1.16.0",
+        "latest_release_date": "2026-11-05"
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "CNCF graduated project (accepted 29 Mar 2018, incubating 22 Jun 2020, graduated 22 Aug 2022); 310 contributors incl. anonymous.",
+      "funding": "CNCF-hosted; no separate funding verified.",
+      "production_adoption": "CNCF page lists no adopters; not quantified in this session.",
+      "architecture": "SPIRE Server acts as CA for a trust domain; SPIRE Agents on nodes attest themselves (node attestor plugins: AWS IID, Azure MSI/IMDS, GCP IIT, Kubernetes PSAT, TPM DevID, x509pop, SSH-PoP, join token, HTTP challenge) and attest workloads (Docker, Kubernetes, systemd, Unix, Windows, Slurm), then serve SVIDs over the Workload API. Defaults: X.509-SVID TTL 1 hour, JWT-SVID TTL 5 minutes. Since 1.16.0 (5 Nov 2026) it can sign experimental WIT-SVIDs (JOSE type 'wit+jwt', cnf.jwk key binding). Authorities can be 'tainted' to force rotation.",
+      "code_inspection": "Read pkg/server/ca/ca.go (SignWorkloadX509SVID, SignWorkloadJWTSVID, SignWorkloadWITSVID, taint notifications), pkg/server/credtemplate/builder.go (DefaultX509SVIDTTL = 1h, DefaultJWTSVIDTTL = 5m, WIT claims), directory listings of pkg/server/plugin/nodeattestor and pkg/agent/plugin/workloadattestor, CHANGELOG.md 1.16.0 entry, README security section, doc/spire_server.md taint commands. 488 *_test.go files counted. Nothing executed.",
+      "security_maturity": "Extensive unit/integration tests; Cure53 audit Feb 2021 (report in doc/cure53-report.pdf, not read); CNCF TAG Security assessments 2018 and 2020; three published GitHub advisories (CVE-2021-27098 high, CVE-2021-27099 medium, CVE-2021-44716 high).",
+      "human_identity_binding": "None.",
+      "delegated_permissions": "None (registration entries map selectors to identities, not permissions).",
+      "certificate_issuance": "Yes: X.509 CA, JWT and WIT signing; upstream authority plugins.",
+      "dns_integration": "Optional DNS SANs in SVIDs; trust domain names.",
+      "revocation": "No CRL/OCSP; short TTLs plus authority tainting and rotation.",
+      "interoperability": "SPIFFE, WIMSE WIT (experimental), OIDC discovery provider, Envoy SDS, cloud KMS/secret stores.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "Attested workload identity."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Trust domain."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "security_assessed": {
+          "value": "partial",
+          "reason": "Platform attestation (node/workload), not a security review."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "mTLS / signed tokens."
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "Short-lived SVIDs with automatic rotation."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Audit logging option."
+        }
+      },
+      "collaboration_opportunities": "Prototype: issue agent identities with SPIRE (WIT-SVIDs) and sign outbound HTTP with RFC 9421 to bridge workload identity and Web Bot Auth.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-gh-spire-code",
+        "src-ati-standards-gh-spire",
+        "src-ati-standards-cncf-spire",
+        "src-ati-standards-gh-spire-advisories",
+        "src-ati-standards-spiffe-specs"
+      ],
+      "github_note": "Verifier 2026-11-30: commits since 2026-09-01 re-measured as 157 (was 156; one commit landed on the measurement day)."
+    },
+    {
+      "id": "w3c-vc-2-0",
+      "name": "W3C Verifiable Credentials Data Model v2.0",
+      "category": "standard (W3C Recommendation)",
+      "found": true,
+      "official_website": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "repositories": [
+        "https://github.com/w3c/vc-data-model"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 376,
+        "forks": 141,
+        "contributors": 83,
+        "created_at": "2016-11-15",
+        "last_push": "2026-11-30",
+        "commits_last_90d": 56,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "W3C Document License",
+      "maintainers_and_supporters": "W3C Verifiable Credentials WG.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Recommendation 15 May 2025; deployment not measured.",
+      "architecture": "JSON-LD data model for issuer-signed claims about a subject, with credentialStatus for status/revocation, validity periods and securing mechanisms (Data Integrity or JOSE/COSE).",
+      "code_inspection": "Spec status only.",
+      "security_maturity": "W3C Recommendation with security/privacy considerations.",
+      "human_identity_binding": "Possible (subject can be a person).",
+      "delegated_permissions": "Possible to express mandates; no agent profile.",
+      "certificate_issuance": "Issuer-signed credentials (not X.509).",
+      "dns_integration": "Issuer identifiers may be did:web or https URLs.",
+      "revocation": "Via credentialStatus (e.g. Bitstring Status List).",
+      "interoperability": "DIDs, Bitstring Status List, OpenID4VC.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "If issued to an agent."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Issuer attestations."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Depends on issuer."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "Can encode mandates."
+        },
+        "security_assessed": {
+          "value": "partial",
+          "reason": "An assessor could issue an attestation credential."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Not request-level."
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "credentialStatus."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Issuer accountable for claims."
+        }
+      },
+      "collaboration_opportunities": "Candidate carrier for 'agent was security-assessed' or 'owner verified' attestations.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-w3c-vc2",
+        "src-ati-standards-gh-vc-data-model"
+      ]
+    },
+    {
+      "id": "w3c-bitstring-status-list",
+      "name": "W3C Bitstring Status List v1.0",
+      "category": "standard (W3C Recommendation)",
+      "found": true,
+      "official_website": "https://www.w3.org/TR/vc-bitstring-status-list/",
+      "repositories": [
+        "https://github.com/w3c/vc-bitstring-status-list"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 27,
+        "forks": 24,
+        "contributors": 24,
+        "created_at": "2021-01-29",
+        "last_push": "2026-11-26",
+        "commits_last_90d": 22,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "W3C Document License",
+      "maintainers_and_supporters": "W3C Verifiable Credentials WG.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Recommendation 15 May 2025; deployment not measured.",
+      "architecture": "Issuer publishes a compressed bitstring credential; each credential points to an index; a set bit means revoked or suspended. Minimum list length 131,072 entries for group privacy.",
+      "code_inspection": "Spec text extracts (minimum length, privacy rationale).",
+      "security_maturity": "W3C Recommendation.",
+      "human_identity_binding": "None.",
+      "delegated_permissions": "None.",
+      "certificate_issuance": "None.",
+      "dns_integration": "Status list fetched over HTTPS.",
+      "revocation": "Yes: privacy-preserving revocation/suspension.",
+      "interoperability": "VC 2.0; analogous to IETF Token Status List (draft-ietf-oauth-status-list-21, in RFC Editor queue).",
+      "answers": {
+        "who_is_agent": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "Revocation and suspension status."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "n/a"
+        }
+      },
+      "collaboration_opportunities": "Reuse for revoking agent mandates or assessment attestations.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-w3c-bsl",
+        "src-ati-standards-gh-vc-bsl",
+        "src-ati-standards-oid4vci-1-0",
+        "src-ati-standards-dt-doc-status-list"
+      ]
+    },
+    {
+      "id": "w3c-dids",
+      "name": "W3C Decentralized Identifiers (DID Core 1.0, DID 1.1)",
+      "category": "standard (W3C Recommendation / Candidate Recommendation)",
+      "found": true,
+      "official_website": "https://www.w3.org/TR/did-core/",
+      "repositories": [
+        "https://github.com/w3c/did"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 480,
+        "forks": 108,
+        "contributors": 72,
+        "created_at": "2019-09-10",
+        "last_push": "2026-11-15",
+        "commits_last_90d": 1,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "W3C Document License",
+      "maintainers_and_supporters": "W3C DID WG.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "DID 1.0 Recommendation 19 Jul 2022; DID 1.1 Candidate Recommendation Snapshot 5 Mar 2026.",
+      "architecture": "URI scheme did:<method>:<id> resolving to a DID document listing verification methods (keys) and services; methods define create/resolve/update/deactivate.",
+      "code_inspection": "Spec status only.",
+      "security_maturity": "W3C Recommendation (1.0).",
+      "human_identity_binding": "None inherent.",
+      "delegated_permissions": "Verification relationships (e.g. capabilityDelegation) exist but no agent semantics.",
+      "certificate_issuance": "None.",
+      "dns_integration": "Method-dependent (did:web uses DNS/HTTPS).",
+      "revocation": "Method-dependent deactivation; key rotation by updating the document.",
+      "interoperability": "VC 2.0, OpenID4VC, did:web.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Identifier plus keys."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not inherent."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not inherent."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "capabilityDelegation relationship (generic)."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "Keys can verify signatures."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Method-dependent."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "n/a"
+        }
+      },
+      "collaboration_opportunities": "Use did:web for a low-friction, domain-anchored agent identifier compatible with VC tooling.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-w3c-did-core",
+        "src-ati-standards-w3c-did-1-1",
+        "src-ati-standards-gh-did"
+      ]
+    },
+    {
+      "id": "did-web",
+      "name": "did:web DID method",
+      "category": "specification (W3C CCG unofficial draft)",
+      "found": true,
+      "official_website": "https://w3c-ccg.github.io/did-method-web/",
+      "repositories": [
+        "https://github.com/w3c-ccg/did-method-web"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 51,
+        "forks": 20,
+        "contributors": 17,
+        "created_at": "2019-07-18",
+        "last_push": "2026-05-08",
+        "commits_last_90d": 0,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "W3C CCG (no SPDX licence on GitHub)",
+      "maintainers_and_supporters": "W3C Credentials Community Group; editors from mesur.io and MATTR.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Not measured; repository has had no commits since 1 Sep 2026 (last push 8 May 2026).",
+      "architecture": "Maps did:web:example.com to https://example.com/.well-known/did.json (paths map to sub-paths). Create/update by publishing the file; deactivate by removing it. Security rests on DNS and TLS of the domain.",
+      "code_inspection": "Spec text: abstract, CRUD and DNS security considerations.",
+      "security_maturity": "Unofficial CCG draft; DNS and hosting compromise are acknowledged attack vectors.",
+      "human_identity_binding": "None.",
+      "delegated_permissions": "None.",
+      "certificate_issuance": "None (relies on Web PKI).",
+      "dns_integration": "Yes: identity is the domain name.",
+      "revocation": "Delete the did.json; no history or status.",
+      "interoperability": "DID Core, VC, OpenID4VC.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Domain-anchored identifier."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Domain owner."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "No proofing of the domain owner."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "Keys verify signatures."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Document removal only."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Domain attributable."
+        }
+      },
+      "collaboration_opportunities": "Very close in trust model to Web Bot Auth's key directory (both HTTPS-anchored on the operator's domain); a mapping between the two is an easy interoperability win.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-ccg-did-web",
+        "src-ati-standards-gh-did-web"
+      ]
+    },
+    {
+      "id": "sd-jwt-rfc9901",
+      "name": "Selective Disclosure for JWTs (RFC 9901) with SD-JWT VC and Token Status List",
+      "category": "standard (IETF RFC + WG drafts)",
+      "found": true,
+      "official_website": "https://www.rfc-editor.org/rfc/rfc9901",
+      "repositories": [
+        "https://github.com/oauth-wg/oauth-selective-disclosure-jwt"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 63,
+        "forks": 36,
+        "contributors": 28,
+        "created_at": "2022-05-09",
+        "last_push": "2026-10-04",
+        "commits_last_90d": 1,
+        "latest_release": "draft-ietf-oauth-selective-disclosure-jwt-22",
+        "latest_release_date": "2025-05-29"
+      },
+      "licence": "IETF Trust Legal Provisions (BCP 78); code components under Revised BSD",
+      "maintainers_and_supporters": "IETF OAuth WG; RFC authors D. Fett, K. Yasuda, B. Campbell.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "RFC 9901 published November 2025. SD-JWT VC (draft-27) is in IESG Evaluation; Token Status List (draft-21) is in the RFC Editor queue.",
+      "architecture": "Issuer signs a JWT containing salted digests of claims; the holder discloses only chosen claims plus an optional key-binding JWT proving possession. SD-JWT VC profiles it for verifiable credentials; Token Status List gives compressed revocation lists.",
+      "code_inspection": "Spec only: RFC 9901 abstract and table of contents (salted disclosures, optional key binding JWT); Datatracker states for SD-JWT VC and Token Status List.",
+      "security_maturity": "Proposed Standard.",
+      "human_identity_binding": "Used for person identification credentials (e.g. EU wallets), not verified here.",
+      "delegated_permissions": "Could carry mandates with minimal disclosure.",
+      "certificate_issuance": "Issuer-signed credentials.",
+      "dns_integration": "Issuer metadata over HTTPS.",
+      "revocation": "Token Status List (draft).",
+      "interoperability": "JOSE/JWT, OpenID4VC.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "If issued to an agent."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Issuer claims."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Selective proof of owner attributes."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "Mandate claims possible."
+        },
+        "security_assessed": {
+          "value": "partial",
+          "reason": "Attestation possible."
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "Key binding JWT per presentation."
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "With Token Status List."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Issuer accountable."
+        }
+      },
+      "collaboration_opportunities": "Lets an agent prove only 'owner is a verified UK business' without revealing more.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-rfc9901",
+        "src-ati-standards-dt-doc-sd-jwt",
+        "src-ati-standards-dt-doc-sd-jwt-vc",
+        "src-ati-standards-gh-sd-jwt"
+      ]
+    },
+    {
+      "id": "iso-mdl-18013-5",
+      "name": "ISO/IEC 18013-5 mobile driving licence (mdoc)",
+      "category": "standard (ISO/IEC)",
+      "found": true,
+      "official_website": "https://www.iso.org/standard/69084.html",
+      "repositories": [],
+      "measured_at": "2026-11-30",
+      "github": null,
+      "licence": "ISO copyright (paid standard)",
+      "maintainers_and_supporters": "ISO/IEC JTC 1/SC 17.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "not verified in this session",
+      "architecture": "Per its citation in OpenID4VP 1.0 appendix B.2, ISO/IEC 18013-5:2021 defines the mobile driving licence credential in the mdoc format; online presentation is covered by OpenID4VP and ISO/IEC 18013-7. The ISO page itself returned HTTP 403 and was not retrieved.",
+      "code_inspection": "none (paid standard; cited via OpenID4VP).",
+      "security_maturity": "International Standard (2021).",
+      "human_identity_binding": "Yes: government-issued person identity.",
+      "delegated_permissions": "None.",
+      "certificate_issuance": "Issuer certificates (IACA) per the standard (not verified here).",
+      "dns_integration": "None.",
+      "revocation": "unknown (not verified)",
+      "interoperability": "OpenID4VP, ISO/IEC 23220 series.",
+      "answers": {
+        "who_is_agent": {
+          "value": "no",
+          "reason": "Person credential."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "owner_verified": {
+          "value": "yes",
+          "reason": "Strong person identity for the owner."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "credentials_valid": {
+          "value": "unknown",
+          "reason": "Not addressed in the material reviewed."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "n/a"
+        }
+      },
+      "collaboration_opportunities": "Owner verification only; relevance to agents is indirect.",
+      "status_of_evidence": "partially-verified",
+      "sources": [
+        "src-ati-standards-iso-18013-5",
+        "src-ati-standards-oid4vp-1-0"
+      ]
+    },
+    {
+      "id": "c2pa",
+      "name": "C2PA Content Credentials (Technical Specification 2.3)",
+      "category": "standard (industry consortium)",
+      "found": true,
+      "official_website": "https://spec.c2pa.org/",
+      "repositories": [
+        "https://github.com/contentauth/c2pa-rs"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 458,
+        "forks": 206,
+        "contributors": 67,
+        "created_at": "2022-05-17",
+        "last_push": "2026-11-29",
+        "commits_last_90d": 205,
+        "latest_release": "c2pa-c-ffi-v0.92.3",
+        "latest_release_date": "2026-11-25"
+      },
+      "licence": "C2PA specification licence (not checked); c2pa-rs licence NOASSERTION on GitHub",
+      "maintainers_and_supporters": "Coalition for Content Provenance and Authenticity.",
+      "funding": "not applicable (standards body work); no project-specific funding publicly verified",
+      "production_adoption": "Not measured in this session.",
+      "architecture": "Signed manifests bound to media assets; claim signing only with X.509 certificates via COSE; C2PA Trust List of signer trust anchors (restricted to the c2pa-kp-claimSigning EKU since 2.2) and a TSA trust list; revocation via OCSP. Claim generators are non-human actors; AI-generated content is labelled via a digital source type.",
+      "code_inspection": "Spec summary (first 100,000 characters of 2.3); c2pa-rs metadata only.",
+      "security_maturity": "Versioned consortium specification.",
+      "human_identity_binding": "Signer identity via certificate; not person-proofed by the spec.",
+      "delegated_permissions": "None.",
+      "certificate_issuance": "Yes: X.509 signing certificates under a curated trust list.",
+      "dns_integration": "None.",
+      "revocation": "OCSP.",
+      "interoperability": "X.509, COSE, RFC 3161 timestamps.",
+      "answers": {
+        "who_is_agent": {
+          "value": "no",
+          "reason": "Content provenance, not agent identity."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Signing organisation."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "CA vetting of signer."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "n/a"
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Not request-level."
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "OCSP."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Provenance of outputs."
+        }
+      },
+      "collaboration_opportunities": "Relevant only for provenance of agent-produced content; its curated trust list is a useful precedent (and a centralisation warning) for agent trust lists.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-c2pa-2-3",
+        "src-ati-standards-gh-c2pa-rs"
+      ]
+    },
+    {
+      "id": "mcp-authorization",
+      "name": "Model Context Protocol authorisation (spec 2026-07-28) and ext-auth extensions",
+      "category": "protocol specification (open source)",
+      "found": true,
+      "official_website": "https://modelcontextprotocol.io/",
+      "repositories": [
+        "https://github.com/modelcontextprotocol/modelcontextprotocol",
+        "https://github.com/modelcontextprotocol/ext-auth"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 9796,
+        "forks": 1935,
+        "contributors": 395,
+        "created_at": "2024-09-24",
+        "last_push": "2026-11-30",
+        "commits_last_90d": 274,
+        "latest_release": "2026-07-28",
+        "latest_release_date": "2026-07-28"
+      },
+      "licence": "Transitioning from MIT to Apache-2.0 (spec contributions Apache-2.0; docs CC-BY-4.0), per LICENSE",
+      "maintainers_and_supporters": "MCP project maintainers (395 contributors incl. anonymous).",
+      "funding": "not publicly verified",
+      "production_adoption": "Widely implemented protocol (not quantified here); ext-auth repository: 185 stars, 7 contributors.",
+      "architecture": "Authorisation is OPTIONAL; HTTP transports SHOULD use it, STDIO should not. MCP servers act as OAuth protected resources: discovery via RFC 9728 Protected Resource Metadata and RFC 8414/OIDC discovery; client registration via OAuth Client ID Metadata Documents, pre-registration or RFC 7591 dynamic registration; RFC 8707 resource indicators bind tokens to the server; step-up via insufficient_scope. Extensions add client credentials (machine-to-machine) and Enterprise-Managed Authorization using ID-JAG.",
+      "code_inspection": "Read docs/specification/2026-07-28/basic/authorization/index.mdx (scope, standards list, extension policy), section headings of client-registration.mdx, authorization-server-discovery.mdx and security-considerations.mdx (audience binding, token theft, confused deputy, CIMD security), docs/extensions/auth/overview.mdx; RFC reference counts by grep.",
+      "security_maturity": "Security considerations section covers mix-up, open redirect, confused deputy and token audience validation. No formal audit found.",
+      "human_identity_binding": "Through the authorisation server's user login only.",
+      "delegated_permissions": "Yes: OAuth scopes per MCP server; enterprise IdP policy via extension.",
+      "certificate_issuance": "None.",
+      "dns_integration": "Client ID Metadata Documents are HTTPS URLs (domain-anchored client identity).",
+      "revocation": "Authorisation server dependent.",
+      "interoperability": "OAuth 2.1 draft-13, RFC 6750, 8414, 7591, 8707, 9728, 9207, CIMD draft, OIDC Discovery/Registration, ID-JAG.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "OAuth client (CIMD URL) identifies the client software, not the agent instance."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "CIMD domain."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "User authenticated by AS."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "OAuth scopes and resource binding."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Bearer tokens."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "AS-dependent."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "AS logs."
+        }
+      },
+      "collaboration_opportunities": "MCP's CIMD approach (client identity = an HTTPS URL with metadata) parallels the Web Bot Auth Signature Agent Card, which also reuses OAuth client metadata; aligning the two is a concrete opportunity.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-mcp-auth-2026-07-28",
+        "src-ati-standards-mcp-ext-auth",
+        "src-ati-standards-gh-mcp",
+        "src-ati-standards-gh-mcp-ext-auth",
+        "src-ati-standards-draft-meunier-wba-registry-04"
+      ],
+      "github_note": "Verifier 2026-11-30: metrics are for modelcontextprotocol/modelcontextprotocol. ext-auth measured separately: 185 stars, 62 forks, 7 contributors, created 2025-10-01, last push 2026-11-24, 5 commits since 2026-09-01, MIT on GitHub."
+    },
+    {
+      "id": "a2a-agent-cards",
+      "name": "A2A Agent Cards and Agent Card signing",
+      "category": "protocol specification (Linux Foundation project)",
+      "found": true,
+      "official_website": "https://a2a-protocol.org/",
+      "repositories": [
+        "https://github.com/a2aproject/A2A"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 26753,
+        "forks": 2725,
+        "contributors": 186,
+        "created_at": "2025-03-25",
+        "last_push": "2026-11-30",
+        "commits_last_90d": 51,
+        "latest_release": "v1.0.1",
+        "latest_release_date": "2026-05-28"
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "Linux Foundation project contributed by Google; Technical Steering Committee seats held by Google, Microsoft, Cisco, AWS, Salesforce, ServiceNow, SAP, IBM and Bloomberg.",
+      "funding": "not publicly verified",
+      "production_adoption": "Not quantified here; latest release v1.0.1 (28 May 2026).",
+      "architecture": "An AgentCard (served at /.well-known/agent-card.json) describes name, provider organisation and URL, interfaces, skills, security schemes (API key, HTTP auth, OAuth2, OIDC, mTLS) and optional signatures. Agent Card signing (section 8.4) uses JWS (RFC 7515) over the card canonicalised with JCS (RFC 8785), excluding the signatures field; verifiers fetch the key via kid/jku or a trusted key store.",
+      "code_inspection": "Read specification/a2a.proto (AgentCard, AgentProvider, AgentCardSignature, SecurityScheme), docs/specification.md section 8.4 (canonicalisation and verification steps), GOVERNANCE.md and README.md.",
+      "security_maturity": "SECURITY.md present; no published GitHub security advisories; no audit found. Signing is optional (MAY), and the spec does not define who is a trusted signer.",
+      "human_identity_binding": "None.",
+      "delegated_permissions": "Declares required auth schemes; delegation handled by OAuth/OIDC.",
+      "certificate_issuance": "None (JWS keys; jku may point to any URL).",
+      "dns_integration": "Well-known URI on the agent's domain.",
+      "revocation": "None defined for cards or keys.",
+      "interoperability": "JWS, JCS, OAuth 2.0, OpenID Connect, mTLS.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "The Agent Card is self-declared metadata describing the agent; signing is optional (MAY) and no trusted signers are defined. Verifier 2026-11-30: changed from 'yes'."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "provider.organisation is self-asserted unless signed by a trusted key."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "No verification of provider claims."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "Via declared OAuth/OIDC schemes."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Card integrity only, not per-request signing."
+        },
+        "credentials_valid": {
+          "value": "no",
+          "reason": "No status mechanism."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Provider named, unverified."
+        }
+      },
+      "collaboration_opportunities": "A signed Agent Card plus a Web Bot Auth key directory on the same domain would give both capability description and request authentication; propose a mapping.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-standards-a2a-spec",
+        "src-ati-standards-a2a-governance",
+        "src-ati-standards-gh-a2a"
+      ]
+    }
+  ]
+}

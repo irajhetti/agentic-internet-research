@@ -1,0 +1,717 @@
+{
+  "stream": "projA",
+  "as_of": "2026-11-30",
+  "method_note": "GitHub metrics via authenticated gh api on 2026-11-30 (contributors with anon=1; commits_last_90d = commits since 2026-09-01). Repos shallow-cloned (depth 50) and read with grep/sed only; nothing executed. 'Agent Identity Protocol' is a name shared by several unrelated projects; three are recorded separately. Adversarial verification on 2026-11-30: all GitHub metrics re-measured (matched), web sources re-fetched; corrections logged in notes/projA.md.",
+  "projects": [
+    {
+      "id": "groundmark",
+      "name": "Groundmark",
+      "category": "DNS-anchored agent identity + third-party attestation protocol",
+      "found": true,
+      "official_website": "https://groundmark.org",
+      "repositories": [
+        "https://github.com/Groundmark/groundmark-protocol",
+        "https://github.com/Groundmark/open-personal-agent"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 1,
+        "forks": 1,
+        "contributors": 5,
+        "created_at": "2026-11-22",
+        "last_push": "2026-11-22",
+        "commits_last_90d": 17,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "No licence declared on GitHub for groundmark-protocol (open-personal-agent is Apache-2.0).",
+      "maintainers_and_supporters": "Draft authors Elliot Noss (Groundmark) and Mark E. Jeftovic (easyDNS Technologies); site says the work is moving to a planned Decentralized Identity Foundation (DIF) working group. No other named supporters.",
+      "funding": "not publicly verified",
+      "production_adoption": "None found. Site status (Nov 2026) reads 'direction decided, work starting'; the PoC uses .example domains only.",
+      "architecture": "Operator publishes the agent's Ed25519 public key in a DNSSEC-signed _agentid TXT record at the agent's domain and optional _agentclaim TXT records pointing to attestations hosted by Identity Service Providers (IDSPs). Requests are signed with RFC 9421 HTTP Message Signatures (covering method, authority, target URI, Content-Digest and an optional signature-bound Groundmark-Claim header); the relying party resolves the key via a DNSSEC-validating resolver and fetches signed JSON attestations whose claim_type and IDSP must match DNS. Attestations carry a level (0 permissionless, 1 operator accountability, 2 claim-specific, 3 regulatory-grade) and a mandatory method disclosure.",
+      "code_inspection": "Read poc/lib/src (TypeScript, ~2,600 lines): verifyRequest.ts (RFC 9421 verify steps, 300 s skew, nonce store), dns/resolver.ts (DNSSEC resolver interface; concrete validating resolver explicitly pending), revocation/revocation.ts (level-scaled fail-open/closed), attestation/*, presentation/groundmarkClaim.ts; poc/dns/*.txt and poc/attestations/*.json fixtures; draft headings of core-01 and attestation-01.",
+      "security_maturity": "PoC only: node:test suite with good and single-fault adversarial fixtures; drafts carry security sections (replay, subdomain takeover, key compromise, domain expiry). No audit, no CVEs found, no released package; the live DNSSEC validator is not implemented.",
+      "human_identity_binding": "Not at Level 0. Level 1+ attestations bind an accountable operator (organisation or person) to the agent domain and exact key via an IDSP, with method disclosure; pseudonymous operation remains allowed.",
+      "delegated_permissions": "Not specified; Groundmark attests facts about the operator/agent, not scopes of authority.",
+      "certificate_issuance": "No X.509. IDSPs sign JSON attestations with Ed25519 keys that are themselves published in DNS (_agentid at the IDSP domain).",
+      "dns_integration": "Core: _agentid and _agentclaim TXT records, DNSSEC mandatory (insecure or bogus answers are rejected).",
+      "revocation": "Key: withdraw or replace the DNS record. Attestations: per-attestation revocation_endpoint returning {revoked}, with fail-closed at L3, conditional soft-fail at L2 and logged fail-open at L1.",
+      "interoperability": "RFC 9421 (aligned with IETF webbotauth), DNSSEC, Content-Digest; core-01 references draft-ietf-oauth-status-list, DNS-AID and ANS v2; future work under DIF DID/VC.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "Agent = domain name with a DNS-published Ed25519 key."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Only via Level 1+ IDSP attestation; Level 0 says nothing about the operator."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Level 1 operator-verified attestation by an IDSP with disclosed methods; not mandatory."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "No scope or delegation model."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "No security-assessment claim type found in the PoC; claim vocabulary is extensible."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "RFC 9421 signature with nonce/replay handling, key resolved through DNSSEC."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Attestation expiry and revocation endpoint checks are implemented in the PoC."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Level 1 explicitly establishes 'a known party to contact'; Level 0 does not."
+        }
+      },
+      "collaboration_opportunities": "Strong fit for a DNS-anchored, decentralised design: could act as the identity-discovery layer, with our work contributing a claim type for security assessment and a delegation profile; DIF working group is forming and open meetings are being convened.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-projA-groundmark-core-draft",
+        "src-ati-projA-groundmark-site",
+        "src-ati-projA-groundmark-repo",
+        "src-ati-projA-github-metrics"
+      ]
+    },
+    {
+      "id": "agent-name-service",
+      "name": "Agent Name Service (ANS) - OWASP paper, IETF drafts, GoDaddy registry, LF project",
+      "category": "Agent registry + private-CA identity certificates + transparency log",
+      "found": true,
+      "official_website": "https://ansinfo.ai",
+      "repositories": [
+        "https://github.com/agentnameservice/ans",
+        "https://github.com/agentnameservice/ans-spec",
+        "https://github.com/agentnameservice/ans-sdk-go",
+        "https://github.com/agentnameservice/ans-sdk-rust",
+        "https://github.com/agentnameservice/ans-sdk-java",
+        "https://github.com/agentnameservice/agent-trust-discovery",
+        "https://github.com/ruvnet/Agent-Name-Service (community, OWASP v1 era)"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 60,
+        "forks": 11,
+        "contributors": 9,
+        "created_at": "2026-05-06",
+        "last_push": "2026-11-27",
+        "commits_last_90d": 27,
+        "latest_release": "v0.2.0",
+        "latest_release_date": "2026-11-06"
+      },
+      "licence": "Apache-2.0 (ans, ans-spec, SDKs); governance documents CC BY 4.0.",
+      "maintainers_and_supporters": "Origin: OWASP GenAI Security Project ASI paper (May 2025). ANS v2 Internet-Draft authors from GoDaddy, OWASP, DistributedApps.ai and Cisco. Now 'a Series of LF Projects, LLC' (Linux Foundation); charter adopted 9 Nov 2026; three of five initial TSC seats are GoDaddy staff, others DistributedApps.AI and Hashgraph Online. In a 50-commit shallow clone of ans, 15 commits use godaddy.com e-mail addresses.",
+      "funding": "not publicly verified (GoDaddy-led corporate contribution; no project funding figure found)",
+      "production_adoption": "GoDaddy listed as the only registry in known-registries.json (production RA api.godaddy.com, TL transparency.ans.godaddy.com). The GoDaddy TL checkpoint returned a tree size of 465,869 on 2026-11-30 (log leaves are events, not unique agents). GoDaddy's Oct 2025 post described a proof of concept with a developer preview to follow; a reported Nov 2025 public alpha was not verified here.",
+      "architecture": "A Registration Authority (ans-ra) accepts agent registrations under versioned names (ans://v1.0.0.agent.example.com), proves domain control with ACME DNS-01 then a DNS verification step, and issues an X.509 identity certificate from a private CA (plus optional BYOC server certificate pinned with TLSA). Every lifecycle event is signed and appended to a Merkle transparency log (ans-tl) that serves SCITT COSE_Sign1 receipts, badges and status tokens; verifiers can check offline (ans-verify). Agent-to-agent authentication (ANS-6) uses either mTLS with the identity certificate or RFC 9449 DPoP proofs, in a 'badge' (online) or 'SCITT' (offline) verification tier; authorisation and delegation are explicitly out of scope.",
+      "code_inspection": "agentnameservice/ans (Go): internal/ra/service/lifecycle.go (VerifyACME, VerifyDNS, Revoke with TL emit and DNS records to remove), identity.go and identitykinds.go (owner identifier kinds did:web, did:key registered; lei/vLEI via leiverifier.go port), dnsrecords.go (_ans TXT, _ans-badge, SVCB/DNS-AID, TLSA), internal/crypto (CSR, JWS, JCS, X.509), internal/tl (receipts, status tokens). ans-spec: spec/ans-6-agent-authentication.md, ans-0-identity-anchor.md, registries/known-registries.json, pki/README.md. ruvnet/Agent-Name-Service only file-listed.",
+      "security_maturity": "Extensive Go unit tests (race, replay, lifecycle, coverage script), CI workflows, SECURITY.md with private advisory reporting and LF governance policy; append-only transparency log. No third-party audit or CVE found.",
+      "human_identity_binding": "Organisation/owner rather than human: KYC of the provider is described by GoDaddy; code supports owner identity anchors via did:web, did:key and (planned/ported) vLEI for legal entities.",
+      "delegated_permissions": "No. ANS-6 states authorisation and user-to-agent delegation are out of scope for this revision.",
+      "certificate_issuance": "Yes: private-CA X.509 identity certificates (prod bundle has AWS Private CA v1 and GoDaddy Private CA v2 hierarchies) plus public-CA/BYOC TLS server certificates.",
+      "dns_integration": "Strong: ACME DNS-01, _ans TXT and _ans-badge records, SVCB (DNS-AID profile), TLSA/DANE pinning; agent identity anchored to an FQDN.",
+      "revocation": "Revoke API transitions agent to REVOKED, revokes certificates at the CA, writes an AGENT_REVOKED leaf to the TL and returns DNS records to remove; verifiers treat inability to obtain a fresh status token as revocation; any version change mints a new name and revokes the old certificate.",
+      "interoperability": "X.509/PKIX, ACME, DNSSEC/DANE, SCITT/COSE, RFC 9449 DPoP, DIDs, vLEI; protocol-adapter design for A2A, MCP and ACP in the OWASP paper.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "Versioned ANS name bound to a domain and identity certificate."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Registrant/provider is known to the RA; public exposure depends on registry and identity anchor."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Domain control always; KYC/legal-entity anchors (GoDaddy KYC, did:web, vLEI) optional and registry-dependent."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Explicitly out of scope in ANS-6."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "agent-trust-discovery defines a safety dimension but it scores 0 in v1 (no signals); no security assessment in ANS core. Downgraded from partial by verifier."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "mTLS with identity certificate or DPoP proof of possession."
+        },
+        "credentials_valid": {
+          "value": "yes",
+          "reason": "Certificate lifecycle, status tokens and transparency-log receipts."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Transparency log gives auditable history; legal accountability rests on the registry's KYC terms."
+        }
+      },
+      "collaboration_opportunities": "Most mature open codebase in this stream with LF neutral governance and an open TSC; contribute a delegation profile (explicit gap), a security-assessment attestation type, and a non-GoDaddy registry to test multi-registry federation.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-projA-ans-owasp",
+        "src-ati-projA-ans-v2-draft",
+        "src-ati-projA-ans-godaddy-blog",
+        "src-ati-projA-ans-ansinfo",
+        "src-ati-projA-ans-repo",
+        "src-ati-projA-ans-spec-repo",
+        "src-ati-projA-ans-governance",
+        "src-ati-projA-ans-godaddy-tl",
+        "src-ati-projA-ans-ruvnet-repo",
+        "src-ati-projA-github-metrics",
+        "src-ati-projA-ans-trust-discovery-repo"
+      ]
+    },
+    {
+      "id": "alien-agent-id",
+      "name": "Alien Agent ID",
+      "category": "Agent key + proof-of-human binding (vendor SSO), agent-side plugins",
+      "found": true,
+      "official_website": "https://alien.org",
+      "repositories": [
+        "https://github.com/alien-id/agent-id",
+        "https://github.com/alien-agent-id/alien-agent-id (stub pointing to alien-id/agent-id)"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 40,
+        "forks": 3,
+        "contributors": 26,
+        "created_at": "2026-03-12",
+        "last_push": "2026-11-30",
+        "commits_last_90d": 90,
+        "latest_release": "v9.10.0",
+        "latest_release_date": "2026-11-11"
+      },
+      "licence": "MIT",
+      "maintainers_and_supporters": "Alien (alien.org); 98 of 125 commits in the shallow clone use eti.co e-mail addresses. Investors per SiliconANGLE: Initialized Capital, Finality, Mantaray, Commonmetal, Scenius, Lvna Capital, Pioneer and others.",
+      "funding": "USD 7.1m pre-seed, announced 1 April 2026 (SiliconANGLE, news).",
+      "production_adoption": "Product live as Claude Code/agent plugins and a hosted SSO (sso.alien-api.com referenced in a third-party PoC); no user or agent numbers disclosed.",
+      "architecture": "The agent holds a local Ed25519 key (usable alone at assurance L0). Binding to a human uses Alien SSO (OIDC with PKCE); since the v3 bundle format the SSO id_token carries cnf.jkt (RFC 7800) naming the agent key's JWK thumbprint, and an anonymous (pairwise sub, L1) or linked (canonical AlienID, L2) assurance level. Requests to services use DPoP proofs or bearer tokens per a service manifest at /.well-known/alien-agent-id.json; git commits are SSH-signed with Agent-ID trailers and a proof bundle in refs/notes/agent-id.",
+      "code_inspection": "plugins/agent-id-core/lib/assurance.mjs (L0/L1/L2 ladder from id_token cnf.jkt + sub), crypto.mjs (Ed25519, JWK thumbprint, createDPoPProof), oidc.mjs (PKCE, token refresh, verifyIdTokenSignatureOnly), signature-engine.mjs; plugins/agent-id-auth/lib/manifest.mjs (well-known service manifest, schemes DPoP/Bearer/none); plugins/agent-id-git/bin/cli.mjs cmdVerify (v3 bundle: SSO signature + cnf.jkt; exp/aud deliberately skipped for historical commits).",
+      "security_maturity": "62 test files and CI; a public forgery PoC (Apr 2026) showed pre-v3 bindings could be forged by reusing a published id_token because the SSO was agent-blind. Current code rejects pre-v3 commits and requires cnf.jkt, which appears to address that issue (not independently confirmed). No audit found.",
+      "human_identity_binding": "Yes (optional): Alien ID proof-of-unique-human via phone face biometrics and continuous verification, no government ID; anonymous or linked.",
+      "delegated_permissions": "Partial: owner-approval flows and vault access/wallet constraints exist in the plugins; no portable scoped delegation token found.",
+      "certificate_issuance": "No X.509; SSO-issued JWT id_tokens bound to the agent key.",
+      "dns_integration": "None found (service discovery via /.well-known manifest).",
+      "revocation": "OAuth refresh-token revocation at the SSO (invalid_grant surfaced as AuthRevokedError); no public revocation list for agent keys found; historical git verification ignores expiry.",
+      "interoperability": "OIDC, PKCE, RFC 7800 cnf, RFC 9449 DPoP, JWK thumbprints, SSH commit signing. Alien describes its Alien Network as its own proof-of-humanity L1 blockchain (its token is also bridged to Solana); the agent-id vault/proxy additionally hold Solana and EVM wallet keys.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "Stable Ed25519 key with JWK thumbprint."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Linked to a human AlienID at L2; L1 proves only 'a verified human'."
+        },
+        "owner_verified": {
+          "value": "yes",
+          "reason": "Proof-of-human via Alien ID when bound (vendor-run)."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "Local owner approvals and vault constraints; no interoperable scope model."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "No agent security assessment."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "DPoP proof bound to the agent key where services accept it."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Token expiry and refresh revocation for runtime; historical commit proofs skip expiry."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Traceable to a unique human at L2, but via a single vendor network."
+        }
+      },
+      "collaboration_opportunities": "Example of human-binding via proof-of-personhood with privacy levels; useful as one 'owner verification' provider behind a neutral attestation format, but centralised on Alien SSO and a token-linked network.",
+      "status_of_evidence": "partially-verified",
+      "sources": [
+        "src-ati-projA-alien-repo",
+        "src-ati-projA-alien-site",
+        "src-ati-projA-alien-siliconangle",
+        "src-ati-projA-alien-forgery-poc",
+        "src-ati-projA-github-metrics"
+      ]
+    },
+    {
+      "id": "openbotauth",
+      "name": "OpenBotAuth",
+      "category": "Web Bot Auth (RFC 9421) key registry + origin verifier",
+      "found": true,
+      "official_website": "https://openbotauth.org (HTTPS certificate mismatch on 2026-11-30)",
+      "repositories": [
+        "https://github.com/OpenBotAuth/openbotauth",
+        "https://github.com/OpenBotAuth/docs",
+        "https://github.com/OpenBotAuth/openbotauth-demos"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 7,
+        "forks": 3,
+        "contributors": 2,
+        "created_at": "2025-11-17",
+        "last_push": "2026-10-23",
+        "commits_last_90d": 2,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "OpenBotAuth GitHub organisation; WordPress plugin published by a single wordpress.org account. No company or supporters named.",
+      "funding": "not publicly verified",
+      "production_adoption": "Very low: WordPress.org reports 0 active installs (fewer than 10) for the plugin (v1.0.0, added 2026-01-19); npm @openbotauth/verifier-client 33 and registry-signer 56 downloads in the month to 2026-11-29. openbotauth.org served a certificate for an unrelated host on 2026-11-30.",
+      "architecture": "Developers log in with GitHub OAuth to a hosted registry (Express + Postgres) that stores their agents' Ed25519 public keys and serves them as JWKS and Signature-Agent cards. Bots sign requests per the IETF Web Bot Auth drafts (RFC 9421 with tag=web-bot-auth, Signature-Agent header, created/expires); the verifier service or proxy fetches the JWKS by keyid and checks signature and nonce. The registry also runs a small CA issuing clientAuth X.509 certificates to agents after a proof-of-possession signature over 'cert-issue:{agent_id}:{timestamp}'.",
+      "code_inspection": "packages/registry-service/src/routes/certs.ts (PoP check, 5-minute window, nonce replay table, /v1/certs/revoke with RFC 5280 reasons), utils/ca.ts (CA validity default 3650 days, clientAuth EKU), routes/jwks.ts and signature-agent-card.ts (exclude revoked certs), routes/auth.ts (GitHub OAuth); packages/verifier-service/src/signature-verifier.ts (web-bot-auth tag, Signature-Agent parsing, JWKS cache).",
+      "security_maturity": "Vitest suites for routes, tokens, endpoint security and X.509 chains; moved to Node 22 citing a Node security release. No audit or threat model found.",
+      "human_identity_binding": "Only a GitHub account; no verified human or organisation.",
+      "delegated_permissions": "Not yet; README says delegation chains with X.509 are planned.",
+      "certificate_issuance": "Yes: registry CA issues clientAuth X.509 certs to agents after proof of possession.",
+      "dns_integration": "None required (designed to avoid buying a domain or DNS verification).",
+      "revocation": "Certificate revoke endpoint (serial or kid, RFC 5280 reason codes); revoked certs dropped from JWKS; API tokens hard-deleted. No CRL/OCSP endpoint found.",
+      "interoperability": "IETF Web Bot Auth drafts, RFC 9421, JWKS, X.509; A2A card package and MCP server package.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Key id and registry profile tied to a GitHub user."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "GitHub account only."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "No identity verification beyond GitHub login."
+        },
+        "delegated_authority": {
+          "value": "no",
+          "reason": "Planned, not implemented."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "None."
+        },
+        "request_genuine": {
+          "value": "yes",
+          "reason": "RFC 9421 Web Bot Auth signatures verified against registry JWKS."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Revocation filters JWKS; long CA validity, no CRL/OCSP."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "Pseudonymous GitHub identity."
+        }
+      },
+      "collaboration_opportunities": "Small open-source Web Bot Auth reference for origins (WordPress, proxy, Python/Node middleware); activity is low and the website was not serving correctly, so treat as a code reference rather than a partner.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-projA-oba-repo",
+        "src-ati-projA-oba-wporg",
+        "src-ati-projA-oba-npm",
+        "src-ati-projA-oba-site-check",
+        "src-ati-projA-github-metrics"
+      ]
+    },
+    {
+      "id": "creduent",
+      "name": "Creduent Protocol",
+      "category": "Signed agent.json + DNS TXT binding + central attestation registry",
+      "found": true,
+      "official_website": "https://idevsec.com/creduent",
+      "repositories": [
+        "https://github.com/idevsec/creduent",
+        "https://github.com/idevsec/creduent-cli",
+        "https://github.com/idevsec/creduent-python",
+        "https://github.com/idevsec/creduent-js",
+        "https://github.com/idevsec/identaBar"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 7,
+        "forks": 4,
+        "contributors": 3,
+        "created_at": "2026-05-29",
+        "last_push": "2026-11-29",
+        "commits_last_90d": 25,
+        "latest_release": "v2.4.0",
+        "latest_release_date": "2026-11-29"
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "Stewarded by IDevSec (site footer: MSME registered, India); single named creator in AUTHORS.md. Site claims a first external contributor and organisation, unnamed.",
+      "funding": "not publicly verified (none claimed)",
+      "production_adoption": "Company claim only. A hosted registry responds (creduent.idevsec.com/registry, HTTP 200); no agent counts published; PyPI package creduent 2.4.1.",
+      "architecture": "Agents publish a signed agent.json (Ed25519 over a canonicalised document) at a well-known URL and a _creduent.<domain> TXT record containing the agent id. The registry fetches the document, validates schema, checks the agent id, verifies the signature against listed active keys, checks the DNS TXT and endpoint health, then signs an attestation with the registry's Ed25519 key; open registration always gets level 'unverified', and 'verified'/'trusted' are set by an admin endpoint. Specs CREDUENT-001..009 add a did:creduent method, federation, dynamic attestation and a delegation token (CDT) with proof-of-possession request signatures.",
+      "code_inspection": "registry/verifier.py (verify_dns_txt via dnspython without DNSSEC validation; verify_agent_registration pipeline), registry/main.py (FastAPI: register -> sign_attestation level 'unverified'; GET /attest with expiry/revoked status; DELETE /revoke gated by a shared CREDUENT_ADMIN_KEY header), registry/signer.py (registry Ed25519 key from env); standards/CREDUENT-007-delegation.md headings; SPEC.md DNSSEC note.",
+      "security_maturity": "Very young (repo May 2026); schema tests, ruff and bandit added to CI (one revert in history); SSRF-hardening fix for webhook URLs. Site says a formal security audit is 'active'; none published. Trust levels above 'unverified' are manual admin decisions.",
+      "human_identity_binding": "No; agent.json carries an 'owner' field that is self-asserted; domain control via DNS TXT.",
+      "delegated_permissions": "Specified (CREDUENT-007 Delegation Token with PoP and scope constraints); implementation in SDKs not inspected.",
+      "certificate_issuance": "No X.509; registry-signed JSON attestations with 365-day expiry in registry/signer.py (the site advertises a 30-day TTL; the two disagree).",
+      "dns_integration": "_creduent.<domain> TXT record; DNSSEC only recommended and not validated by the registry code.",
+      "revocation": "Central: admin-only DELETE /revoke sets level 'revoked'; attestation lookups report status; CDN caching up to 5 minutes.",
+      "interoperability": "Ed25519, JSON canonicalisation, DIDs (did:creduent), MCP server and framework integrations claimed; Zenodo DOI/CITATION.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "agent:// URI with signed agent.json and keys."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Self-asserted owner plus DNS domain control."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Only by manual admin upgrade to 'verified'/'trusted' at a single registry."
+        },
+        "delegated_authority": {
+          "value": "partial",
+          "reason": "Delegation token specified; not verified in code."
+        },
+        "security_assessed": {
+          "value": "unknown",
+          "reason": "Trust metadata fields exist; no assessment process verified."
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "PoP request signatures defined for delegation tokens; base protocol signs metadata, not requests."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Attestation expiry and revoked status from the registry."
+        },
+        "accountability": {
+          "value": "no",
+          "reason": "No verified legal or human party."
+        }
+      },
+      "collaboration_opportunities": "Illustrates a DNS + signed-manifest pattern similar to Groundmark but with a central registry and admin-set trust; little independent adoption, so low priority beyond comparison.",
+      "status_of_evidence": "company-claim-only",
+      "sources": [
+        "src-ati-projA-creduent-repo",
+        "src-ati-projA-creduent-site",
+        "src-ati-projA-creduent-pypi",
+        "src-ati-projA-github-metrics"
+      ]
+    },
+    {
+      "id": "agent-identity-protocol-oaip",
+      "name": "Agent Identity Protocol (AIP) - openagentidentityprotocol",
+      "category": "Local MCP policy-enforcement proxy with session identity tokens",
+      "found": true,
+      "official_website": "https://github.com/openagentidentityprotocol/agentidentityprotocol",
+      "repositories": [
+        "https://github.com/openagentidentityprotocol/agentidentityprotocol",
+        "https://github.com/openagentidentityprotocol/aip-go",
+        "https://github.com/openagentidentityprotocol/aip-rust",
+        "https://github.com/openagentidentityprotocol/aip-python"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 39,
+        "forks": 6,
+        "contributors": 4,
+        "created_at": "2026-01-20",
+        "last_push": "2026-03-05",
+        "commits_last_90d": 0,
+        "latest_release": "v0.1.0",
+        "latest_release_date": "2026-01-20"
+      },
+      "licence": "Apache-2.0 (spec repo); aip-go has no licence declared on GitHub.",
+      "maintainers_and_supporters": "Two draft authors (individual; e-mail domains montcao.com and nvidia.com, affiliation not stated on the Datatracker). No organisational backing stated.",
+      "funding": "not publicly verified",
+      "production_adoption": "None found; no commits since 2026-09-01 in spec or Go repos; IETF draft expired.",
+      "architecture": "Two layers: an identity layer that issues per-session tokens tied to a hash of the agent's YAML policy, and an enforcement proxy in front of MCP servers that applies allow/deny tool rules, argument validation, DLP scanning, rate limits, audit logging and human-in-the-loop approval prompts. In aip-go the identity token is base64url-encoded JSON (agent id from policy metadata, policy hash, session id, nonce, expiry, process/host binding) with no cryptographic signature; policies may carry a signature.",
+      "code_inspection": "aip-go pkg/identity/token.go (unsigned token struct, Encode/Decode, ComputeHash for replay), session.go (IssueToken/ValidateToken), pkg/ui/prompt.go (human approval dialogs), pkg/protocol/types.go (policy signature error); spec repo spec/aip-v1alpha2.md headings and docs/ietf/ietf-draft-00.mdx.",
+      "security_maturity": "Conformance YAML suite and Go tests; identity tokens unsigned (security relies on the proxy being local); no audit; project inactive since March 2026.",
+      "human_identity_binding": "No; human-in-the-loop approval of actions, not identity binding.",
+      "delegated_permissions": "Yes, locally: policy file defines allowed tools/methods/arguments.",
+      "certificate_issuance": "None.",
+      "dns_integration": "None.",
+      "revocation": "Token expiry and rotation interval; policy change grace period; no revocation list.",
+      "interoperability": "MCP (JSON-RPC), references Agentic JWT draft and MCP authorisation.",
+      "answers": {
+        "who_is_agent": {
+          "value": "partial",
+          "reason": "Local agent id from policy metadata, not verifiable by third parties."
+        },
+        "who_operates": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Policy-defined tool permissions enforced at the proxy."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "no",
+          "reason": "Tokens are unsigned."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Expiry checked locally."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Local audit log and human approvals."
+        }
+      },
+      "collaboration_opportunities": "Policy/enforcement ideas (tool-level allow-lists, DLP, approval prompts) are reusable at the relying-party side; not an identity infrastructure.",
+      "status_of_evidence": "verified",
+      "sources": [
+        "src-ati-projA-aip-oaip-repo",
+        "src-ati-projA-aip-oaip-go-repo",
+        "src-ati-projA-aip-oaip-draft",
+        "src-ati-projA-github-metrics"
+      ]
+    },
+    {
+      "id": "agent-identity-protocol-prakash",
+      "name": "Agent Identity Protocol (AIP) - sunilp/aip (draft-prakash-aip)",
+      "category": "Ed25519 agent identity + attenuable delegation tokens (JWT/Biscuit)",
+      "found": true,
+      "official_website": "https://sunilprakash.com/aip/",
+      "repositories": [
+        "https://github.com/sunilp/aip"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 8,
+        "forks": 3,
+        "contributors": 1,
+        "created_at": "2026-03-22",
+        "last_push": "2026-10-10",
+        "commits_last_90d": 19,
+        "latest_release": "aip-core-v0.3.0",
+        "latest_release_date": "2026-05-09"
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "Single independent author (Datatracker affiliation: Independent).",
+      "funding": "not publicly verified",
+      "production_adoption": "None found; PyPI agent-identity-protocol 0.6.0.",
+      "architecture": "Each agent gets an Ed25519 key and an AIP identifier with DNS-based identity documents; authority is carried as compact JWT tokens (single hop) or Biscuit tokens with Datalog policies (multi-hop), where each hop can only narrow scope. Adapters exist for MCP, A2A and agent frameworks.",
+      "code_inspection": "File layout read (python/aip_core, aip_token/chained.py and jwt_chain.py, rust/aip-core document.rs, spec/aip-tokens.md, aip-verification.md); README 'Known limitations' read. Deeper code review not performed.",
+      "security_maturity": "Python tests and conformance vectors; author discloses that MCP proxy/middleware do not verify proof of possession for JWT chains (bearer-equivalent), cnf-to-sub binding is not checked and revocation (V7) is not implemented.",
+      "human_identity_binding": "No verified human binding found.",
+      "delegated_permissions": "Yes: attenuable delegation chains (Biscuit recommended).",
+      "certificate_issuance": "None (key documents, not X.509).",
+      "dns_integration": "DNS-based identity per README (not inspected in code).",
+      "revocation": "Not implemented (self-disclosed).",
+      "interoperability": "Biscuit, JWT, Ed25519, MCP, A2A.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "Ed25519 key with AIP identifier."
+        },
+        "who_operates": {
+          "value": "unknown",
+          "reason": "Not established in inspected material."
+        },
+        "owner_verified": {
+          "value": "no",
+          "reason": "No owner verification."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Core focus: attenuable delegation."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "PoP not verified on JWT path per author."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Expiry only; revocation not implemented."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Provenance spec exists; not inspected."
+        }
+      },
+      "collaboration_opportunities": "Delegation-chain design (Biscuit attenuation) is a candidate building block for the 'what authority was delegated' question.",
+      "status_of_evidence": "partially-verified",
+      "sources": [
+        "src-ati-projA-aip-prakash-repo",
+        "src-ati-projA-aip-prakash-draft",
+        "src-ati-projA-github-metrics"
+      ]
+    },
+    {
+      "id": "agent-identity-protocol-opena2a",
+      "name": "OpenA2A Agent Identity Protocol (draft-fane-opena2a-aip)",
+      "category": "Agent identity, capabilities and trust-scoring specification",
+      "found": true,
+      "official_website": "https://specs.opena2a.org",
+      "repositories": [
+        "https://github.com/opena2a-standards/agent-identity-protocol"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 3,
+        "forks": 0,
+        "contributors": 1,
+        "created_at": "2026-03-23",
+        "last_push": "2026-11-06",
+        "commits_last_90d": 69,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "OpenA2A GitHub organisation; draft-fane-opena2a-aip has a single author (Datatracker). Not researched further.",
+      "funding": "not publicly verified",
+      "production_adoption": "unknown",
+      "architecture": "Not assessed from code; README describes cryptographic identity, structured capabilities and multi-factor trust scoring with a did:opena2a method and a companion authorisation protocol.",
+      "code_inspection": "README and file listing only (spec repo with Python check scripts and tests); implementation lives in opena2a-org/agent-identity-management, not inspected in this stream.",
+      "security_maturity": "unknown",
+      "human_identity_binding": "unknown",
+      "delegated_permissions": "unknown",
+      "certificate_issuance": "unknown",
+      "dns_integration": "unknown",
+      "revocation": "unknown",
+      "interoperability": "DIDs (did:opena2a); details unknown.",
+      "answers": {
+        "who_is_agent": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        },
+        "who_operates": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        },
+        "owner_verified": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        },
+        "delegated_authority": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        },
+        "security_assessed": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        },
+        "request_genuine": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        },
+        "credentials_valid": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        },
+        "accountability": {
+          "value": "unknown",
+          "reason": "Not inspected in this stream."
+        }
+      },
+      "collaboration_opportunities": "Follow up in a separate stream (AIM implementation).",
+      "status_of_evidence": "partially-verified",
+      "sources": [
+        "src-ati-projA-aip-opena2a-repo",
+        "src-ati-projA-aip-opena2a-draft",
+        "src-ati-projA-github-metrics"
+      ]
+    },
+    {
+      "id": "agentidp",
+      "name": "AgentIDP",
+      "category": "Hosted agent identity provider issuing short-lived key-bound JWTs",
+      "found": true,
+      "official_website": "https://agentidp.dev",
+      "repositories": [
+        "https://github.com/agentidp/agentidp"
+      ],
+      "measured_at": "2026-11-30",
+      "github": {
+        "stars": 0,
+        "forks": 0,
+        "contributors": 2,
+        "created_at": "2026-03-02",
+        "last_push": "2026-11-23",
+        "commits_last_90d": 29,
+        "latest_release": null,
+        "latest_release_date": null
+      },
+      "licence": "Apache-2.0",
+      "maintainers_and_supporters": "Site footer credits GudLab (gudlab.org); an earlier, now expired individual Internet-Draft 'AgentID' (draft-gudlab-agentid-protocol-00) by a gudlab.org author defines the same Agent Identity Token concept. Unrelated repo orensteintomer/agentidp (0 stars, single commit Feb 2026) shares the name.",
+      "funding": "not publicly verified",
+      "production_adoption": "Hosted registry is live (JWKS served at registry.agentidp.dev with an ES256 key kid dated 2026-11-16); 'free while in beta'; npm @agentidp/verify 638 and @agentidp/sdk 513 downloads in the month to 2026-11-29. No named users.",
+      "architecture": "Owners register at a registry and reach a verification level (0 account, 1 e-mail, 2 domain via DNS TXT, 3 organisation/KYB). Agents generate ES256 or Ed25519 keys locally and register the public JWK; at token exchange the agent signs a proof JWT and the registry returns a short-lived (max 24 h) registry-signed ES256 JWT (typ AIT+jwt) bound to the agent key via cnf.jkt, carrying owner, verification_level and capabilities. Delegation hops are signed compact JWS that can only narrow scope; services verify with @agentidp/verify against registry JWKS and optionally a live status endpoint.",
+      "code_inspection": "spec/AGENTID-RFC-v0.1.0.md sections 3.2 (levels), 3.3 (registration), 3.6 (token exchange, cnf.jkt), 4.3 (revocation); packages/verify/src/levels.ts (integer level parsing, clamped 0-3), verify.ts/jwks.ts/middleware.ts listed; packages/sdk/src (proof.ts, exchange.ts, delegation.ts) listed; tests include jwks-revocation and cnf-aud.",
+      "security_maturity": "Vitest suites and test vectors; spec has threat model and replay sections; candid about non-real-time revocation. Single hosted registry. No audit found.",
+      "human_identity_binding": "Owner-level, not agent-level: e-mail, domain or KYB organisation verification by the registry.",
+      "delegated_permissions": "Yes: capability claims plus narrowing delegation hops.",
+      "certificate_issuance": "No X.509; registry-signed JWTs.",
+      "dns_integration": "Only for owner Level 2 domain verification (DNS TXT).",
+      "revocation": "Registry status revoked/suspended; verifiers see it only if checkRevocation is enabled (default false); otherwise tokens remain valid until expiry (<=24 h); no CRL/OCSP deployed.",
+      "interoperability": "JWT/JWS/JWK, RFC 7800 cnf, OAuth-style token exchange, MCP server; WWW-Authenticate discovery challenge.",
+      "answers": {
+        "who_is_agent": {
+          "value": "yes",
+          "reason": "agent_id with registered key and key-bound token."
+        },
+        "who_operates": {
+          "value": "partial",
+          "reason": "Token names the owner account, but at Level 0 that is only an unverified registry account. Downgraded from yes by verifier."
+        },
+        "owner_verified": {
+          "value": "partial",
+          "reason": "Levels 0-3; Level 3 KYB claimed, process not inspected."
+        },
+        "delegated_authority": {
+          "value": "yes",
+          "reason": "Capabilities and attenuating delegation hops."
+        },
+        "security_assessed": {
+          "value": "no",
+          "reason": "Not addressed."
+        },
+        "request_genuine": {
+          "value": "partial",
+          "reason": "Key-bound token (cnf.jkt) but per-request proof depends on verifier configuration."
+        },
+        "credentials_valid": {
+          "value": "partial",
+          "reason": "Short-lived tokens; live revocation check optional and off by default."
+        },
+        "accountability": {
+          "value": "partial",
+          "reason": "Owner verification level recorded; single registry operator."
+        }
+      },
+      "collaboration_opportunities": "Clean, well-documented OAuth-like model with explicit owner verification levels; centralised hosted registry, but spec is Apache-2.0 so a federated multi-issuer profile could be proposed.",
+      "status_of_evidence": "partially-verified",
+      "sources": [
+        "src-ati-projA-agentidp-repo",
+        "src-ati-projA-agentidp-site",
+        "src-ati-projA-agentidp-jwks",
+        "src-ati-projA-agentidp-npm",
+        "src-ati-projA-gudlab-draft",
+        "src-ati-projA-github-metrics"
+      ]
+    }
+  ]
+}
