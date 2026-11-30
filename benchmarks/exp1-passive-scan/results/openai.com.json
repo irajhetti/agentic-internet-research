@@ -1,0 +1,823 @@
+{
+  "schema_version": "0.1",
+  "target": "openai.com",
+  "start_url": "https://openai.com/",
+  "site_origin": "https://openai.com",
+  "scanned_at": "2026-11-30T11:10:52.328Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 17,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://openai.com/robots.txt",
+      "at": "2026-11-30T11:10:35.093Z",
+      "status": 200
+    },
+    {
+      "url": "https://openai.com/",
+      "at": "2026-11-30T11:10:36.093Z",
+      "status": 200
+    },
+    {
+      "url": "https://openai.com/llms.txt",
+      "at": "2026-11-30T11:10:37.094Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/ucp",
+      "at": "2026-11-30T11:10:38.093Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:10:39.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/agent.json",
+      "at": "2026-11-30T11:10:40.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:10:41.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:10:42.343Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:10:43.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:10:44.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:10:45.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:10:46.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/.well-known/security.txt",
+      "at": "2026-11-30T11:10:47.342Z",
+      "status": 200
+    },
+    {
+      "url": "https://openai.com/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:10:48.343Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/sitemap.xml",
+      "at": "2026-11-30T11:10:49.342Z",
+      "status": 200
+    },
+    {
+      "url": "https://openai.com/openapi.json",
+      "at": "2026-11-30T11:10:50.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://openai.com/llms-full.txt",
+      "at": "2026-11-30T11:10:51.342Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.75,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph, sitemap.present. Not observed: jsonld.same_as, llms_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.present, jsonld.organization, jsonld.website, jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" lang=\"en-US\" dir=\"ltr\" style=\"--document-width:100dvw;--nav-width:200px;--content-width:calc(var(--document-width) - var(--nav-width"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 1 groups, 1 sitemap lines",
+      "evidence": {
+        "url": "https://openai.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Allow: / Disallow: /microsoft-for-startups/ Sitemap: https://openai.com/sitemap.xml"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://openai.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: *"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://openai.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Allow: / Disallow: /microsoft-for-startups/ Sitemap: https://openai.com/sitemap.xml"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"OpenAI | Research & Deployment\"",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": "OpenAI | Research & Deployment"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems."
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://openai.com/",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": "https://openai.com/"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en-US\">",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": "en-US"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:title, og:description, og:url, og:site_name, og:locale, og:image, og:image:secure_url, og:image:width, og:image:height, og:image:alt, og:type",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": "{\"og:title\":\"OpenAI | Research & Deployment\",\"og:description\":\"We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems.\",\"og:url\":"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": {
+        "blocks": 0,
+        "malformed": 0,
+        "types": []
+      },
+      "observation": "No JSON-LD",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": "\"\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No Organization or LocalBusiness entity",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No WebSite entity",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No address in structured data",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No sameAs links",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No SearchAction",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No contactPoint",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://openai.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "llms.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/llms.txt",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "RFC 9116 security.txt: present",
+      "evidence": {
+        "url": "https://openai.com/.well-known/security.txt",
+        "status": 200,
+        "excerpt": "-----BEGIN PGP SIGNED MESSAGE----- Hash: SHA512 # # .d88888b. # .8P\" \"9bd888b. # .8P .d8P\" `\"988. # .8888 .d8P\" , 98. # .8P\" 88 8\" .d98b. 88 # .8P 88 8 .d8P\" \"98b. 88 # 88 88 8P\" `\"8b. \"98. # 88. 88 8"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://openai.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "XML sitemap declared in robots.txt; 45 <loc> entries",
+      "evidence": {
+        "url": "https://openai.com/sitemap.xml",
+        "status": 200,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"> <sitemap> <loc>https://openai.com/sitemap.xml/page/</loc> </sitemap> <sitemap> <loc>https://op"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/openapi.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "llms-full.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://openai.com/llms-full.txt",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html data-dpl-id=\"dpl_4wDLnzAbMw9BUo8o5AGBpCAXdxGG\" id=\"__next_error__\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"pre"
+      }
+    }
+  ]
+}

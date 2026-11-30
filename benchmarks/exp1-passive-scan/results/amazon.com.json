@@ -1,0 +1,779 @@
+{
+  "schema_version": "0.1",
+  "target": "amazon.com",
+  "start_url": "https://amazon.com/",
+  "site_origin": "https://www.amazon.com",
+  "scanned_at": "2026-11-30T11:09:50.570Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://amazon.com/robots.txt",
+      "at": "2026-11-30T11:09:23.921Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.amazon.com/robots.txt",
+      "at": "2026-11-30T11:09:24.307Z",
+      "status": 200
+    },
+    {
+      "url": "https://amazon.com/",
+      "at": "2026-11-30T11:09:24.921Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.amazon.com/robots.txt",
+      "at": "2026-11-30T11:09:25.340Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.amazon.com/",
+      "at": "2026-11-30T11:09:26.340Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.amazon.com/llms.txt",
+      "at": "2026-11-30T11:09:27.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/ucp",
+      "at": "2026-11-30T11:09:28.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:09:29.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/agent.json",
+      "at": "2026-11-30T11:09:30.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:09:31.341Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:09:32.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:09:33.341Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:09:34.339Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:09:35.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:09:36.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/security.txt",
+      "at": "2026-11-30T11:09:37.340Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.amazon.com/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:09:38.340Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/sitemap.xml",
+      "at": "2026-11-30T11:09:39.340Z",
+      "error": "timeout after 10000 ms"
+    },
+    {
+      "url": "https://www.amazon.com/openapi.json",
+      "at": "2026-11-30T11:09:49.342Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.amazon.com/llms-full.txt",
+      "at": "2026-11-30T11:09:50.342Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.33,
+      "coverage": 0.83,
+      "explanation": "Observed: robots.present, html.title, html.lang. Not observed: html.meta_description, html.canonical, html.open_graph, jsonld.same_as, llms_txt.present. Could not determine: sitemap.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.present, jsonld.organization, jsonld.website, jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.18,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": "<!DOCTYPE html> <!--[if lt IE 7]> <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8 a-lt-ie7\"> <![endif]--> <!--[if IE 7]> <html lang=\"en-us\" class=\"a-no-js a-lt-ie9 a-lt-ie8\"> <![endif]--> <!--[if "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 101 groups, 0 sitemap lines",
+      "evidence": {
+        "url": "https://www.amazon.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Disallow: /exec/obidos/account-access-login Disallow: /exec/obidos/change-style Disallow: /exec/obidos/flex-sign-in Disallow: /exec/obidos/handle-buy-box Disallow: /exec/obidos/tg/cm/mem"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 2
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 137
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 137
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 137
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        }
+      },
+      "score": 0.14,
+      "observation": "'/' allowed for 1/7 user-triggered and search agents; disallowed for GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Google-Extended, Meta-ExternalAgent, CCBot, Bytespider. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.amazon.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * | User-agent: EtaoSpider | User-agent: GPTBot | User-agent: CCBot | User-Agent: PerplexityBot | User-agent: Google-Extended | User-agent: GoogleAgent-Mariner | User-agent: GoogleAgent-Sh"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.amazon.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Disallow: /exec/obidos/account-access-login Disallow: /exec/obidos/change-style Disallow: /exec/obidos/flex-sign-in Disallow: /exec/obidos/handle-buy-box Disallow: /exec/obidos/tg/cm/mem"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"Amazon.com\"",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": "Amazon.com"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No meta description",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No canonical link",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en-us\">",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": "en-us"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No Open Graph tags",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": "{}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": {
+        "blocks": 0,
+        "malformed": 0,
+        "types": []
+      },
+      "observation": "No JSON-LD",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": "\"\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No Organization or LocalBusiness entity",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No WebSite entity",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No address in structured data",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No sameAs links",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No SearchAction",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No contactPoint",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://www.amazon.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "llms.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/llms.txt",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "RFC 9116 security.txt: present",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/security.txt",
+        "status": 200,
+        "excerpt": "Contact: https://hackerone.com/amazonvrp/reports/new Hiring: https://www.amazon.jobs/en/teams/infosec # Bug Bounty Policy: Policy: https://hackerone.com/amazonvrp # For vulnerabilities related to Amaz"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.amazon.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "medium",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "timeout after 10000 ms",
+      "observation": "XML sitemap: could not be fetched (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://www.amazon.com/sitemap.xml",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/openapi.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "llms-full.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.amazon.com/llms-full.txt",
+        "status": 404,
+        "excerpt": "<!doctype html> <html> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <title"
+      }
+    }
+  ]
+}

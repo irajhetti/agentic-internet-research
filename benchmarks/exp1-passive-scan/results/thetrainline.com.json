@@ -1,0 +1,847 @@
+{
+  "schema_version": "0.1",
+  "target": "thetrainline.com",
+  "start_url": "https://thetrainline.com/",
+  "site_origin": "https://www.thetrainline.com",
+  "scanned_at": "2026-11-30T11:12:03.542Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://thetrainline.com/robots.txt",
+      "at": "2026-11-30T11:11:46.356Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.thetrainline.com/robots.txt",
+      "at": "2026-11-30T11:11:46.439Z",
+      "status": 200
+    },
+    {
+      "url": "https://thetrainline.com/",
+      "at": "2026-11-30T11:11:47.356Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.thetrainline.com/robots.txt",
+      "at": "2026-11-30T11:11:47.456Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.thetrainline.com/",
+      "at": "2026-11-30T11:11:48.457Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.thetrainline.com/llms.txt",
+      "at": "2026-11-30T11:11:49.456Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/ucp",
+      "at": "2026-11-30T11:11:50.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:11:51.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/agent.json",
+      "at": "2026-11-30T11:11:52.458Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:11:53.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:11:54.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:11:55.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:11:56.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:11:57.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:11:58.457Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/security.txt",
+      "at": "2026-11-30T11:11:59.457Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:12:00.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/live/sitemap",
+      "at": "2026-11-30T11:12:01.457Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.thetrainline.com/openapi.json",
+      "at": "2026-11-30T11:12:02.456Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.thetrainline.com/llms-full.txt",
+      "at": "2026-11-30T11:12:03.456Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.92,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, jsonld.same_as, llms_txt.present, sitemap.present. Not observed: html.open_graph. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.6,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.present, jsonld.organization, jsonld.website, jsonld.address. Not observed: microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 1,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "<!doctype html> <html lang=\"en\" data-test=\"app-LeisureHomepageWeb-Leisure\" data-ecs=\"homepage-web-leisure-de-prod\"> <head> <script>function pushDataDomeEvent(eventAction, eventLabel) { if (window.data"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 3 groups, 49 sitemap lines",
+      "evidence": {
+        "url": "https://www.thetrainline.com/robots.txt",
+        "status": 200,
+        "excerpt": "# If you're a robot, hello there and please have a good look around our website. # If you're a human, we're chuffed you're checking out our robots.txt file. If you're into your SEO or a developer why "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 50
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.thetrainline.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * | User-agent: AdsBot-Google | User-agent: AdsBot-Google-Mobile"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.thetrainline.com/robots.txt",
+        "status": 200,
+        "excerpt": "# If you're a robot, hello there and please have a good look around our website. # If you're a human, we're chuffed you're checking out our robots.txt file. If you're into your SEO or a developer why "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"Trainline : Search, Compare & Buy Cheap Train Tickets\"",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "Trainline : Search, Compare & Buy Cheap Train Tickets"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "Trainline, your quick & easy way to book train tickets across Europe. ✓ Save 61% on UK Rail ✓ Live Train Times ✓ Save with a Railcard ✓ Get the app"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://www.thetrainline.com",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "https://www.thetrainline.com"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en\">",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "en"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No Open Graph tags",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "{}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 1,
+        "malformed": 0,
+        "types": [
+          "WebSite",
+          "Organization",
+          "ContactPoint",
+          "PostalAddress"
+        ]
+      },
+      "observation": "1 JSON-LD block(s), 0 malformed; types: WebSite, Organization, ContactPoint, PostalAddress",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "[{\"@context\":\"http://schema.org\",\"@type\":\"WebSite\",\"name\":\"Trainline\",\"description\":\"Trainline is the world's leading independent rail and coach travel platform selling rail and coach tickets to milli"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Organisation entity: Organization",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"http://schema.org\",\"@type\":\"Organization\",\"url\":\"https://www.thetrainline.com/about-us\",\"name\":\"Trainline.com Limited\",\"sameAs\":\"https://www.wikicorporates.org/wiki/Trainline_plc\",\"descri"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "WebSite entity present",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"http://schema.org\",\"@type\":\"WebSite\",\"name\":\"Trainline\",\"description\":\"Trainline is the world's leading independent rail and coach travel platform selling rail and coach tickets to millio"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Postal address in structured data",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"http://schema.org\",\"@type\":\"Organization\",\"url\":\"https://www.thetrainline.com/about-us\",\"name\":\"Trainline.com Limited\",\"sameAs\":\"https://www.wikicorporates.org/wiki/Trainline_plc\",\"descri"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "sameAs: 15 profile link(s)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"http://schema.org\",\"@type\":\"WebSite\",\"name\":\"Trainline\",\"description\":\"Trainline is the world's leading independent rail and coach travel platform selling rail and coach tickets to millio"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No SearchAction",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "observed",
+      "observation": "contactPoint in structured data",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"http://schema.org\",\"@type\":\"Organization\",\"url\":\"https://www.thetrainline.com/about-us\",\"name\":\"Trainline.com Limited\",\"sameAs\":\"https://www.wikicorporates.org/wiki/Trainline_plc\",\"descri"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "observed",
+      "observation": "1 contact channel(s) in structured data or tel:/mailto: links",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": "telephone +44-333-202-2222"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://www.thetrainline.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "llms.txt present; H1 \"Trainline\"; 1958 Markdown links",
+      "data": {
+        "h1": "Trainline",
+        "links": 1958
+      },
+      "evidence": {
+        "url": "https://www.thetrainline.com/llms.txt",
+        "status": 200,
+        "excerpt": "# Trainline > Trainline is Europe’s leading train and coach app. Our aim is to bring together all rail, coach and other travel services into one simple experience so people can get the best prices and"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9116 security.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/security.txt",
+        "status": 404,
+        "excerpt": "Resource not found"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.thetrainline.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "XML sitemap declared in robots.txt; 5292 <loc> entries",
+      "evidence": {
+        "url": "https://www.thetrainline.com/live/sitemap",
+        "status": 200,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:news=\"http://www.google.com/schemas/sitemap-news/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/openapi.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdnjs.cloudflare.com/ajax/libs/normalize/7.0.0/normalize.min.css\" media=\"screen\" /> <link rel=\"preload\" hre"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "llms-full.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.thetrainline.com/llms-full.txt",
+        "status": 404,
+        "excerpt": "Resource not found"
+      }
+    }
+  ]
+}

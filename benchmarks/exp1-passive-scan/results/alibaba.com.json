@@ -1,0 +1,851 @@
+{
+  "schema_version": "0.1",
+  "target": "alibaba.com",
+  "start_url": "https://alibaba.com/",
+  "site_origin": "https://www.alibaba.com",
+  "scanned_at": "2026-11-30T11:09:44.085Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://alibaba.com/robots.txt",
+      "at": "2026-11-30T11:09:27.191Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.alibaba.com/atlassitemapsitenet/static/www_alibaba_com/robots.txt",
+      "at": "2026-11-30T11:09:27.862Z",
+      "status": 200
+    },
+    {
+      "url": "https://alibaba.com/",
+      "at": "2026-11-30T11:09:28.287Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.alibaba.com/robots.txt",
+      "at": "2026-11-30T11:09:28.862Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.alibaba.com/",
+      "at": "2026-11-30T11:09:29.863Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.alibaba.com/llms.txt",
+      "at": "2026-11-30T11:09:30.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://error.alibaba.com/robots.txt",
+      "at": "2026-11-30T11:09:31.084Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/ucp",
+      "at": "2026-11-30T11:09:31.863Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:09:32.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/agent.json",
+      "at": "2026-11-30T11:09:33.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:09:34.863Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:09:35.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:09:36.863Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:09:37.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:09:38.863Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:09:39.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/security.txt",
+      "at": "2026-11-30T11:09:40.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:09:41.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/sitemap.xml",
+      "at": "2026-11-30T11:09:42.862Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.alibaba.com/openapi.json",
+      "at": "2026-11-30T11:09:43.863Z",
+      "status": 302
+    }
+  ],
+  "skipped_by_robots": [
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm",
+    "https://error.alibaba.com/error404.htm"
+  ],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.58,
+      "coverage": 0.67,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph. Not observed: jsonld.same_as. Could not determine: llms_txt.present, sitemap.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.3,
+      "coverage": 0.7,
+      "explanation": "Observed: jsonld.present, jsonld.website. Not observed: jsonld.organization, jsonld.address, microdata.present. Could not determine: openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.34,
+      "coverage": 0.48,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal. Could not determine: wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0.2,
+      "coverage": 0.6,
+      "explanation": "Observed: jsonld.search_action. Not observed: jsonld.transaction_action. Could not determine: wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 0.5,
+      "explanation": "Not observed: jsonld.payment_accepted. Could not determine: ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "<!-- render-policy:cache-static-part --> <!-- tangram:530027 begin--> <!DOCTYPE html> <html class=\"rwd\" dir=\"ltr\" lang=\"en\"> <script>window._timing = {};window._timing.html_start = Date.now();</script"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 6 groups, 0 sitemap lines",
+      "evidence": {
+        "url": "https://www.alibaba.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Allow: /lp/*? Allow: /*s=p Allow: /*?_escaped_fragment_ Allow: /*src=sem_ggl Allow: *?src=sem_ggl Allow: /catalog/*? Allow: /product-detail/ Allow: /showroom/ Allow: *?spm= Allow: *?mark"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": false,
+          "paths_allowed": [],
+          "rules": 1
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 48
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 53
+        }
+      },
+      "score": 0.75,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; disallowed for GPTBot, Google-Extended; some of /products/example, /llms.txt, /.well-known/ blocked for ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Googlebot. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.alibaba.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * | User-agent: bingbot | User-agent: Googlebot | User-agent: Googlebot-image | User-agent: GPTBot | User-agent: Google-Extended"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.alibaba.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Allow: /lp/*? Allow: /*s=p Allow: /*?_escaped_fragment_ Allow: /*src=sem_ggl Allow: *?src=sem_ggl Allow: /catalog/*? Allow: /product-detail/ Allow: /showroom/ Allow: *?spm= Allow: *?mark"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace\"",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "Alibaba.com: Manufacturers, Suppliers, Exporters & Importers from the world's largest online B2B marketplace"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "Find quality Manufacturers, Suppliers, Exporters, Importers, Buyers, Wholesalers, Products and Trade Leads from our award-winning International Trade Site. Import & Export on alibaba.com"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://www.alibaba.com",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "https://www.alibaba.com"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en\">",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "en"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:title, og:type, og:url, og:site_name",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "{\"og:title\":\"Find quality Manufacturers, Suppliers, Exporters, Importers, Buyers, Wholesalers, Products and Trade Leads from our award-winning International Trade Site. Import & Export on alibaba.com\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 1,
+        "malformed": 0,
+        "types": [
+          "WebSite",
+          "SearchAction",
+          "EntryPoint"
+        ]
+      },
+      "observation": "1 JSON-LD block(s), 0 malformed; types: WebSite, SearchAction, EntryPoint",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "[{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"url\":\"https://www.alibaba.com/\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.alibaba.com/sh"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No Organization or LocalBusiness entity",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "WebSite entity present",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"url\":\"https://www.alibaba.com/\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.alibaba.com/sho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No address in structured data",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No sameAs links",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "observed",
+      "observation": "SearchAction declared",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.alibaba.com/showroom/{search_term_string}.html?src=googlesearchbox\"},\"query-input\":\"required name=search_term_string\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No contactPoint",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://www.alibaba.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "llms.txt: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "Universal Commerce Protocol profile: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "A2A agent card: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "legacy A2A agent.json: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "MCP server descriptor: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "RFC 9727 API catalogue (linkset): not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "OpenID Connect discovery: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "RFC 8414 OAuth server metadata: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "RFC 9728 protected resource metadata: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "RFC 9116 security.txt: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "legacy ChatGPT plugin manifest: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "XML sitemap: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "observation": "OpenAPI description: not fetched, disallowed by robots.txt for ARI-Scanner (rule \"Disallow: /\", group *)",
+      "evidence": {
+        "url": "https://error.alibaba.com/error404.htm",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "llms-full.txt: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://www.alibaba.com/llms-full.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    }
+  ]
+}

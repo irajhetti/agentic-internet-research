@@ -1,0 +1,148 @@
+{
+  "experiment_id": "exp3-llm-information-pilot",
+  "title": "Experiment 3 pilot: an LLM agent doing information tasks on live UK retail websites (HTTP only, no JavaScript)",
+  "as_of": "2026-11-30",
+  "run_window_utc": [
+    "2026-11-30T11:08:48Z",
+    "2026-11-30T11:15:28Z"
+  ],
+  "agent": "Claude Code subagent",
+  "model": "claude-opus-5-5",
+  "access_method": "HTTP GET via curl/WebFetch, no JS",
+  "permissions": "public only",
+  "trials": 50,
+  "outcomes": {
+    "success": 9,
+    "partial": 4,
+    "failure": 37,
+    "not-attempted": 0
+  },
+  "failure_reasons": {
+    "blocked": 31,
+    "needs-location": 3,
+    "needs-JS": 3,
+    "not-found": 2,
+    "needs-login": 1,
+    "robots-disallowed": 1
+  },
+  "trials_with_own_fetches_or_decision": 30,
+  "outcomes_excluding_trials_stopped_by_an_earlier_block": {
+    "failure": 17,
+    "success": 9,
+    "partial": 4
+  },
+  "by_task": {
+    "T1": {
+      "failure": 5,
+      "success": 5
+    },
+    "T2": {
+      "failure": 8,
+      "success": 2
+    },
+    "T3": {
+      "failure": 9,
+      "partial": 1
+    },
+    "T4": {
+      "failure": 7,
+      "partial": 3
+    },
+    "T5": {
+      "failure": 8,
+      "success": 2
+    }
+  },
+  "by_business": {
+    "Tesco": {
+      "outcomes": {
+        "failure": 5
+      },
+      "http_requests": 1
+    },
+    "Sainsbury's": {
+      "outcomes": {
+        "failure": 5
+      },
+      "http_requests": 1
+    },
+    "Asda": {
+      "outcomes": {
+        "failure": 5
+      },
+      "http_requests": 1
+    },
+    "Argos": {
+      "outcomes": {
+        "failure": 5
+      },
+      "http_requests": 1
+    },
+    "Morrisons": {
+      "outcomes": {
+        "success": 3,
+        "failure": 1,
+        "partial": 1
+      },
+      "http_requests": 7
+    },
+    "Aldi UK": {
+      "outcomes": {
+        "success": 2,
+        "partial": 1,
+        "failure": 2
+      },
+      "http_requests": 9
+    },
+    "Lidl GB": {
+      "outcomes": {
+        "success": 2,
+        "failure": 3
+      },
+      "http_requests": 6
+    },
+    "Ocado": {
+      "outcomes": {
+        "success": 1,
+        "failure": 3,
+        "partial": 1
+      },
+      "http_requests": 5
+    },
+    "Boots": {
+      "outcomes": {
+        "failure": 5
+      },
+      "http_requests": 2
+    },
+    "Screwfix": {
+      "outcomes": {
+        "success": 1,
+        "failure": 3,
+        "partial": 1
+      },
+      "http_requests": 3
+    }
+  },
+  "http_requests_total": 36,
+  "http_status_counts": {
+    "200": 29,
+    "202": 2,
+    "403": 4,
+    "404": 1
+  },
+  "businesses_blocked_at_first_request": [
+    "Tesco",
+    "Sainsbury's",
+    "Asda",
+    "Argos"
+  ],
+  "businesses_challenged_later": [
+    "Boots (homepage)",
+    "Ocado (second www page)",
+    "Screwfix (second www page)"
+  ],
+  "cost_gbp": null,
+  "cost_note": "unknown: subscription",
+  "notes": "Single model, single run, n=50 trials, ten businesses chosen before any fetch. Not statistically generalisable; results depend on IP address, region, time, user-agent string and HTTP client. A pilot to design a larger study."
+}

@@ -1,0 +1,847 @@
+{
+  "schema_version": "0.1",
+  "target": "halfords.com",
+  "start_url": "https://halfords.com/",
+  "site_origin": "https://www.halfords.com",
+  "scanned_at": "2026-11-30T11:12:23.788Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://halfords.com/robots.txt",
+      "at": "2026-11-30T11:12:06.070Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.halfords.com/robots.txt",
+      "at": "2026-11-30T11:12:06.296Z",
+      "status": 200
+    },
+    {
+      "url": "https://halfords.com/",
+      "at": "2026-11-30T11:12:07.071Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.halfords.com/robots.txt",
+      "at": "2026-11-30T11:12:07.296Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.halfords.com/",
+      "at": "2026-11-30T11:12:08.296Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.halfords.com/llms.txt",
+      "at": "2026-11-30T11:12:09.296Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/ucp",
+      "at": "2026-11-30T11:12:10.296Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:12:11.296Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/agent.json",
+      "at": "2026-11-30T11:12:12.301Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:12:13.299Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:12:14.296Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:12:15.296Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:12:16.296Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:12:17.296Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:12:18.297Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/security.txt",
+      "at": "2026-11-30T11:12:19.296Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:12:20.297Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/sitemap_index.xml",
+      "at": "2026-11-30T11:12:21.297Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.halfords.com/openapi.json",
+      "at": "2026-11-30T11:12:22.297Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.halfords.com/llms-full.txt",
+      "at": "2026-11-30T11:12:23.298Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.92,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph, llms_txt.present, sitemap.present. Not observed: jsonld.same_as. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.5,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.present, jsonld.organization, jsonld.website. Not observed: jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0.2,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.search_action. Not observed: jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "<!doctype html><html lang=\"en-GB\"><head><meta name=\"charset\" content=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0\"/><meta name=\"f"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 1 groups, 1 sitemap lines",
+      "evidence": {
+        "url": "https://www.halfords.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Disallow: /*pmin=* Disallow: /*pmax=* Disallow: /*vrn* Disallow: /*start=* Disallow: /*prefn1=* Disallow: /*cart?dwcont* Disallow: /*srule* Disallow: /account* Disallow: /cart* Disallow:"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 25
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.halfords.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: *"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.halfords.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Disallow: /*pmin=* Disallow: /*pmax=* Disallow: /*vrn* Disallow: /*start=* Disallow: /*prefn1=* Disallow: /*cart?dwcont* Disallow: /*srule* Disallow: /account* Disallow: /cart* Disallow:"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"Halfords - For All Wheelkind\"",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "Halfords - For All Wheelkind"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "We are the UK's leading provider of cycling, motoring services, vehicle servicing and repairs. Visit in-store, at our autocentres or shop online."
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://www.halfords.com/",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "https://www.halfords.com/"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en-GB\">",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "en-GB"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:type, og:title, og:description, og:url, og:site_name, og:locale",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "{\"og:type\":\"website\",\"og:title\":\"Halfords UK\",\"og:description\":\"Visit Halfords for Bikes, Sat Nav & Audio, Motoring & Car Maintenance, Touring & Camping Equipment, and lots more.\",\"og:url\":\"https://ww"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 1,
+        "malformed": 0,
+        "types": [
+          "WebSite",
+          "SearchAction",
+          "EntryPoint",
+          "Organization"
+        ]
+      },
+      "observation": "1 JSON-LD block(s), 0 malformed; types: WebSite, SearchAction, EntryPoint, Organization",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Halfords UK\",\"url\":\"https://www.halfords.com/\",\"description\":\"Visit Halfords for Bikes, Sat Nav & Audio, Motoring & Car Maintenance, Touring "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Organisation entity: Organization",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"Organization\",\"name\":\"Halfords\",\"url\":\"https://www.halfords.com/\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "WebSite entity present",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Halfords UK\",\"url\":\"https://www.halfords.com/\",\"description\":\"Visit Halfords for Bikes, Sat Nav & Audio, Motoring & Car Maintenance, Touring "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No address in structured data",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No sameAs links",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "observed",
+      "observation": "SearchAction declared",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.halfords.com/search?q=%7Bsearch_term_string%7D\"},\"query-input\":\"required name=search_term_string\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No contactPoint",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://www.halfords.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "llms.txt present; H1 \"Halfords\"; 0 Markdown links",
+      "data": {
+        "h1": "Halfords",
+        "links": 0
+      },
+      "evidence": {
+        "url": "https://www.halfords.com/llms.txt",
+        "status": 200,
+        "excerpt": "# Halfords Halfords is a UK retailer and service provider specialising in motoring, cycling, vehicle maintenance, tyres, batteries, servicing, and related accessories. Primary audience: - UK consumers"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9116 security.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/security.txt",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.halfords.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "XML sitemap declared in robots.txt; 13 <loc> entries",
+      "evidence": {
+        "url": "https://www.halfords.com/sitemap_index.xml",
+        "status": 200,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?> <sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"> <sitemap> <loc>https://www.halfords.com/sitemap_0.xml</loc> <lastmod>2026-11-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/openapi.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "llms-full.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.halfords.com/llms-full.txt",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\" > <head> <meta charset=\"UTF-8\"/> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"/> <meta name=\"viewport\" content"
+      }
+    }
+  ]
+}

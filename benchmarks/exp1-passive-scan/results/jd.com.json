@@ -1,0 +1,842 @@
+{
+  "schema_version": "0.1",
+  "target": "jd.com",
+  "start_url": "https://jd.com/",
+  "site_origin": "https://global.jd.com",
+  "scanned_at": "2026-11-30T11:09:26.951Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://jd.com/robots.txt",
+      "at": "2026-11-30T11:09:08.723Z",
+      "status": 200
+    },
+    {
+      "url": "https://jd.com/",
+      "at": "2026-11-30T11:09:09.724Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.jd.com/robots.txt",
+      "at": "2026-11-30T11:09:10.730Z",
+      "status": 302
+    },
+    {
+      "url": "http://www.jd.com/",
+      "at": "2026-11-30T11:09:11.730Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.jd.com/",
+      "at": "2026-11-30T11:09:12.730Z",
+      "status": 301
+    },
+    {
+      "url": "https://global.jd.com/",
+      "at": "2026-11-30T11:09:12.788Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.jd.com/",
+      "at": "2026-11-30T11:09:13.730Z",
+      "status": 301
+    },
+    {
+      "url": "https://global.jd.com/robots.txt",
+      "at": "2026-11-30T11:09:13.870Z",
+      "status": 200
+    },
+    {
+      "url": "https://global.jd.com/",
+      "at": "2026-11-30T11:09:14.870Z",
+      "status": 200
+    },
+    {
+      "url": "https://global.jd.com/llms.txt",
+      "at": "2026-11-30T11:09:15.870Z",
+      "status": 200
+    },
+    {
+      "url": "https://global.jd.com/.well-known/ucp",
+      "at": "2026-11-30T11:09:16.870Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:09:17.870Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/agent.json",
+      "at": "2026-11-30T11:09:18.871Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:09:19.870Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:09:20.870Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:09:21.870Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:09:22.871Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:09:23.870Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:09:24.870Z",
+      "status": 404
+    },
+    {
+      "url": "https://global.jd.com/.well-known/security.txt",
+      "at": "2026-11-30T11:09:25.870Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.17,
+      "coverage": 0.83,
+      "explanation": "Observed: html.title, html.meta_description. Not observed: robots.present, html.canonical, html.lang, html.open_graph, jsonld.same_as, llms_txt.present. Could not determine: sitemap.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 0.7,
+      "explanation": "Not observed: jsonld.present, jsonld.organization, jsonld.website, jsonld.address, microdata.present. Could not determine: openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 0.97,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog. Could not determine: wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": "<!doctype html><html class=\"root61 jd_mac csstransitions cssanimations o2_webkit o2_chrome o2_latest o2_wide\"><head><meta charset=\"utf-8\"/><title>京东全球版-专业的综合网上购物商城</title><meta name=\"keywords\" content"
+      }
+    },
+    {
+      "confidence": "medium",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "robots.txt returned HTML with no robots directives (likely a soft 404); treated as allow-all",
+      "evidence": {
+        "url": "https://global.jd.com/robots.txt",
+        "status": 200,
+        "excerpt": "<!doctype html><html class=\"root61 jd_mac csstransitions cssanimations o2_webkit o2_chrome o2_latest o2_wide\"><head><meta charset=\"utf-8\"/><title>京东全球版-专业的综合网上购物商城</title><meta name=\"keywords\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "none",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 0
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://global.jd.com/robots.txt",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://global.jd.com/robots.txt",
+        "status": 200,
+        "excerpt": "<!doctype html><html class=\"root61 jd_mac csstransitions cssanimations o2_webkit o2_chrome o2_latest o2_wide\"><head><meta charset=\"utf-8\"/><title>京东全球版-专业的综合网上购物商城</title><meta name=\"keywords\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"京东全球版-专业的综合网上购物商城\"",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": "京东全球版-专业的综合网上购物商城"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": "京东全球版-专业的综合网上购物商城，为您提供正品低价的购物选择、优质便捷的服务体验。商品来自全球数十万品牌商家，囊括家电、手机、计算机、服装、居家、母婴、美妆、个护、食品等丰富品类，满足各种购物需求。香港的用户支持自提、京东集运和国际卡支付，现时已覆盖香港、澳门、台湾、新加坡、马来西亚、美国、加拿大、澳大利亚、新西兰和日本等海外200多个国家和地区。"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No canonical link",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No lang attribute on <html>",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No Open Graph tags",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": "{}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": {
+        "blocks": 0,
+        "malformed": 0,
+        "types": []
+      },
+      "observation": "No JSON-LD",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": "\"\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No Organization or LocalBusiness entity",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No WebSite entity",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No address in structured data",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No sameAs links",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No SearchAction",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No contactPoint",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://global.jd.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "medium",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "llms.txt: HTTP 200 but content is not a valid llms.txt (likely a soft 404)",
+      "evidence": {
+        "url": "https://global.jd.com/llms.txt",
+        "status": 200,
+        "excerpt": "<!doctype html><html class=\"root61 jd_mac csstransitions cssanimations o2_webkit o2_chrome o2_latest o2_wide\"><head><meta charset=\"utf-8\"/><title>京东全球版-专业的综合网上购物商城</title><meta name=\"keywords\" content"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9116 security.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/security.txt",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "legacy ChatGPT plugin manifest: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/ai-plugin.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://global.jd.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body bgcolor=\"white\"> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "XML sitemap: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://global.jd.com/sitemap.xml",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "OpenAPI description: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://global.jd.com/openapi.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "llms-full.txt: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://global.jd.com/llms-full.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    }
+  ]
+}

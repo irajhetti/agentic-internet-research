@@ -1,0 +1,598 @@
+{
+  "schema_version": "0.1",
+  "target": "tesco.com",
+  "start_url": "https://tesco.com/",
+  "site_origin": "https://tesco.com",
+  "scanned_at": "2026-11-30T11:09:05.004Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 1,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://tesco.com/robots.txt",
+      "at": "2026-11-30T11:09:04.920Z",
+      "status": 403
+    }
+  ],
+  "skipped_by_robots": [
+    "https://tesco.com/",
+    "https://tesco.com/robots.txt",
+    "https://tesco.com/llms.txt",
+    "https://tesco.com/.well-known/ucp",
+    "https://tesco.com/.well-known/agent-card.json",
+    "https://tesco.com/.well-known/agent.json",
+    "https://tesco.com/.well-known/mcp.json",
+    "https://tesco.com/.well-known/api-catalog",
+    "https://tesco.com/.well-known/openid-configuration",
+    "https://tesco.com/.well-known/oauth-authorization-server",
+    "https://tesco.com/.well-known/oauth-protected-resource",
+    "https://tesco.com/.well-known/http-message-signatures-directory",
+    "https://tesco.com/.well-known/security.txt",
+    "https://tesco.com/.well-known/ai-plugin.json",
+    "https://tesco.com/.well-known/ucp",
+    "https://tesco.com/sitemap.xml",
+    "https://tesco.com/openapi.json",
+    "https://tesco.com/llms-full.txt"
+  ],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: html.title, html.meta_description, html.canonical, html.lang, html.open_graph, jsonld.same_as, llms_txt.present, sitemap.present. Blocked: robots.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.present, jsonld.organization, jsonld.website, jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: homepage.access, robots.ai_agents, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "homepage: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "blocked",
+      "reason": "HTTP 403",
+      "observation": "robots.txt could not be read; the scanner assumed complete disallow and fetched nothing else from this origin",
+      "evidence": {
+        "url": "https://tesco.com/robots.txt",
+        "status": 403,
+        "excerpt": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;tesco&#46;com&#47;robots&#46;txt\" on this server.<P> Reference&#3"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt unreadable",
+      "observation": "AI user-agent rules unknown because robots.txt could not be read",
+      "evidence": {
+        "url": "https://tesco.com/robots.txt",
+        "status": 403,
+        "excerpt": "<HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;tesco&#46;com&#47;robots&#46;txt\" on this server.<P> Reference&#3"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4))",
+      "evidence": {
+        "url": "https://tesco.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "llms.txt: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/llms.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "Universal Commerce Protocol profile: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/ucp",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "A2A agent card: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/agent-card.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "legacy A2A agent.json: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/agent.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "MCP server descriptor: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/mcp.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "RFC 9727 API catalogue (linkset): not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/api-catalog",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "OpenID Connect discovery: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/openid-configuration",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "RFC 8414 OAuth server metadata: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/oauth-authorization-server",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "RFC 9728 protected resource metadata: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/oauth-protected-resource",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/http-message-signatures-directory",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "RFC 9116 security.txt: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/security.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "legacy ChatGPT plugin manifest: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/ai-plugin.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://tesco.com/.well-known/ucp",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "XML sitemap: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/sitemap.xml",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "OpenAPI description: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/openapi.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "observation": "llms-full.txt: not fetched, robots.txt at https://tesco.com could not be read (HTTP 403); assuming complete disallow (RFC 9309 §2.3.1.4)",
+      "evidence": {
+        "url": "https://tesco.com/llms-full.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,844 @@
+{
+  "schema_version": "0.1",
+  "target": "instawebsite.co.uk",
+  "start_url": "https://instawebsite.co.uk/",
+  "site_origin": "https://instawebsite.co.uk",
+  "scanned_at": "2026-11-30T11:11:16.536Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 17,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://instawebsite.co.uk/robots.txt",
+      "at": "2026-11-30T11:11:00.303Z",
+      "status": 200
+    },
+    {
+      "url": "https://instawebsite.co.uk/",
+      "at": "2026-11-30T11:11:01.304Z",
+      "status": 200
+    },
+    {
+      "url": "https://instawebsite.co.uk/llms.txt",
+      "at": "2026-11-30T11:11:02.304Z",
+      "status": 200
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/ucp",
+      "at": "2026-11-30T11:11:03.304Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/agent-card.json",
+      "at": "2026-11-30T11:11:04.303Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/agent.json",
+      "at": "2026-11-30T11:11:05.304Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/mcp.json",
+      "at": "2026-11-30T11:11:06.304Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/api-catalog",
+      "at": "2026-11-30T11:11:07.304Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/openid-configuration",
+      "at": "2026-11-30T11:11:08.305Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:11:09.303Z",
+      "status": 200
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:11:10.303Z",
+      "status": 200
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:11:11.303Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/security.txt",
+      "at": "2026-11-30T11:11:12.303Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:11:13.303Z",
+      "status": 200
+    },
+    {
+      "url": "https://instawebsite.co.uk/sitemap.xml",
+      "at": "2026-11-30T11:11:14.303Z",
+      "status": 200
+    },
+    {
+      "url": "https://instawebsite.co.uk/openapi.json",
+      "at": "2026-11-30T11:11:15.304Z",
+      "status": 404
+    },
+    {
+      "url": "https://instawebsite.co.uk/llms-full.txt",
+      "at": "2026-11-30T11:11:16.303Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 1,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph, jsonld.same_as, llms_txt.present, sitemap.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.6,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.present, jsonld.organization, jsonld.website, jsonld.address. Not observed: microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.45,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents, wk.ai_plugin. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0.75,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.offer_price, jsonld.offer_availability. Not observed: jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0.2,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.search_action. Not observed: jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0.5,
+      "coverage": 1,
+      "explanation": "Observed: wk.oauth_authorization_server, wk.oauth_protected_resource. Not observed: wk.openid_configuration, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0.5,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.payment_accepted. Not observed: ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 1,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 6 groups, 1 sitemap lines",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * Allow: / Disallow: /ctrl-panel-x9k2 Disallow: /dashboard Disallow: /onboarding Disallow: /login Disallow: /payment Disallow: /recover-payment Disallow: /checkout-link Disallow: /suspende"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 12
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 12
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 12
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 12
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 12
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 11
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * | User-Agent: GPTBot | User-Agent: ClaudeBot | User-Agent: PerplexityBot | User-Agent: Amazonbot | User-Agent: CCBot"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * Allow: / Disallow: /ctrl-panel-x9k2 Disallow: /dashboard Disallow: /onboarding Disallow: /login Disallow: /payment Disallow: /recover-payment Disallow: /checkout-link Disallow: /suspende"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"InstaWebsite | £19.99 Website + AI Chatbot for UK Small Businesses\"",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "InstaWebsite | £19.99 Website + AI Chatbot for UK Small Businesses"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "Complete digital business system for UK small businesses — website, AI chatbot, backend & CRM from £19.99/mo. 10-day free trial."
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://instawebsite.co.uk",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "https://instawebsite.co.uk"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en-GB\">",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "en-GB"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:title, og:description, og:url, og:site_name, og:locale, og:image, og:image:type, og:image:width, og:image:height, og:image:alt, og:type",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"og:title\":\"InstaWebsite | Website + AI Chatbot + Backend + CRM for UK Small Businesses\",\"og:description\":\"Get a complete digital business system for your UK small business — website, AI chatbot, bac"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 6,
+        "malformed": 0,
+        "types": [
+          "Organization",
+          "PostalAddress",
+          "ContactPoint",
+          "Country",
+          "WebSite",
+          "SearchAction",
+          "EntryPoint",
+          "ProfessionalService",
+          "WebPage",
+          "Offer",
+          "UnitPriceSpecification",
+          "QuantitativeValue",
+          "Service",
+          "OfferCatalog",
+          "BreadcrumbList",
+          "ListItem"
+        ]
+      },
+      "observation": "6 JSON-LD block(s), 0 malformed; types: Organization, PostalAddress, ContactPoint, Country, WebSite, SearchAction, EntryPoint, ProfessionalService, WebPage, Offer, UnitPriceSpecification, Quantitative",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"InstaWebsite\",\"legalName\":\"Codemind LTD\",\"url\":\"https://instawebsite.co.uk\",\"logo\":\"https://instawebsite.co.uk/images/logo/instawebsite-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Organisation entity: Organization, Organization, ProfessionalService, Organization, Organization",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"InstaWebsite\",\"legalName\":\"Codemind LTD\",\"url\":\"https://instawebsite.co.uk\",\"logo\":\"https://instawebsite.co.uk/images/logo/instawebsite-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "WebSite entity present",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"InstaWebsite\",\"url\":\"https://instawebsite.co.uk\",\"description\":\"Complete digital business system for UK small businesses — website, AI chatbo"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Postal address in structured data",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"InstaWebsite\",\"legalName\":\"Codemind LTD\",\"url\":\"https://instawebsite.co.uk\",\"logo\":\"https://instawebsite.co.uk/images/logo/instawebsite-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "sameAs: 3 profile link(s)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"InstaWebsite\",\"legalName\":\"Codemind LTD\",\"url\":\"https://instawebsite.co.uk\",\"logo\":\"https://instawebsite.co.uk/images/logo/instawebsite-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "observed",
+      "observation": "2 offer(s) with price and currency (e.g. 19.99 GBP)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"Offer\",\"price\":\"19.99\",\"priceCurrency\":\"GBP\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"19.99\",\"priceCurrency\":\"GBP\",\"unitCode\":\"MON\",\"billingDuration\":{\"@type\":\"Quantit"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "observed",
+      "observation": "Availability stated: https://schema.org/InStock",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"Offer\",\"price\":\"19.99\",\"priceCurrency\":\"GBP\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"19.99\",\"priceCurrency\":\"GBP\",\"unitCode\":\"MON\",\"billingDuration\":{\"@type\":\"Quantit"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "observed",
+      "observation": "SearchAction declared",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://instawebsite.co.uk/tools?q={search_term_string}\"},\"query-input\":\"required name=search_term_string\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "observed",
+      "observation": "Payment methods stated: Credit Card, Debit Card",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"ProfessionalService\",\"name\":\"InstaWebsite\",\"description\":\"Done-for-you website building service for UK small businesses. Custom website, AI chatbot, backend, "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "observed",
+      "observation": "contactPoint in structured data",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"InstaWebsite\",\"legalName\":\"Codemind LTD\",\"url\":\"https://instawebsite.co.uk\",\"logo\":\"https://instawebsite.co.uk/images/logo/instawebsite-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "observed",
+      "observation": "5 contact channel(s) in structured data or tel:/mailto: links",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": "telephone +447768639634 | telephone +447768639634 | email info@instawebsite.co.uk | email info@instawebsite.co.uk | tel:+447768639634"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "llms.txt present; H1 \"InstaWebsite\"; 55 Markdown links",
+      "data": {
+        "h1": "InstaWebsite",
+        "links": 55
+      },
+      "evidence": {
+        "url": "https://instawebsite.co.uk/llms.txt",
+        "status": 200,
+        "excerpt": "# InstaWebsite > InstaWebsite is a UK-based done-for-you digital business system for small businesses. For £19.99/month, businesses get a custom website (up to 10 pages), AI chatbot (Felix), bespoke b"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "observed",
+      "observation": "RFC 8414 OAuth server metadata: present",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/oauth-authorization-server",
+        "status": 200,
+        "excerpt": "{\"issuer\":\"https://instawebsite.co.uk\",\"authorization_endpoint\":\"https://instawebsite.co.uk/api/ai-connector/authorize\",\"token_endpoint\":\"https://instawebsite.co.uk/api/ai-connector/token\",\"registrati"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "observed",
+      "observation": "RFC 9728 protected resource metadata: present",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/oauth-protected-resource",
+        "status": 200,
+        "excerpt": "{\"resource\":\"https://instawebsite.co.uk/api/mcp\",\"authorization_servers\":[\"https://instawebsite.co.uk\"],\"scopes_supported\":[\"website:read\",\"seo:write\"],\"bearer_methods_supported\":[\"header\"],\"resource_"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9116 security.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/security.txt",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "legacy ChatGPT plugin manifest: present",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/ai-plugin.json",
+        "status": 200,
+        "excerpt": "{\"schema_version\":\"v1\",\"name_for_human\":\"InstaWebsite\",\"name_for_model\":\"instawebsite\",\"description_for_human\":\"Complete digital business systems for UK small businesses — website, AI chatbot, backend"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "XML sitemap declared in robots.txt; 558 <loc> entries",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/sitemap.xml",
+        "status": 200,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"> <url> <loc>https://instawebsite.co.uk</loc> <lastmod>2026-03-26T00:00:00.000Z</lastmod> <changefreq>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/openapi.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "llms-full.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://instawebsite.co.uk/llms-full.txt",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/13971731025ec697-s.p.w"
+      }
+    }
+  ]
+}

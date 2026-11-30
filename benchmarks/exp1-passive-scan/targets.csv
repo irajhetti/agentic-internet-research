@@ -1,0 +1,66 @@
+domain,company,group,sector,profile,region,reason_chosen
+aldi.co.uk,Aldi Stores Ltd (Aldi UK),company-file,grocery-retail,retailer,UK,Has a company capability file in datasets/companies
+argos.co.uk,Argos Ltd,company-file,general-merchandise-retail,retailer,UK,Has a company capability file in datasets/companies
+asda.com,Asda Stores Ltd,company-file,grocery-retail,retailer,UK,Has a company capability file in datasets/companies
+lidl.co.uk,Lidl Great Britain Ltd,company-file,grocery-retail,retailer,UK,Has a company capability file in datasets/companies
+morrisons.com,Wm Morrison Supermarkets Ltd,company-file,grocery-retail,retailer,UK,Has a company capability file in datasets/companies
+ocado.com,Ocado Retail Ltd,company-file,grocery-retail,retailer,UK,Has a company capability file in datasets/companies
+sainsburys.co.uk,J Sainsbury plc,company-file,grocery-retail,retailer,UK,Has a company capability file in datasets/companies
+tesco.com,Tesco PLC,company-file,grocery-retail,retailer,UK,Has a company capability file in datasets/companies
+carrefour.fr,Carrefour SA,company-file,grocery-retail,retailer,EU,Has a company capability file in datasets/companies
+costco.com,Costco Wholesale Corporation,company-file,membership-warehouse-retail,retailer,US,Has a company capability file in datasets/companies
+target.com,Target Corporation,company-file,general-merchandise-retail,retailer,US,Has a company capability file in datasets/companies
+walmart.com,Walmart Inc.,company-file,general-merchandise-retail,retailer,US,Has a company capability file in datasets/companies
+jd.com,JD.com,company-file,ecommerce-retail-and-marketplace,retailer,CN,Has a company capability file in datasets/companies
+amazon.com,"Amazon.com, Inc.",company-file,general-merchandise-marketplace,marketplace,US,Has a company capability file in datasets/companies
+ebay.com,eBay Inc.,company-file,general-merchandise-marketplace,marketplace,US,Has a company capability file in datasets/companies
+etsy.com,"Etsy, Inc.",company-file,handmade-vintage-marketplace,marketplace,US,Has a company capability file in datasets/companies
+alibaba.com,Alibaba Group (Alibaba.com),company-file,ecommerce-b2b-and-ai,marketplace,CN / global,Has a company capability file in datasets/companies
+aliexpress.com,AliExpress (Alibaba Group),company-file,ecommerce-cross-border-marketplace,marketplace,global (CN-based),Has a company capability file in datasets/companies
+taobao.com,Taobao and Tmall (Alibaba Group),company-file,ecommerce-marketplace,marketplace,CN,Has a company capability file in datasets/companies
+temu.com,Temu (PDD Holdings),company-file,ecommerce-cross-border-marketplace,marketplace,global (CN-based),Has a company capability file in datasets/companies
+flipkart.com,Flipkart (Walmart),company-file,ecommerce-marketplace,marketplace,IN,Has a company capability file in datasets/companies
+rakuten.co.jp,Rakuten Group,company-file,ecommerce-marketplace,marketplace,JP,Has a company capability file in datasets/companies
+shopify.com,Shopify Inc.,enabler,ecommerce-platform,platform,global,Has a company capability file; commerce platform (enabler group)
+woocommerce.com,WooCommerce (Automattic),enabler,ecommerce-platform,platform,global,Has a company capability file; commerce platform (enabler group)
+anthropic.com,Anthropic,enabler,artificial-intelligence,ai-platform,US,Has a company capability file; AI platform (enabler group)
+apple.com,Apple Inc.,enabler,consumer-technology,ai-platform,US,Has a company capability file; AI platform (enabler group)
+google.com,Google,enabler,artificial-intelligence,ai-platform,US,Has a company capability file; AI platform (enabler group)
+meta.com,Meta Platforms,enabler,artificial-intelligence,ai-platform,US,Has a company capability file; AI platform (enabler group)
+microsoft.com,Microsoft,enabler,artificial-intelligence,ai-platform,US,Has a company capability file; AI platform (enabler group)
+openai.com,OpenAI,enabler,artificial-intelligence,ai-platform,US,Has a company capability file; AI platform (enabler group)
+perplexity.ai,Perplexity AI,enabler,artificial-intelligence,ai-platform,US,Has a company capability file; AI platform (enabler group)
+mastercard.com,Mastercard Incorporated,enabler,payments,payments,Global,Has a company capability file; payments network (enabler group)
+paypal.com,"PayPal Holdings, Inc.",enabler,payments,payments,Global,Has a company capability file; payments (enabler group)
+stripe.com,"Stripe, Inc.",enabler,payments,payments,Global,Has a company capability file; payments (enabler group)
+visa.co.uk,Visa Inc.,enabler,payments,payments,Global,Has a company capability file; payments network (enabler group)
+codemind.uk,Codemind Ltd,self-assessment,custom-software,service-provider,UK,Self-assessment: the project's affiliated company (conflict of interest disclosed)
+instawebsite.co.uk,InstaWebsite (Codemind Ltd),self-assessment,website-services,service-provider,UK,Self-assessment: the project's affiliated company (conflict of interest disclosed)
+waitrose.com,Waitrose & Partners,uk-chain,grocery-retail,retailer,UK,Well-known UK grocery chain
+coop.co.uk,Co-operative Group,uk-chain,grocery-retail,retailer,UK,Well-known UK grocery chain
+iceland.co.uk,Iceland Foods,uk-chain,grocery-retail,retailer,UK,Well-known UK grocery chain
+marksandspencer.com,Marks and Spencer,uk-chain,grocery-and-fashion-retail,retailer,UK,Well-known UK food and clothing chain
+diy.com,B&Q (Kingfisher),uk-chain,diy-retail,retailer,UK,Well-known UK DIY chain
+screwfix.com,Screwfix (Kingfisher),uk-chain,diy-retail,retailer,UK,Well-known UK trade and DIY chain
+wickes.co.uk,Wickes,uk-chain,diy-retail,retailer,UK,Well-known UK DIY chain
+boots.com,Boots UK,uk-chain,pharmacy-health-beauty,retailer,UK,Well-known UK pharmacy chain
+superdrug.com,Superdrug,uk-chain,pharmacy-health-beauty,retailer,UK,Well-known UK pharmacy chain
+next.co.uk,Next plc,uk-chain,fashion-retail,retailer,UK,Well-known UK fashion chain
+primark.com,Primark,uk-chain,fashion-retail,retailer,UK,Well-known UK fashion chain
+asos.com,ASOS plc,uk-chain,fashion-retail,retailer,UK,Well-known UK online fashion retailer
+johnlewis.com,John Lewis,uk-chain,department-store,retailer,UK,Well-known UK department store chain
+currys.co.uk,Currys plc,uk-chain,electronics-retail,retailer,UK,Well-known UK electronics chain
+ao.com,AO World,uk-chain,electronics-retail,retailer,UK,Well-known UK online electronics and appliances retailer
+greggs.co.uk,Greggs plc,uk-chain,food-chain,retailer,UK,Well-known UK food-to-go chain
+nandos.co.uk,Nando's UK,uk-chain,restaurant-chain,retailer,UK,Well-known UK restaurant chain
+pizzaexpress.com,PizzaExpress,uk-chain,restaurant-chain,retailer,UK,Well-known UK restaurant chain
+dominos.co.uk,Domino's Pizza Group,uk-chain,food-delivery-chain,retailer,UK,Well-known UK takeaway and delivery chain
+thetrainline.com,Trainline plc,uk-chain,travel-rail-tickets,retailer,UK,Well-known UK rail ticket retailer
+easyjet.com,easyJet plc,uk-chain,travel-airline,service-provider,UK,Well-known UK airline
+premierinn.com,Premier Inn (Whitbread),uk-chain,travel-hotels,service-provider,UK,Well-known UK hotel chain
+britishgas.co.uk,British Gas (Centrica),uk-chain,home-services,service-provider,UK,Well-known UK energy and home services brand
+checkatrade.com,Checkatrade,uk-chain,home-services-directory,marketplace,UK,Well-known UK trades directory
+specsavers.co.uk,Specsavers,uk-chain,opticians,service-provider,UK,Well-known UK high-street opticians chain
+timpson.co.uk,Timpson,uk-chain,key-cutting-repairs,service-provider,UK,Well-known UK high-street key cutting and repairs chain
+kwik-fit.com,Kwik Fit,uk-chain,car-servicing,service-provider,UK,Well-known UK car servicing and tyres chain
+halfords.com,Halfords Group plc,uk-chain,motoring-retail-and-servicing,retailer,UK,Well-known UK motoring retail and car servicing chain

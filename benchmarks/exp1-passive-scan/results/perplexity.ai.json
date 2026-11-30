@@ -1,0 +1,793 @@
+{
+  "schema_version": "0.1",
+  "target": "perplexity.ai",
+  "start_url": "https://perplexity.ai/",
+  "site_origin": "https://www.perplexity.ai",
+  "scanned_at": "2026-11-30T11:10:40.146Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 5,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://perplexity.ai/robots.txt",
+      "at": "2026-11-30T11:10:37.883Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.perplexity.ai/robots.txt",
+      "at": "2026-11-30T11:10:38.019Z",
+      "status": 200
+    },
+    {
+      "url": "https://perplexity.ai/",
+      "at": "2026-11-30T11:10:38.883Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.perplexity.ai/robots.txt",
+      "at": "2026-11-30T11:10:39.027Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.perplexity.ai/",
+      "at": "2026-11-30T11:10:40.027Z",
+      "status": 403
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.17,
+      "coverage": 0.17,
+      "explanation": "Observed: robots.present. Could not determine: html.title, html.meta_description, html.canonical, html.lang, html.open_graph, jsonld.same_as, llms_txt.present, sitemap.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.present, jsonld.organization, jsonld.website, jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.28,
+      "coverage": 0.34,
+      "explanation": "Observed: robots.ai_agents. Not observed: robots.content_signal. Could not determine: wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Blocked: homepage.access. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "blocked",
+      "reason": "cf-mitigated: challenge header",
+      "observation": "homepage: access restricted (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 2 groups, 2 sitemap lines",
+      "evidence": {
+        "url": "https://www.perplexity.ai/robots.txt",
+        "status": 200,
+        "excerpt": "# https://www.robotstxt.org/robotstxt.html User-agent: * Disallow: /*?*q= Disallow: /search/new Disallow: /search?*/ Disallow: /marketing/prerelease/ Disallow: /external-edit/ Disallow: /onboarding/ D"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 7
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.perplexity.ai/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * | User-agent: Googlebot"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.perplexity.ai/robots.txt",
+        "status": 200,
+        "excerpt": "# https://www.robotstxt.org/robotstxt.html User-agent: * Disallow: /*?*q= Disallow: /search/new Disallow: /search?*/ Disallow: /marketing/prerelease/ Disallow: /external-edit/ Disallow: /onboarding/ D"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "unknown",
+      "reason": "homepage blocked",
+      "observation": "Not assessed: homepage blocked (cf-mitigated: challenge header)",
+      "evidence": {
+        "url": "https://www.perplexity.ai/",
+        "status": 403,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "llms.txt: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/llms.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "Universal Commerce Protocol profile: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/ucp",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "A2A agent card: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/agent-card.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "legacy A2A agent.json: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/agent.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "MCP server descriptor: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/mcp.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "RFC 9727 API catalogue (linkset): not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/api-catalog",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "OpenID Connect discovery: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/openid-configuration",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "RFC 8414 OAuth server metadata: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/oauth-authorization-server",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "RFC 9728 protected resource metadata: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/oauth-protected-resource",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/http-message-signatures-directory",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "RFC 9116 security.txt: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/security.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "legacy ChatGPT plugin manifest: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/ai-plugin.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.perplexity.ai/.well-known/ucp",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "XML sitemap: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/sitemap.xml",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "OpenAPI description: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/openapi.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "no further requests to www.perplexity.ai: / returned a challenge",
+      "observation": "llms-full.txt: not fetched, no further requests to www.perplexity.ai: / returned a challenge",
+      "evidence": {
+        "url": "https://www.perplexity.ai/llms-full.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,838 @@
+{
+  "schema_version": "0.1",
+  "target": "codemind.uk",
+  "start_url": "https://codemind.uk/",
+  "site_origin": "https://codemind.uk",
+  "scanned_at": "2026-11-30T11:11:08.492Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 17,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://codemind.uk/robots.txt",
+      "at": "2026-11-30T11:10:52.362Z",
+      "status": 200
+    },
+    {
+      "url": "https://codemind.uk/",
+      "at": "2026-11-30T11:10:53.363Z",
+      "status": 200
+    },
+    {
+      "url": "https://codemind.uk/llms.txt",
+      "at": "2026-11-30T11:10:54.363Z",
+      "status": 200
+    },
+    {
+      "url": "https://codemind.uk/.well-known/ucp",
+      "at": "2026-11-30T11:10:55.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/agent-card.json",
+      "at": "2026-11-30T11:10:56.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/agent.json",
+      "at": "2026-11-30T11:10:57.363Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/mcp.json",
+      "at": "2026-11-30T11:10:58.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/api-catalog",
+      "at": "2026-11-30T11:10:59.363Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/openid-configuration",
+      "at": "2026-11-30T11:11:00.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:11:01.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:11:02.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:11:03.366Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/.well-known/security.txt",
+      "at": "2026-11-30T11:11:04.363Z",
+      "status": 200
+    },
+    {
+      "url": "https://codemind.uk/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:11:05.363Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/sitemap.xml",
+      "at": "2026-11-30T11:11:06.365Z",
+      "status": 200
+    },
+    {
+      "url": "https://codemind.uk/openapi.json",
+      "at": "2026-11-30T11:11:07.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://codemind.uk/llms-full.txt",
+      "at": "2026-11-30T11:11:08.362Z",
+      "status": 200
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 1,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph, jsonld.same_as, llms_txt.present, sitemap.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.7,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.present, jsonld.organization, jsonld.website, jsonld.address, llms_full_txt.present. Not observed: microdata.present, openapi.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 1,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 1 groups, 1 sitemap lines",
+      "evidence": {
+        "url": "https://codemind.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * Allow: / Disallow: /api/ Disallow: /agent-markdown-render/ Sitemap: https://codemind.uk/sitemap.xml"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 3
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://codemind.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: *"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://codemind.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * Allow: / Disallow: /api/ Disallow: /agent-markdown-render/ Sitemap: https://codemind.uk/sitemap.xml"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"Custom Software and AI Systems for UK Businesses | Codemind\"",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "Custom Software and AI Systems for UK Businesses | Codemind"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "Codemind builds custom operational software for UK businesses: CRM and business systems, SaaS platforms, integrations and AI agents with human approval."
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://codemind.uk",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "https://codemind.uk"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en-GB\">",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "en-GB"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:title, og:description, og:url, og:site_name, og:locale, og:image, og:image:width, og:image:height, og:image:alt, og:type",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "{\"og:title\":\"Custom Software and AI Systems for UK Businesses\",\"og:description\":\"Codemind builds custom operational software for UK businesses: CRM and business systems, SaaS platforms, integrations a"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 2,
+        "malformed": 0,
+        "types": [
+          "WebPage",
+          "Organization",
+          "ImageObject",
+          "PropertyValue",
+          "PostalAddress",
+          "Country",
+          "ContactPoint",
+          "OfferCatalog",
+          "Offer",
+          "WebSite"
+        ]
+      },
+      "observation": "2 JSON-LD block(s), 0 malformed; types: WebPage, Organization, ImageObject, PropertyValue, PostalAddress, Country, ContactPoint, OfferCatalog, Offer, WebSite",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"@id\":\"https://codemind.uk/#webpage\",\"name\":\"Codemind\",\"description\":\"Codemind builds custom operational software for UK businesses: CRM and business"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Organisation entity: Organization",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"Organization\",\"@id\":\"https://codemind.uk/#organization\",\"name\":\"Codemind\",\"legalName\":\"Codemind Ltd\",\"url\":\"https://codemind.uk/\",\"description\":\"A UK software company building custom operati"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "WebSite entity present",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"WebSite\",\"@id\":\"https://codemind.uk/#website\",\"name\":\"Codemind\",\"url\":\"https://codemind.uk/\",\"publisher\":{\"@id\":\"https://codemind.uk/#organization\"},\"inLanguage\":\"en-GB\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Postal address in structured data",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"Organization\",\"@id\":\"https://codemind.uk/#organization\",\"name\":\"Codemind\",\"legalName\":\"Codemind Ltd\",\"url\":\"https://codemind.uk/\",\"description\":\"A UK software company building custom operati"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "sameAs: 2 profile link(s)",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"Organization\",\"@id\":\"https://codemind.uk/#organization\",\"name\":\"Codemind\",\"legalName\":\"Codemind Ltd\",\"url\":\"https://codemind.uk/\",\"description\":\"A UK software company building custom operati"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "6 offer(s) but none with both price and priceCurrency",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No SearchAction",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "observed",
+      "observation": "contactPoint in structured data",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"Organization\",\"@id\":\"https://codemind.uk/#organization\",\"name\":\"Codemind\",\"legalName\":\"Codemind Ltd\",\"url\":\"https://codemind.uk/\",\"description\":\"A UK software company building custom operati"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "observed",
+      "observation": "2 contact channel(s) in structured data or tel:/mailto: links",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": "email info@codemind.uk | email info@codemind.uk"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://codemind.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "llms.txt present; H1 \"Codemind\"; 36 Markdown links",
+      "data": {
+        "h1": "Codemind",
+        "links": 36
+      },
+      "evidence": {
+        "url": "https://codemind.uk/llms.txt",
+        "status": 200,
+        "excerpt": "# Codemind > Codemind Ltd is a UK software company (registered in England and Wales, company number 15985479) that designs and builds custom operational software, CRM and business systems, SaaS and mu"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "RFC 9116 security.txt: present",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/security.txt",
+        "status": 200,
+        "excerpt": "Contact: mailto:info@codemind.uk Expires: 2027-11-15T23:59:59.000Z Preferred-Languages: en Canonical: https://codemind.uk/.well-known/security.txt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://codemind.uk/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "XML sitemap declared in robots.txt; 34 <loc> entries",
+      "evidence": {
+        "url": "https://codemind.uk/sitemap.xml",
+        "status": 200,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"> <url> <loc>https://codemind.uk</loc> <lastmod>2026-10-05T00:00:00.000Z</lastmod> </url> <url> <loc>h"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://codemind.uk/openapi.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\" class=\"v5xt9q_variable _3S_mwG_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"ima"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "llms-full.txt: present",
+      "evidence": {
+        "url": "https://codemind.uk/llms-full.txt",
+        "status": 200,
+        "excerpt": "# Codemind: company and technical overview Codemind Ltd is a UK software company, registered in England and Wales (company number 15985479, incorporated 30 September 2024). It designs and builds custo"
+      }
+    }
+  ]
+}

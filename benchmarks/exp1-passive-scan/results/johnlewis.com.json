@@ -1,0 +1,859 @@
+{
+  "schema_version": "0.1",
+  "target": "johnlewis.com",
+  "start_url": "https://johnlewis.com/",
+  "site_origin": "https://johnlewis.com",
+  "scanned_at": "2026-11-30T11:12:02.337Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://johnlewis.com/robots.txt",
+      "at": "2026-11-30T11:11:33.908Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/robots.txt",
+      "at": "2026-11-30T11:11:33.978Z",
+      "status": 200
+    },
+    {
+      "url": "https://johnlewis.com/",
+      "at": "2026-11-30T11:11:34.908Z",
+      "error": "timeout after 10000 ms"
+    },
+    {
+      "url": "https://johnlewis.com/llms.txt",
+      "at": "2026-11-30T11:11:44.913Z",
+      "error": "timeout after 10000 ms"
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/ucp",
+      "at": "2026-11-30T11:11:54.915Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/robots.txt",
+      "at": "2026-11-30T11:11:54.999Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.johnlewis.com/.well-known/ucp",
+      "at": "2026-11-30T11:11:55.999Z",
+      "status": 404
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:11:56.099Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:11:56.999Z",
+      "status": 404
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/agent.json",
+      "at": "2026-11-30T11:11:57.148Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/.well-known/agent.json",
+      "at": "2026-11-30T11:11:57.999Z",
+      "status": 404
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:11:58.148Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:11:58.999Z",
+      "status": 404
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:11:59.148Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:11:59.999Z",
+      "status": 404
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:12:00.148Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:12:00.999Z",
+      "status": 404
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:12:01.164Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.johnlewis.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:12:01.999Z",
+      "status": 404
+    },
+    {
+      "url": "https://johnlewis.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:12:02.210Z",
+      "status": 301
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.33,
+      "coverage": 0.33,
+      "explanation": "Observed: robots.present, sitemap.present. Could not determine: html.title, html.meta_description, html.canonical, html.lang, html.open_graph, jsonld.same_as, llms_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.present, jsonld.organization, jsonld.website, jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.28,
+      "coverage": 0.83,
+      "explanation": "Observed: robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog. Could not determine: homepage.access, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 0.4,
+      "explanation": "Not observed: wk.ucp. Could not determine: jsonld.search_action, jsonld.transaction_action. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 0.5,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server. Could not determine: wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 0.5,
+      "explanation": "Not observed: ucp.payment. Could not determine: jsonld.payment_accepted. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": null,
+      "coverage": 0,
+      "explanation": "Could not determine: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "medium",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "timeout after 10000 ms",
+      "observation": "homepage: could not be fetched (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 1 groups, 1 sitemap lines",
+      "evidence": {
+        "url": "https://www.johnlewis.com/robots.txt",
+        "status": 200,
+        "excerpt": "## 2026-11-04 User-agent: * ## Random Disallow: /menu Disallow: /content-renderer/ ## Real N Values Allow: /browse/*/_/N-* Allow: /brand/*/_/N-* Disallow: */_/N-* ## Subfolder Control Disallow: /brows"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 37
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.johnlewis.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: *"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.johnlewis.com/robots.txt",
+        "status": 200,
+        "excerpt": "## 2026-11-04 User-agent: * ## Random Disallow: /menu Disallow: /content-renderer/ ## Real N Values Allow: /browse/*/_/N-* Allow: /brand/*/_/N-* Disallow: */_/N-* ## Subfolder Control Disallow: /brows"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "unknown",
+      "reason": "homepage unknown",
+      "observation": "Not assessed: homepage unknown (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "medium",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "unknown",
+      "reason": "timeout after 10000 ms",
+      "observation": "llms.txt: could not be fetched (timeout after 10000 ms)",
+      "evidence": {
+        "url": "https://johnlewis.com/llms.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "RFC 9728 protected resource metadata: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/oauth-protected-resource",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://johnlewis.com/.well-known/http-message-signatures-directory",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "RFC 9116 security.txt: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://johnlewis.com/.well-known/security.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "legacy ChatGPT plugin manifest: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://johnlewis.com/.well-known/ai-plugin.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.johnlewis.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>"
+      }
+    },
+    {
+      "confidence": "medium",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Sitemap declared in robots.txt on another origin (https://www.johnlewis.com/siteindex.xml); not fetched",
+      "evidence": {
+        "url": "https://www.johnlewis.com/robots.txt",
+        "status": 200,
+        "excerpt": "Sitemap: https://www.johnlewis.com/siteindex.xml"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "OpenAPI description: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://johnlewis.com/openapi.json",
+        "status": null,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "llms-full.txt: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://johnlewis.com/llms-full.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    }
+  ]
+}

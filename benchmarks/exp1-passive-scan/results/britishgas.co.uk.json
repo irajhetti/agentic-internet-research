@@ -1,0 +1,842 @@
+{
+  "schema_version": "0.1",
+  "target": "britishgas.co.uk",
+  "start_url": "https://britishgas.co.uk/",
+  "site_origin": "https://www.britishgas.co.uk",
+  "scanned_at": "2026-11-30T11:12:18.008Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://britishgas.co.uk/robots.txt",
+      "at": "2026-11-30T11:12:00.578Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.britishgas.co.uk/robots.txt",
+      "at": "2026-11-30T11:12:00.733Z",
+      "status": 200
+    },
+    {
+      "url": "https://britishgas.co.uk/",
+      "at": "2026-11-30T11:12:01.578Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.britishgas.co.uk/robots.txt",
+      "at": "2026-11-30T11:12:01.767Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.britishgas.co.uk/",
+      "at": "2026-11-30T11:12:02.767Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.britishgas.co.uk/llms.txt",
+      "at": "2026-11-30T11:12:03.768Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/ucp",
+      "at": "2026-11-30T11:12:04.768Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/agent-card.json",
+      "at": "2026-11-30T11:12:05.768Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/agent.json",
+      "at": "2026-11-30T11:12:06.768Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/mcp.json",
+      "at": "2026-11-30T11:12:07.767Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/api-catalog",
+      "at": "2026-11-30T11:12:08.767Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/openid-configuration",
+      "at": "2026-11-30T11:12:09.767Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:12:10.767Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:12:11.768Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:12:12.769Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/security.txt",
+      "at": "2026-11-30T11:12:13.767Z",
+      "status": 302
+    },
+    {
+      "url": "https://www.britishgas.co.uk/global-maintenance/security.txt",
+      "at": "2026-11-30T11:12:14.768Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.britishgas.co.uk/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:12:15.767Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.britishgas.co.uk/sitemap_business.xml",
+      "at": "2026-11-30T11:12:16.767Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.britishgas.co.uk/openapi.json",
+      "at": "2026-11-30T11:12:17.767Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.83,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph, jsonld.same_as, sitemap.present. Not observed: llms_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.5,
+      "coverage": 0.9,
+      "explanation": "Observed: jsonld.present, jsonld.organization, jsonld.address. Not observed: jsonld.website, microdata.present, openapi.present. Could not determine: llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0.5,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.contact_point. Not observed: contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charset=\"UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><title>Gas and electricity, boilers and energy efficiency - British Gas</title><meta "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 1 groups, 3 sitemap lines",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Disallow: /aem6/content/britishgas/index.html Disallow: /content/britishgas/media/cover-media.html Disallow: /media/cover-media.html Disallow: /content/britishgas/media/ppc-fix-and-gift-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 74
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: *"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: * Disallow: /aem6/content/britishgas/index.html Disallow: /content/britishgas/media/cover-media.html Disallow: /media/cover-media.html Disallow: /content/britishgas/media/ppc-fix-and-gift-"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"Gas and electricity, boilers and energy efficiency - British Gas\"",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "Gas and electricity, boilers and energy efficiency - British Gas"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "British Gas is the largest UK energy and home services company. We supply gas and electricity, boilers and boiler cover as well as other home services."
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://www.britishgas.co.uk",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "https://www.britishgas.co.uk"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en-GB\">",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "en-GB"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:title, og:description, og:type, og:url, og:image",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "{\"og:title\":\"Gas and electricity, boilers and energy efficiency - British Gas\",\"og:description\":\"British Gas is the largest UK energy and home services company. We supply gas and electricity, boilers "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 1,
+        "malformed": 0,
+        "types": [
+          "Organization",
+          "PostalAddress"
+        ]
+      },
+      "observation": "1 JSON-LD block(s), 0 malformed; types: Organization, PostalAddress",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "[{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"British Gas\",\"logo\":\"https://www.britishgas.co.uk/nucleus/images/logo.svg\",\"url\":\"https://www.britishgas.co.uk/index.html\",\"description"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Organisation entity: Organization",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"British Gas\",\"logo\":\"https://www.britishgas.co.uk/nucleus/images/logo.svg\",\"url\":\"https://www.britishgas.co.uk/index.html\",\"description\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No WebSite entity",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Postal address in structured data",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"British Gas\",\"logo\":\"https://www.britishgas.co.uk/nucleus/images/logo.svg\",\"url\":\"https://www.britishgas.co.uk/index.html\",\"description\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "sameAs: 5 profile link(s)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"British Gas\",\"logo\":\"https://www.britishgas.co.uk/nucleus/images/logo.svg\",\"url\":\"https://www.britishgas.co.uk/index.html\",\"description\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No SearchAction",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "observed",
+      "observation": "contactPoint in structured data",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"British Gas\",\"logo\":\"https://www.britishgas.co.uk/nucleus/images/logo.svg\",\"url\":\"https://www.britishgas.co.uk/index.html\",\"description\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "llms.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/llms.txt",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charset=\"UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><title>Page not found - British Gas</title><meta name=\"viewport\" content=\"width=devic"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/index.html</Key><RequestId>1F7C5EREMKREFW42</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/agent-card.json</Key><RequestId>0WHCY3RWD86WS4GN</RequestI"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/agent.json</Key><RequestId>2CP9CZH1S1H4ZV4M</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/mcp.json</Key><RequestId>DHKNDMYYH05H8MCK</RequestId><Host"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/index.html</Key><RequestId>5APK5BYQ90MA37A4</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/index.html</Key><RequestId>5APK5BYQ90MA37A4</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/index.html</Key><RequestId>5APK5BYQ90MA37A4</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/index.html</Key><RequestId>5APK5BYQ90MA37A4</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/index.html</Key><RequestId>5APK5BYQ90MA37A4</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "medium",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9116 security.txt: HTTP 200 but content is not a valid RFC 9116 security.txt (likely a soft 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/global-maintenance/security.txt",
+        "status": 200,
+        "excerpt": "# Reporting security vulnerabilities. # Please report any security vulnerabilities by following our responsible disclosure policy: https://www.britishgas.co.uk/global-maintenance/responsible-disclosur"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/ai-plugin.json</Key><RequestId>EFF1JKGVGS5TC1V8</RequestId"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>apps/.well-known/index.html</Key><RequestId>1F7C5EREMKREFW42</RequestId><Ho"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "XML sitemap declared in robots.txt; 172 <loc> entries",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/sitemap_business.xml",
+        "status": 200,
+        "excerpt": "<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://www.britishgas.co.uk/business</loc></url><url><loc>https://www.britishgas.co.uk/business/partners</lo"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/openapi.json",
+        "status": 404,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charset=\"UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><title>Page not found - British Gas</title><meta name=\"viewport\" content=\"width=devic"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "unknown",
+      "reason": "request cap of 20 per site reached",
+      "observation": "llms-full.txt: not fetched, request cap of 20 per site reached",
+      "evidence": {
+        "url": "https://www.britishgas.co.uk/llms-full.txt",
+        "status": null,
+        "excerpt": ""
+      }
+    }
+  ]
+}

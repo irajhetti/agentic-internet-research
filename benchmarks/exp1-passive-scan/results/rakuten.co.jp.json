@@ -1,0 +1,841 @@
+{
+  "schema_version": "0.1",
+  "target": "rakuten.co.jp",
+  "start_url": "https://rakuten.co.jp/",
+  "site_origin": "https://www.rakuten.co.jp",
+  "scanned_at": "2026-11-30T11:11:33.881Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://rakuten.co.jp/robots.txt",
+      "at": "2026-11-30T11:09:46.634Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.rakuten.co.jp/robots.txt",
+      "at": "2026-11-30T11:09:47.619Z",
+      "status": 200
+    },
+    {
+      "url": "https://rakuten.co.jp/",
+      "at": "2026-11-30T11:09:53.742Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.rakuten.co.jp/robots.txt",
+      "at": "2026-11-30T11:09:54.704Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.rakuten.co.jp/",
+      "at": "2026-11-30T11:10:00.323Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.rakuten.co.jp/llms.txt",
+      "at": "2026-11-30T11:10:06.800Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/ucp",
+      "at": "2026-11-30T11:10:12.248Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/agent-card.json",
+      "at": "2026-11-30T11:10:17.703Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/agent.json",
+      "at": "2026-11-30T11:10:23.314Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/mcp.json",
+      "at": "2026-11-30T11:10:29.689Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/api-catalog",
+      "at": "2026-11-30T11:10:35.881Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/openid-configuration",
+      "at": "2026-11-30T11:10:41.392Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:10:47.607Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:10:53.035Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:10:58.515Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/security.txt",
+      "at": "2026-11-30T11:11:04.019Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.rakuten.co.jp/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:11:09.362Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/sitemap.xml",
+      "at": "2026-11-30T11:11:15.438Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/openapi.json",
+      "at": "2026-11-30T11:11:21.755Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.rakuten.co.jp/llms-full.txt",
+      "at": "2026-11-30T11:11:28.072Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.58,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph. Not observed: jsonld.same_as, llms_txt.present, sitemap.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.5,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.present, jsonld.organization, jsonld.website. Not observed: jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.search_action, jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "<!DOCTYPE html> <!--[if IE 7]> <html class=\"no-js lt-ie9 lt-ie8\" lang=\"ja\" prefix=\"og: http://ogp.me/ns# fb: http://www.facebook.com/2008/fbml\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js lt-ie9\" "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 3 groups, 0 sitemap lines",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * Disallow: /com/ Disallow: /images/ Disallow: /backup/ Disallow: /cgi-bin/ Disallow: /shops/ Disallow: /shop/ascosing/ Disallow: /shop/egs-g/ Disallow: /shop/tripleo-shop/ Disallow: /shop"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "specific",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 2
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 14
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * | User-Agent: AdsBot-Google | User-agent: Googlebot"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/robots.txt",
+        "status": 200,
+        "excerpt": "User-Agent: * Disallow: /com/ Disallow: /images/ Disallow: /backup/ Disallow: /cgi-bin/ Disallow: /shops/ Disallow: /shop/ascosing/ Disallow: /shop/egs-g/ Disallow: /shop/tripleo-shop/ Disallow: /shop"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"【楽天市場】Shopping is Entertainment! ： インターネット最大級の通信販売、通販オンラインショッピングコミュニティ\"",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "【楽天市場】Shopping is Entertainment! ： インターネット最大級の通信販売、通販オンラインショッピングコミュニティ"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "楽天市場はインターネット通販が楽しめる総合ショッピングモール。楽天ポイントがどんどん貯まる！使える！毎日お得なクーポンも。食品から家電、ファッション、ベビー用品、コスメまで、充実の品揃え。"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://www.rakuten.co.jp/",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "https://www.rakuten.co.jp/"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"ja\">",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "ja"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:title, og:description, og:url, og:image, og:type, og:site_name",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "{\"og:title\":\"【楽天市場】Shopping is Entertainment! ： インターネット最大級の通信販売、通販オンラインショッピングコミュニティ\",\"og:description\":\"楽天市場はインターネット通販が楽しめる総合ショッピングモール。楽天ポイントがどんどん貯まる！使える！毎日お得なクーポンも。食品から家電、ファッション、ベビー用品、コスメまで、充実の品揃え。\",\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 2,
+        "malformed": 0,
+        "types": [
+          "Corporation",
+          "WebSite"
+        ]
+      },
+      "observation": "2 JSON-LD block(s), 0 malformed; types: Corporation, WebSite",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"http://schema.org\",\"@type\":\"Corporation\",\"url\":\"https://www.rakuten.co.jp/\",\"logo\":\"https://r.r10s.jp/com/inc/home/20080930/spt/common/img/20180701_logo_knowledgegraph_w200_h200.gif\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "Organisation entity: Corporation",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"http://schema.org\",\"@type\":\"Corporation\",\"url\":\"https://www.rakuten.co.jp/\",\"logo\":\"https://r.r10s.jp/com/inc/home/20080930/spt/common/img/20180701_logo_knowledgegraph_w200_h200.gif\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "WebSite entity present",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"楽天\",\"url\":\"https://www.rakuten.co.jp/\"}"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No address in structured data",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No sameAs links",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No SearchAction",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No contactPoint",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "llms.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/llms.txt",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "RFC 9116 security.txt: present",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/security.txt",
+        "status": 200,
+        "excerpt": "Contact: https://bugcrowd.com/engagements/rakuten-vdp-pro Expires: 2027-03-29T09:00:00.000Z Preferred-Languages: en, ja Canonical: https://www.rakuten.co.jp/.well-known/security.txt Hall of Fames: htt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "XML sitemap: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/sitemap.xml",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/openapi.json",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "llms-full.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.rakuten.co.jp/llms-full.txt",
+        "status": 404,
+        "excerpt": "<html><!--����������--> <head> <meta HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=x-euc-jp\"> <meta HTTP-EQUIV=\"Content-Language\" CONTENT=\"ja\"> <meta name=\"viewport\" content=\"width=device-widt"
+      }
+    }
+  ]
+}

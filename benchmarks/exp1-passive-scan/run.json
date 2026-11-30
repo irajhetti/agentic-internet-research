@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-11-30T11:08:41Z",
+  "end_utc": "2026-11-30T11:12:24Z",
+  "command": "(from benchmarks/exp1-passive-scan) node ../../scanner/bin/ari-scan.mjs batch targets.txt --out results --concurrency 4",
+  "node_version": "v26.12.1",
+  "scanner_version": "0.1.0",
+  "scanner_user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "machine": "Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 (WSL2 on Windows), Intel Xeon E5-2630 v3, 16 logical CPUs, home network connection in the UK",
+  "targets": 65,
+  "concurrency": 4,
+  "delay_ms": 1000,
+  "request_cap_per_site": 20,
+  "requests_total": 837,
+  "www_sensitivity_run": {
+    "start_utc": "2026-11-30T11:12:46Z",
+    "end_utc": "2026-11-30T11:13:49Z",
+    "command": "(from benchmarks/exp1-passive-scan) node ../../scanner/bin/ari-scan.mjs batch targets-www.txt --out results-www --concurrency 4",
+    "targets": 16,
+    "requests_total": 35
+  }
+}

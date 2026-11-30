@@ -1,0 +1,842 @@
+{
+  "schema_version": "0.1",
+  "target": "marksandspencer.com",
+  "start_url": "https://marksandspencer.com/",
+  "site_origin": "https://www.marksandspencer.com",
+  "scanned_at": "2026-11-30T11:11:28.658Z",
+  "scanner": {
+    "name": "ari-scan",
+    "version": "0.1.0"
+  },
+  "user_agent": "ARI-Scanner/0.1 (+https://github.com/irajhetti/agentic-internet-research)",
+  "robots_token": "ARI-Scanner",
+  "robots_respected": true,
+  "requests_made": 20,
+  "request_cap": 20,
+  "requests": [
+    {
+      "url": "https://marksandspencer.com/robots.txt",
+      "at": "2026-11-30T11:11:11.113Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.marksandspencer.com/robots.txt",
+      "at": "2026-11-30T11:11:11.191Z",
+      "status": 200
+    },
+    {
+      "url": "https://marksandspencer.com/",
+      "at": "2026-11-30T11:11:12.114Z",
+      "status": 301
+    },
+    {
+      "url": "https://www.marksandspencer.com/robots.txt",
+      "at": "2026-11-30T11:11:12.192Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.marksandspencer.com/",
+      "at": "2026-11-30T11:11:13.191Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.marksandspencer.com/llms.txt",
+      "at": "2026-11-30T11:11:14.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/ucp",
+      "at": "2026-11-30T11:11:15.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/agent-card.json",
+      "at": "2026-11-30T11:11:16.192Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/agent.json",
+      "at": "2026-11-30T11:11:17.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/mcp.json",
+      "at": "2026-11-30T11:11:18.194Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/api-catalog",
+      "at": "2026-11-30T11:11:19.195Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/openid-configuration",
+      "at": "2026-11-30T11:11:20.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/oauth-authorization-server",
+      "at": "2026-11-30T11:11:21.192Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/oauth-protected-resource",
+      "at": "2026-11-30T11:11:22.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/http-message-signatures-directory",
+      "at": "2026-11-30T11:11:23.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/security.txt",
+      "at": "2026-11-30T11:11:24.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/.well-known/ai-plugin.json",
+      "at": "2026-11-30T11:11:25.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/sitemap/sitemap_index.xml",
+      "at": "2026-11-30T11:11:26.192Z",
+      "status": 200
+    },
+    {
+      "url": "https://www.marksandspencer.com/openapi.json",
+      "at": "2026-11-30T11:11:27.191Z",
+      "status": 404
+    },
+    {
+      "url": "https://www.marksandspencer.com/llms-full.txt",
+      "at": "2026-11-30T11:11:28.191Z",
+      "status": 404
+    }
+  ],
+  "skipped_by_robots": [],
+  "summary": "Passive indicators only. This is NOT an Agent Readiness Index (ARI) score: it reports what a polite, unauthenticated scanner could observe on public pages and cannot test whether agents can actually transact.",
+  "indicators": {
+    "discoverability": {
+      "ari_weight": 15,
+      "indicator": 0.75,
+      "coverage": 1,
+      "explanation": "Observed: robots.present, html.title, html.meta_description, html.canonical, html.lang, html.open_graph, sitemap.present. Not observed: jsonld.same_as, llms_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "machine_readable": {
+      "ari_weight": 15,
+      "indicator": 0.3,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.present, jsonld.website. Not observed: jsonld.organization, jsonld.address, microdata.present, openapi.present, llms_full_txt.present. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "authorised_access": {
+      "ari_weight": 15,
+      "indicator": 0.41,
+      "coverage": 1,
+      "explanation": "Observed: homepage.access, robots.ai_agents. Not observed: robots.content_signal, wk.agent_card, wk.agent_json, wk.mcp, wk.api_catalog, wk.ai_plugin. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "pricing_availability": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.offer_price, jsonld.offer_availability, jsonld.opening_hours. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "transactions": {
+      "ari_weight": 15,
+      "indicator": 0.2,
+      "coverage": 1,
+      "explanation": "Observed: jsonld.search_action. Not observed: jsonld.transaction_action, wk.ucp. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "identity_delegation": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: wk.openid_configuration, wk.oauth_authorization_server, wk.oauth_protected_resource, wk.http_message_signatures. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "payments": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.payment_accepted, ucp.payment. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    },
+    "post_purchase": {
+      "ari_weight": 10,
+      "indicator": 0,
+      "coverage": 1,
+      "explanation": "Not observed: jsonld.contact_point, contact.channels. Share of passive signals observed, weighted; coverage is the share that could be determined."
+    }
+  },
+  "cannot_verify_passively": [
+    "checkout: whether an agent can complete a purchase or booking end to end",
+    "authentication: whether delegated sign-in for agents works in practice",
+    "payment: whether agent-initiated payment is accepted and settled",
+    "post-purchase execution: order tracking, changes, cancellations, returns and refunds",
+    "terms of service and enforcement towards AI agents (not read by this scanner)",
+    "anything rendered only by JavaScript (the scanner never executes scripts)"
+  ],
+  "findings": [
+    {
+      "confidence": "high",
+      "id": "homepage.access",
+      "category": "authorised_access",
+      "state": "observed",
+      "observation": "Homepage returned HTTP 200 to an honestly identified scanner",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "<!DOCTYPE html><html lang=\"en-GB\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" data-next-head=\"\"/><meta name=\"format-detection\" co"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "robots.txt parsed: 1 groups, 3 sitemap lines",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/robots.txt",
+        "status": 200,
+        "excerpt": "## This is not just a robots.txt file User-agent: * Disallow: /eg/ Disallow: /mt/ Disallow: /gg/ Disallow: /*/just-arrived/ Disallow: /l/lingerie/new-in/ Disallow: /l/lingerie/new-in? Disallow: /l/wom"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.ai_agents",
+      "category": "authorised_access",
+      "state": "observed",
+      "data": {
+        "GPTBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "ChatGPT-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "OAI-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "ClaudeBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Claude-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Claude-SearchBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "PerplexityBot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Perplexity-User": {
+          "kind": "user",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Google-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Googlebot": {
+          "kind": "search",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Applebot-Extended": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Amazonbot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Meta-ExternalAgent": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "CCBot": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        },
+        "Bytespider": {
+          "kind": "training",
+          "group": "*",
+          "root_allowed": true,
+          "paths_allowed": [
+            "/",
+            "/products/example",
+            "/llms.txt",
+            "/.well-known/"
+          ],
+          "rules": 142
+        }
+      },
+      "score": 1,
+      "observation": "'/' allowed for 7/7 user-triggered and search agents; no AI agent is disallowed from /. Training-crawler choices are reported but do not lower the indicator.",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/robots.txt",
+        "status": 200,
+        "excerpt": "User-agent: *"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "robots.content_signal",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No Content-Signal lines in robots.txt",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/robots.txt",
+        "status": 200,
+        "excerpt": "## This is not just a robots.txt file User-agent: * Disallow: /eg/ Disallow: /mt/ Disallow: /gg/ Disallow: /*/just-arrived/ Disallow: /l/lingerie/new-in/ Disallow: /l/lingerie/new-in? Disallow: /l/wom"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.title",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Title: \"M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts\"",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.meta_description",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Meta description present",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "Shop on-trend womenswear, quality menswear, home and beauty essentials and mouth-watering food and drink. Order online with free delivery or collection at M&S"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.canonical",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Canonical: https://www.marksandspencer.com/",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "https://www.marksandspencer.com/"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.lang",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "<html lang=\"en-GB\">",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "en-GB"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "html.open_graph",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "Open Graph: og:title, og:description, og:url, og:image, og:image:alt, og:type, og:site_name",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "{\"og:title\":\"M&S | Marks & Spencer | Fashion, Home, Beauty, Food & Gifts\",\"og:description\":\"Shop on-trend womenswear, quality menswear, home and beauty essentials and mouth-watering food and drink. Or"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.present",
+      "category": "machine_readable",
+      "state": "observed",
+      "data": {
+        "blocks": 1,
+        "malformed": 0,
+        "types": [
+          "WebSite",
+          "SearchAction",
+          "EntryPoint"
+        ]
+      },
+      "observation": "1 JSON-LD block(s), 0 malformed; types: WebSite, SearchAction, EntryPoint",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Marks & Spencer\",\"alternateName\":\"M&S\",\"url\":\"https://www.marksandspencer.com/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.organization",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No Organization or LocalBusiness entity",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.website",
+      "category": "machine_readable",
+      "state": "observed",
+      "observation": "WebSite entity present",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Marks & Spencer\",\"alternateName\":\"M&S\",\"url\":\"https://www.marksandspencer.com/\",\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":{\"@type\":\""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.address",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "No address in structured data",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.same_as",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "No sameAs links",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_price",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No Offer or AggregateOffer with a price",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.offer_availability",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No offer availability",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.opening_hours",
+      "category": "pricing_availability",
+      "state": "not-observed",
+      "observation": "No opening hours in structured data",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.search_action",
+      "category": "transactions",
+      "state": "observed",
+      "observation": "SearchAction declared",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": "{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.marksandspencer.com/search?searchTerm={search_term_string}&intid=normal&langId=-24&storeId=10151&catalogId=10051&searc"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.transaction_action",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "No BuyAction, OrderAction or ReserveAction",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.payment_accepted",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No paymentAccepted or currenciesAccepted",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "jsonld.contact_point",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No contactPoint",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "contact.channels",
+      "category": "post_purchase",
+      "state": "not-observed",
+      "observation": "No telephone, email, tel: or mailto: found",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "microdata.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "data": [],
+      "observation": "No microdata itemtype",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/",
+        "status": 200,
+        "excerpt": ""
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_txt.present",
+      "category": "discoverability",
+      "state": "not-observed",
+      "observation": "llms.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/llms.txt",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ucp",
+      "category": "transactions",
+      "state": "not-observed",
+      "observation": "Universal Commerce Protocol profile: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_card",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "A2A agent card: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/agent-card.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.agent_json",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy A2A agent.json: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/agent.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.mcp",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "MCP server descriptor: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/mcp.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.api_catalog",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9727 API catalogue (linkset): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/api-catalog",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.openid_configuration",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "OpenID Connect discovery: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/openid-configuration",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_authorization_server",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 8414 OAuth server metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/oauth-authorization-server",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.oauth_protected_resource",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "RFC 9728 protected resource metadata: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/oauth-protected-resource",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.http_message_signatures",
+      "category": "identity_delegation",
+      "state": "not-observed",
+      "observation": "HTTP message signatures key directory (Web Bot Auth): not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/http-message-signatures-directory",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.security_txt",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "RFC 9116 security.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/security.txt",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "wk.ai_plugin",
+      "category": "authorised_access",
+      "state": "not-observed",
+      "observation": "legacy ChatGPT plugin manifest: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/ai-plugin.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "ucp.payment",
+      "category": "payments",
+      "state": "not-observed",
+      "observation": "No readable UCP profile, so no declared agent payment handlers",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/.well-known/ucp",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "sitemap.present",
+      "category": "discoverability",
+      "state": "observed",
+      "observation": "XML sitemap declared in robots.txt; 44 <loc> entries",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/sitemap/sitemap_index.xml",
+        "status": 200,
+        "excerpt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"> <sitemap> <loc>https://www.marksandspencer.com/sitemap/uk_sitemap_brands_products.xml</loc> <l"
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "openapi.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "OpenAPI description: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/openapi.json",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    },
+    {
+      "confidence": "high",
+      "id": "llms_full_txt.present",
+      "category": "machine_readable",
+      "state": "not-observed",
+      "observation": "llms-full.txt: not found (HTTP 404)",
+      "evidence": {
+        "url": "https://www.marksandspencer.com/llms-full.txt",
+        "status": 404,
+        "excerpt": "<!doctype html> <!--[if IE 9]> <html class=\"no-js ie ie9\" lang=\"en-GB\"> <![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en-GB\"> <!--<![endif]--> <head> <!-- Generated on:Tue Nov 17 2026 "
+      }
+    }
+  ]
+}
